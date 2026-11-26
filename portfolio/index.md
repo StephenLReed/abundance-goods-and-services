@@ -173,7 +173,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-119](../dossiers/E-119-quiet-electric-vehicle-sound/README.md) | quiet EVs and exterior safety sound | B | Design complete |
 | [E-120](../dossiers/E-120-cabless-work-machines/README.md) | cab-free work machines | A | Design complete |
 | [E-121](../dossiers/E-121-overnight-sleeper-pods/README.md) | regional overnight sleeper pods | B | Design complete |
-| [E-122](../dossiers/E-122-large-yacht-without-onboard-crew/README.md) | large yachts without onboard crew | A | Scaffolded |
+| [E-122](../dossiers/E-122-large-yacht-without-onboard-crew/README.md) | large yachts without onboard crew | A | Design complete |
 | [E-123](../dossiers/E-123-remote-yacht-bridge/README.md) | remote large-yacht bridge | B | Scaffolded |
 | [E-124](../dossiers/E-124-rigid-self-trimming-hang-glider/README.md) | rigid self-trimming hang gliders | B | Scaffolded |
 | [E-125](../dossiers/E-125-integrated-electric-mountain-bike/README.md) | integrated electric mountain bike | C | Scaffolded |

@@ -1,0 +1,11 @@
+embodiment,qualified_physical_automation_active,guest_nights_at_anchor_per_hull,delivered_energy_mwh_per_hull,fuel_landed_cost_per_hull,local_positions_and_relief_cost,remote_watch_cost,turnaround_and_provisioning_cost,physical_responder_retainer,annual_insurance_cost,routine_ship_cost,automation_maintenance,major_refit_reserve
+fully_staffed_comparator,False,384,10564,2873320,8284000,0,3557120,900000,11200000,44800000,0,14400000
+fully_staffed_comparator,True,384,10564,2873320,8284000,0,2987981,900000,11200000,41664000,756000,14400000
+limited_team_refit,False,384,10564,2873320,3488000,2521008,3557120,2100000,11200000,44800000,0,14400000
+limited_team_refit,True,384,10564,2873320,3488000,2521008,2987981,2100000,11200000,41664000,2772000,14400000
+stationary_crew_free_hospitality,False,384,4547,1236730,0,1260504,3557120,5400000,11200000,44800000,0,14400000
+stationary_crew_free_hospitality,True,384,4547,1236730,0,1260504,2987981,5400000,11200000,41664000,1944000,14400000
+series_empty_crossing_and_anchored_hospitality,False,384,9334,2538760,0,2521008,3557120,8400000,12180000,48720000,0,15660000
+series_empty_crossing_and_anchored_hospitality,True,384,9334,2538760,0,2521008,2987981,8400000,12180000,45309600,3150000,15660000
+licensed_crew_free_guest_passage_extension,False,264,6165,1676860,0,3781512,3445520,16200000,12180000,48720000,0,15660000
+licensed_crew_free_guest_passage_extension,True,264,6165,1676860,0,3781512,2894237,16200000,12180000,45309600,5652000,15660000

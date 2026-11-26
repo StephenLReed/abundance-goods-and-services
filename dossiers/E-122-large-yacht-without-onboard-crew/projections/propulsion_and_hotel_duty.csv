@@ -1,0 +1,8 @@
+duty_cycle,distance_nmi,speed_knots,continuous_hours,propulsion_load_mw,hotel_mw,delivered_energy_mwh,delivered_energy_plus_25_pct_mwh
+reference_regional_guest_transit,150,12,12.5,4.2188,1.5,71.4844,89.3555
+reference_regional_guest_transit,150,16,9.375,10.0,1.5,107.8125,134.7656
+reference_regional_guest_transit,150,20,7.5,19.5312,1.5,157.7344,197.168
+illustrative_empty_cross_basin_transit,3400,12,283.3333,4.2188,0.8,1421.9792,1777.474
+illustrative_empty_cross_basin_transit,3400,16,212.5,10.0,0.8,2295.0,2868.75
+illustrative_empty_cross_basin_transit,3400,20,170.0,19.5312,0.8,3456.3125,4320.3906
+illustrative_anchored_guest_hotel_day,0,0,24,0,1.5,36.0,45.0

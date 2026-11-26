@@ -1,0 +1,6 @@
+embodiment,comparison_asset_value,incremental_integration_capex,sellable_luxury_suites,local_person_positions,continuous_shore_seats,normal_paid_operating_model,hulls_in_2036_base,hulls_in_2036_central,hulls_in_2036_high,central_first_operation,local_reposition_legs,local_nm_per_leg,empty_crossings,crossing_nm,anchor_guest_visits,guests_per_visit,nights_per_visit,nearshore_guest_legs,route_nm_when_guests_aboard,first_response_contract_usd_per_year,series_first_operation,potential_us_using_hulls,potential_other_country_hulls
+fully_staffed_comparator,3200000000,42000000,18,38,0,staffed_private_yacht,3,2,0,2030,6,150,2,3400,6,16,4,10,150,900000,2030,12,28
+limited_team_refit,3200000000,154000000,18,16,2,staffed_private_yacht,0,2,0,2032,6,150,2,3400,6,16,4,10,150,2100000,2032,9,20
+stationary_crew_free_hospitality,3200000000,108000000,18,0,1,crew_free_only_alongside,1,3,0,2031,0,0,0,0,6,16,4,0,0,5400000,2031,12,31
+series_empty_crossing_and_anchored_hospitality,3480000000,175000000,18,0,2,conditional_crew_free_empty_plus_anchor,0,0,5,2035,4,150,2,3400,6,16,4,0,0,8400000,2035,4,14
+licensed_crew_free_guest_passage_extension,3480000000,314000000,18,0,3,conditional_crew_free_guest_passage,0,0,1,2036,6,150,0,0,6,11,4,10,150,16200000,2035,3,9
