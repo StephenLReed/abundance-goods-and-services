@@ -1,0 +1,64 @@
+case,dimension,stratum,synthetic_households,model_durable_share,confirmed_if_missing
+base_patchwork,tenure,mortgage_owner,1200,0.0466667,0.0466667
+base_patchwork,tenure,renter,1053,0.0541311,0.0541311
+base_patchwork,tenure,unmortgaged_owner,747,0.0789826,0.0789826
+base_patchwork,region,Dallas-Fort Worth,1550,0.0567742,0.0567742
+base_patchwork,region,San Francisco-Oakland,758,0.0343008,0.0343008
+base_patchwork,region,Wichita,692,0.083815,0.083815
+base_patchwork,all_adults_working_age,True,2587,0.0583688,0.0583688
+central_expanded_targeted,tenure,mortgage_owner,1200,0.0708333,0.0708333
+central_expanded_targeted,tenure,renter,1053,0.0702754,0.0702754
+central_expanded_targeted,tenure,unmortgaged_owner,747,0.1191432,0.1191432
+central_expanded_targeted,region,Dallas-Fort Worth,1550,0.0825806,0.0825806
+central_expanded_targeted,region,San Francisco-Oakland,758,0.0408971,0.0408971
+central_expanded_targeted,region,Wichita,692,0.1286127,0.1286127
+central_expanded_targeted,all_adults_working_age,True,2587,0.0831078,0.0831078
+earlier_cheaper_basics,tenure,mortgage_owner,1200,0.0691667,0.0691667
+earlier_cheaper_basics,tenure,renter,1053,0.0759734,0.0759734
+earlier_cheaper_basics,tenure,unmortgaged_owner,747,0.0950469,0.0950469
+earlier_cheaper_basics,region,Dallas-Fort Worth,1550,0.0754839,0.0754839
+earlier_cheaper_basics,region,San Francisco-Oakland,758,0.0527704,0.0527704
+earlier_cheaper_basics,region,Wichita,692,0.1112717,0.1112717
+earlier_cheaper_basics,all_adults_working_age,True,2587,0.0784693,0.0784693
+depicted_high,tenure,mortgage_owner,1200,0.26,0.26
+depicted_high,tenure,renter,1053,0.2716049,0.2716049
+depicted_high,tenure,unmortgaged_owner,747,0.4109772,0.4109772
+depicted_high,region,Dallas-Fort Worth,1550,0.2903226,0.2903226
+depicted_high,region,San Francisco-Oakland,758,0.1952507,0.1952507
+depicted_high,region,Wichita,692,0.4436416,0.4436416
+depicted_high,all_adults_working_age,True,2587,0.2991882,0.2991882
+cash_only_comparator,tenure,mortgage_owner,1200,0.2233333,0.2233333
+cash_only_comparator,tenure,renter,1053,0.2288699,0.2288699
+cash_only_comparator,tenure,unmortgaged_owner,747,0.3908969,0.3908969
+cash_only_comparator,region,Dallas-Fort Worth,1550,0.2516129,0.2516129
+cash_only_comparator,region,San Francisco-Oakland,758,0.1662269,0.1662269
+cash_only_comparator,region,Wichita,692,0.4118497,0.4118497
+cash_only_comparator,all_adults_working_age,True,2587,0.2620796,0.2620796
+high_late_rollout,tenure,mortgage_owner,1200,0.1091667,0.1091667
+high_late_rollout,tenure,renter,1053,0.1130104,0.1130104
+high_late_rollout,tenure,unmortgaged_owner,747,0.1485944,0.1485944
+high_late_rollout,region,Dallas-Fort Worth,1550,0.1174194,0.1174194
+high_late_rollout,region,San Francisco-Oakland,758,0.0897098,0.0897098
+high_late_rollout,region,Wichita,692,0.1604046,0.1604046
+high_late_rollout,all_adults_working_age,True,2587,0.120603,0.120603
+high_shelter_pressure,tenure,mortgage_owner,1200,0.2291667,0.2291667
+high_shelter_pressure,tenure,renter,1053,0.2279202,0.2279202
+high_shelter_pressure,tenure,unmortgaged_owner,747,0.37751,0.37751
+high_shelter_pressure,region,Dallas-Fort Worth,1550,0.2541935,0.2541935
+high_shelter_pressure,region,San Francisco-Oakland,758,0.1754617,0.1754617
+high_shelter_pressure,region,Wichita,692,0.3901734,0.3901734
+high_shelter_pressure,all_adults_working_age,True,2587,0.2632393,0.2632393
+high_orphan_access_data,tenure,mortgage_owner,1200,0.26,0.1425
+high_orphan_access_data,tenure,renter,1053,0.2716049,0.1547958
+high_orphan_access_data,tenure,unmortgaged_owner,747,0.4109772,0.2650602
+high_orphan_access_data,region,Dallas-Fort Worth,1550,0.2903226,0.1651613
+high_orphan_access_data,region,San Francisco-Oakland,758,0.1952507,0.1200528
+high_orphan_access_data,region,Wichita,692,0.4436416,0.267341
+high_orphan_access_data,all_adults_working_age,True,2587,0.2991882,0.1747198
+high_liquid_asset_haircut,tenure,mortgage_owner,1200,0.245,0.245
+high_liquid_asset_haircut,tenure,renter,1053,0.2374169,0.2374169
+high_liquid_asset_haircut,tenure,unmortgaged_owner,747,0.398929,0.398929
+high_liquid_asset_haircut,region,Dallas-Fort Worth,1550,0.2690323,0.2690323
+high_liquid_asset_haircut,region,San Francisco-Oakland,758,0.1846966,0.1846966
+high_liquid_asset_haircut,region,Wichita,692,0.4118497,0.4118497
+high_liquid_asset_haircut,all_adults_working_age,True,2587,0.2783147,0.2783147

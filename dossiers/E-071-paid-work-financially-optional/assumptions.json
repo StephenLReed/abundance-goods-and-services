@@ -1,0 +1,45 @@
+{
+  "planning_households": 96000000,
+  "synthetic_households": 3000,
+  "source_2025_to_model_2026": 1.027,
+  "regional_spm_2025": {
+    "Wichita": {"mortgage_owner": 36158, "unmortgaged_owner": 31133, "renter": 36381},
+    "Dallas-Fort Worth": {"mortgage_owner": 44408, "unmortgaged_owner": 36233, "renter": 44878},
+    "San Francisco-Oakland": {"mortgage_owner": 57536, "unmortgaged_owner": 44349, "renter": 58401}
+  },
+  "scenarios": {
+    "base_patchwork": {"market_relief": 0.00, "in_kind_rate": 0, "in_kind_relief": 0, "cash": 3000, "reach": 0.60, "eligibility_caps": [150000,12000]},
+    "central_expanded_targeted": {"market_relief": 0.07, "in_kind_rate": 0, "in_kind_relief": 0, "cash": 16000, "reach": 0.67, "eligibility_caps": [260000,18000]},
+    "earlier_cheaper_basics": {"inherit": "base_patchwork", "market_relief": 0.18, "cash": 4000},
+    "depicted_high": {"market_relief": 0.12, "in_kind_rate": 0.89, "in_kind_relief": 0.15, "cash": 0, "reach": 0.89, "target_share": 0.30},
+    "cash_only_comparator": {"market_relief": 0.04, "in_kind_rate": 0, "in_kind_relief": 0, "cash": 24000, "reach": 0.90},
+    "high_late_rollout": {"inherit": "depicted_high", "wait_months": 6},
+    "high_shelter_pressure": {"inherit": "depicted_high", "shelter_expense_shock": 0.14, "shelter_share_of_core": 0.43},
+    "high_orphan_access_data": {"inherit": "depicted_high", "missing_evidence_rate": 0.42},
+    "high_liquid_asset_haircut": {"inherit": "depicted_high", "asset_haircut": 0.20}
+  },
+  "public": {
+    "first_year": 2032, "years": 10, "discount": 0.04, "reserve": 0.10, "manual_field_unit": 125, "robot_field_unit": 97,
+    "plans": {
+      "base_patchwork": {"design": "base_patchwork", "startup": 150000000, "fixed": 210000000, "variable_per_person": 44, "field_fraction": 0.042, "service_capital_per_case": 0, "service_delivery_cost_fraction_of_savings": 0, "annual_capital_fraction": 0.0, "robot_year": 2039, "public_finance_at_2036": 70000000000},
+      "targeted_cash": {"design": "central_expanded_targeted", "startup": 490000000, "fixed": 580000000, "variable_per_person": 83, "field_fraction": 0.05, "service_capital_per_case": 0, "service_delivery_cost_fraction_of_savings": 0, "annual_capital_fraction": 0, "robot_year": 2037, "public_finance_at_2036": 240000000000},
+      "depicted_high_combined": {"design": "depicted_high", "startup": 2600000000, "fixed": 1250000000, "variable_per_person": 64, "field_fraction": 0.065, "service_capital_per_case": 690, "service_delivery_cost_fraction_of_savings": 0.74, "annual_capital_fraction": 0.035, "robot_year": 2035, "public_finance_at_2036": 1480000000000},
+      "broad_cash_only": {"design": "cash_only_comparator", "startup": 2200000000, "fixed": 980000000, "variable_per_person": 50, "field_fraction": 0.047, "service_capital_per_case": 0, "service_delivery_cost_fraction_of_savings": 0, "annual_capital_fraction": 0, "robot_year": 2036, "public_finance_at_2036": 1510000000000},
+      "high_robotics_delay": {"inherit": "depicted_high_combined", "robot_year": 2043},
+      "high_cost_pressure": {"inherit": "depicted_high_combined", "service_delivery_cost_fraction_of_savings": 0.91, "public_finance_at_2036": 1250000000000},
+      "measurement_only": {"design": null, "startup": 91000000, "fixed": 52000000, "variable_per_person": 0, "field_fraction": 0.0, "service_capital_per_case": 0, "service_delivery_cost_fraction_of_savings": 0, "annual_capital_fraction": 0, "robot_year": 2038, "public_finance_at_2036": 37000000}
+    }
+  },
+  "vendor": {
+    "term": {"first_year": 2032, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+    "offer": {"us_tam": 3350, "us_sam": 1130, "export_sam": 4000, "annual_us_fee": 221000, "export_price_fraction": 0.83, "annual_account_cost": 72000, "acquisition_and_onboarding_cost": 103000, "first_year_fixed_opex": 3700000, "fixed_opex_annual_growth": 0.08, "initial_investment": 6800000, "ongoing_capex_per_active_account": 6250, "central_us_new": [8, 17, 30, 48, 66, 85, 102, 120, 139, 153], "export_open_year": 4, "export_new_fraction_of_us": 0.39, "robot_dependent_new_account_fraction": 0.06},
+    "high_target": 318,
+    "cases": {
+      "base": {"churn": 0.14, "price_multiplier": 0.91, "cost_multiplier": 1.08, "new_account_multiplier": 0.58},
+      "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+      "depicted_high": {"churn": 0.075, "price_multiplier": 0.92, "cost_multiplier": 0.96, "new_account_multiplier": 1.0},
+      "downside": {"churn": 0.20, "price_multiplier": 0.80, "cost_multiplier": 1.23, "new_account_multiplier": 0.38},
+      "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.05, "new_account_multiplier": 1.0}
+    }
+  }
+}

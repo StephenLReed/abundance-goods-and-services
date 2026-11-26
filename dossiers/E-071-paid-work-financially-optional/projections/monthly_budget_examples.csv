@@ -1,0 +1,8 @@
+case,starting_accessible_assets,reserve_required,year_one_draw,total_draw,earliest_observed_budget_gap,gap_when_first_failing,cash_and_accessible_assets_at_stop,durable
+reserve_built_from_surplus,0,7500,0,0,,0,21600,True
+minimum_recomputed_draw,1037500,7500,30000,60000,,0,977500,True
+slightly_below_recomputed_draw,1037499,7500,30000,59999.97,2036-09,0.03,977499.0,False
+first_year_cap_looks_sufficient,1007500,7500,30000,59100.0,2036-09,900.0,947500.0,False
+support_arrives_too_late,5000,7500,0,0,2034-10,2500,2500,False
+expiring_help,90000,7500,1000,3445.0,2035-12,555.0,86000.0,False
+sustainable_at_zero_earnings,30000,7500,0,0,,0,30000,True
