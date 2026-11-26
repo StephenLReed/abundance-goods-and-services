@@ -1,0 +1,9 @@
+case,original_activity,class,material_evidence_verified,legal_independent_appeal,separate_cash_adjustment_2025,new_month_payment_basis
+same_job_payroll_and_timecard,A,earnings,True,,40,True
+repeat_evidence_same_work,A,earnings,True,,0,False
+nonemployee_verified_care,B,informal_care,True,,55,True
+formal_mentoring,C,civic_mentoring,True,,30,True
+care_without_independent_evidence,D,informal_care,False,,0,False
+fixed_appeal_care_evidence,D,informal_care,True,reasoned_manual_review,55,True
+expense_reimbursement_only,E,reimbursement,True,,0,False
+education_restriction,F,education_credit_only,True,,0,False

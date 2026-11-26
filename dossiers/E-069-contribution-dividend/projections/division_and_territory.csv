@@ -1,0 +1,183 @@
+case,division_or_territory,territory,in_signed_geographic_scope,paid_people_lower,paid_people_upper
+status_quo,New England,False,True,0,0
+status_quo,Middle Atlantic,False,True,0,0
+status_quo,East North Central,False,True,0,0
+status_quo,West North Central,False,True,0,0
+status_quo,South Atlantic,False,True,0,0
+status_quo,East South Central,False,True,0,0
+status_quo,West South Central,False,True,0,0
+status_quo,Mountain,False,True,0,0
+status_quo,Pacific,False,True,0,0
+status_quo,Puerto Rico,True,True,0,0
+status_quo,United States Virgin Islands,True,True,0,0
+status_quo,Guam,True,True,0,0
+status_quo,Northern Mariana Islands,True,True,0,0
+status_quo,American Samoa,True,True,0,0
+central_narrow_expansion,New England,False,True,0,0
+central_narrow_expansion,Middle Atlantic,False,True,0,0
+central_narrow_expansion,East North Central,False,True,0,0
+central_narrow_expansion,West North Central,False,True,0,0
+central_narrow_expansion,South Atlantic,False,True,0,0
+central_narrow_expansion,East South Central,False,True,0,0
+central_narrow_expansion,West South Central,False,True,0,0
+central_narrow_expansion,Mountain,False,True,0,0
+central_narrow_expansion,Pacific,False,True,0,0
+central_narrow_expansion,Puerto Rico,True,True,0,0
+central_narrow_expansion,United States Virgin Islands,True,True,0,0
+central_narrow_expansion,Guam,True,True,0,0
+central_narrow_expansion,Northern Mariana Islands,True,True,0,0
+central_narrow_expansion,American Samoa,True,True,0,0
+depicted_debate_flat_operates,New England,False,True,0,0
+depicted_debate_flat_operates,Middle Atlantic,False,True,0,0
+depicted_debate_flat_operates,East North Central,False,True,0,0
+depicted_debate_flat_operates,West North Central,False,True,0,0
+depicted_debate_flat_operates,South Atlantic,False,True,0,0
+depicted_debate_flat_operates,East South Central,False,True,0,0
+depicted_debate_flat_operates,West South Central,False,True,0,0
+depicted_debate_flat_operates,Mountain,False,True,0,0
+depicted_debate_flat_operates,Pacific,False,True,0,0
+depicted_debate_flat_operates,Puerto Rico,True,True,0,0
+depicted_debate_flat_operates,United States Virgin Islands,True,True,0,0
+depicted_debate_flat_operates,Guam,True,True,0,0
+depicted_debate_flat_operates,Northern Mariana Islands,True,True,0,0
+depicted_debate_flat_operates,American Samoa,True,True,0,0
+funded_before_scale,New England,False,True,790400,898182
+funded_before_scale,Middle Atlantic,False,True,2265814,2574788
+funded_before_scale,East North Central,False,True,2581973,2934061
+funded_before_scale,West North Central,False,True,1159253,1317333
+funded_before_scale,South Atlantic,False,True,3530453,4011879
+funded_before_scale,East South Central,False,True,1053867,1197576
+funded_before_scale,West South Central,False,True,2213120,2514909
+funded_before_scale,Mountain,False,True,1264640,1437091
+funded_before_scale,Pacific,False,True,2360661,2682570
+funded_before_scale,Puerto Rico,True,True,151230,171852
+funded_before_scale,United States Virgin Islands,True,True,4479,5090
+funded_before_scale,Guam,True,True,8168,9281
+funded_before_scale,Northern Mariana Islands,True,True,2371,2694
+funded_before_scale,American Samoa,True,True,2371,2694
+implementation_if_funded,New England,False,True,1640909,1727273
+implementation_if_funded,Middle Atlantic,False,True,4703939,4951515
+implementation_if_funded,East North Central,False,True,5360303,5642424
+implementation_if_funded,West North Central,False,True,2406667,2533333
+implementation_if_funded,South Atlantic,False,True,7329394,7715152
+implementation_if_funded,East South Central,False,True,2187879,2303030
+implementation_if_funded,West South Central,False,True,4594545,4836364
+implementation_if_funded,Mountain,False,True,2625455,2763636
+implementation_if_funded,Pacific,False,True,4900848,5158788
+implementation_if_funded,Puerto Rico,True,True,313961,330485
+implementation_if_funded,United States Virgin Islands,True,True,9298,9788
+implementation_if_funded,Guam,True,True,16956,17848
+implementation_if_funded,Northern Mariana Islands,True,True,4923,5182
+implementation_if_funded,American Samoa,True,True,4923,5182
+replacement_if_funded,New England,False,True,1640909,1727273
+replacement_if_funded,Middle Atlantic,False,True,4703939,4951515
+replacement_if_funded,East North Central,False,True,5360303,5642424
+replacement_if_funded,West North Central,False,True,2406667,2533333
+replacement_if_funded,South Atlantic,False,True,7329394,7715152
+replacement_if_funded,East South Central,False,True,2187879,2303030
+replacement_if_funded,West South Central,False,True,4594545,4836364
+replacement_if_funded,Mountain,False,True,2625455,2763636
+replacement_if_funded,Pacific,False,True,4900848,5158788
+replacement_if_funded,Puerto Rico,True,True,313961,330485
+replacement_if_funded,United States Virgin Islands,True,True,9298,9788
+replacement_if_funded,Guam,True,True,16956,17848
+replacement_if_funded,Northern Mariana Islands,True,True,4923,5182
+replacement_if_funded,American Samoa,True,True,4923,5182
+broad_unscored_discussion,New England,False,True,0,0
+broad_unscored_discussion,Middle Atlantic,False,True,0,0
+broad_unscored_discussion,East North Central,False,True,0,0
+broad_unscored_discussion,West North Central,False,True,0,0
+broad_unscored_discussion,South Atlantic,False,True,0,0
+broad_unscored_discussion,East South Central,False,True,0,0
+broad_unscored_discussion,West South Central,False,True,0,0
+broad_unscored_discussion,Mountain,False,True,0,0
+broad_unscored_discussion,Pacific,False,True,0,0
+broad_unscored_discussion,Puerto Rico,True,True,0,0
+broad_unscored_discussion,United States Virgin Islands,True,True,0,0
+broad_unscored_discussion,Guam,True,True,0,0
+broad_unscored_discussion,Northern Mariana Islands,True,True,0,0
+broad_unscored_discussion,American Samoa,True,True,0,0
+territories_omitted_disclosed,New England,False,True,1656977,1744186
+territories_omitted_disclosed,Middle Atlantic,False,True,4750000,5000000
+territories_omitted_disclosed,East North Central,False,True,5412791,5697674
+territories_omitted_disclosed,West North Central,False,True,2430232,2558140
+territories_omitted_disclosed,South Atlantic,False,True,7401163,7790698
+territories_omitted_disclosed,East South Central,False,True,2209302,2325581
+territories_omitted_disclosed,West South Central,False,True,4639535,4883721
+territories_omitted_disclosed,Mountain,False,True,2651163,2790698
+territories_omitted_disclosed,Pacific,False,True,4948837,5209302
+territories_omitted_disclosed,Puerto Rico,True,False,0,0
+territories_omitted_disclosed,United States Virgin Islands,True,False,0,0
+territories_omitted_disclosed,Guam,True,False,0,0
+territories_omitted_disclosed,Northern Mariana Islands,True,False,0,0
+territories_omitted_disclosed,American Samoa,True,False,0,0
+missing_material_division,New England,False,True,1769608,1862745
+missing_material_division,Middle Atlantic,False,True,5072876,5339869
+missing_material_division,East North Central,False,True,5780719,6084967
+missing_material_division,West North Central,False,True,2595425,2732026
+missing_material_division,South Atlantic,False,True,7904248,8320262
+missing_material_division,East South Central,False,True,2359477,2483660
+missing_material_division,West South Central,False,True,4954902,5215686
+missing_material_division,Mountain,False,False,0,0
+missing_material_division,Pacific,False,True,5285228,5563399
+missing_material_division,Puerto Rico,True,True,338585,356405
+missing_material_division,United States Virgin Islands,True,True,10028,10556
+missing_material_division,Guam,True,True,18286,19249
+missing_material_division,Northern Mariana Islands,True,True,5309,5588
+missing_material_division,American Samoa,True,True,5309,5588
+unresolved_audit,New England,False,True,1088182,1727273
+unresolved_audit,Middle Atlantic,False,True,3119455,4951515
+unresolved_audit,East North Central,False,True,3554727,5642424
+unresolved_audit,West North Central,False,True,1596000,2533333
+unresolved_audit,South Atlantic,False,True,4860545,7715152
+unresolved_audit,East South Central,False,True,1450909,2303030
+unresolved_audit,West South Central,False,True,3046909,4836364
+unresolved_audit,Mountain,False,True,1741091,2763636
+unresolved_audit,Pacific,False,True,3250036,5158788
+unresolved_audit,Puerto Rico,True,True,208205,330485
+unresolved_audit,United States Virgin Islands,True,True,6166,9788
+unresolved_audit,Guam,True,True,11245,17848
+unresolved_audit,Northern Mariana Islands,True,True,3265,5182
+unresolved_audit,American Samoa,True,True,3265,5182
+no_material_nonpayroll_in_settled_cases,New England,False,True,1640909,1727273
+no_material_nonpayroll_in_settled_cases,Middle Atlantic,False,True,4703939,4951515
+no_material_nonpayroll_in_settled_cases,East North Central,False,True,5360303,5642424
+no_material_nonpayroll_in_settled_cases,West North Central,False,True,2406667,2533333
+no_material_nonpayroll_in_settled_cases,South Atlantic,False,True,7329394,7715152
+no_material_nonpayroll_in_settled_cases,East South Central,False,True,2187879,2303030
+no_material_nonpayroll_in_settled_cases,West South Central,False,True,4594545,4836364
+no_material_nonpayroll_in_settled_cases,Mountain,False,True,2625455,2763636
+no_material_nonpayroll_in_settled_cases,Pacific,False,True,4900848,5158788
+no_material_nonpayroll_in_settled_cases,Puerto Rico,True,True,313961,330485
+no_material_nonpayroll_in_settled_cases,United States Virgin Islands,True,True,9298,9788
+no_material_nonpayroll_in_settled_cases,Guam,True,True,16956,17848
+no_material_nonpayroll_in_settled_cases,Northern Mariana Islands,True,True,4923,5182
+no_material_nonpayroll_in_settled_cases,American Samoa,True,True,4923,5182
+below_real_formula_threshold,New England,False,True,0,0
+below_real_formula_threshold,Middle Atlantic,False,True,0,0
+below_real_formula_threshold,East North Central,False,True,0,0
+below_real_formula_threshold,West North Central,False,True,0,0
+below_real_formula_threshold,South Atlantic,False,True,0,0
+below_real_formula_threshold,East South Central,False,True,0,0
+below_real_formula_threshold,West South Central,False,True,0,0
+below_real_formula_threshold,Mountain,False,True,0,0
+below_real_formula_threshold,Pacific,False,True,0,0
+below_real_formula_threshold,Puerto Rico,True,True,0,0
+below_real_formula_threshold,United States Virgin Islands,True,True,0,0
+below_real_formula_threshold,Guam,True,True,0,0
+below_real_formula_threshold,Northern Mariana Islands,True,True,0,0
+below_real_formula_threshold,American Samoa,True,True,0,0
+income_and_payroll_only,New England,False,True,1640909,1727273
+income_and_payroll_only,Middle Atlantic,False,True,4703939,4951515
+income_and_payroll_only,East North Central,False,True,5360303,5642424
+income_and_payroll_only,West North Central,False,True,2406667,2533333
+income_and_payroll_only,South Atlantic,False,True,7329394,7715152
+income_and_payroll_only,East South Central,False,True,2187879,2303030
+income_and_payroll_only,West South Central,False,True,4594545,4836364
+income_and_payroll_only,Mountain,False,True,2625455,2763636
+income_and_payroll_only,Pacific,False,True,4900848,5158788
+income_and_payroll_only,Puerto Rico,True,True,313961,330485
+income_and_payroll_only,United States Virgin Islands,True,True,9298,9788
+income_and_payroll_only,Guam,True,True,16956,17848
+income_and_payroll_only,Northern Mariana Islands,True,True,4923,5182
+income_and_payroll_only,American Samoa,True,True,4923,5182

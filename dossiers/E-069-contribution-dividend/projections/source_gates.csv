@@ -1,0 +1,14 @@
+case,authority_stage,scoped_proposal_people,unique_qualifying_classes,covers_all_divisions,territorial_exclusion_reported,qualifying_compared_monthly_real_formula_change,qualifying_affected_people_lower,qualifying_affected_people_upper,verified_nonpayroll_changes_own_amount_in_operating_cohort,qualifying_serious_alternative,qualifying_funded_law,operating_result,serious_debate_with_flat_share,flat_share_concurrent_if_independently_qualified,source_ordered_branch
+status_quo,none,0,1,True,False,0,0,0,False,False,False,False,False,False,residual
+central_narrow_expansion,enacted,29100000,1,True,False,25,0,0,False,False,False,False,False,False,narrow_expansion
+depicted_debate_flat_operates,hearing_and_cost,62000000,3,True,False,125,0,0,False,True,False,False,True,False,serious_debate
+funded_before_scale,enacted,62000000,3,True,False,125,17388800,19760000,True,True,True,False,True,False,funded_below_scope
+implementation_if_funded,enacted,62000000,3,True,False,125,36100000,38000000,True,True,True,True,True,True,operating
+replacement_if_funded,enacted,62000000,3,True,False,125,36100000,38000000,True,True,True,True,False,False,operating
+broad_unscored_discussion,announcement,62000000,3,True,False,125,0,0,False,False,False,False,False,False,residual
+territories_omitted_disclosed,enacted,62000000,3,True,True,125,36100000,38000000,True,True,True,True,True,True,operating
+missing_material_division,enacted,62000000,3,False,False,125,36100000,38000000,True,False,False,False,False,False,residual
+unresolved_audit,enacted,62000000,3,True,False,125,23940000,38000000,True,True,True,False,True,False,funded_operating_scope_unresolved
+no_material_nonpayroll_in_settled_cases,enacted,62000000,3,True,False,125,36100000,38000000,False,True,True,False,True,False,funded_below_scope
+below_real_formula_threshold,enacted,62000000,3,True,False,24.99,0,0,False,False,False,False,False,False,residual
+income_and_payroll_only,enacted,62000000,1,True,False,125,36100000,38000000,False,False,False,False,False,False,residual
