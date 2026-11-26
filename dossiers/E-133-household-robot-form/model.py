@@ -311,6 +311,26 @@ def mass_adoption_cases(config):
             ever_qualified += new
         return active
 
+    reference = [
+        "",
+        "## U.S. category adoption in 2036",
+        "",
+        "Planning hypotheses for the exact hand across suppliers, separate from the firm's own sales.",
+        "",
+        "| Case | Worldwide units per year | Material cohorts | Active U.S. first-system homes | U.S. homes with two active systems |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for label, inputs in config["industry_reference_adoption"].items():
+        active = active_homes(
+            inputs["annual_global_units"], inputs["us_allocation"], inputs["cohorts"],
+            inputs["qualification"], inputs["retention"],
+        )
+        pairs = active * inputs["active_second_fraction"]
+        reference.append(
+            f"| {label} | {inputs['annual_global_units']:,} | {inputs['cohorts']} | "
+            f"{active:,.0f} ({active/households:.2%}) | {pairs:,.0f} |"
+        )
+
     for volume, share, years in ((20, 0.50, 6), (20, 1.0, 6), (50, 0.50, 3), (100, 0.50, 3), (50, 0.50, 6)):
         region = "U.S. placements" if share == 1.0 else "global units"
         base = active_homes(volume*1e6, share, years, 0.8, 0.9) / households
@@ -333,7 +353,7 @@ def mass_adoption_cases(config):
         f"benchmark is {1.5*base_six/1e6:.1f}m global systems per year. Outdoor activation, return rates,",
         "useful life and seasonality can change that multiplier. The second system adds volume within a home.",
     ])
-    return lines
+    return reference + lines
 
 
 def main():

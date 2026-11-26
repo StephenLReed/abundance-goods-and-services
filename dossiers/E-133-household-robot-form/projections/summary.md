@@ -22,20 +22,33 @@ per eligible home ceiling. Annualization divides that ceiling by six and is neit
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | wheel_leg | early | 298,189 | 827,500 / 336,000 | 3,539 | 2,670 | 97 | 1,485 | 566 | 10 | -46 |
 | wheel_leg | central | 273,679 | 822,275 / 336,000 | 3,522 | 2,658 | 97 | 1,485 | 678 | 10 | -91 |
+| wheel_leg | evidence_base | 142,596 | 620,625 / 252,000 | 2,637 | 2,129 | 89 | 1,134 | 914 | — | -382 |
 | wheel_leg | late | 165,286 | 822,275 / 336,000 | 3,471 | 2,698 | 97 | 1,485 | 1,452 | — | -455 |
 | wheel_leg | downside | 93,825 | 88,168 / 31,832 | 334 | 431 | 60 | 0 | 1,039 | — | -521 |
 | ordinary_wheels | early | 373,393 | 1,034,375 / 440,000 | 3,442 | 2,455 | 88 | 1,400 | 370 | 9 | 179 |
 | ordinary_wheels | central | 343,885 | 1,029,700 / 440,000 | 3,429 | 2,447 | 88 | 1,400 | 466 | 10 | 136 |
+| ordinary_wheels | evidence_base | 177,189 | 775,781 / 330,000 | 2,563 | 1,957 | 79 | 1,050 | 668 | — | -170 |
 | ordinary_wheels | late | 207,219 | 1,029,700 / 440,000 | 3,378 | 2,473 | 88 | 1,400 | 1,142 | — | -251 |
 | ordinary_wheels | downside | 116,341 | 108,894 / 41,106 | 320 | 391 | 49 | 0 | 811 | — | -403 |
 | biped | early | 103,172 | 289,625 / 78,400 | 2,651 | 2,254 | 145 | 1,015 | 1,407 | — | -769 |
 | biped | central | 90,648 | 285,198 / 78,400 | 2,618 | 2,228 | 145 | 1,015 | 1,517 | — | -808 |
+| biped | evidence_base | 53,511 | 215,198 / 58,800 | 1,959 | 1,790 | 143 | 761 | 1,729 | — | -955 |
 | biped | late | 60,298 | 285,198 / 78,400 | 2,575 | 2,262 | 145 | 1,015 | 2,002 | — | -967 |
 | biped | downside | 36,085 | 40,010 / 9,990 | 329 | 475 | 132 | 0 | 1,870 | — | -979 |
 | outdoor | early | 77,353 | 231,700 / 56,000 | 747 | 643 | 47 | 330 | 462 | — | -228 |
 | outdoor | central | 77,353 | 231,700 / 56,000 | 747 | 643 | 47 | 330 | 468 | — | -233 |
+| outdoor | evidence_base | 51,598 | 173,775 / 42,000 | 559 | 515 | 46 | 231 | 509 | — | -267 |
 | outdoor | late | 77,353 | 231,700 / 56,000 | 744 | 647 | 47 | 330 | 568 | — | -266 |
 | outdoor | downside | 26,566 | 68,693 / 16,307 | 199 | 276 | 43 | 0 | 663 | — | -320 |
+
+## U.S. category adoption in 2036
+
+Planning hypotheses for the exact hand across suppliers, separate from the firm's own sales.
+
+| Case | Worldwide units per year | Material cohorts | Active U.S. first-system homes | U.S. homes with two active systems |
+|---|---:|---:|---:|---:|
+| base | 250,000 | 4 | 195,593 (0.14%) | 9,780 |
+| central | 500,000 | 4 | 687,800 (0.48%) | 103,170 |
 
 ## Industry throughput sensitivities
 

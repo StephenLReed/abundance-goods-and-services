@@ -13,9 +13,56 @@
     "indoor": {"qualification": 0.80, "retention": 0.90},
     "outdoor": {"qualification": 0.75, "retention": 0.87}
   },
+  "industry_reference_adoption": {
+    "base": {"annual_global_units": 250000, "us_allocation": 0.35, "qualification": 0.65, "retention": 0.90, "cohorts": 4, "active_second_fraction": 0.05},
+    "central": {"annual_global_units": 500000, "us_allocation": 0.50, "qualification": 0.80, "retention": 0.90, "cohorts": 4, "active_second_fraction": 0.15}
+  },
+  "depicted_high_adoption": {
+    "target_year": 2036,
+    "active_first_household_fraction": 0.70,
+    "active_second_fraction_of_first_households": 0.50,
+    "us_share_of_global_shipments": 0.50,
+    "seller_market_share": 0.10,
+    "capacity_block_annual_units": 1000000,
+    "seller_annual_fixed_launch_opex": 125000000,
+    "seller_annual_fixed_opex_growth": 0.15,
+    "first": {
+      "first_sales_year": 1,
+      "qualification": 0.80,
+      "retention": 0.90,
+      "us_hardware_price": 2499,
+      "lower_us_hardware_price": 1999,
+      "export_price_fraction": 0.90,
+      "factory_and_fulfillment_cost_per_unit": 1550,
+      "sales_channel_fraction": 0.10,
+      "annual_service_attach": 0.28,
+      "annual_service_price": 240,
+      "annual_service_cost": 85,
+      "annual_connected_cost": 24,
+      "capital_per_capacity_block": 1350000000,
+      "annual_fixed_cost_per_capacity_block": 41000000
+    },
+    "second": {
+      "first_sales_year": 2,
+      "qualification": 0.75,
+      "retention": 0.87,
+      "us_hardware_price": 1799,
+      "lower_us_hardware_price": 1299,
+      "export_price_fraction": 0.88,
+      "factory_and_fulfillment_cost_per_unit": 1160,
+      "sales_channel_fraction": 0.10,
+      "annual_service_attach": 0.20,
+      "annual_service_price": 168,
+      "annual_service_cost": 65,
+      "annual_connected_cost": 16,
+      "capital_per_capacity_block": 1100000000,
+      "annual_fixed_cost_per_capacity_block": 34000000
+    }
+  },
   "scenarios": {
     "early": {"factory_gate_year": 3, "field_gate_year": 4, "demand_multiplier": 1.0, "price_multiplier": 1.0, "cost_multiplier": 1.0, "learning_rate_multiplier": 1.0, "qualification_multiplier": 1.0, "retention_multiplier": 1.0},
     "central": {"factory_gate_year": 5, "field_gate_year": 6, "demand_multiplier": 1.0, "price_multiplier": 1.0, "cost_multiplier": 1.0, "learning_rate_multiplier": 1.0, "qualification_multiplier": 1.0, "retention_multiplier": 1.0},
+    "evidence_base": {"factory_gate_year": 6, "field_gate_year": 7, "demand_multiplier": 0.75, "price_multiplier": 1.0, "cost_multiplier": 1.05, "learning_rate_multiplier": 1.0, "qualification_multiplier": 0.9, "retention_multiplier": 0.98},
     "late": {"factory_gate_year": 8, "field_gate_year": 9, "demand_multiplier": 1.0, "price_multiplier": 1.0, "cost_multiplier": 1.0, "learning_rate_multiplier": 1.0, "qualification_multiplier": 1.0, "retention_multiplier": 1.0},
     "downside": {"factory_gate_year": null, "field_gate_year": null, "demand_multiplier": 0.45, "price_multiplier": 0.90, "cost_multiplier": 1.15, "learning_rate_multiplier": 0.6, "qualification_multiplier": 0.8, "retention_multiplier": 0.92}
   },
