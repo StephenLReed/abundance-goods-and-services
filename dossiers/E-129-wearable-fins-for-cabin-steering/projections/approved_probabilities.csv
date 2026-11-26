@@ -1,0 +1,19 @@
+source_track,original_outcome,original_probability_pct
+constrained,Physics permits useful short displacement in the defined envelope,65.0
+constrained,Measured matched short steering with at least three participants,9.75
+constrained,Short test plus qualifying 8.5 m traverse,2.145
+constrained,Matched test plus routine installed fin accessory,1.365
+constrained,Conventional push-off or active contact as normal method without qualified fin kit,93.703
+constrained,Fin accessory share of ordered paired outcomes,1.436
+central,Physics permits useful short displacement in the defined envelope,84.0
+central,Measured matched short steering with at least three participants,26.04
+central,Short test plus qualifying 8.5 m traverse,10.156
+central,Matched test plus routine installed fin accessory,7.291
+central,Conventional push-off or active contact as normal method without qualified fin kit,90.855
+central,Fin accessory share of ordered paired outcomes,7.429
+fast,Physics permits useful short displacement in the defined envelope,95.0
+fast,Measured matched short steering with at least three participants,49.4
+fast,Short test plus qualifying 8.5 m traverse,29.146
+fast,Matched test plus routine installed fin accessory,23.712
+fast,Conventional push-off or active contact as normal method without qualified fin kit,75.525
+fast,Fin accessory share of ordered paired outcomes,23.894

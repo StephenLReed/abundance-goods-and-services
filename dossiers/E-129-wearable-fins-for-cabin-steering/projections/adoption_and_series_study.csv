@@ -1,0 +1,10 @@
+case,proposed_cabin_seats,additional_spare_sets,n_approved_occupied_flights_or_periods,independent_short_trial_people,paired_record_blocks_all_three_arms,illustrative_long_traverse_subjects,priority,qualified_test_exposure_fraction_assumed,potential_independent_trial_people,possible_paired_record_blocks,individual_short_condition_exposures,provision_total_kits_across_seats_and_spares,two_period_quantity_condition_if_all_other_gates_hold
+base,0,0,0,2,8,0,bench_and_first_provider_analogue,0.5,1,4,12,0,False
+base,0,0,0,2,8,0,bench_and_first_provider_analogue,0.75,1,6,18,0,False
+base,0,0,0,2,8,0,bench_and_first_provider_analogue,1.0,2,8,24,0,False
+central,4,2,1,4,24,1,measured_short_move_prototype_and_limited_inventory,0.5,2,12,36,6,False
+central,4,2,1,4,24,1,measured_short_move_prototype_and_limited_inventory,0.75,3,18,54,6,False
+central,4,2,1,4,24,1,measured_short_move_prototype_and_limited_inventory,1.0,4,24,72,6,False
+series_high,20,4,2,6,36,4,verified_optional_fan_glove_short_fin_set_cabin_stock_and_character_action,0.5,3,18,54,24,True
+series_high,20,4,2,6,36,4,verified_optional_fan_glove_short_fin_set_cabin_stock_and_character_action,0.75,4,27,81,24,True
+series_high,20,4,2,6,36,4,verified_optional_fan_glove_short_fin_set_cabin_stock_and_character_action,1.0,6,36,108,24,True

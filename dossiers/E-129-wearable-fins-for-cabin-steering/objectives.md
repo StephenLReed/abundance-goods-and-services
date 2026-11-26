@@ -1,0 +1,12 @@
+# E-129 Consullo Seed objectives
+
+| Stage | Commissionable deliverable | Proof |
+|---|---|---|
+| Characterize three real configurations | Build and inspect appropriate bare, glove-only and combined test conditions, independent airflow and acceleration sensors and test-case records. | Matched orientation, cadence, clothing, density, traveler and effective power versus return behavior, with measured net axial force and impulse. Document effect ratios and interval precision. |
+| Verify short bilateral benefit | At least three independent people make two actual 1 m advances by 30 seconds in each direction wearing the full set. | No useful contact or line tension, initial axial speed at or below 0.005 m/s, corrected residual at 30 s at or below 0.20 m. Each matched trial improves 30-second distance by at least 0.25 m or reaches 1 m at least 20% faster where matched bare travel crossed. |
+| Verify continuous long travel | Two qualified short-test subjects complete 8.5 m in at most 90 seconds with verified near-rest start and no useful apparatus force. | Measured displacement and control with 90-second corrected residual at or below 0.45 m. Report 45–90 seconds, arrival drifting and terminal translation and rotation arrest separately. |
+| Resolve canon effect size | Audit independent matched cycles and equal weighting of participant averages with reported uncertainty. | Publish all three arms' force and impulse, the glove-only ratio and full-set ratio. Nominal 3–5 times guards the roughly-fourfold comparison, with uncertainty and absolute levels visible. |
+| Qualify routine cabin provision | Make the optional full set available and record actual use on two approved occupied flights or independently verified mission periods by December 2036. | Matched short trials passed, approved vehicle inventory, representative user interfaces and independent actual use in both periods. Verify relevant records through September 2038. |
+| Scale the series programme | Deliver 24 complete inspected sets for the 20-seat cabin and spares. Fund six-person, 36-block independent studies and at least four planned long observations. | Verify three physical arms separately in each paired block, actual direction, approximation to the depicted transit, repeated provision, and differentiated safe handhold or reel practice. |
+
+Preserve session permissions and actual vehicle identity before scheduling. Separate business or recreation uptake, aerodynamic measurements and independently scoped rescue infrastructure.
