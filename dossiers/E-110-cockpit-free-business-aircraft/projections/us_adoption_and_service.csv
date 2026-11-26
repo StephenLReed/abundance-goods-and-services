@@ -1,0 +1,5 @@
+case,us_addressable_large_business_aircraft_stock,active_advanced_two_pilot_aircraft,active_authorized_one_pilot_aircraft,active_normally_unoccupied_retained_station,active_strict_cockpit_free_passenger_aircraft,strict_without_routine_remote_pilot_subset,heavier_two_operator_network_subset,separate_remote_cargo_aircraft_may_overlap_operators,strict_ordinary_authorized_airports,strict_annual_block_hours,strict_annual_completed_ordinary_passenger_legs,strict_500nm_or_longer_passenger_legs,passenger_boardings_at_4_8_each_leg
+base,5300,410,62,0,0,0,0,32,0,0,0,0,0
+central,6300,1700,280,0,0,0,0,140,0,0,0,0,0
+series_high,7600,3300,940,125,240,180,140,570,52,96000,42032,18074,201754
+central_if_early_ordinary_authority,6300,1700,280,0,6,0,0,140,4,2400,1051,452,5045

@@ -1,0 +1,13 @@
+case,normal_records,eligible_original_cockpit_free_passenger_legs,remote_emergency_interventions_preserved,verified_exact_cockpit_free_scope,verified_two_operators_50000_lb,verified_monitor_only_routine,independent_nonpassenger_scope
+normal_qualified_monitor_only_and_two_operators,55,55,1,True,True,True,False
+routine_remote_piloting_still_counts_for_main,55,55,1,True,True,False,False
+heavily_automated_with_retained_pilot_station,55,0,1,False,False,False,False
+flight_test_authority_does_not_qualify_for_routine_use,0,0,0,False,False,False,False
+gates_count_routes_at_actual_500_nautical_mile_boundary,55,55,1,False,False,False,False
+same_operator_can_meet_main_but_not_two_operator_branch,55,55,1,True,False,True,False
+loaded_cargo_stands_in_its_own_scope,55,0,1,False,False,False,True
+same_class_but_different_approved_models,55,55,1,False,False,False,False
+two_operator_names_same_independent_control,55,55,1,True,False,True,False
+no_retroactive_approved_design_evidence,0,0,0,False,False,False,False
+exactly_meeting_nine_seats_weight_and_range,55,55,1,True,False,True,False
+only_one_airframe_carries_passengers,55,27,1,False,False,False,False

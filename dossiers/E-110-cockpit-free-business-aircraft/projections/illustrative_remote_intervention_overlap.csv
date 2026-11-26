@@ -1,0 +1,7 @@
+simultaneously_monitored_aircraft,per_aircraft_window_hypothesis,probability_two_or_more_demands_independent,same_with_common_demand_shock_0_001,distinct_commands_possible_with_one_ready_controller
+2,0.002,4e-06,0.001003996,1
+2,0.02,0.0004,0.0013996,1
+4,0.002,2.3936048e-05,0.001023912111952,1
+4,0.02,0.00233648,0.00333414352,1
+8,0.002,0.00011110735284095385,0.0011109962454881129,1
+8,0.02,0.010336892098739198,0.011326555206640457,1

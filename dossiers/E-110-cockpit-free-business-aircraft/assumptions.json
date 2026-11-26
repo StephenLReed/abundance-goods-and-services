@@ -1,0 +1,93 @@
+{
+  "operating_years": 10,
+  "reference_year": 2036,
+  "program_epoch": 2027,
+  "discount_rate": 0.13,
+  "working_capital_fraction_of_revenue": 0.08,
+  "cases": {
+    "base": {"new_account_multiplier": 0.52, "churn": 0.055, "price_multiplier": 0.98, "cost_multiplier": 1.09, "yield_rate": 0.92, "robot_year": 2041},
+    "central": {"new_account_multiplier": 1.0, "churn": 0.041, "price_multiplier": 1.0, "cost_multiplier": 1.0, "yield_rate": 0.95, "robot_year": 2035},
+    "series_high": {"new_account_multiplier": 1.0, "churn": 0.035, "price_multiplier": 0.92, "cost_multiplier": 0.86, "yield_rate": 0.97, "robot_year": 2032},
+    "late_approval_and_weak_orders": {"new_account_multiplier": 0.26, "churn": 0.086, "price_multiplier": 0.90, "cost_multiplier": 1.26, "yield_rate": 0.88, "robot_year": 2049},
+    "physical_automation_delayed": {"new_account_multiplier": 1.0, "churn": 0.041, "price_multiplier": 1.0, "cost_multiplier": 1.0, "yield_rate": 0.95, "robot_year": 2047}
+  },
+  "offers": {
+    "two_pilot_advanced_assistance_retrofit": {
+      "unit": "approved retrofit kit and support per equipped aircraft", "annual_us_tam": 380, "us_sam": 5100, "export_sam": 6500,
+      "first_pay_by_case": {"base": 2030, "central": 2029, "series_high": 2028, "late_approval_and_weak_orders": 2032, "physical_automation_delayed": 2029}, "us_2036_target_high": 1190,
+      "equipment_price": 1420000, "annual_us_fee": 139000, "materials": 410000, "manual_labor": 185000, "qualified_automated_labor": 92000,
+      "installation_cost": 186000, "site_hours_per_new": 280, "site_hours_per_retained": 14, "warranty_cost_per_retained": 21000,
+      "conventional_starts": 235, "qualified_starts": 680, "conventional_site_hours": 56000, "qualified_site_hours": 169000,
+      "onsite_hours_saved_after_verification": 41, "tooling_cost_per_added_start": 41000, "initial_investment": 57000000,
+      "annual_account_cost": 52000, "acquisition_and_onboarding_cost": 51000, "first_year_fixed_opex": 8800000,
+      "fixed_opex_annual_growth": 0.055, "ongoing_capex_per_active_account": 8500,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.49, "export_price_fraction": 0.94,
+      "central_us_new": [9,22,48,81,122,171,218,254,282,318]
+    },
+    "one_pilot_certified_derivative": {
+      "unit": "authorized one-onboard-pilot derivative with OEM support", "annual_us_tam": 160, "us_sam": 2900, "export_sam": 4200,
+      "first_pay_by_case": {"base": 2033, "central": 2031, "series_high": 2029, "late_approval_and_weak_orders": 2037, "physical_automation_delayed": 2031}, "us_2036_target_high": 340,
+      "equipment_price": 36000000, "annual_us_fee": 780000, "materials": 20600000, "manual_labor": 4800000,
+      "qualified_automated_labor": 2650000, "installation_cost": 1510000, "site_hours_per_new": 1800,
+      "site_hours_per_retained": 54, "warranty_cost_per_retained": 167000,
+      "conventional_starts": 38, "qualified_starts": 129, "conventional_site_hours": 64000, "qualified_site_hours": 258000,
+      "onsite_hours_saved_after_verification": 390, "tooling_cost_per_added_start": 1100000, "initial_investment": 530000000,
+      "annual_account_cost": 288000, "acquisition_and_onboarding_cost": 302000, "first_year_fixed_opex": 48000000,
+      "fixed_opex_annual_growth": 0.05, "ongoing_capex_per_active_account": 29000,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.46, "export_price_fraction": 0.96,
+      "central_us_new": [3,7,13,21,33,44,58,70,81,92]
+    },
+    "remotely_managed_retained_station_derivative": {
+      "unit": "approved retained pilot station model with an empty station permitted in normal use", "annual_us_tam": 92,
+      "us_sam": 1850, "export_sam": 2900, "first_pay_by_case": {"base": 2044, "central": 2040, "series_high": 2033, "late_approval_and_weak_orders": 2048, "physical_automation_delayed": 2040}, "us_2036_target_high": 58,
+      "equipment_price": 40200000, "annual_us_fee": 1340000, "materials": 22100000, "manual_labor": 5400000,
+      "qualified_automated_labor": 3100000, "installation_cost": 2350000, "site_hours_per_new": 2500,
+      "site_hours_per_retained": 88, "warranty_cost_per_retained": 212000,
+      "conventional_starts": 28, "qualified_starts": 114, "conventional_site_hours": 68500, "qualified_site_hours": 253000,
+      "onsite_hours_saved_after_verification": 440, "tooling_cost_per_added_start": 1500000, "initial_investment": 1210000000,
+      "annual_account_cost": 520000, "acquisition_and_onboarding_cost": 360000, "first_year_fixed_opex": 58000000,
+      "fixed_opex_annual_growth": 0.058, "ongoing_capex_per_active_account": 34000,
+      "export_open_year": 5, "export_new_fraction_of_us": 0.45, "export_price_fraction": 0.94,
+      "central_us_new": [2,5,9,15,23,32,42,54,67,79]
+    },
+    "strict_cockpit_free_passenger_program": {
+      "unit": "certified cockpit-free passenger aircraft with managed ground integration", "annual_us_tam": 195,
+      "us_sam": 2350, "export_sam": 3960, "first_pay_by_case": {"base": 2044, "central": 2040, "series_high": 2032, "late_approval_and_weak_orders": 2049, "physical_automation_delayed": 2040}, "us_2036_target_high": 145,
+      "equipment_price": 51000000, "annual_us_fee": 1990000, "materials": 27600000, "manual_labor": 6700000,
+      "qualified_automated_labor": 3500000, "installation_cost": 3690000, "site_hours_per_new": 2800,
+      "site_hours_per_retained": 120, "warranty_cost_per_retained": 310000,
+      "conventional_starts": 35, "qualified_starts": 112, "conventional_site_hours": 84000, "qualified_site_hours": 267000,
+      "onsite_hours_saved_after_verification": 580, "tooling_cost_per_added_start": 1950000, "initial_investment": 3600000000,
+      "annual_account_cost": 847000, "acquisition_and_onboarding_cost": 450000, "first_year_fixed_opex": 99000000,
+      "fixed_opex_annual_growth": 0.049, "ongoing_capex_per_active_account": 108000,
+      "export_open_year": 5, "export_new_fraction_of_us": 0.48, "export_price_fraction": 0.95,
+      "central_us_new": [4,12,24,42,64,88,115,141,170,208]
+    },
+    "loaded_cargo_remote_conversion": {
+      "unit": "remotely operated licensed cargo conversion and network support", "annual_us_tam": 240,
+      "us_sam": 3480, "export_sam": 5900, "first_pay_by_case": {"base": 2032, "central": 2030, "series_high": 2028, "late_approval_and_weak_orders": 2036, "physical_automation_delayed": 2030}, "us_2036_target_high": 384,
+      "equipment_price": 6300000, "annual_us_fee": 760000, "materials": 2630000, "manual_labor": 770000,
+      "qualified_automated_labor": 385000, "installation_cost": 730000, "site_hours_per_new": 850,
+      "site_hours_per_retained": 65, "warranty_cost_per_retained": 93000,
+      "conventional_starts": 48, "qualified_starts": 176, "conventional_site_hours": 42000, "qualified_site_hours": 171000,
+      "onsite_hours_saved_after_verification": 140, "tooling_cost_per_added_start": 390000, "initial_investment": 263000000,
+      "annual_account_cost": 322000, "acquisition_and_onboarding_cost": 160000, "first_year_fixed_opex": 19600000,
+      "fixed_opex_annual_growth": 0.051, "ongoing_capex_per_active_account": 43000,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.56, "export_price_fraction": 0.93,
+      "central_us_new": [4,10,17,26,40,58,76,101,124,151]
+    },
+    "fleet_evidence_and_assurance_services": {
+      "unit": "operator or OEM program with approved-scope independent support", "annual_us_tam": 155,
+      "us_sam": 1050, "export_sam": 1850, "first_pay_by_case": {"base": 2029, "central": 2028, "series_high": 2028, "late_approval_and_weak_orders": 2030, "physical_automation_delayed": 2028}, "us_2036_target_high": 235,
+      "equipment_price": 670000, "annual_us_fee": 382000, "materials": 28000, "manual_labor": 135000,
+      "qualified_automated_labor": 135000, "installation_cost": 79000, "site_hours_per_new": 270,
+      "site_hours_per_retained": 33, "warranty_cost_per_retained": 13000,
+      "conventional_starts": 110, "qualified_starts": 110, "conventional_site_hours": 47000, "qualified_site_hours": 47000,
+      "onsite_hours_saved_after_verification": 0, "tooling_cost_per_added_start": 0, "initial_investment": 27300000,
+      "annual_account_cost": 154000, "acquisition_and_onboarding_cost": 42000, "first_year_fixed_opex": 6700000,
+      "fixed_opex_annual_growth": 0.051, "ongoing_capex_per_active_account": 13000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.47, "export_price_fraction": 0.87,
+      "central_us_new": [4,8,13,21,28,39,51,63,75,91]
+    }
+  }
+}

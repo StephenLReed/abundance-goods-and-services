@@ -1,0 +1,7 @@
+case,aircraft_cost_model_cash_price,annual_block_hours,sold_share,sold_hour_price,crew_and_incremental_ground_annual,all_other_fixed_and_capital_cash_annual,annual_direct_operating_cash,annual_receipts,required_sold_hour_price_including_capital,operating_surplus_after_modeled_capital_charge
+advanced_two_pilot_reference,41000000,650,0.76,14700,633750,4932000,2993250,7261800,17325.91,-1297200
+one_pilot_reference,36000000,650,0.76,14200,372875,4422000,3116750,7014800,16015.44,-896825
+remote_dedicated_reference,51000000,650,0.76,14200,561875,5952000,3383250,7014800,20034.67,-2882325
+remote_shared_hypothesis,51000000,650,0.76,14200,499219,5952000,3383250,7014800,19907.83,-2819669
+strict_low_utilization,51000000,440,0.75,14200,459500,5952000,2290200,4686000,26368.79,-4015700
+strict_later_high_utilization,51000000,910,0.81,14800,688625,5952000,4345250,10909080,14904.19,-76795

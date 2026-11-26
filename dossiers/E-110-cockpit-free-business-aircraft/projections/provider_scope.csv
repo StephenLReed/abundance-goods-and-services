@@ -1,0 +1,16 @@
+case,service,national_target,lead_ordinary_service,other_or_remaining_service
+base,active_advanced_two_pilot_aircraft,410,260,150
+base,active_authorized_one_pilot_aircraft,62,20,42
+base,active_normally_unoccupied_retained_station,0,0,0
+base,active_strict_cockpit_free_passenger_aircraft,0,0,0
+base,separate_remote_cargo_aircraft_may_overlap_operators,32,30,2
+central,active_advanced_two_pilot_aircraft,1700,696,1004
+central,active_authorized_one_pilot_aircraft,280,102,178
+central,active_normally_unoccupied_retained_station,0,0,0
+central,active_strict_cockpit_free_passenger_aircraft,0,0,0
+central,separate_remote_cargo_aircraft_may_overlap_operators,140,136,4
+series_high,active_advanced_two_pilot_aircraft,3300,967,2333
+series_high,active_authorized_one_pilot_aircraft,940,306,634
+series_high,active_normally_unoccupied_retained_station,125,50,75
+series_high,active_strict_cockpit_free_passenger_aircraft,240,137,103
+series_high,separate_remote_cargo_aircraft_may_overlap_operators,570,245,325

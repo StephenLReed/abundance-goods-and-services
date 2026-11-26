@@ -1,0 +1,4 @@
+case,representative_program,type_design_approval,ordinary_passenger_authority,cockpit_free_passenger,no_routine_remote,two_operators_and_50000_lb,retained_station_ordinary_empty_ordered,one_onboard_ordered,advanced_two_onboard_ordered,other_or_absent_ordered,loaded_remote_cargo,primary_given_early_e037,primary_given_no_early_e037,primary_given_actual_authorization,primary_share_of_primary_and_one_pilot
+slow,0.16220,0.03110,0.00600,0.00253,0.00043,0.00052,0.02150,0.10050,0.70970,0.16580,0.29350,0.01200,0.00170,0.42560,0.02460
+central,0.25430,0.08140,0.02610,0.01563,0.00387,0.00484,0.03540,0.16200,0.64360,0.14340,0.43570,0.05000,0.00880,0.60010,0.08800
+rapid,0.37850,0.19110,0.09520,0.07245,0.02364,0.02995,0.05370,0.23840,0.52620,0.10920,0.60590,0.14890,0.03310,0.76120,0.23310
