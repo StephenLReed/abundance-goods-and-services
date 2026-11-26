@@ -1,0 +1,12 @@
+# Dependencies and readiness
+
+| Dependency | First route | Evidence for releasing larger batches |
+|---|---|---|
+| [E-099 compact solar](../E-099-vance-field-solar-build/README.md) | Existing operating trackers with disclosed sweep, live generation and site design. | Survey and meter every eligible block and the entire operating footprint in its original boundary. Reconcile to 220 GW plan and record at least 198 GW for the tolerance. |
+| [E-105 land control](../E-105-vance-field-lease-economics/README.md) | Directly contracted land, distinct mineral rights and original ranch benefit terms. | Verify signed access under normal, emergency and restoration conditions. Split oil roads, pads and excluded parcels from grazed polygons at survey precision. |
+| Grazing capacity and animal care | Licensed veterinary input, contracted commercial graziers, approved haulers and tested water. | Signed seasonal blocks, replacement water, care and transport plans. Three independent site classes produce measured forage and vegetation results and two passing operating seasons. |
+| E-053 data lineage and independent verification | Signed field observations, invoice records, title agreements and source records. | Auditors can construct acreage, distinct wells, monthly lease activity and receipts from original records with controlled sensitive detail. [E-053](../E-053-verifiable-origination-and-edit-history/README.md). |
+| E-138 and E-139 physical controls | Staffed checks, dispatch and mowing plus independent local safety devices. | Independent wet, dry and hot-weather coverage tests, failure injection, local stop and recovery and animal exclusion verified at the actual equipment classes. [E-138](../E-138-robot-safety-kernel/README.md), [E-139](../E-139-machine-state-and-manual-stop-conventions/README.md). |
+| Mineral and field service partners | Approved operator coordination, dated evidence for wells and easements. | At least 20 of the same wells have audited individual activity in both years. At least two leases show positive production for six months of each year. Independent check documents surface pumpjacks for the literal visual. |
+
+Staffing scenarios remain costed and executable once contracts, permits and equipment suitability are verified. Broad reasoning and field automation can improve utilization and lower costs after testing. The core compact scale and commercial graziers are separate constraints.

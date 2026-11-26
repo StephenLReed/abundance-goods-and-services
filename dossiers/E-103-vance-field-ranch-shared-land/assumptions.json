@@ -1,0 +1,21 @@
+{
+  "term": {"first_year": 2028, "years": 10, "real_discount": 0.08, "receivables_share": 0.15, "score_year": 2036},
+  "source_test": {"minimum_gw": 5, "full_gw": 198, "target_gw": 220, "max_square_miles": 2750, "grazed_share": 0.20, "minimum_acres": 10000, "minimum_blocks": 5, "continuing_wells": 20, "leases": 2, "months_per_lease": 6, "retained_households": 2},
+  "land": {"direct_mw_dc_per_acre": 0.219, "dense_mw_dc_per_acre": 0.240, "gross_mw_dc_per_acre": 0.174, "coverage_of_ready_acres": 0.88},
+  "operations": {"season_days": 120, "sheep_days_per_acre": 25, "drinking_gallons_per_sheep_day": 2, "dry_feed_pounds_per_day": 3.96, "forage_harvest_fraction": 0.30, "dry_pounds_per_acre_stress": [200, 600, 1200], "first_robot_year": 2032, "delay_years": 3, "delay_readiness_multiplier": 0.72},
+  "cases": {
+    "base": {"field": "base", "grazed_acres": [0, 0, 0, 300, 800, 1500, 2400, 3800, 5200, 6100], "blocks": [0, 0, 0, 1, 2, 3, 4, 5, 6, 7], "continuing_wells": 12, "leases": 2, "months": 6, "households": 1, "price": 1.00, "cost": 1.10, "coverage": 0.92},
+    "central": {"field": "central", "grazed_acres": [0, 0, 0, 500, 1900, 4200, 7300, 10000, 12600, 15500], "blocks": [0, 0, 0, 1, 2, 3, 4, 5, 7, 8], "continuing_wells": 24, "leases": 2, "months": 8, "households": 2, "price": 1.00, "cost": 1.00, "coverage": 1.00},
+    "depicted_high": {"field": "depicted_high", "grazed_share": [0.02, 0.04, 0.07, 0.10, 0.14, 0.19, 0.22, 0.24, 0.24, 0.24], "blocks": [1, 2, 4, 8, 15, 23, 30, 40, 45, 45], "continuing_wells": 48, "leases": 5, "months": 9, "households": 8, "price": 0.96, "cost": 0.91, "coverage": 1.00},
+    "downside": {"field": "downside", "grazed_acres": [0, 0, 0, 100, 400, 900, 1700, 3200, 4800, 5400], "blocks": [0, 0, 0, 1, 1, 2, 3, 4, 5, 5], "continuing_wells": 8, "leases": 1, "months": 4, "households": 0, "price": 0.90, "cost": 1.24, "coverage": 0.70},
+    "robotics_delay": {"inherit": "central", "field": "robotics_delay", "cost": 1.07, "delay": true},
+    "depicted_robotics_delay": {"inherit": "depicted_high", "field": "depicted_robotics_delay", "cost": 1.01, "delay": true}
+  },
+  "offers": {
+    "managed_grazing": {"in_row": true, "ready_capex_per_acre": 690, "operator_capex_share": 0.075, "annual_price": 260, "mobilization_fee_per_ready_acre": 95, "mobilization_cost_per_ready_acre": 63, "annual_physical_staffed": 152, "annual_physical_robot": 117, "annual_other": 54, "minimum_opex": 420000, "startup": 1150000, "buyer_area_om": 12},
+    "ranch_cooperative": {"in_row": true, "ready_capex_per_acre": 535, "operator_capex_share": 0.048, "annual_price": 222, "mobilization_fee_per_ready_acre": 74, "mobilization_cost_per_ready_acre": 46, "annual_physical_staffed": 133, "annual_physical_robot": 106, "annual_other": 42, "minimum_opex": 270000, "startup": 760000, "buyer_area_om": 11},
+    "partitioned": {"in_row": false, "ready_capex_per_acre": 305, "operator_capex_share": 0.040, "annual_price": 174, "mobilization_fee_per_ready_acre": 42, "mobilization_cost_per_ready_acre": 31, "annual_physical_staffed": 102, "annual_physical_robot": 83, "annual_other": 29, "minimum_opex": 225000, "startup": 610000, "buyer_area_om": 7, "conventional_tracker_om_per_matched_acre": 123}
+  },
+  "market": {"us_solar_grazed_reference_acres": 129261, "texas_solar_grazed_reference_acres": 68626, "texas_initial_serviceable_fraction": 0.35, "price_per_acre_year": 222},
+  "staffed_productivity": {"acres_per_field_fte_staffed": 2000, "acres_per_field_fte_with_robot_support": 5000}
+}
