@@ -1,0 +1,5 @@
+mode,authorized_slots_or_reusable_cycle_equivalents,compatible_original_diagnostic_opportunities_per_slot,expected_fraction_of_scheduled_slots_delivering,conditional_fraction_of_conclusive_diagnostics,qualified_annual_diagnostic_capacity_at_stated_assumptions,aggregate_attempted_diagnostic_reference,average_contract_price_real_2026,needed_conclusive_outcomes_series_high,minimum_slot_equivalents_at_assumed_completion_and_use,reference_additional_slots_needed
+fixed_host_operator_scope,60,3,0.84,0.9,136,152,610000,205,91,31
+dedicated_small_cooperating_client,44,5,0.87,0.91,174,192,1380000,368,93,49
+existing_large_carrier_contract,16,4,0.88,0.89,50,57,4650000,48,16,0
+independently_docked_carrier_contract,7,2,0.87,0.92,11,12,18900000,14,9,2

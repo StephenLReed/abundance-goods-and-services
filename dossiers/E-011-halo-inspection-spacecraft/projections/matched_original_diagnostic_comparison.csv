@@ -1,0 +1,5 @@
+offer,original_primary_objectives,observed,calibrated_with_original_comparison,direct_owner_truth_observations,independently_conclusive_diagnostics,original_missed_or_unresolved,synthetic_scoped_delivery_days,synthetic_campaign_cost_real_2026,cost_per_independently_conclusive_diagnostic
+operator_telemetry,8,5,4,0,3,5,21,100000,33333
+station_or_hosted_observation,8,7,6,2,5,3,19,430000,86000
+dedicated_small_inspector,8,8,7,3,7,1,12,1100000,157143
+recoverable_large_on_existing_carrier_route,8,7,6,3,6,2,16,3750000,625000

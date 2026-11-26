@@ -1,0 +1,16 @@
+case,original_slots,failed_or_cancelled,completed_recovered_flights,all_in_variable_per_completed_real_2026,annual_fixed_and_shared,cost_per_failed_or_cancelled_attempt,cost_per_completion_after_allocation,all_in_program_outlay,at_or_below_original_eight_million,excess_above_unscored_four_million_reference
+risk_and_reflight_stress,3,0,3,43000000,57500000,7800000,62166667,186500000,False,58166667
+risk_and_reflight_stress,3,1,2,43000000,57500000,7800000,75650000,151300000,False,71650000
+risk_and_reflight_stress,3,2,1,43000000,57500000,7800000,116100000,116100000,False,112100000
+independent_base_program,4,0,4,26400000,32000000,4000000,34400000,137600000,False,30400000
+independent_base_program,4,1,3,26400000,32000000,4000000,38400000,115200000,False,34400000
+independent_base_program,4,2,2,26400000,32000000,4000000,46400000,92800000,False,42400000
+independent_base_program,4,3,1,26400000,32000000,4000000,70400000,70400000,False,66400000
+fast_repeat_carrier,6,0,6,8600000,17400000,2400000,11500000,69000000,False,7500000
+fast_repeat_carrier,6,1,5,8600000,17400000,2400000,12560000,62800000,False,8560000
+fast_repeat_carrier,6,2,4,8600000,17400000,2400000,14150000,56600000,False,10150000
+fast_repeat_carrier,6,3,3,8600000,17400000,2400000,16800000,50400000,False,12800000
+aggressive_reuse_reference,8,0,8,5800000,13500000,1500000,7487500,59900000,True,3487500
+aggressive_reuse_reference,8,1,7,5800000,13500000,1500000,7942857,55600000,True,3942857
+aggressive_reuse_reference,8,2,6,5800000,13500000,1500000,8550000,51300000,False,4550000
+aggressive_reuse_reference,8,3,5,5800000,13500000,1500000,9400000,47000000,False,5400000

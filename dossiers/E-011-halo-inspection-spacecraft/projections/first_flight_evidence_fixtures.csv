@@ -1,0 +1,10 @@
+case,original_diagnostic_opportunities,original_verified_diagnostic_successes,matched_cooperating_target_evidence,generic_recoverable_large_vessel_scope,same_mission_docked_transfer,same_mission_texas_route_and_transfer
+permitted_independent_target_diagnostic,2,1,True,True,True,False
+ordered_smaller_inspector,2,1,True,False,False,False
+detached_return_does_not_recover_qualifying_ship,2,1,True,False,False,False
+target_authority_not_documented,2,1,False,False,False,False
+observed_views_do_not_support_original_diagnostic,2,0,False,False,False,False
+docking_without_recorded_transfer,2,1,True,True,False,False
+claimed_texas_route_without_route_scope,2,1,True,True,True,False
+cooperating_target_in_lower_orbit,2,1,False,False,False,False
+outside_approved_cutoff,2,1,False,False,False,False

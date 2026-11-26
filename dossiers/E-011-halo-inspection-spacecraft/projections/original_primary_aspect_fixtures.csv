@@ -1,0 +1,6 @@
+original_primary_objective,original_views_planned,original_views_usable,late_or_missing_views,predeclared_feature_width_mm,worst_measured_calibration_mm_per_optical_sample,measured_sample_adequacy,independently_adjudicated_result
+declared_external_panel_state,2,2,0,18,3,True,True
+extra_view_does_not_replace_original,2,1,1,18,3,True,False
+resolved_image_does_not_prove_declared_status,2,2,0,18,3,True,False
+nominal_image_has_insufficient_feature_samples,2,2,0,18,4,False,False
+evidence_late_under_original_owner_schedule,2,2,0,18,3,True,False
