@@ -1,0 +1,5 @@
+case,noninferiority_margin_own_units,paired_difference_sd,one_tail_alpha,completed_independent_equivalent_pairs,design_effect,complete_fraction,original_assigned_pairs_planning
+one_point_original_single_outcome,1,3,0.025,71,1,1,71
+five_soft_regions_with_simultaneous_intervals,1,3,0.005,106,1,1,106
+five_regions_plus_fit_and_missingness,1,3,0.005,106,1.18,0.81,155
+parent_whole_mouth_effect_only,10,20,0.025,32,1,1,32

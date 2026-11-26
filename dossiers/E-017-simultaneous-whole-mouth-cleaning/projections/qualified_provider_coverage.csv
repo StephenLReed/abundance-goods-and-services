@@ -1,0 +1,4 @@
+case,active_homes_target,active_personal_fittings_target,standard_fit_qualified_people,custom_docked_qualified_people_before_deduplication,provider_supported_qualified_people_before_deduplication,lead_unique_people_with_concurrent_scope,lead_distinct_concurrent_homes,scope_gap_in_occupied_homes
+base,97641,106429,52537,32810,11450,91485,83930,13711
+central,1287393,1544872,407274,275372,126324,740681,617234,670159
+series_high,94550008,139934012,9752861,4870877,1172473,14406240,9733945,84816063

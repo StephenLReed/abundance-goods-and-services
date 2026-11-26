@@ -1,0 +1,7 @@
+case,home_type,addressed_homes,clinically_validated_fit_and_access,paid_or_sponsored_activation_given_fit,recurrent_use_given_activation,qualifying_concurrent_homes
+base,general_home,131727324,0.085,0.011,0.6,73899
+base,regular_dedicated_support_home,13027977,0.068,0.04,0.67,23742
+central,general_home,131727324,0.27,0.043,0.72,1101135
+central,regular_dedicated_support_home,13027977,0.21,0.092,0.74,186258
+series_high,general_home,131727324,0.82,0.91,0.89,87482487
+series_high,regular_dedicated_support_home,13027977,0.76,0.83,0.86,7067521

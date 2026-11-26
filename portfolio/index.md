@@ -38,7 +38,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-014](../dossiers/E-014-prestand-automated-toilet-hygiene/README.md) | automated user wash and dry before standing | B | Design complete |
 | [E-015](../dossiers/E-015-automatic-toilet-fixture-cleaning/README.md) | automatic toilet fixture cleaning after departure | B | Design complete |
 | [E-016](../dossiers/E-016-automated-shower-and-thermal-modes/README.md) | automatic shower and requested thermal modes | B | Design complete |
-| [E-017](../dossiers/E-017-simultaneous-whole-mouth-cleaning/README.md) | compact simultaneous whole-mouth hygiene | B | Scaffolded |
+| [E-017](../dossiers/E-017-simultaneous-whole-mouth-cleaning/README.md) | compact simultaneous whole-mouth hygiene | B | Design complete |
 | [E-018](../dossiers/E-018-compact-automated-nasal-rinsing/README.md) | compact automated nasal rinsing | B | Scaffolded |
 | [E-019](../dossiers/E-019-facial-skincare-by-machine/README.md) | machine-operated facial skincare | B | Design complete |
 | [E-020](../dossiers/E-020-compact-whole-face-makeup/README.md) | Compact five-second whole-face makeup | A | Design complete |

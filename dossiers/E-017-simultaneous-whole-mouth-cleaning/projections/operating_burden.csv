@@ -1,0 +1,4 @@
+case,device_seconds_through_withdrawal,device_cleanup_seconds,comparator_seconds_through_withdrawal,comparator_cleanup_seconds,annual_user_hours_saved_at_two_cycles_day
+short_cleaning_and_lower_cleanup,55,20,240,18,37.108
+reference_matched_effect,90,40,240,18,25.956
+high_cleanup_and_little_time_advantage,160,100,240,18,-0.406

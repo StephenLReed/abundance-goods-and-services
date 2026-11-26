@@ -1,0 +1,11 @@
+case,independent_offers_and_original_window,concurrent_paid_scope,strict_direct_use_homes,strict_initial_seating_assisted_homes,under_one_minute_paid_scope,matched_multistep_paid_scope,ordered_multistep,same_mechanism_additional_fit
+complete_original_scope,True,True,4,2,True,True,False,False
+all_home_effects_but_one_clinical_equivalence_missing,True,False,4,2,False,False,False,False
+missing_original_independent_timing_at_each_home,True,False,0,0,False,False,False,False
+two_brands_shared_control,False,False,4,2,False,False,False,False
+matched_multistep_with_manual_reposition,True,False,0,0,False,True,True,False
+wrong_replacement_hardware_at_start,True,False,0,0,False,False,False,False
+common_window_began_in_2035,True,False,0,0,False,False,False,False
+expanded_fit_on_same_mechanism,True,True,4,2,True,True,False,True
+expanded_fit_only_19_adults_in_one_original_group,True,True,4,2,True,True,False,False
+one_unresolved_serious_harm_in_original_sample,True,False,3,2,False,False,False,False

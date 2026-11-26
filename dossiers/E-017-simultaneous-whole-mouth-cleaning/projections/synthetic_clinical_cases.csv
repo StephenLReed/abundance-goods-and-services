@@ -1,0 +1,7 @@
+case,parent_immediate_original_two_outcomes,parent_eight_week_residual_two_outcomes,qualified_active_soft_comparator,all_original_soft_outcomes,joint_original_clinical_evidence
+all_original_clinical_gates,True,True,True,True,True
+aggregate_tongue_passes_but_posterior_does_not,True,True,True,False,False
+optical_removal_with_no_independent_tolerated_care,True,True,True,False,False
+weak_cheek_control_keeps_comparison_unqualified,True,True,False,False,False
+original_eight_week_observation_missing,True,False,True,True,False
+unresolved_serious_event,False,False,True,False,False

@@ -1,0 +1,9 @@
+case,first_handling_to_safe_withdrawal_ms,longest_credible_all_group_overlap_ms,longest_qualifying_shared_dose_ms,compact_one_cycle_automated_regions,compact_concurrent_score,strictly_under_one_minute,four_minute_matched_multistep_physical_scope
+full_17_seconds,57000,17000,17000,True,True,True,True
+physical_regions_treated_with_only_two_seconds_common,57000,2000,0,True,False,False,True
+same_timer_but_no_measured_left_cheek_work,57000,0,0,False,False,False,False
+continuous_overlap_with_too_small_a_fraction_of_delivered_work,57000,25000,0,True,False,False,True
+same_result_with_manual_reposition,57000,17000,17000,False,False,False,True
+same_result_with_secondary_tool,57000,17000,17000,False,False,False,True
+exactly_sixty_seconds_from_first_handling,60000,17000,17000,True,True,False,True
+safety_or_original_fit_unverified,57000,17000,17000,False,False,False,False
