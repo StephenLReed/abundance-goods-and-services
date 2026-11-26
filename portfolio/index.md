@@ -151,7 +151,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-102](../dossiers/E-102-vance-field-compute-load/README.md) | Vance Field compute campuses | A | Design complete |
 | [E-103](../dossiers/E-103-vance-field-ranch-shared-land/README.md) | Vance Field shared ranch land | B | Scaffolded |
 | [E-104](../dossiers/E-104-vance-field-dry-cooling/README.md) | Vance Field dry cooling | B | Design complete |
-| [E-105](../dossiers/E-105-vance-field-lease-economics/README.md) | Vance Field ground leases | B | Scaffolded |
+| [E-105](../dossiers/E-105-vance-field-lease-economics/README.md) | Vance Field ground leases | B | Design complete |
 | [E-106](../dossiers/E-106-vance-field-three-phase-build/README.md) | Vance Field three-phase build | A | Scaffolded |
 | [E-107](../dossiers/E-107-vance-field-colocated-power-margin/README.md) | Colocated power margins | B | Scaffolded |
 | [E-108](../dossiers/E-108-vance-field-infrastructure-finance/README.md) | Contract-backed infrastructure finance | B | Scaffolded |

@@ -1,0 +1,46 @@
+{
+  "term": {"first_year": 2027, "years": 10, "discount_rate_real": 0.08, "inflation": 0.02, "service_working_capital_fraction": 0.10},
+  "target_year": 2036,
+  "high_reference": {"minimum_acres": 1440000, "maximum_acres": 1760000, "minimum_activated_acres": 1440000,
+    "minimum_rent_nominal": 800000000, "maximum_rent_nominal": 1200000000, "minimum_qualifying_original_term_share": 0.80},
+  "calendar": {
+    "central_controlled_new": [12000, 18000, 28000, 40000, 52000, 60000, 68000, 70000, 70000, 62000],
+    "central_activated_new": [5000, 9000, 15000, 25000, 32000, 38000, 45000, 53000, 58000, 60000],
+    "depicted_controlled_new": [300000, 200000, 200000, 150000, 150000, 180000, 160000, 160000, 100000, 0],
+    "depicted_activated_new": [250000, 150000, 100000, 0, 200000, 0, 0, 350000, 300000, 250000],
+    "target_year_new_acres_rent_fraction": 0.90
+  },
+  "robotics_delay": {"first_year": 2032, "duration_years": 3, "activation_fraction": 0.73, "survey_cost_addition": 0.12},
+  "field": {"at_scale_pv_dc_gw": 220, "at_scale_sold_twh": 375},
+  "cases": {
+    "base": {"scale": 0.38, "rent_rate": 1.09, "purchase_rate": 1.13, "service_fee": 0.95, "service_cost": 1.13},
+    "central": {"scale": 1.0, "rent_rate": 1.0, "purchase_rate": 1.0, "service_fee": 1.0, "service_cost": 1.0},
+    "depicted_high": {"scale": 1.0, "rent_rate": 1.0, "purchase_rate": 1.0, "service_fee": 0.94, "service_cost": 0.94},
+    "downside": {"scale": 0.22, "rent_rate": 1.32, "purchase_rate": 1.40, "service_fee": 0.88, "service_cost": 1.22},
+    "robotics_delay": {"scale": 1.0, "rent_rate": 1.0, "purchase_rate": 1.0, "service_fee": 1.0, "service_cost": 1.03},
+    "depicted_robotics_delay": {"scale": 1.0, "rent_rate": 1.0, "purchase_rate": 1.0, "service_fee": 0.94, "service_cost": 1.02}
+  },
+  "offers": {
+    "active_lease": {
+      "new_rent_nominal_per_acre": 550, "annual_nominal_escalation": 0.02, "option_fee_real_per_acre": 25,
+      "original_term_years": 35, "qualifying_term_acreage_share": 0.92,
+      "activation_multiplier": 1.0, "surface_purchase_real_per_acre": 0, "held_admin_real_per_acre": 4.5,
+      "service_closing_fee_per_acre": 35, "service_support_fee_per_acre_year": 4.6, "service_field_cost_per_new_acre": 21,
+      "service_annual_cost_per_acre": 2.8, "service_startup": 1380000, "service_base_opex": 650000
+    },
+    "phased_option": {
+      "new_rent_nominal_per_acre": 540, "annual_nominal_escalation": 0.02, "option_fee_real_per_acre": 25,
+      "original_term_years": 35, "qualifying_term_acreage_share": 0.90,
+      "activation_multiplier": 0.44, "surface_purchase_real_per_acre": 0, "held_admin_real_per_acre": 4,
+      "service_closing_fee_per_acre": 30, "service_support_fee_per_acre_year": 4, "service_field_cost_per_new_acre": 17,
+      "service_annual_cost_per_acre": 2.5, "service_startup": 1220000, "service_base_opex": 600000
+    },
+    "surface_purchase": {
+      "new_rent_nominal_per_acre": 0, "annual_nominal_escalation": 0, "option_fee_real_per_acre": 0,
+      "original_term_years": 0, "qualifying_term_acreage_share": 0,
+      "activation_multiplier": 0, "surface_purchase_real_per_acre": 6000, "held_admin_real_per_acre": 12,
+      "service_closing_fee_per_acre": 53, "service_support_fee_per_acre_year": 2.8, "service_field_cost_per_new_acre": 32,
+      "service_annual_cost_per_acre": 1.7, "service_startup": 1650000, "service_base_opex": 750000
+    }
+  }
+}

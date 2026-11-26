@@ -1,0 +1,17 @@
+# E-105 design
+
+Assemble private surface agreements for a large West Texas energy development. Treat acreage, usable buildable space, payment, activation and actual operation as separate records. Use a leased proof block with safely financed options on later phases as the first commercial product.
+
+| Embodiment | Build and delivery | Parties and accountable operations |
+|---|---|---|
+| Full activated ground lease | Pool independently signed 25–40-year ground leases, financed construction and operating obligations, recorded rights and an enforceable activation calendar. | The developer pays qualifying lessors recurring cash rent. Third-party survey and payment administration reconcile option, active rent and site readiness. |
+| Phased lease and enforceable options | Reserve parcels under priced, financeable rights. Exercise against approved construction, power connection and actual offtake. Release expiring options using the signed conditions. | The developer pays a lower option fee for unactivated land and cash ground rent after exercise. Lessors maintain negotiated compatible uses and avoid open-ended commitment periods. |
+| Purchase or negotiated surface venture | Buy the surface estate or negotiate independently specified equity and use rights. Keep independently held minerals, easements and water rights in their actual contractual scope. | A developer or land company pays capital upfront. Land sellers may continue eligible activity by agreement. The financial replay prices an outright purchase baseline. Equity distributions would need a separate funded and documented structure. |
+
+## Procurement and operations
+
+Build a parcel record from survey and title, then independently match actual boundaries, lessor counterparts, signed rights, legal claims, existing surface work, mineral rights, corridors and water obligations. Prevent common-owner records, easements and repeated amendments from adding acreage twice. Surface and mineral owners may be different. Obtain negotiated interface provisions and independently verify access, community commitments and environmental conditions. Screen existing agricultural activity and define spillovers, responsibility and remedy procedures before activation.
+
+For every lease, verify actual rent start, original term, escalation base, billing months, term changes, rights to exercise and when financing makes ground rent unconditional. Maintain actual due and paid receipts separate from accounting accruals, supplemental contingent rights and equity. Reconcile option expiry and exercise monthly, requiring new acceptance before counting converted paid acreage. Before approving a notice to proceed, verify independent financing and critical movement corridors. Account for decommissioning assurance, removal and restoration obligations through qualified advice and approved funding. Keep the site model consistent with E-099 by checking which acres are necessary for arrays and which are required for access, reserve, campuses and compatible usage.
+
+Use AI for annotated contract comparison, geometry reconciliation, schedule, rate scenario and invoice audit preparation. Authorized parties sign rights and lawyers, geospatial professionals and accredited assessors verify them. Field surveys and maintenance use staffed sources first. Delegate routine surveys or perimeter inspection to robots only after evidence of safe service, competent handling and valid rights. Rent and restoration obligations continue regardless of whether field automation arrives.
