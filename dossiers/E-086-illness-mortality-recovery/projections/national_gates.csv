@@ -1,0 +1,15 @@
+case,effective_cause_coverage,age_adjusted_mortality_per_100k,mortality_lower,mortality_upper,projected_crude_deaths,mortality_gate,age_adjusted_confirmed_acute_illness,age_adjusted_possible_acute_illness,age_adjusted_hospital_only_illness,fixed_severe_diagnosis_ratio,independently_observed_acuity_ed_ratio,diagnosis_and_ed_corroborate,no_material_unmet_need_offset,illness_gate,projected_actual_crude_acute_episodes,planned_home_fraction_of_acute,recovery_gate,recovery_20pct,recovery_50pct,strict_outcomes_passed,conjunction,only_moderate_mortality_alternative
+base,0.53,696.212777,692.712777,699.712777,3601653,below,5378.1,5378.1,4947.852,0.93,0.93,True,True,below,24097955,0.08,below,unresolved,below,0,below,False
+central,0.67,653.951011,650.451011,657.451011,3383024,below,4550.7,4550.7,3868.095,0.8,0.86,True,True,below,20390577,0.15,below,unresolved,below,0,below,False
+recovery_only,0.67,653.951011,650.451011,657.451011,3383024,below,4550.7,4550.7,3868.095,0.8,0.86,True,True,below,20390577,0.15,passes,passes,unresolved,1,below,False
+moderate_mortality,0.77,550.660229,547.160229,554.160229,2848680,below,4550.7,4550.7,3868.095,0.8,0.86,True,True,below,20390577,0.15,below,unresolved,below,0,below,True
+depicted_high,0.856,331.645954,328.145954,335.145954,1715673,passes,2748.15,2748.15,1951.1865,0.53,0.63,True,True,passes,12313790,0.29,passes,passes,unresolved,3,passes,False
+high_prevention_limited_reach,0.58,462.11852,458.61852,465.61852,2390635,below,3841.5,3841.5,2727.465,0.53,0.63,True,True,below,17212825,0.29,passes,passes,unresolved,1,below,False
+high_missed_home_records,0.856,331.645954,328.145954,335.145954,1715673,passes,2094.63993,2748.15,1951.1865,0.53,0.63,True,True,unresolved,12313790,0.29,passes,passes,unresolved,2,unresolved,False
+facility_shift_only,0.67,653.951011,650.451011,657.451011,3383024,below,5910.0,5910.0,2600.4,1.01,1.02,False,True,below,26481269,0.56,below,unresolved,below,0,below,False
+access_erosion,0.856,331.645954,328.145954,335.145954,1715673,passes,2748.15,2748.15,1951.1865,0.96,0.98,False,False,below,12313790,0.29,passes,passes,unresolved,2,below,False
+high_incompatible_death_evidence,0.856,331.645954,328.145954,335.145954,1715673,unresolved,2748.15,2748.15,1951.1865,0.53,0.63,True,True,passes,12313790,0.29,passes,passes,unresolved,2,unresolved,False
+high_recovery_harm,0.856,331.645954,328.145954,335.145954,1715673,passes,2748.15,2748.15,1951.1865,0.53,0.63,True,True,passes,12313790,0.29,below,below,below,2,below,False
+high_recovery_attrition,0.856,331.645954,328.145954,335.145954,1715673,passes,2748.15,2748.15,1951.1865,0.53,0.63,True,True,passes,12313790,0.29,unresolved,unresolved,unresolved,2,unresolved,False
+high_only_two_causes,0.92,536.644303,533.144303,540.144303,2776172,below,2748.15,2748.15,1951.1865,0.53,0.63,True,True,passes,12313790,0.29,passes,passes,unresolved,2,below,False
+high_mortality_uncertain,0.856,331.645954,304.645954,358.645954,1715673,unresolved,2748.15,2748.15,1951.1865,0.53,0.63,True,True,passes,12313790,0.29,passes,passes,unresolved,2,unresolved,False
