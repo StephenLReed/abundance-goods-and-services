@@ -1,0 +1,6 @@
+case,technical_functional_gate,measured_comfort_gate,paid_two_offer_gate,main_paid_functional_gate,literal_change_extension,quiet_and_high_duty_extension
+fully_qualified,True,True,True,True,True,True
+stiffness_only_is_functional,True,True,True,True,False,True
+good_geometry_is_not_comfort,True,False,True,False,False,False
+paid_offers_share_ownership,True,True,False,False,False,False
+uninterrupted_durability_fails,True,True,True,True,True,False

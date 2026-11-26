@@ -1,0 +1,10 @@
+case,separate_controlling_manufacturers,independent_qualified_paid_operation
+two_qualified_independent_offers,2,True
+shared_controlling_manufacturer,1,False
+seller_demonstrations,2,False
+roster_restarted_after_return,2,False
+network_loss_offline_unavailable,2,False
+original_controller_not_witnessed,2,False
+programmed_adjustment_in_stable_period,2,False
+one_offer_fails_scope,2,False
+optional_repaired_originals_observed,2,True

@@ -1,0 +1,8 @@
+case,required_original_units_per_model,qualified_offers_tested,quiet_and_high_duty_extension_pass
+all_original_units_quiet_and_durable,3,2,True
+loud_under_ambient_limit,3,2,False
+background_too_loud_to_assess,3,2,False
+one_unit_replaced_safety_component,3,2,False
+one_unit_cycles_short,3,2,False
+one_unit_performance_drift,3,2,False
+one_safety_critical_event,3,2,False

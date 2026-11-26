@@ -1,0 +1,4 @@
+case,original_occupied_households,functionally_qualified_households,functional_household_share,fully_reshaping_households,literal_household_share,average_active_functionally_qualified_chairs_per_qualified_home,average_actively_reshaping_chairs_per_literal_home,functionally_qualified_chairs_in_active_households,fully_reshaping_chairs_in_active_households
+base,144755301,7237765,0.05,1737063,0.011999996,1.06,1.01,7672031,1754434
+central,144755301,33293719,0.229999998,10132870,0.069999993,1.18,1.1,39286588,11146157
+series_high,144755301,137517536,0.95,130279771,0.900000001,1.69,1.65,232404636,214961622

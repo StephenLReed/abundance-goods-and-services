@@ -1,0 +1,9 @@
+case,required_zones,all_original_transition_rates_pass,measured_three_zone_loaded_functional_fit,all_three_independent_literal_surfaces_reshape
+loaded_literal_reshape,3,True,True,True
+loaded_independent_stiffness,3,True,True,False
+non_target_geometric_crosstalk,3,True,False,False
+rigid_whole_body_motion,3,True,False,False
+predetermined_motion_despite_changed_load,3,False,False,False
+one_use_pattern_lag,3,False,False,False
+one_supported_zone_improvement_fails,3,False,False,False
+missing_locked_comparison,3,True,False,False

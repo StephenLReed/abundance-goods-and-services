@@ -1,0 +1,4 @@
+powered_hours_per_year,modeled_daily_loaded_adjustment_count,idle_energy_kwh,nominal_response_energy_kwh,fit_only_annual_kwh,fit_only_annual_power_cost_at_18_cents,original_100000_qualification_cycles_in_years_of_equivalent_workday_count,calendar_years_at_same_response_count_every_day
+1920,12,4.056,0.176,4.232,0.7618,34.722,22.831
+1920,30,4.056,0.44,4.496,0.8093,13.889,9.132
+1920,60,4.056,0.88,4.936,0.8885,6.944,4.566
