@@ -1,0 +1,41 @@
+# Shared capabilities and dependencies
+
+Initial scan of all 303 register titles and their 16 inventory groups. The items below are portfolio hypotheses. The IDs identify candidate work that could supply or test a capability. A fictional outcome and a report probability establish neither a working input nor a supplier commitment. The initial order favors dependencies with a clear interface, a testable fallback and value across several domains.
+
+| Priority | Reusable capability and candidate source dossiers | What a downstream design could rely on | Readiness evidence | Early consumers |
+|---|---|---|---|---|
+| 1 | **Bounded AI work and review** · E-040, E-041, E-042, E-053, E-060, E-302 | Multi-step engineering and research workflows, credential and approval boundaries, replayable decisions, exportable local routines | Held-out independent evaluations on real project work. Compare accepted outputs, elapsed time, rework, cost and authorized action against a staffed control. | Software, engineering, enterprise, science and public-service work across the portfolio |
+| 2 | **Permissions and durable state** · E-032–034, E-036, E-047, E-052–053, E-273, E-297 | Purpose-scoped data access, explicit actuation consent, local offline limits, revocation, auditable decisions and recipient acknowledgments | Demonstrate cross-vendor revocation and offline fail-safe behavior, with audited incident and recovery drills. Keep identity, preference and physical authority separately revocable. | E-004–005 furniture, E-028 home/work AI, E-133 domestic robots, E-163 administration, E-093 clinical data, E-191 lodging |
+| 3 | **Physical skill supply and independent robot safety** · E-138–139, E-155, E-233, E-272, E-300 | Declared embodiment and tool compatibility, independently enforced operating envelope, task training traces, acceptance tests and reversible skill releases | Blind transfer to held-out sites and lots. Reject unsafe and incompatible work, safely recover from interruptions and compare field incidents per exposure. Fault-inject software and physical sensors under an independent safety plan. | E-133 household, E-141 rail, E-142 gantry, E-151 cooking, E-154 cleaning, E-172 laundry, E-260 repair |
+| 4 | **Common mobile base and automation manufacturing** · E-073, E-120, E-133, E-142–144, E-224, E-296 | Qualified drive modules, machine vision, tool couplers, calibration fixtures, traceable assembly and end-of-line results | Repeat first-pass yield across lots, independent quality acceptance and stable service. Track human hands-on, intervention, maintenance and upstream labor separately. | E-134 home delivery, E-146 indoor carts, E-148 building, E-167 pet support, E-173 windows, E-186 gardens, E-195 facility care |
+| 5 | **Fleet operations and site interfaces** · E-051, E-115–117, E-146, E-150, E-153, E-174, E-297 | Docking, dispatch, machine-accessible space, package custody, service-level records and degraded local operation | Prove actual site-to-site completion and cost with ordinary exceptions, outages, independence between operators and different site vintages. | E-096 mobile care, E-118 mobility, E-149 retrofit, E-151 kitchen, E-190 travel, E-271 errands |
+| 6 | **Metered power, usable compute and funding** · E-099–104, E-107–108, E-303 | Contractible load, compute access, availability by workload, connection lead times, paid utilization and redundancy | A metered delivery and acceptance contract with qualified fallback and transparent power economics. Scope a small multi-site supply case before assuming national or orbital capacity. | E-037 capability verification, E-040 work orchestration, E-058 capital allocation, E-133 training and field support, E-298 research |
+| 7 | **Independent performance and procurement evidence** · E-053, E-055, E-058–060, E-068, E-138, E-197 | Agreed denominators, controlled references, verifiable outcomes, appeal or withdrawal rights and audited eligibility | Reproduce comparison rules and independent decisions from original logs and recheck interval coverage under missing observations. | E-025 sports, E-064 transfers, E-074 craft, E-095 health service, E-133 adoption, E-287 cost substitution |
+| 8 | **Clinical evidence, privacy and care handoffs** · E-084, E-090, E-093, E-095, E-258, E-287, E-297–299 | Validated observations, privacy-preserving records, referral acceptance, reimbursement evidence and interval capacity | Independently confirm clinically useful scope and lawful intended use, outcomes after real referrals, and cost at matched quality. | E-079–086 healthy aging, E-159 exams, E-166 elder support, E-251 machine primary care, E-261 rare disease treatment |
+| 9 | **Spatial sensing and navigation** · E-026, E-035, E-118, E-144, E-199, E-292 | Calibrated onboard and external sensing, reality checks for localization, reliable alert and response boundaries | Test held-out geometry, sensor loss, delay, permissions, physical exceptions and failure-to-acknowledge. | E-025 sports, E-113 transport, E-133 household, E-148 construction, E-196 coaching, E-294 recreation |
+| 10 | **Bulk finance, public eligibility and independent adjudication** · E-062, E-064–069, E-076, E-108, E-234 | Eligibility and payment rails, procurement contracts, baseline measurement, audit, clear appeal and liability | Demonstrate delivery in an actual cohort with unique beneficiaries, a funding source, legal authority and independent reconciliation. | E-066 services, E-070 communities, E-249 housing, E-250 transport, E-299 free care, equipment rebates |
+
+## Where to stage the work
+
+1. **Start with constrained tools and good evidence.** Use current commercial compute, replayable AI design assistance, supervised equipment, staffed service escalation and components that can be bought against a specification. E-133 can test one-floor retrieval and cleanup at this stage.
+2. **Qualify interfaces that several designs need.** Define human permission, independent physical stop, tool adapter, signed skill package, catalog compatibility, site readiness and incident log at the pilot’s actual scope. Different buyers can share an interface while using different machinery.
+3. **Release after capability gates.** Treat broad superintelligence (E-037) as a milestone that may shorten design and validation. Treat capable physical execution, safety and labor autonomy as independently measured. A narrow robot factory or service workflow can qualify first. Commercial access, equipment orders, service capacity and approvals have their own lead times.
+4. **Replicate operating sites and extend domains.** Compare multi-site productivity, failure recovery, capital intensity and actual demand with the supervised path. Fund a large supply expansion when linked costs and paying demand support it. Retain a fallback for blocked or reversed gates.
+
+```mermaid
+flowchart LR
+    A["Bounded AI work and independent review"] --> B["Qualified design and evidence"]
+    P["Permissions and durable state"] --> B
+    B --> C["Qualified components and repeatable production"]
+    S["Robot safety and skill validation"] --> C
+    C --> D["Paid deployment and service"]
+    F["Metered power, compute and funding"] --> C
+    F --> D
+    O["Fleet operations and site interfaces"] --> D
+    D --> E["Measured outcomes and reusable datasets"]
+    E --> B
+```
+
+The arrows describe milestones within a project, including feedback from field evidence. For scheduling, split feedback into earlier validation and later field improvement. E-133 construction can start with purchased components, an external engineering test provider and staffed escalation. Its scale-up can later supply parts, validation evidence and tooling for other dossiers. E-037 and E-302 likewise have a useful feedback relationship. Software and hardware design can advance at bounded scopes before a broad capability verification event.
+
+Use first-project tests to establish real reuse. A downstream team must show an interface reused at comparable or better outcome, maintenance and cost. Isolate risks with social or safety consequences and define their legal and evidence gates at a high level. Portfolio coverage does not imply every proposed use belongs in a common operating platform.
