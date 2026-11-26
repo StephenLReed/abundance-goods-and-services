@@ -1,0 +1,8 @@
+case,attains_at_least_0_1_percent_lens,attains_at_least_10_percent_surface,glasses_below_five_percent,three_path_canon_event
+base,unresolved,unresolved,passes,unresolved
+central,unresolved,passes,above,below
+high,passes,passes,passes,passes
+glasses_close_to_five_percent,passes,passes,unresolved,unresolved
+missing_audit_consent,passes,passes,unresolved,unresolved
+glasses_forward_alternative,unresolved,passes,above,below
+sensor_or_ownership_claim_overstates_use,unresolved,unresolved,passes,unresolved

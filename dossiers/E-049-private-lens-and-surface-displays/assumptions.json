@@ -1,0 +1,90 @@
+{
+  "start":2028,"target":2036,"years":10,"adults":274220238,"discount":0.12,"working_capital":0.065,"pre_open_share":0.24,
+  "national":{
+    "base":{
+      "lens":{"qualified_network_reach":0,"fit_and_approved_use":0.20,"paid_voluntary_selection":0.18,"recurs_in_scope":0.17,"audit_confirmed":0.57},
+      "surface":{"has_compatible_device_or_site":0.90,"has_private_output_available":0.47,"willing_opt_in":0.39,"verified_cadence_and_privacy":0.59},
+      "glasses":{"available_to_original_adult":0.46,"accepts_usable_visual_model":0.30,"selects_overlay_for_recurring_tasks":0.26,"routine_independently_verified":0.66}
+    },
+    "central":{
+      "lens":{"qualified_network_reach":0.13,"fit_and_approved_use":0.22,"paid_voluntary_selection":0.23,"recurs_in_scope":0.19,"audit_confirmed":0.62},
+      "surface":{"has_compatible_device_or_site":0.95,"has_private_output_available":0.63,"willing_opt_in":0.47,"verified_cadence_and_privacy":0.75},
+      "glasses":{"available_to_original_adult":0.72,"accepts_usable_visual_model":0.42,"selects_overlay_for_recurring_tasks":0.34,"routine_independently_verified":0.73}
+    },
+    "high":{
+      "lens":{"qualified_network_reach":0.42,"fit_and_approved_use":0.191,"paid_voluntary_selection":0.28,"recurs_in_scope":0.28,"audit_confirmed":0.71},
+      "surface":{"has_compatible_device_or_site":0.977,"has_private_output_available":0.84,"willing_opt_in":0.79,"verified_cadence_and_privacy":0.84},
+      "glasses":{"available_to_original_adult":0.78,"accepts_usable_visual_model":0.30,"selects_overlay_for_recurring_tasks":0.18,"routine_independently_verified":0.69}
+    }
+  },
+  "cases":{
+    "base":{"new_account_multiplier":0.62,"churn":0.25,"cost_multiplier":1.10,"price_multiplier":0.96,"robotics_ready":2036,"delay":0,"device_yield":0.95,"advanced_yield":0.84},
+    "central":{"new_account_multiplier":1,"churn":0.16,"cost_multiplier":1,"price_multiplier":1,"robotics_ready":2033,"delay":0,"device_yield":0.978,"advanced_yield":0.92},
+    "high":{"new_account_multiplier":1,"churn":0.12,"cost_multiplier":1.04,"price_multiplier":0.95,"robotics_ready":2031,"delay":0,"device_yield":0.985,"advanced_yield":0.956},
+    "privacy_and_approval_downside":{"new_account_multiplier":0.54,"churn":0.31,"cost_multiplier":1.28,"price_multiplier":0.84,"robotics_ready":2038,"delay":2,"device_yield":0.91,"advanced_yield":0.77},
+    "robotics_delayed_to_2041":{"new_account_multiplier":1,"churn":0.16,"cost_multiplier":1,"price_multiplier":1,"robotics_ready":2041,"delay":0,"device_yield":0.978,"advanced_yield":0.92},
+    "glasses_forward_alternative":{"new_account_multiplier":1.14,"churn":0.13,"cost_multiplier":1.02,"price_multiplier":0.96,"robotics_ready":2032,"delay":0,"device_yield":0.981,"advanced_yield":0.93}
+  },
+  "offers":{
+    "personal_device_private_surface":{
+      "unit":"paid or sponsored adult with opt-in private phone or personal-device routing","path":"surface","opens":2029,
+      "us_tam":151000000,"us_sam":73000000,"export_sam":216000000,"annual_us_fee":29,"annual_account_cost":8.8,"acquisition_and_onboarding_cost":9.1,
+      "initial_investment":26800000,"first_year_fixed_opex":13800000,"fixed_opex_annual_growth":0.062,"ongoing_capex_per_active_account":0.57,
+      "central_us_new":[0,75000,235000,465000,790000,1220000,1680000,2230000,2780000,3200000,3550000,3900000,4150000,4410000],
+      "export_open_year":4,"export_new_fraction_of_us":0.34,"export_price_fraction":0.77,
+      "high_us_active":18000000,"before_setup":7000000,"after_setup":15000000,"physical_intake_share":0.025,
+      "qualification_fraction":[0.39,0.56,0.72],"hardware":null
+    },
+    "registered_nearby_private_surfaces":{
+      "unit":"paid adult seat with automatic approved fixed or docked private output","path":"surface","opens":2029,
+      "us_tam":66000000,"us_sam":27500000,"export_sam":72000000,"annual_us_fee":57,"annual_account_cost":18,"acquisition_and_onboarding_cost":21,
+      "initial_investment":31500000,"first_year_fixed_opex":10600000,"fixed_opex_annual_growth":0.057,"ongoing_capex_per_active_account":1.1,
+      "central_us_new":[0,27000,74000,147000,230000,343000,489000,678000,862000,981000,1110000,1260000,1390000,1500000],
+      "export_open_year":4,"export_new_fraction_of_us":0.31,"export_price_fraction":0.82,
+      "high_us_active":6050000,"before_setup":1190000,"after_setup":3980000,"physical_intake_share":0.27,
+      "qualification_fraction":[0.45,0.59,0.77],
+      "hardware":{"initial_purchase_share":0.73,"new_kit_price":215,"bom":106,"manual_handling":32,"handling_savings_after_proven":0.56,
+                  "replacement_fraction_of_initial_units_per_open_account":0.059,"manual_started_units":1090000,"qualified_started_units":3700000}
+    },
+    "qualified_visual_contact_lens":{
+      "unit":"paid adult in independently authorized lens and fitting program","path":"lens","opens":2034,
+      "opens_by_case":{"base":2038,"central":2034,"high":2031,"privacy_and_approval_downside":2040,"robotics_delayed_to_2041":2034},
+      "us_tam":8600000,"us_sam":2200000,"export_sam":4200000,"annual_us_fee":348,"annual_account_cost":162,"acquisition_and_onboarding_cost":231,
+      "initial_investment":64800000,"first_year_fixed_opex":19400000,"fixed_opex_annual_growth":0.055,"ongoing_capex_per_active_account":12,
+      "central_us_new":[0,0,2400,5700,11500,21800,33000,51000,77000,103000,128000,148000,165000,183000],
+      "export_open_year":4,"export_new_fraction_of_us":0.26,"export_price_fraction":0.85,
+      "high_us_active":470000,"before_setup":99000,"after_setup":282000,"physical_intake_share":0.28,
+      "qualification_fraction":[0.21,0.35,0.68],"new_adult_clinician_hours":1.25,"clinical_followup_per_active_year":0.44,
+      "central_fte_by_2036":210,"high_fte_by_2036":642,"clinical_paid_idle_hour":72,
+      "hardware":{"initial_purchase_share":1,"new_kit_price":1510,"bom":710,"manual_handling":179,"handling_savings_after_proven":0.55,
+                  "replacement_fraction_of_initial_units_per_open_account":0.22,"manual_started_units":159000,"qualified_started_units":551000}
+    },
+    "display_glasses_comparator":{
+      "unit":"paid adult with genuine glasses-based optical output","path":"glasses","opens":2029,
+      "us_tam":65400000,"us_sam":29900000,"export_sam":83000000,"annual_us_fee":87,"annual_account_cost":34,"acquisition_and_onboarding_cost":46,
+      "initial_investment":27100000,"first_year_fixed_opex":12000000,"fixed_opex_annual_growth":0.056,"ongoing_capex_per_active_account":2.2,
+      "central_us_new":[0,45000,112000,235000,390000,610000,860000,1120000,1390000,1580000,1760000,1950000,2110000,2320000],
+      "export_open_year":4,"export_new_fraction_of_us":0.34,"export_price_fraction":0.81,
+      "high_us_active":2550000,"before_setup":1790000,"after_setup":4600000,"physical_intake_share":0.24,
+      "qualification_fraction":[0.37,0.57,0.58],
+      "hardware":{"initial_purchase_share":0.86,"new_kit_price":625,"bom":337,"manual_handling":70,"handling_savings_after_proven":0.57,
+                  "replacement_fraction_of_initial_units_per_open_account":0.097,"manual_started_units":2600000,"qualified_started_units":7300000}
+    },
+    "scoped_private_haptic_or_audio_companion":{
+      "unit":"paid adult accessibility or low-vision cue service","path":"separate","opens":2029,
+      "us_tam":76000000,"us_sam":30500000,"export_sam":85000000,"annual_us_fee":36,"annual_account_cost":12,"acquisition_and_onboarding_cost":12,
+      "initial_investment":14600000,"first_year_fixed_opex":6100000,"fixed_opex_annual_growth":0.055,"ongoing_capex_per_active_account":0.75,
+      "central_us_new":[0,15500,41500,82000,140000,230000,347000,489000,660000,758000,854000,955000,1060000,1150000],
+      "export_open_year":4,"export_new_fraction_of_us":0.30,"export_price_fraction":0.79,
+      "high_us_active":3860000,"before_setup":1250000,"after_setup":3000000,"physical_intake_share":0.026,"qualification_fraction":null,"hardware":null
+    },
+    "private_output_assurance_tooling":{
+      "unit":"product release or multisite test subscription","path":"separate","opens":2029,
+      "us_tam":101000,"us_sam":44200,"export_sam":113000,"annual_us_fee":11800,"annual_account_cost":3880,"acquisition_and_onboarding_cost":4130,
+      "initial_investment":13100000,"first_year_fixed_opex":5420000,"fixed_opex_annual_growth":0.056,"ongoing_capex_per_active_account":152,
+      "central_us_new":[0,90,215,370,598,825,1080,1270,1510,1740,1980,2210,2440,2670],
+      "export_open_year":4,"export_new_fraction_of_us":0.36,"export_price_fraction":0.82,
+      "high_us_active":12400,"before_setup":4300,"after_setup":7400,"physical_intake_share":0.087,"qualification_fraction":null,"hardware":null
+    }
+  }
+}

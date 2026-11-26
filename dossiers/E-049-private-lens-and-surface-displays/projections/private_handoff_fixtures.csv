@@ -1,0 +1,10 @@
+fixture,intended_principal_still_confirmed,authorized_at_commit,approved_destination,selected_physical_view_remains_private,current_trust_available,same_authorized_semantic_payload,private_output_permitted,public_fallback_used
+same_principal_authorized_surface,True,True,True,True,True,True,True,False
+lens_unavailable_private_surface_explicitly_qualified,True,True,True,True,True,True,True,False
+nearby_surface_is_public,True,True,True,False,True,True,False,False
+audience_moves_into_view,True,True,True,False,True,True,False,False
+previous_principal_left_desk,False,True,True,True,True,True,False,False
+scope_revoked_after_queue,True,False,True,True,True,True,False,False
+untrusted_offline_state,True,True,True,True,False,True,False,False
+replacement_display_without_registration,True,True,False,True,True,True,False,False
+different_private_task_pasted_by_broker,True,True,True,True,True,False,False,False

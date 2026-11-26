@@ -1,0 +1,4 @@
+case,original_adults,lens_reach,lens_original_verified_adults,surface_reach,surface_original_verified_adults,glasses_reach,glasses_original_verified_adults,lens_target_count,surface_target_count,lower_than_five_percent_glasses_max_count
+base,274220238,0.0,0,0.0973323,26690486,0.0236808,6493755,274221,27422024,13711011
+central,274220238,0.000774888,212490,0.21097125,57852586,0.07505568,20581786,274221,27422024,13711011
+high,274220238,0.004465366,1224494,0.544603248,149341232,0.0290628,7969608,274221,27422024,13711011

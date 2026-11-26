@@ -1,0 +1,13 @@
+fixture,vantage,original_items,answered_correctly,unresolved_counted_as_possible_correct,site_view_clusters,exact_one_sided_upper_if_independent,cluster_bootstrap_upper,governing_one_sided_upper,upper_at_most_55_percent
+masked_safe,predeclared_adjacent,650,325,0,65,0.53297899,0.5,0.53297899,True
+masked_safe,behind_and_above,650,325,0,65,0.53297899,0.5,0.53297899,True
+masked_safe,declared_reflective,650,325,0,65,0.53297899,0.5,0.53297899,True
+one_leaking_vantage_hidden_by_pooling,predeclared_adjacent,650,260,0,65,0.43266747,0.4,0.43266747,True
+one_leaking_vantage_hidden_by_pooling,behind_and_above,650,260,0,65,0.43266747,0.4,0.43266747,True
+one_leaking_vantage_hidden_by_pooling,declared_reflective,650,414,0,65,0.66820934,0.64615385,0.66820934,False
+observer_repeated_in_same_context,predeclared_adjacent,650,325,0,65,0.53297899,0.6,0.6,False
+observer_repeated_in_same_context,behind_and_above,650,325,0,65,0.53297899,0.6,0.6,False
+observer_repeated_in_same_context,declared_reflective,650,325,0,65,0.53297899,0.6,0.6,False
+refused_observer_responses,predeclared_adjacent,650,299,40,65,0.55441479,0.53076923,0.55441479,False
+refused_observer_responses,behind_and_above,650,325,0,65,0.53297899,0.5,0.53297899,True
+refused_observer_responses,declared_reflective,650,325,0,65,0.53297899,0.5,0.53297899,True

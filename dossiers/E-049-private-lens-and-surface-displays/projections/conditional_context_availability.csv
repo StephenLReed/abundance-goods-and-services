@@ -1,0 +1,13 @@
+illustrative_context_hours,fictional_covered_operation_hours,max_overlap_uniform_original_cues,other_conditional_first_success_given_covered_time,original_first_success_ceiling,share_of_tasks_to_schedule_inside_covered_context_for_90_percent_first_pass
+14,4,0.2857143,0.92,0.2628571,0.978261
+16,4,0.25,0.92,0.23,0.978261
+14,4,0.2857143,0.97,0.2771429,0.927835
+16,4,0.25,0.97,0.2425,0.927835
+14,8,0.5714286,0.92,0.5257143,0.978261
+16,8,0.5,0.92,0.46,0.978261
+14,8,0.5714286,0.97,0.5542857,0.927835
+16,8,0.5,0.97,0.485,0.927835
+14,12,0.8571429,0.92,0.7885714,0.978261
+16,12,0.75,0.92,0.69,0.978261
+14,12,0.8571429,0.97,0.8314286,0.927835
+16,12,0.75,0.97,0.7275,0.927835
