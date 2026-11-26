@@ -1,0 +1,382 @@
+{
+  "target_year": 2036,
+  "start_year": 2028,
+  "u_s_adults": 274220238,
+  "annual_assumptions": {
+    "operating_years": 10,
+    "discount_rate": 0.12,
+    "working_capital_fraction_of_revenue": 0.067,
+    "pre_open_fixed_fraction": 0.26
+  },
+  "national": {
+    "base": [
+      0.045,
+      0.25,
+      0.52,
+      0.71,
+      0.17
+    ],
+    "central": [
+      0.085,
+      0.38,
+      0.63,
+      0.74,
+      0.244
+    ],
+    "high": [
+      0.13,
+      0.52,
+      0.64,
+      0.79,
+      0.415
+    ]
+  },
+  "assumptions_by_case": {
+    "base": {
+      "new_account_multiplier": 0.55,
+      "churn": 0.27,
+      "cost_multiplier": 1.1,
+      "price_multiplier": 0.96,
+      "robotic_setup_ready": 2036
+    },
+    "central": {
+      "new_account_multiplier": 1,
+      "churn": 0.19,
+      "cost_multiplier": 1.0,
+      "price_multiplier": 1.0,
+      "robotic_setup_ready": 2033
+    },
+    "high": {
+      "new_account_multiplier": 1.0,
+      "churn": 0.14,
+      "cost_multiplier": 1.02,
+      "price_multiplier": 0.94,
+      "robotic_setup_ready": 2031
+    },
+    "trust_and_price_downside": {
+      "new_account_multiplier": 0.63,
+      "churn": 0.34,
+      "cost_multiplier": 1.28,
+      "price_multiplier": 0.82,
+      "robotic_setup_ready": 2037
+    },
+    "robotics_delay": {
+      "new_account_multiplier": 0.95,
+      "churn": 0.21,
+      "cost_multiplier": 1.06,
+      "price_multiplier": 1.0,
+      "robotic_setup_ready": 2041
+    }
+  },
+  "offers": {
+    "direct_adult_companion": {
+      "unit": "paid active adult",
+      "us_tam": 38600000,
+      "us_sam": 18500000,
+      "export_sam": 27200000,
+      "annual_us_fee": 108,
+      "export_price_fraction": 0.73,
+      "annual_account_cost": 34,
+      "acquisition_and_onboarding_cost": 23,
+      "initial_investment": 24700000,
+      "first_year_fixed_opex": 14700000,
+      "ongoing_capex_per_active_account": 2.9,
+      "fixed_opex_annual_growth": 0.064,
+      "central_us_new": [
+        22000,
+        52000,
+        115000,
+        177000,
+        244000,
+        304000,
+        356000,
+        425000,
+        470000,
+        520000
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "trust_and_price_downside": 2031,
+        "robotics_delay": 2029
+      },
+      "high_seller_target": 3450000,
+      "manual_admission": 2400000,
+      "automated_admission": 3200000,
+      "physical_activation_share": 0.03,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.2,
+      "qualified_fraction": [
+        0.31,
+        0.42,
+        0.53
+      ],
+      "device": null
+    },
+    "embedded_opt_in_persona": {
+      "unit": "sponsored active adult",
+      "us_tam": 38600000,
+      "us_sam": 25800000,
+      "export_sam": 41000000,
+      "annual_us_fee": 28,
+      "export_price_fraction": 0.78,
+      "annual_account_cost": 9.1,
+      "acquisition_and_onboarding_cost": 8.8,
+      "initial_investment": 29200000,
+      "first_year_fixed_opex": 15300000,
+      "ongoing_capex_per_active_account": 0.9,
+      "fixed_opex_annual_growth": 0.064,
+      "central_us_new": [
+        21000,
+        65000,
+        142000,
+        235000,
+        360000,
+        490000,
+        619000,
+        720000,
+        830000,
+        900000
+      ],
+      "launch": {
+        "base": 2031,
+        "central": 2030,
+        "high": 2029,
+        "trust_and_price_downside": 2032,
+        "robotics_delay": 2030
+      },
+      "high_seller_target": 4100000,
+      "manual_admission": 3800000,
+      "automated_admission": 5800000,
+      "physical_activation_share": 0.05,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.2,
+      "qualified_fraction": [
+        0.27,
+        0.38,
+        0.49
+      ],
+      "device": null
+    },
+    "private_local_continuity": {
+      "unit": "paid active adult with local controls",
+      "us_tam": 23100000,
+      "us_sam": 13200000,
+      "export_sam": 18800000,
+      "annual_us_fee": 124,
+      "export_price_fraction": 0.75,
+      "annual_account_cost": 40,
+      "acquisition_and_onboarding_cost": 31,
+      "initial_investment": 31500000,
+      "first_year_fixed_opex": 17200000,
+      "ongoing_capex_per_active_account": 3.6,
+      "fixed_opex_annual_growth": 0.064,
+      "central_us_new": [
+        11500,
+        29000,
+        61000,
+        93000,
+        141000,
+        182000,
+        235000,
+        270000,
+        315000,
+        350000
+      ],
+      "launch": {
+        "base": 2031,
+        "central": 2030,
+        "high": 2030,
+        "trust_and_price_downside": 2032,
+        "robotics_delay": 2030
+      },
+      "high_seller_target": 1650000,
+      "manual_admission": 850000,
+      "automated_admission": 2100000,
+      "physical_activation_share": 0.21,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.2,
+      "qualified_fraction": [
+        0.36,
+        0.49,
+        0.58
+      ],
+      "device": {
+        "fraction_buying_new_device": 0.27,
+        "u_s_device_price": 189,
+        "manufactured_device_cost": 111,
+        "manual_setup_per_device": 30,
+        "automation_fraction_of_device_setup": 0.38
+      }
+    },
+    "human_relationship_toolkit": {
+      "unit": "paid human dyad account",
+      "us_tam": 54000000,
+      "us_sam": 23200000,
+      "export_sam": 25000000,
+      "annual_us_fee": 58,
+      "export_price_fraction": 0.74,
+      "annual_account_cost": 16,
+      "acquisition_and_onboarding_cost": 16,
+      "initial_investment": 16600000,
+      "first_year_fixed_opex": 10500000,
+      "ongoing_capex_per_active_account": 1.6,
+      "fixed_opex_annual_growth": 0.064,
+      "central_us_new": [
+        18500,
+        64000,
+        131000,
+        223000,
+        341000,
+        391000,
+        502000,
+        620000,
+        690000,
+        770000
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "trust_and_price_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_seller_target": 2900000,
+      "manual_admission": 1700000,
+      "automated_admission": 3300000,
+      "physical_activation_share": 0.04,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.2,
+      "qualified_fraction": null,
+      "device": null
+    },
+    "transparent_character_subscription": {
+      "unit": "paid adult character user",
+      "us_tam": 83000000,
+      "us_sam": 39000000,
+      "export_sam": 61000000,
+      "annual_us_fee": 72,
+      "export_price_fraction": 0.71,
+      "annual_account_cost": 25,
+      "acquisition_and_onboarding_cost": 18,
+      "initial_investment": 18800000,
+      "first_year_fixed_opex": 12000000,
+      "ongoing_capex_per_active_account": 2.4,
+      "fixed_opex_annual_growth": 0.064,
+      "central_us_new": [
+        26000,
+        80000,
+        161000,
+        273000,
+        396000,
+        540000,
+        690000,
+        780000,
+        880000,
+        970000
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "trust_and_price_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_seller_target": 4400000,
+      "manual_admission": 2900000,
+      "automated_admission": 5400000,
+      "physical_activation_share": 0.045,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.2,
+      "qualified_fraction": null,
+      "device": null
+    },
+    "moderated_peer_support": {
+      "unit": "paid participant or sponsored seat",
+      "us_tam": 31000000,
+      "us_sam": 11400000,
+      "export_sam": 12000000,
+      "annual_us_fee": 104,
+      "export_price_fraction": 0.82,
+      "annual_account_cost": 65,
+      "acquisition_and_onboarding_cost": 20,
+      "initial_investment": 13400000,
+      "first_year_fixed_opex": 8400000,
+      "ongoing_capex_per_active_account": 1.6,
+      "fixed_opex_annual_growth": 0.064,
+      "central_us_new": [
+        7500,
+        21500,
+        57000,
+        99000,
+        161000,
+        226000,
+        295000,
+        352000,
+        392000,
+        447000
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "trust_and_price_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_seller_target": 1700000,
+      "manual_admission": 1000000,
+      "automated_admission": 1500000,
+      "physical_activation_share": 0.02,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.2,
+      "qualified_fraction": null,
+      "device": null,
+      "moderator_hours_per_account_year": 0.77,
+      "moderator_cost_per_reserved_productive_hour": 47,
+      "fte_reserved_2036_central": 630,
+      "fte_reserved_2036_high": 1460
+    },
+    "independent_persona_continuity_tooling": {
+      "unit": "platform or product assurance agreement",
+      "us_tam": 118000,
+      "us_sam": 72000,
+      "export_sam": 79000,
+      "annual_us_fee": 15800,
+      "export_price_fraction": 0.77,
+      "annual_account_cost": 5350,
+      "acquisition_and_onboarding_cost": 8850,
+      "initial_investment": 17600000,
+      "first_year_fixed_opex": 9700000,
+      "ongoing_capex_per_active_account": 295,
+      "fixed_opex_annual_growth": 0.064,
+      "central_us_new": [
+        110,
+        360,
+        820,
+        1530,
+        2310,
+        3150,
+        3950,
+        4720,
+        5460,
+        6150
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "trust_and_price_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_seller_target": 26000,
+      "manual_admission": 8700,
+      "automated_admission": 22000,
+      "physical_activation_share": 0.12,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.2,
+      "qualified_fraction": null,
+      "device": null
+    }
+  }
+}

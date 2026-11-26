@@ -74,7 +74,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-040](../dossiers/E-040-coordinated-specialist-persona/README.md) | persistent specialist organization | A | Design complete |
 | [E-041](../dossiers/E-041-protected-ethical-governance/README.md) | protected policy and dissent | B | Design complete |
 | [E-042](../dossiers/E-042-compiled-reasoning-method/README.md) | offline procedure | B | Design complete |
-| [E-043](../dossiers/E-043-intimate-persona-recognition/README.md) | adult intimate persona recognition | B | Scaffolded |
+| [E-043](../dossiers/E-043-intimate-persona-recognition/README.md) | adult intimate persona recognition | B | Design complete |
 | [E-044](../dossiers/E-044-grief-persona-fidelity/README.md) | convincing grief persona | B | Scaffolded |
 | [E-045](../dossiers/E-045-absence-of-human-mind-upload/README.md) | absence of human mind upload | C | Scaffolded |
 | [E-046](../dossiers/E-046-ordinary-consented-child-location/README.md) | ordinary permissioned child location | B | Scaffolded |

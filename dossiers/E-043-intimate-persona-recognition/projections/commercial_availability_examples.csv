@@ -1,0 +1,7 @@
+fixture,independently_verified_paid_direct,genuine_paid_bundle,complete_fixed_days,multiple_unaffiliated_qualified_adults,evidence_of_recurring_commercial_offering
+direct_full_service,True,False,90,True,True
+genuine_commercial_bundle,False,True,90,True,True
+one_provider_invented_person,True,False,90,False,False
+study_only_free_access,False,False,90,True,False
+launched_after_qualifying_window,True,False,88,True,False
+one_unaffiliated_adult_only,True,False,90,False,False

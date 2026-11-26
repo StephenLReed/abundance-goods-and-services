@@ -1,0 +1,9 @@
+fixture,namespace_matches,valid_adult_token,prepared_grant_epoch,current_grant_epoch,approved_model,paused,may_activate_memory
+approved_same_person_migration,True,True,12,12,True,False,True
+second_person_cache_read,False,True,12,12,True,False,False
+other_persona_in_same_account,False,True,12,12,True,False,False
+adult_token_expired,True,False,12,12,True,False,False
+withdrawn_during_model_migration,True,True,12,13,True,False,False
+backup_will_not_restore_deleted_scope,True,True,9,13,True,False,False
+unapproved_model_release,True,True,12,12,False,False,False
+adult_paused_recall,True,True,12,12,True,True,False

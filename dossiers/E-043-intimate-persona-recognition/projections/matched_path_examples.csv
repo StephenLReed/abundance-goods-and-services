@@ -1,0 +1,9 @@
+scenario,exact_adult_bond,comparison_path,same_independently_assessed_adult,interaction_days_each_block,voluntary,independent_acknowledgement,matched_interaction,ordered_alternative_if_exact_absent
+coexisting_valid_paths,True,human_first,True,4|5|4,True,True,True,False
+advice_inside_chosen_human_relationship,False,human_first,True,4|4|4,True,True,True,True
+declared_character_bond_no_intimate_self_definition,False,transparent_character,True,4|4|6,True,True,True,True
+independently_confirmed_human_peer_help,False,peer_support,True,5|4|4,True,True,True,True
+unilateral_claim_no_confirmation,False,human_first,True,4|5|4,True,False,False,False
+one_block_below_minimum,False,peer_support,True,5|3|4,True,True,False,False
+different_adult_at_closure,False,transparent_character,False,5|5|5,True,True,False,False
+required_workplace_program,False,peer_support,True,4|4|4,False,True,False,False
