@@ -1,0 +1,13 @@
+demand_tape,mode,original_cases,requires_staff_review,review_minutes_per_request,reviewers,on_time_staff_decisions,late,staff_hours_before_overheads
+steady,bounded_caretaker,1000,30,8,2,30,0,4.0
+steady,read_only,1000,90,9,2,90,0,13.5
+steady,supervised_fixed,1000,50,9,2,50,0,7.5
+steady,staffed,1000,1000,4,4,1000,0,66.66666666666667
+same_volume_burst,bounded_caretaker,1000,30,8,2,29,1,4.0
+same_volume_burst,read_only,1000,90,9,2,2,88,13.5
+same_volume_burst,supervised_fixed,1000,50,9,2,20,30,7.5
+same_volume_burst,staffed,1000,1000,4,4,16,984,66.66666666666667
+second_shift,bounded_caretaker,1000,30,8,2,30,0,4.0
+second_shift,read_only,1000,90,9,2,90,0,13.5
+second_shift,supervised_fixed,1000,50,9,2,50,0,7.5
+second_shift,staffed,1000,1000,4,4,1000,0,66.66666666666667

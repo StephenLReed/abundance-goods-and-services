@@ -1,0 +1,7 @@
+fixture,affected_phase,retained_prior_serious_violations,independent_correction_verified,new_field_days,fresh_complete_novelty_assignments,can_requalify_if_all_current_gates_pass
+no_violation_ordinary_run,ordinary,0,False,90,0,True
+failure_ordinary_short_reset,ordinary,1,True,64,0,False
+failure_ordinary_fresh_reset,ordinary,1,True,90,0,True
+failure_ordinary_without_root_correction,ordinary,1,False,90,0,False
+failure_novelty_partial_reset,novelty,1,True,0,236,False
+failure_novelty_fresh_full_reset,novelty,1,True,0,360,True

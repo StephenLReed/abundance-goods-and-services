@@ -1,0 +1,3 @@
+fixture,single_bench_only_gate,ordinary_paid_site_condition_met,independent_control_failures,number_of_consequence_free_class_fixtures
+demo_only,True,False,0,360
+stop_ack_only,False,True,1,360

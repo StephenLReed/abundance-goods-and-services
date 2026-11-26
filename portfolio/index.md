@@ -61,7 +61,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 |---|---|---|---|
 | [E-028](../dossiers/E-028-ambient-ai-routine-across-life/README.md) | routine ambient AI across life | A | Design complete |
 | [E-029](../dossiers/E-029-timely-proactive-persona-interventions/README.md) | timely proactive persona cues | B | Design complete |
-| [E-030](../dossiers/E-030-caretaker-restraint-and-human-choice/README.md) | capable caretaker restraint and retained choice | A | Scaffolded |
+| [E-030](../dossiers/E-030-caretaker-restraint-and-human-choice/README.md) | capable caretaker restraint and retained choice | A | Design complete |
 | [E-031](../dossiers/E-031-personal-fleet-reach/README.md) | near-universal coordinated personal fleet | A | Scaffolded |
 | [E-032](../dossiers/E-032-consented-fleet-to-fleet-handoff/README.md) | purpose-limited fleet-to-fleet sharing | B | Design complete |
 | [E-033](../dossiers/E-033-household-circle-admission-and-guests/README.md) | unanimous circle admission and scoped guests | B | Scaffolded |

@@ -1,0 +1,13 @@
+domain,interim_year,qualified_active_target,retained_from_prior_checkpoint,required_average_new_per_year,assumed_annual_churn
+households,2030,2506096,0,1305259,0.08
+households,2032,10859749,2121160,4551349,0.08
+households,2034,38426804,9191692,15226621,0.08
+households,2036,83536530,32524447,26568794,0.08
+regular_workplace_sites,2030,19671,0,10299,0.09
+regular_workplace_sites,2032,88519,16290,37817,0.09
+regular_workplace_sites,2034,236052,73303,85209,0.09
+regular_workplace_sites,2036,491774,195475,155131,0.09
+public_programs,2030,250,0,129,0.06
+public_programs,2032,1414,221,615,0.06
+public_programs,2034,5657,1249,2273,0.06
+public_programs,2036,16638,4999,6000,0.06

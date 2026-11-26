@@ -1,0 +1,10 @@
+domain,case,u_s_original_universe,channel_available,human_usable_qualified_scope_given_channel,recurring_use_given_qualified,qualified_use_share,qualified_active_in_2036,case_type
+households,base,145000000,0.25,0.58,0.53,0.07685,11143250,evidence_led_conditional_estimate
+households,central,145000000,0.49,0.66,0.65,0.21021,30480450,evidence_led_conditional_estimate
+households,high,145000000,0.86,0.77,0.87,0.576114,83536530,depicted_backcast
+regular_workplace_sites,base,1200000,0.25,0.61,0.61,0.093025,111630,evidence_led_conditional_estimate
+regular_workplace_sites,central,1200000,0.48,0.73,0.655,0.229512,275414,evidence_led_conditional_estimate
+regular_workplace_sites,high,1200000,0.74,0.78,0.71,0.409812,491774,depicted_backcast
+public_programs,base,40000,0.23,0.54,0.51,0.063342,2534,evidence_led_conditional_estimate
+public_programs,central,40000,0.47,0.65,0.555,0.1695525,6782,evidence_led_conditional_estimate
+public_programs,high,40000,0.74,0.77,0.73,0.415954,16638,depicted_backcast
