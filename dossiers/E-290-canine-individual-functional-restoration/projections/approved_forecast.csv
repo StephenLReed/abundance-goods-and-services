@@ -1,0 +1,4 @@
+scenario,upstream_verified_age30_pct,sustained_restoration_at30_pct,sustained_restoration_at34_pct,ordered_moderate_improvement_pct
+restricted,5.674,0.051066,0.002194,29.704823
+central,18.707,0.636038,0.11951,50.168864
+fast_transfer,49.72,7.9552,5.263316,70.764042
