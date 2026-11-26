@@ -1,0 +1,4 @@
+source_scenario,positive_counterexample_probability_percent,complement_absence_probability_percent,canon_target_qualifying_verified_uploads
+restricted,0.000875,99.999125,0
+central,0.06,99.94,0
+rapid,1.0368,98.9632,0

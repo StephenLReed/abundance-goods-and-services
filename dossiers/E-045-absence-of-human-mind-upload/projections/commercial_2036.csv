@@ -1,0 +1,16 @@
+offer,case,first_qualified_year,u_s_active_2036,export_active_2036,global_2036_cash_receipts,global_2036_service_and_capital_cost,global_2036_net_operating_cash,initial_capital,peak_cash_required,ten_year_npv,series_high_planned_u_s_accounts,high_seller_shortfall
+living_user_communication_aid,base,2029,26780,7562,40860350,36523793,3613414,19600000,62834805,-39432082,,
+living_user_communication_aid,central,2029,45081,12597,70320205,46620871,22419977,17500000,41569525,4656422,,
+living_user_communication_aid,high,2029,101003,22590,142162359,88926963,50786278,18200000,38054675,58055427,101000,0
+living_user_communication_aid,trust_and_cost_downside,2031,20770,5353,27746498,37033508,-9797724,22225000,110524206,-62738266,,
+living_user_communication_aid,robotics_delayed_to_2041,2029,45081,12597,70320205,48629352,20411496,17500000,42088647,1000582,,
+independent_research_evidence_platform,base,2029,499,167,15306970,16337222,-1238793,11760000,44729583,-31419854,,
+independent_research_evidence_platform,central,2029,853,280,26718348,19737645,6599471,10500000,28334874,-11611245,,
+independent_research_evidence_platform,high,2029,1942,631,56427700,37230053,18363828,10920000,25624349,11431750,1940,0
+independent_research_evidence_platform,trust_and_cost_downside,2031,377,113,10019202,16452131,-6579647,13335000,81453381,-42698704,,
+independent_research_evidence_platform,robotics_delayed_to_2041,2029,853,280,26718348,20036733,6300383,10500000,28505250,-12222013,,
+memorial_and_surrogate_disclosure,base,2030,1431,469,8449023,10561693,-2255619,7078400,35775750,-22523069,,
+memorial_and_surrogate_disclosure,central,2030,2413,775,14507175,12256195,1996028,6320000,21885618,-10030775,,
+memorial_and_surrogate_disclosure,high,2030,6224,1970,34641074,24390154,9626199,6572800,19107736,8153542,6220,0
+memorial_and_surrogate_disclosure,trust_and_cost_downside,2032,1096,285,5470809,10740906,-5378084,8026400,63448338,-29691243,,
+memorial_and_surrogate_disclosure,robotics_delayed_to_2041,2030,2413,775,14507175,12364238,1887985,6320000,22007539,-10276293,,

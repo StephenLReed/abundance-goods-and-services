@@ -1,0 +1,11 @@
+case,synthetic_status,seeded_assertions,distinct_discoveries_after_route_deduplication,synthetic_detection_share,worst_region_public_sentinel_detection,worst_region_partner_quarterly_reporting,illustrative_public_coverage_readiness,reports_absence_of_discoverable_verified_counterexample_only
+base,public_discoverable,6000,3840,0.64,0.62,0.888889,False,True
+base,private_only,6000,0,0.0,,,,True
+central,public_discoverable,6000,5371,0.895167,0.88,0.9,False,True
+central,private_only,6000,0,0.0,,,,True
+series_high,public_discoverable,6000,5897,0.982833,0.975,0.958904,True,True
+series_high,private_only,6000,0,0.0,,,,True
+common_mode_feed_gap,public_discoverable,6000,5287,0.881167,0.857,0.896552,False,True
+common_mode_feed_gap,private_only,6000,0,0.0,,,,True
+public_language_gap,public_discoverable,6000,5512,0.918667,0.811,0.958904,False,True
+public_language_gap,private_only,6000,0,0.0,,,,True
