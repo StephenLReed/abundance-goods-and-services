@@ -1,0 +1,296 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "real_discount": 0.08,
+    "working_capital_share": 0.09
+  },
+  "source": {
+    "target_year": 2036,
+    "opening_max_m": 0.8,
+    "evidence_days": 90,
+    "blocks": 3,
+    "minimum_site_handoffs": 100,
+    "timely_threshold": 0.9,
+    "reported_penetrations": [
+      0.01,
+      0.5,
+      0.9,
+      0.99
+    ]
+  },
+  "operations": {
+    "workdays": 260,
+    "paid_hour_value": 30,
+    "minutes_saved_success": 3,
+    "minutes_added_failure": 4,
+    "site_hour_rate": 62,
+    "annualized_capital_share": 0.18,
+    "field_effective_hours_per_worker": 1500,
+    "planned_robot_install_year": 2032,
+    "delay_years": 3,
+    "delayed_install_factor": 0.7,
+    "housing_new_units_per_year_reference": 1489000,
+    "deadline_field_days_for_2036": 190,
+    "cart_service_life_years": 6,
+    "replacement_cart_share_of_initial_hardware_cost": 0.55
+  },
+  "population": {
+    "home": {
+      "occupied_anchor": 133673000,
+      "suites_per_office_building": 1,
+      "occupancy": 1,
+      "weekday_transfers_central": 2.0,
+      "fit_and_paid_market_initial_share": 0.036
+    },
+    "office": {
+      "occupied_anchor": 970000,
+      "suites_per_office_building": 3.4,
+      "occupancy": 0.9,
+      "weekday_transfers_central": 12.0,
+      "fit_and_paid_market_initial_share": 0.16
+    }
+  },
+  "national_high_install_curve": [
+    0.001,
+    0.002,
+    0.005,
+    0.014,
+    0.04,
+    0.08,
+    0.13,
+    0.18,
+    0.24,
+    0.307
+  ],
+  "cases": {
+    "base": {
+      "scale": 0.45,
+      "price": 0.95,
+      "cost": 1.12,
+      "retention": 0.88,
+      "evidence_given_active": 0.78,
+      "block_requests": 2,
+      "chain_add": -0.015,
+      "public_install_share": 0.06
+    },
+    "central": {
+      "scale": 1,
+      "price": 1,
+      "cost": 1,
+      "retention": 0.93,
+      "evidence_given_active": 0.89,
+      "block_requests": 3,
+      "chain_add": 0,
+      "public_install_share": 0.08
+    },
+    "depicted_high": {
+      "scale": 1,
+      "price": 0.84,
+      "cost": 0.76,
+      "retention": 0.999,
+      "evidence_given_active": 0.997,
+      "block_requests": 5,
+      "chain_add": 0.012,
+      "public_install_share": 0.28
+    },
+    "downside": {
+      "scale": 0.27,
+      "price": 0.87,
+      "cost": 1.23,
+      "retention": 0.77,
+      "evidence_given_active": 0.71,
+      "block_requests": 1,
+      "chain_add": -0.04,
+      "public_install_share": 0.03
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "cost": 1.08
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "cost": 0.89
+    }
+  },
+  "offers": {
+    "dedicated_hatch_and_locking_receiver": {
+      "dedicated": true,
+      "automatic": true,
+      "opening_m": 0.72,
+      "chain": [
+        0.987,
+        0.988,
+        0.982,
+        0.97
+      ],
+      "setup": 4850000,
+      "yearly_overhead": 2050000,
+      "home": {
+        "installation_billed": 1050,
+        "buyer_finish_extra": 230,
+        "annual_service": 129,
+        "equipment_and_warranty": 470,
+        "installation_hours_staffed": 4.2,
+        "installation_hours_robot_supported": 2.0,
+        "annual_support": 66,
+        "destinations_per_cart": 1.45,
+        "central_new": [
+          1400,
+          3100,
+          6900,
+          13200,
+          24600,
+          42000,
+          63900,
+          90000,
+          125000,
+          157000
+        ]
+      },
+      "office": {
+        "installation_billed": 2150,
+        "buyer_finish_extra": 590,
+        "annual_service": 360,
+        "equipment_and_warranty": 865,
+        "installation_hours_staffed": 8.0,
+        "installation_hours_robot_supported": 4.0,
+        "annual_support": 146,
+        "destinations_per_cart": 4.0,
+        "central_new": [
+          300,
+          730,
+          1500,
+          2600,
+          4600,
+          6900,
+          9900,
+          13000,
+          16900,
+          20500
+        ]
+      },
+      "new_installation_capacity_capex_per_unit_of_peak_year": 94
+    },
+    "ordinary_automatic_access_and_receiver": {
+      "dedicated": false,
+      "automatic": true,
+      "opening_m": 2.03,
+      "chain": [
+        0.993,
+        0.986,
+        0.987,
+        0.977
+      ],
+      "setup": 3170000,
+      "yearly_overhead": 1550000,
+      "home": {
+        "installation_billed": 690,
+        "buyer_finish_extra": 50,
+        "annual_service": 92,
+        "equipment_and_warranty": 338,
+        "installation_hours_staffed": 1.7,
+        "installation_hours_robot_supported": 1.2,
+        "annual_support": 50,
+        "destinations_per_cart": 1.75,
+        "central_new": [
+          2200,
+          5300,
+          11000,
+          20200,
+          35000,
+          61000,
+          91000,
+          125000,
+          175000,
+          236000
+        ]
+      },
+      "office": {
+        "installation_billed": 1380,
+        "buyer_finish_extra": 250,
+        "annual_service": 240,
+        "equipment_and_warranty": 656,
+        "installation_hours_staffed": 3.3,
+        "installation_hours_robot_supported": 2.8,
+        "annual_support": 107,
+        "destinations_per_cart": 4.4,
+        "central_new": [
+          420,
+          1050,
+          2200,
+          4400,
+          7000,
+          11500,
+          16300,
+          22000,
+          28800,
+          34900
+        ]
+      },
+      "new_installation_capacity_capex_per_unit_of_peak_year": 68
+    },
+    "staffed_secure_receiver": {
+      "dedicated": false,
+      "automatic": false,
+      "opening_m": 2.03,
+      "chain": [
+        0.99,
+        0.993,
+        0.98,
+        0.978
+      ],
+      "setup": 1850000,
+      "yearly_overhead": 1330000,
+      "home": {
+        "installation_billed": 220,
+        "buyer_finish_extra": 55,
+        "annual_service": 215,
+        "equipment_and_warranty": 115,
+        "installation_hours_staffed": 1.0,
+        "installation_hours_robot_supported": 0.8,
+        "annual_support": 156,
+        "destinations_per_cart": 0,
+        "central_new": [
+          1000,
+          2200,
+          5300,
+          9100,
+          13700,
+          21900,
+          31700,
+          43600,
+          58300,
+          75800
+        ],
+        "staffed_minutes_per_transfer": 1.2
+      },
+      "office": {
+        "installation_billed": 485,
+        "buyer_finish_extra": 140,
+        "annual_service": 725,
+        "equipment_and_warranty": 265,
+        "installation_hours_staffed": 2.3,
+        "installation_hours_robot_supported": 1.8,
+        "annual_support": 530,
+        "destinations_per_cart": 0,
+        "central_new": [
+          180,
+          400,
+          880,
+          1500,
+          2370,
+          3660,
+          5800,
+          7600,
+          10400,
+          14800
+        ],
+        "staffed_minutes_per_transfer": 0.9
+      },
+      "new_installation_capacity_capex_per_unit_of_peak_year": 23
+    }
+  }
+}
