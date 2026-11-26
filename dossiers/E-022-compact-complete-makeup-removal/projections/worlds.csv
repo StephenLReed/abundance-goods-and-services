@@ -1,0 +1,12 @@
+world,route_fixtures,partial_compact,compact_ordinary_physical_60,compact_cared_60,compact_cared_5,compact_resistant_and_lash_60,national_apply_remove_coexist,same_apply_remove_products_and_people,same_apply_change_remove_products_and_people,matched_paid_fitted,matched_paid_manual,ordered_fitted,ordered_manual,highest_ordinary_outcome
+base,paid_manual,False,False,False,False,False,False,False,False,False,True,False,True,manual
+central,paid_fitted|paid_manual|noncontact_partial,True,False,False,False,False,False,False,False,True,True,True,False,fitted
+depicted_high,noncontact_full|paid_fitted|paid_manual,True,True,True,False,False,False,False,False,True,True,False,False,compact
+five_seconds,noncontact_five_seconds|paid_fitted|paid_manual,True,True,True,True,False,False,False,False,True,True,False,False,compact
+resistant_and_lashes,resistant_and_mascara|paid_fitted,True,True,True,False,True,False,False,False,True,False,False,False,compact
+physical_without_care,noncontact_removal_only|paid_fitted,True,True,False,False,False,False,False,False,True,False,True,False,fitted
+same_apply_remove_only,matched_apply_remove_only|paid_fitted,True,True,True,False,False,True,True,False,True,False,False,False,compact
+same_all_modes,all_three_same_profile_window|paid_fitted,True,True,True,False,False,True,True,True,True,False,False,False,compact
+national_only,modes_national_only|paid_fitted,True,True,True,False,False,True,False,False,True,False,False,False,compact
+capture_failure_no_comparator,capture_bound_below_95_balance_passes,False,False,False,False,False,False,False,False,False,False,False,False,none
+fast_time_without_active_care,five_seconds_misses_when_care_included,True,True,True,False,False,False,False,False,False,False,False,False,compact

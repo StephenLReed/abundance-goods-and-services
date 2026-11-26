@@ -1,0 +1,15 @@
+measure,scenario,residual_mg,recovered_mg,unaccounted_mg,percent_unaccounted,five_second_mg_s,sixty_second_mg_s,illustrative_value
+tracer_balance_phantom,0.95 removal × 0.95 recovery,12.0,216.6,11.4,4.75,43.32,3.61,
+tracer_balance_phantom,0.95 removal × 0.97 recovery,12.0,221.16,6.84,2.85,44.232,3.686,
+tracer_balance_phantom,0.95 removal × 0.98 recovery,12.0,223.44,4.56,1.9,44.688,3.724,
+tracer_balance_phantom,0.95 removal × 0.99 recovery,12.0,225.72,2.28,0.95,45.144,3.762,
+tracer_balance_phantom,0.98 removal × 0.95 recovery,4.8,223.44,11.76,4.9,44.688,3.724,
+tracer_balance_phantom,0.98 removal × 0.97 recovery,4.8,228.144,7.056,2.94,45.6288,3.8024,
+tracer_balance_phantom,0.98 removal × 0.98 recovery,4.8,230.496,4.704,1.96,46.0992,3.8416,
+tracer_balance_phantom,0.98 removal × 0.99 recovery,4.8,232.848,2.352,0.98,46.5696,3.8808,
+package_or_phase,dry_base_g,,,,,,,321
+package_or_phase,net_fixture_and_paths_g,,,,,,,16
+package_or_phase,packed_collectors_and_wet_retention_g,,,,,,,10
+package_or_phase,loaded_net_headroom_g,,,,,,,3
+package_or_phase,capture_only_flux_at_0.82s_mg_s,,,,,,,272.4878
+package_or_phase,capture_only_flux_at_9s_mg_s,,,,,,,24.8267
