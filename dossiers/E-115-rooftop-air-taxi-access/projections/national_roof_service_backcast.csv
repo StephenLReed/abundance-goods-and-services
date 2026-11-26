@@ -1,0 +1,8 @@
+year,active_residential_roof_sites_target,active_commercial_roof_sites_target,ready_on_demand_service_clusters,markets,shared_grade_or_network_terminals,demand_for_protected_roof_roster,earlier_e113_short_yield_ceiling,excluded_e114_short_assignment_at_same_time,eligible_e113_residual_before_other_commitments,e113_tails_eligible_for_exclusive_timed_roof_shift,separate_roof_market_tails_ready,gross_separate_roof_starts_at_95_yield_and_4_attrition,known_roof_tail_gap,prior_year_total_exclusive_rosters,missing_roof_reserves_on_first_day
+2030,0,3,0,2,0,0,12,0,12,0,0,0,0,0,0
+2031,4,15,4,4,7,16,35,9,26,10,6,7,0,0,16
+2032,16,49,12,8,19,46,105,55,50,24,22,18,0,16,30
+2033,55,110,28,16,52,108,240,170,70,70,38,18,0,46,62
+2034,101,204,46,24,101,177,460,330,130,114,63,28,0,108,69
+2035,240,360,72,48,175,276,850,755,95,81,195,142,0,177,99
+2036,240,360,72,48,175,276,1200,765,435,81,195,9,0,276,0

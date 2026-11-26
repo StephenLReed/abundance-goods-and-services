@@ -1,0 +1,7 @@
+cluster_type,scenario,clusters,original_requests_within_five_minute_fraction,tails_per_cluster,allocated_tail_roster,annual_original_on_demand_requests,annual_modeled_on_time_pickups,annual_dispatch_and_site_ops,annual_reserved_aircraft_and_staff,annual_marginal_trip_cost,annual_interim_service_cost,all_in_route_cost_per_on_time_pickup
+dispersed_low_volume,qualified_shared_dispatch,42,0.826712,3,126,129024,106666,8064000,84420000,19733210,112217210,1052.04
+dispersed_low_volume,physical_robotics_delayed,42,0.826712,3,126,129024,106666,10920000,102942000,23359854,137221854,1286.46
+dispersed_low_volume,clustered_demand_and_long_cycle,42,0.83241,4,168,180634,150362,8064000,112560000,27816970,148440970,987.22
+dense_demand,qualified_shared_dispatch,30,0.819452,5,150,345600,283203,5760000,100500000,52392555,158652555,560.21
+dense_demand,physical_robotics_delayed,30,0.819452,5,150,345600,283203,7800000,122550000,62021457,192371457,679.27
+dense_demand,clustered_demand_and_long_cycle,30,0.816035,7,210,483840,394830,5760000,140700000,73043550,219503550,555.94

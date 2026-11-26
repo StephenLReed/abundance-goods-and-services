@@ -1,0 +1,4 @@
+case,rooftops_on_occupied_residences,rooftops_on_businesses,ordinary_on_property_grade_pads,ordinary_shared_terminals,independent_markets_across_service,cluster_pools_ready_on_demand,certified_five_minute_network_resolves_if_ledger_qualifies,offered_ready_on_demand_roof_requests_2036
+base,1,8,13,18,5,0,False,0
+central,6,26,58,63,16,0,False,0
+series_high,240,360,420,175,48,72,True,474624

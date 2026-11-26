@@ -1,0 +1,17 @@
+fixture,timing,market,premise_class,eligible,cleared_on_time,case_strict_minimum_observed
+on_demand_only,on_demand,north,business,25,20,True
+on_demand_only,on_demand,north,residence,25,20,True
+on_demand_only,on_demand,south,business,25,20,True
+on_demand_only,on_demand,south,residence,25,20,True
+on_demand_only,scheduled,north,business,0,0,False
+on_demand_only,scheduled,north,residence,0,0,False
+on_demand_only,scheduled,south,business,0,0,False
+on_demand_only,scheduled,south,residence,0,0,False
+scheduled_only,on_demand,north,business,0,0,False
+scheduled_only,on_demand,north,residence,0,0,False
+scheduled_only,on_demand,south,business,0,0,False
+scheduled_only,on_demand,south,residence,0,0,False
+scheduled_only,scheduled,north,business,25,20,True
+scheduled_only,scheduled,north,residence,25,20,True
+scheduled_only,scheduled,south,business,25,20,True
+scheduled_only,scheduled,south,residence,25,20,True

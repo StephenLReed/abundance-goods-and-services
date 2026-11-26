@@ -1,0 +1,16 @@
+fixture,qualifying_residence_sites,qualifying_business_sites,qualifying_pickups,recurring_roof_coverage_and_200_pickups,one_bespoke_residence_with_20_pickups,on_demand_original_eligible_requests,on_demand_cleared_on_time,on_demand_primary_pooled,on_demand_each_market_site_class_strict,scheduled_original_eligible_requests,scheduled_cleared_on_time,scheduled_primary_pooled,scheduled_each_market_site_class_strict
+inclusive_five_minute_80_percent_pooled_and_each_group,10,10,200,True,False,100,80,True,True,0,0,False,False
+one_weather_or_no_service_failure_below_80,10,10,200,True,False,100,79,False,False,0,0,False,False
+one_request_served_via_staging_after_pending_signal,10,10,200,True,False,100,79,False,False,0,0,False,False
+arrival_before_customer_readiness_overrides_nominal_clock,10,10,200,True,False,100,79,False,False,0,0,False,False
+touchdown_with_clearance_after_five_is_late,10,10,200,True,False,100,79,False,False,0,0,False,False
+100_requests_without_independent_consecutive_audit,10,10,200,True,False,100,80,False,False,0,0,False,False
+only_99_original_requests,10,10,200,True,False,99,80,False,False,0,0,False,False
+one_pickup_use_month_on_first_site,9,10,190,False,False,95,76,False,False,0,0,False,False
+actual_pad_at_ground_level_ineligible,9,10,190,False,False,95,76,False,False,0,0,False,False
+one_cross_class_market_only,10,10,200,False,False,100,80,False,False,0,0,False,False
+199_completed_pickups,10,10,199,False,False,100,80,False,False,0,0,False,False
+pooled_pass_subgroup_fail,10,10,200,True,False,100,80,True,False,0,0,False,False
+booked_only_with_centered_window,10,10,200,True,False,0,0,False,False,100,80,True,True
+booked_boarding_after_centered_window,10,10,200,True,False,0,0,False,False,100,79,False,False
+booked_traveler_not_available_at_window_start,10,10,200,True,False,0,0,False,False,99,79,False,False

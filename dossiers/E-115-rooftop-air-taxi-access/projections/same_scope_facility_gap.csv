@@ -1,0 +1,13 @@
+case,facility_type,national_ordinary_recurring_estimate,lead_retained_supported_structure_packages,modeled_fraction_distinct_and_ordinary_recurring,lead_count_in_national_recurring_scope,remainder_from_other_suppliers_or_existing_sites
+base,rooftops_on_occupied_residences,1,5,0.25,1,0
+base,rooftops_on_businesses,8,24,0.27,6,2
+base,ordinary_on_property_grade_pads,13,47,0.26,12,1
+base,ordinary_shared_terminals,18,33,0.51,16,2
+central,rooftops_on_occupied_residences,6,22,0.16,3,3
+central,rooftops_on_businesses,26,89,0.2,17,9
+central,ordinary_on_property_grade_pads,58,132,0.35,46,12
+central,ordinary_shared_terminals,63,92,0.55,50,13
+series_high,rooftops_on_occupied_residences,240,99,0.91,90,150
+series_high,rooftops_on_businesses,360,156,0.93,145,215
+series_high,ordinary_on_property_grade_pads,420,214,0.83,177,243
+series_high,ordinary_shared_terminals,175,96,0.89,85,90

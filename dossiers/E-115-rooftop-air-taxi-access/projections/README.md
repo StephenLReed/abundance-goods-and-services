@@ -1,0 +1,10 @@
+# Reproduce the E-115 design
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` from [E-115](../README.md). It uses [the local assumptions](../assumptions.json), [shared contract cash functions](../../../portfolio/contract_model.py) and the verified E-113 and E-114 fleet allocation tables.
+
+- [Approved track](approved_forecast.csv), [2036 reach](access_reach.csv) and [same-scope linking](same_scope_facility_gap.csv) distinguish released fit-out and actual ordinary repeated pickups.
+- [Site footprint](footprint_and_static_load_screens.csv), [reachable geography](five_minute_reach.csv), [allocation and availability](roster_and_availability.csv) and [matched journey examples](matched_access_times.csv) provide measurable design sensitivities.
+- [Series roof rollout](national_roof_service_backcast.csv), [cluster economics](cluster_program_economics.csv) and [national cash requirement](national_service_financing.csv) track actual request denominators, distinct local standby rosters, shared and separate aircraft positions and service funding.
+- [Original roof fixtures](primary_scope_fixtures.csv) [matched alternative fixtures](alternate_access_fixtures.csv) and the [market and premise detail](market_and_premise_fixture_detail.csv) document synthetic primary and scheduled cases, weather and readiness failures, and home and business address coverage versus separate physical landing sites.
+- Ten paid operating years and dated pre-release development are in the [supplier cash](supplier_cash.csv), [operator cash](operator_cash.csv), [supplier development](supplier_development.csv) and [operator development](operator_development.csv). Separate [supplier markets](supplier_market.csv), [operator markets](operator_market.csv), [supplier summary](supplier_summary.csv) and [operator summary](operator_summary.csv) retain offer and scope distinctions. Each commercial model has six independent scenarios.
+- [Validation budget](validation_budget.csv) is a separate estimate based on scoped independently authorized partnerships. It precedes any ordinary national roster.

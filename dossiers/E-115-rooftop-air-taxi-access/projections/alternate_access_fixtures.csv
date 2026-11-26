@@ -1,0 +1,5 @@
+fixture,eligible_completed_pickups,independent_cross_class_markets,residence_addresses,business_addresses,different_approved_landing_sites,matching_scope_alternative
+shared_serves_20_addresses_using_two_sites,200,2,10,10,2,True
+on_property_serves_20_addresses_using_20_sites,200,2,10,10,20,True
+off_property_site_excluded_from_grade_scope,190,2,10,9,19,False
+prebooked_shared_only_199_completed,199,2,10,10,2,False

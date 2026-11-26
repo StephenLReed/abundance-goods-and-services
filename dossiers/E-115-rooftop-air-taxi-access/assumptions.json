@@ -1,0 +1,120 @@
+{
+  "program_start": 2027, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.07,
+  "cases": {
+    "base": {"new_account_multiplier": 0.51, "churn": 0.08, "price_multiplier": 0.98, "cost_multiplier": 1.12, "robots": 2042, "demand_multiplier": 0.84},
+    "central": {"new_account_multiplier": 1, "churn": 0.048, "price_multiplier": 1, "cost_multiplier": 1, "robots": 2035, "demand_multiplier": 1},
+    "series_high": {"new_account_multiplier": 1, "churn": 0.038, "price_multiplier": 0.94, "cost_multiplier": 0.88, "robots": 2031, "demand_multiplier": 1.15},
+    "low_demand_and_approval_delayed": {"new_account_multiplier": 0.27, "churn": 0.12, "price_multiplier": 0.89, "cost_multiplier": 1.24, "robots": 2046, "demand_multiplier": 0.62},
+    "physical_automation_delayed": {"new_account_multiplier": 1, "churn": 0.048, "price_multiplier": 1, "cost_multiplier": 1, "robots": 2047, "demand_multiplier": 1},
+    "series_automation_delayed": {"new_account_multiplier": 1, "churn": 0.038, "price_multiplier": 0.94, "cost_multiplier": 0.88, "robots": 2047, "demand_multiplier": 1.15}
+  },
+  "suppliers": {
+    "site_approach_and_original_request_assurance": {
+      "unit": "one owner program with independent flight and readiness data",
+      "annual_us_tam": 142, "us_sam": 512, "export_sam": 880, "price": 225000, "annual_us_fee": 176000,
+      "initial_investment": 7600000, "materials": 17000, "manual_labor": 84000, "robot_labor": 59000,
+      "manual_site_cap": 42, "robot_site_cap": 95, "manual_field_hours": 25500, "robot_field_hours": 49400,
+      "install_hours": 415, "robot_install_hours": 295, "retained_hours": 39,
+      "annual_account_cost": 64000, "acquisition_and_onboarding_cost": 24000, "first_year_fixed_opex": 2390000,
+      "fixed_opex_annual_growth": 0.045, "ongoing_capex_per_active_account": 6500,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "low_demand_and_approval_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 168, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.38, "export_price_fraction": 0.92, "central_us_new": [4,8,13,19,26,37,45,52,57,63]
+    },
+    "integrated_bespoke_residential_roof": {
+      "unit": "one commissioned residential structural, lift and load package, specific authority separate",
+      "annual_us_tam": 86, "us_sam": 420, "export_sam": 780, "price": 5600000, "annual_us_fee": 195000,
+      "initial_investment": 29500000, "materials": 3040000, "manual_labor": 1370000, "robot_labor": 930000,
+      "manual_site_cap": 12, "robot_site_cap": 62, "manual_field_hours": 40500, "robot_field_hours": 155000,
+      "install_hours": 2940, "robot_install_hours": 2040, "retained_hours": 82,
+      "annual_account_cost": 104000, "acquisition_and_onboarding_cost": 93000, "first_year_fixed_opex": 7800000,
+      "fixed_opex_annual_growth": 0.049, "ongoing_capex_per_active_account": 14500,
+      "first": {"base": 2033, "central": 2031, "series_high": 2030, "low_demand_and_approval_delayed": 2037, "physical_automation_delayed": 2031, "series_automation_delayed": 2030}, "series_target": 95, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.36, "export_price_fraction": 0.94, "central_us_new": [1,1,2,4,6,9,14,17,21,27]
+    },
+    "business_roof_approved_refit_and_upgrade": {
+      "unit": "one commissioned business or institutional roof refit and maintenance account",
+      "annual_us_tam": 147, "us_sam": 750, "export_sam": 1270, "price": 3920000, "annual_us_fee": 236000,
+      "initial_investment": 23900000, "materials": 1820000, "manual_labor": 1010000, "robot_labor": 653000,
+      "manual_site_cap": 20, "robot_site_cap": 78, "manual_field_hours": 54500, "robot_field_hours": 152000,
+      "install_hours": 2520, "robot_install_hours": 1680, "retained_hours": 68,
+      "annual_account_cost": 107000, "acquisition_and_onboarding_cost": 77000, "first_year_fixed_opex": 6200000,
+      "fixed_opex_annual_growth": 0.053, "ongoing_capex_per_active_account": 13000,
+      "first": {"base": 2031, "central": 2029, "series_high": 2028, "low_demand_and_approval_delayed": 2034, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 152, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.42, "export_price_fraction": 0.93, "central_us_new": [2,4,6,9,12,17,21,26,33,39]
+    },
+    "at_grade_on_property_access_module": {
+      "unit": "one prepared at-grade pad and controls at matched address",
+      "annual_us_tam": 195, "us_sam": 1150, "export_sam": 2100, "price": 1220000, "annual_us_fee": 109000,
+      "initial_investment": 11900000, "materials": 515000, "manual_labor": 296000, "robot_labor": 171000,
+      "manual_site_cap": 42, "robot_site_cap": 142, "manual_field_hours": 57500, "robot_field_hours": 186000,
+      "install_hours": 1190, "robot_install_hours": 830, "retained_hours": 49,
+      "annual_account_cost": 50500, "acquisition_and_onboarding_cost": 39000, "first_year_fixed_opex": 4010000,
+      "fixed_opex_annual_growth": 0.049, "ongoing_capex_per_active_account": 8900,
+      "first": {"base": 2030, "central": 2029, "series_high": 2028, "low_demand_and_approval_delayed": 2033, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 210, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.44, "export_price_fraction": 0.94, "central_us_new": [3,6,9,13,18,24,32,39,46,53]
+    },
+    "shared_access_and_scheduled_transfer_terminal": {
+      "unit": "one preparing terminal with core civil and ground transfer fit-out",
+      "annual_us_tam": 122, "us_sam": 620, "export_sam": 1140, "price": 5240000, "annual_us_fee": 316000,
+      "initial_investment": 28400000, "materials": 2440000, "manual_labor": 1320000, "robot_labor": 835000,
+      "manual_site_cap": 18, "robot_site_cap": 75, "manual_field_hours": 46000, "robot_field_hours": 164000,
+      "install_hours": 2380, "robot_install_hours": 1750, "retained_hours": 95,
+      "annual_account_cost": 144000, "acquisition_and_onboarding_cost": 81000, "first_year_fixed_opex": 6100000,
+      "fixed_opex_annual_growth": 0.05, "ongoing_capex_per_active_account": 18000,
+      "first": {"base": 2030, "central": 2029, "series_high": 2028, "low_demand_and_approval_delayed": 2033, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 92, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.39, "export_price_fraction": 0.93, "central_us_new": [2,4,6,9,12,18,22,28,35,43]
+    }
+  },
+  "operators": {
+    "bespoke_residential_reserved_charter": {
+      "unit": "owner program with reserved third-party charter and approved roof, grade or hub fallback",
+      "ushubs": 155, "exporthubs": 225, "series_target": 35, "investment": 4500000,
+      "first": {"base": 2032, "central": 2030, "series_high": 2029, "low_demand_and_approval_delayed": 2035, "physical_automation_delayed": 2030, "series_automation_delayed": 2029}, "manual": 10, "qualified": 39, "roster": 1,
+      "central_new": [1,1,3,4,6,8,10,12,15,19], "scheduled_share_of_requests_served": 0.79,
+      "open_hours": 1350, "requests_per_hour": 0.37, "public_share_high": 0, "public_rate": 0,
+      "annual_availability_fee": 196000, "private_rate": 1390, "annual_roster_cost": 484000,
+      "annual_site_and_staff_qualified": 63000, "annual_site_and_staff_manual": 84000,
+      "marginal_completed": 240, "field_deposit": 225000, "fixed_start": 900000
+    },
+    "business_roof_scheduled_departures": {
+      "unit": "district program with commercial roof integration and approved roof or ordinary hub routing",
+      "ushubs": 230, "exporthubs": 410, "series_target": 48, "investment": 6200000,
+      "first": {"base": 2031, "central": 2029, "series_high": 2028, "low_demand_and_approval_delayed": 2034, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "manual": 13, "qualified": 38, "roster": 2,
+      "central_new": [1,3,4,6,8,11,14,17,21,24], "scheduled_share_of_requests_served": 0.81,
+      "open_hours": 2400, "requests_per_hour": 0.63, "public_share_high": 0.21, "public_rate": 435,
+      "annual_availability_fee": 295000, "private_rate": 850, "annual_roster_cost": 482000,
+      "annual_site_and_staff_qualified": 100000, "annual_site_and_staff_manual": 132000,
+      "marginal_completed": 220, "field_deposit": 378000, "fixed_start": 1400000
+    },
+    "at_grade_property_air_pickup": {
+      "unit": "cluster of customer premises with at-grade pads and scheduled rights",
+      "ushubs": 240, "exporthubs": 400, "series_target": 59, "investment": 6000000,
+      "first": {"base": 2030, "central": 2029, "series_high": 2028, "low_demand_and_approval_delayed": 2033, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "manual": 13, "qualified": 42, "roster": 2,
+      "central_new": [1,2,4,6,8,11,15,19,24,29], "scheduled_share_of_requests_served": 0.81,
+      "open_hours": 2850, "requests_per_hour": 0.89, "public_share_high": 0.35, "public_rate": 350,
+      "annual_availability_fee": 215000, "private_rate": 640, "annual_roster_cost": 453000,
+      "annual_site_and_staff_qualified": 82000, "annual_site_and_staff_manual": 110000,
+      "marginal_completed": 205, "field_deposit": 311000, "fixed_start": 1220000
+    },
+    "shared_vertiport_and_scheduled_ground_connector": {
+      "unit": "one terminal program purchasing air block hours and accessibility transfers",
+      "ushubs": 420, "exporthubs": 690, "series_target": 75, "investment": 8800000,
+      "first": {"base": 2030, "central": 2029, "series_high": 2028, "low_demand_and_approval_delayed": 2032, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "manual": 15, "qualified": 43, "roster": 2,
+      "central_new": [2,4,7,9,12,15,19,24,29,34], "scheduled_share_of_requests_served": 0.86,
+      "open_hours": 3450, "requests_per_hour": 1.6, "public_share_high": 0.40, "public_rate": 370,
+      "annual_availability_fee": 207000, "private_rate": 510, "annual_roster_cost": 438000,
+      "annual_site_and_staff_qualified": 133000, "annual_site_and_staff_manual": 172000,
+      "marginal_completed": 190, "field_deposit": 458000, "fixed_start": 1880000
+    },
+    "ordinary_five_minute_roof_network": {
+      "unit": "one dedicated surrounding cluster with released mixed residential and commercial roof pads",
+      "ushubs": 135, "exporthubs": 245, "series_target": 26, "investment": 18300000,
+      "first": {"base": 2044, "central": 2040, "series_high": 2031, "low_demand_and_approval_delayed": 2049, "physical_automation_delayed": 2040, "series_automation_delayed": 2031}, "manual": 3, "qualified": 14, "roster": 5,
+      "central_new": [1,1,2,3,5,7,9,11,13,16], "scheduled_share_of_requests_served": 0.89,
+      "open_hours": 3840, "requests_per_hour": 2.2, "public_share_high": 0.65, "public_rate": 710,
+      "annual_availability_fee": 0, "private_rate": 680, "annual_roster_cost": 670000,
+      "annual_site_and_staff_qualified": 192000, "annual_site_and_staff_manual": 260000,
+      "marginal_completed": 185, "field_deposit": 1150000, "fixed_start": 3700000
+    }
+  }
+}
