@@ -1,0 +1,16 @@
+case,loaded_physical_effect_supported_both_climates,integrated_physical_cooling_both_climates,measured_subambient_air_with_full_flow_and_heat_effect_both_climates,integrated_true_air_conditioning_both_climates,integrated_vapor_compression_both_climates,independently_verified_latent_storage_bench_both_climates,integrated_airflow_and_latent_in_same_original_both_climates
+integrated_fan_with_net_occupant_effect,True,True,False,False,False,False,False
+independent_thermoelectric_below_ambient,True,True,True,True,False,False,False
+verified_vapor_compression,True,True,True,True,True,False,False
+forced_air_and_latent_storage_together,True,True,False,False,False,True,True
+nominal_cold_coil_low_delivered_flow,True,True,False,False,False,False,False
+warm_body_spillover_erases_net_heat_removal,False,False,False,False,False,False,False
+cold_coil_without_occupied_effect,False,False,False,False,False,False,False
+only_first_twenty_minutes_are_cold,True,True,False,False,False,False,False
+warm_humid_condition_incomplete,False,False,False,False,False,False,False
+missing_condensate_accounting,False,False,False,False,False,False,False
+latent_mode_exhausts_before_hour,False,False,False,False,False,False,False
+latent_material_reset_is_not_witnessed,True,True,False,False,False,False,False
+latent_storage_without_contact_layer_air,True,True,False,False,False,True,False
+separate_task_air_module,True,False,True,False,False,False,False
+separate_task_fan,True,False,False,False,False,False,False

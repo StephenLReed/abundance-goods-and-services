@@ -1,0 +1,14 @@
+case,two_independent_controlling_suppliers,pass_integrated_core,pass_integrated_air,pass_integrated_vapor,pass_integrated_latent,pass_integrated_canon_latent_pair,pass_separate_ventilation_equivalent,pass_separate_air_equivalent
+two_independent_integrated_offers,True,True,False,False,False,False,False,False
+two_independent_below_ambient_offers,True,True,True,False,False,False,False,False
+two_independent_vapor_compression_offers,True,True,True,True,False,False,False,False
+one_supplier_two_relabels,False,False,False,False,False,False,False,False
+returned_hardware_replaced_in_originals,True,False,False,False,False,False,False,False
+non_supported_warm_humid_at_second_offer,True,False,False,False,False,False,False,False
+initial_burst_only,True,False,False,False,False,False,False,False
+original_supplied_but_unverified,True,False,False,False,False,False,False,False
+withdrew_without_removing_originals,True,False,False,False,False,False,False,False
+conditions_pass_same_window_latent_pair,True,True,False,False,True,True,False,False
+conditions_pass_latent_storage_without_perforated_air,True,True,False,False,True,False,False,False
+two_independent_separated_alternatives,True,False,False,False,False,False,False,True
+two_independent_separate_fans,True,False,False,False,False,False,True,False

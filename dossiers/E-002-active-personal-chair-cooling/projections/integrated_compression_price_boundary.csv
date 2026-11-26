@@ -1,0 +1,5 @@
+case,real_modeled_initial_u_s_price,signed_price_change_for_fixed_demand_to_clear,zero_npv_delivered_price_at_fixed_volume_and_cost
+base,1677.9,359.64,2037.54
+central,1645,-148.29,1496.71
+series_high,1332.45,35.42,1367.87
+condensation_safety_and_retail_downside,1513.4,1043.12,2556.52

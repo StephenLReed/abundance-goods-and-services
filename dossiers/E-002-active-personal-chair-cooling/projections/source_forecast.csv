@@ -1,0 +1,4 @@
+case,bench,physical_and_human,integrated_and_paid,integrated_below_ambient,integrated_vapor_compression,qualified_finite_phase_change,forced_perforated_air_and_pcm,ordered_task_fan,ordered_separate_conditioned_air,integrated_share_pair_with_separate_fan,integrated_below_ambient_share_pair_with_separate_air
+restricted,0.8316,0.637024,0.43635872,0.118101312,0.024164502,0.171881315,0.111460286,0.518006173,0.629767124,0.457224195,0.15791723
+central,0.96725,0.901328,0.81130208,0.409891088,0.134615952,0.470106803,0.352633119,0.179949267,0.481070826,0.818462524,0.460054556
+fast_manufacturing,0.99577,0.9758163,0.940806174,0.7036967,0.35864298,0.697151666,0.611138955,0.057592251,0.269360647,0.942315363,0.723181118

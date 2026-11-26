@@ -1,0 +1,7 @@
+case,observed_incremental_latent_capacity_used_wh_vs_spent,actual_electricity_to_recharge_wh,reset_location,verified_next_day_original_scope,original_occupied_full_hour_observed,verified_finite_latent_cycle
+locally_verified_recharge,13.5,27.0,approved_countertop_station,True,True,True
+offsite_and_returned,15.2,31.0,independent_service_room,True,True,True
+fan_plus_spent_phase_change,0,22.0,approved_countertop_station,True,True,False
+meter_missing_or_reset_unverified,13.8,,unwitnessed,True,True,False
+overnight_resume_fails,15.2,24.0,approved_countertop_station,False,True,False
+future_capacity_without_original_use,12,21.0,approved_countertop_station,True,False,False

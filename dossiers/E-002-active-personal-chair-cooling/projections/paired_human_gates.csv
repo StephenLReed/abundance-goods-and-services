@@ -1,0 +1,6 @@
+case,can_score_both_original_climates
+independent_both_climates,True
+modest_gain_positive_bound,True
+warm_humid_discomfort,False
+positive_point_uncertain,False
+early_withdrawals_retained,False

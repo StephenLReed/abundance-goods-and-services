@@ -1,0 +1,11 @@
+case,room_c,room_rh_percent,original_enrolled_adults,early_original_departures,mean_10pt_comfort_improvement,one_sided_95_comfort_gain_lower,at_least_half_point_and_positive_lower
+independent_both_climates,28.0,45.0,72,0,0.838903,0.771888,True
+independent_both_climates,30.0,60.0,72,0,0.783719,0.714549,True
+modest_gain_positive_bound,28.0,45.0,72,0,0.661949,0.589174,True
+modest_gain_positive_bound,30.0,60.0,72,0,0.546764,0.472312,True
+warm_humid_discomfort,28.0,45.0,72,0,0.827888,0.763541,True
+warm_humid_discomfort,30.0,60.0,72,0,0.312704,0.245745,False
+positive_point_uncertain,28.0,45.0,72,0,0.666667,-0.111111,False
+positive_point_uncertain,30.0,60.0,72,0,0.666667,-0.111111,False
+early_withdrawals_retained,28.0,45.0,72,0,0.762703,0.709998,True
+early_withdrawals_retained,30.0,60.0,72,11,-0.31484,-0.814662,False

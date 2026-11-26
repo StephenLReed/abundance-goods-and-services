@@ -1,0 +1,12 @@
+case,paired_comfort_qualifies,paid_home_core,integrated_physical_and_human_and_paid,verified_integrated_load_side_cold_air,strict_vapor_compression_and_paid,qualified_integrated_latent_storage_and_paid,same_run_perforated_air_plus_storage_and_paid,separately_placed_paid_fan_alternative,separately_placed_paid_conditioned_air_alternative
+only_integrated_ventilation,True,True,True,False,False,False,False,False,False
+canon_combined_fan_pcm,True,True,True,False,False,True,True,False,False
+true_conditioned_air_tec,True,True,True,True,False,False,False,False,False
+qualified_vapor_loop,True,True,True,True,True,False,False,False,False
+warm_humid_people_do_not_benefit,False,True,False,False,False,False,False,False,False
+separate_fan_equivalent,True,False,False,False,False,False,False,True,False
+plain_latent_route,True,True,True,False,False,True,False,False,False
+room_module_external_equivalent,True,False,False,False,False,False,False,False,True
+single_parent_cannot_supply_two,True,False,False,False,False,False,False,False,False
+cold_wall_but_flow_inadequate,True,True,True,False,False,False,False,False,False
+latent_service_claim_without_reset,True,True,True,False,False,False,False,False,False
