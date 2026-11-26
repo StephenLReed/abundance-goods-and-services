@@ -1,0 +1,8 @@
+case,year,service_year,independent_sites_target,comparative_allocations_per_track,shortfall_against_trial_enrollment_target,elig_population_per_track,required_distinct_for_access,both_gates_target_date,payer_regions_target,new_protocol_completions_per_approved_track,completions_counted_per_track_in_scored_window,cumulative_distinct_access_per_track_target,lifetime_nontrial_completions_in_fixed_eligible_stock,ordinary_access_numeric_gate_target_met,literal_reversal_sequence_target_met,predeployment_capital,comparative_trials_and_followup,contracted_access_delivery,total_expense,net_receipts,assumed_partner_funding,uncovered,peak_residual_funding,discounted_cash_after_partner
+planning_base_natural_history_and_ordinary_stabilization,2037,10,16,0,0,1800,100,,3,0,0,0,0,False,False,0,0,0,6260000,0,3443000,2817000,48420000,-33059745
+central_one_condition_with_verified_access,2038,10,20,0,0,1600,100,2035-09-01,5,185,0,200,617,True,False,0,0,21737500,34317500,18315000,9921550,6080950,86785350,-55160719
+series_high_two_reference_archetypes,2038,10,36,0,0,1600,100,2035-03-01,9,0,0,750,1180,True,False,0,0,0,22228000,0,14448200,7779800,143619560,-95624236
+series_high_ultrarare_track,2038,10,14,0,0,600,60,2036-01-01,3,65,0,49,195,False,False,0,0,10325900,20405900,10140000,7083471,3182429,57825137,-39307865
+series_payer_access_late,2038,10,32,0,0,1600,100,2036-07-01,4,317,0,80,794,False,False,0,0,90585920,111853920,90028000,13313811,8512109,159134601,-106007690
+series_manual_clinical_supply,2038,10,30,0,0,1600,100,2035-04-01,8,150,0,562,1180,True,False,0,0,52500000,76630000,42300000,20941300,13388700,209406600,-129113115
+unmet_reversal_parent_no_claim,2038,10,14,0,0,600,60,,3,0,0,0,0,False,False,0,0,0,8638000,0,5182800,3455200,50928000,-32053765

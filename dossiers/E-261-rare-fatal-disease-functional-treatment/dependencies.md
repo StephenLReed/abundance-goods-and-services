@@ -1,0 +1,13 @@
+# Independent evidence and life-threatening rare-disease dependencies
+
+| Dependency | Observable qualification | Fallback |
+|---|---|---|
+| [E-085 inherited disease delivery](../E-085-inherited-disease-gene-therapy/README.md), [E-086 function](../E-086-illness-mortality-recovery/README.md) and [E-094 residual harm](../E-094-residual-illness-reversal-risks/README.md) | Confirm clinical setting, attributable functional benefit against current care, durability, observed risk and ordinary funded classification. | Existing lawful supportive or stabilizing care on separately verified evidence. |
+| [E-053 record provenance](../E-053-verifiable-origination-and-edit-history/README.md) and [E-034 private data](../E-034-fleet-privacy-and-sealed-boundaries/README.md) | Verify original cohorts, deadlines, repeated patient evidence, clinical custody and defensible independent comparators. | Preserve authorized manual audit and withdraw inadequate outcome claims. |
+| Current care sites and appropriate clinical, payer and regulatory authority | Confirm original disease eligibility and what is clinically scaleable, informed consent, lawful deployment, actual intended patient scope and follow-up. | Continue established qualified care while treating evidence and access as unresolved. |
+| [E-079 maintenance](../E-079-aging-maintenance/README.md) and [E-080 reversal](../E-080-aging-reversal/README.md) | Exact literal sequence needs independent systemic parent, early same-regimen exposure, specifically attributable verified syndrome, and durable new treatment and ordinary service. | Retain generic rare illness independently from these events. |
+| [E-037 verified earlier broad intelligence](../E-037-broad-superintelligence/README.md) and clinical operating readiness | Measure actual audit and research support plus timely authorized use, training and center access before shortening scheduling assumptions. | Staff analysis and implementation. Continue waiting for actual measured results. |
+| [E-222 clinical device evidence](../E-222-medical-motes-and-tissue-repair/README.md) where relevant | Independently verify intervention-specific evidence and production, technical support and patient benefit for the relevant indication. | Use contemporary usually accepted intervention within its established scope. |
+| Qualified supply and ordinary economics | Demonstrate clinical logistics and accountable manufacturing, permitted purchase and trial budgets, independent ongoing care and payments. | Staff ordinary handling and operation at measured capacity and unit cost. |
+
+Use these gates as evidence interfaces. A general treatment, diagnostic support package or larger access budget cannot establish clinical effect by itself.

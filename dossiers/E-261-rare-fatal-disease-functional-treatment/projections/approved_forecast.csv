@@ -1,0 +1,4 @@
+case,new_proof_and_access_pct,proof_pct,proof_no_access_pct,SOD1_qualified_pct,acute_liver_pct,stabilization_ordered_pct,surrogate_or_support_ordered_pct,ordered_residual_pct,early_E037_given_pct,later_or_absent_E037_given_pct,early_E037_and_clinical_access_pct,E080_parent_pct,early_same_regimen_pct,syndrome_pct,literal_new_treatment_pct
+slow,48.576776,65.637332,17.060556,3.493415,5.090957,37.592047,11.077077,2.7541,54.595571,48.058377,69.146099,0.06560522,0.00360829,0.00016237,4.676e-06
+central,85.461669,92.244908,6.783239,8.081625,12.54285,12.65905,1.710831,0.16845,90.47266,84.471473,97.239956,0.26561298,0.03187356,0.00254988,0.000196341
+rapid,98.350666,99.302626,0.95196,18.578323,25.812716,1.551267,0.094162,0.003905,99.256604,97.884594,99.873014,1.11872194,0.26849327,0.04295892,0.007517811

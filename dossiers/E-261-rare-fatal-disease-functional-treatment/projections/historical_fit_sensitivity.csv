@@ -1,0 +1,4 @@
+start_year,latest_full_fit,loglinear_annual_change,fixed_2023_25_holdout_mean_abs_log_error,naive_2036_count_not_qualified_treatments
+2010,2025,0.084346,0.366103,78.801
+2018,2025,-0.026267,0.329265,17.498
+2020,2025,-0.032489,0.670042,16.276

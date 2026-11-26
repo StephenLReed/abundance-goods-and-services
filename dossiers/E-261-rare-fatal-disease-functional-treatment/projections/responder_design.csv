@@ -1,0 +1,7 @@
+baseline_responder_probability,alternative_responder_probability,omitted_or_missing_fraction,independent_analyzed_per_arm,target_randomized_per_arm
+0.25,0.4,0.05,152,160
+0.25,0.4,0.15,152,179
+0.25,0.4,0.25,152,203
+0.25,0.5,0.05,58,62
+0.25,0.5,0.15,58,69
+0.25,0.5,0.25,58,78
