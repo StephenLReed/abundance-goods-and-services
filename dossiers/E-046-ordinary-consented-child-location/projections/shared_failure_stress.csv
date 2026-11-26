@@ -1,0 +1,6 @@
+marginal_success_each,shared_failure_probability,residual_failure_each_if_no_shared_fault,one_or_more_success_before_timing_gate,correlated_joint_failure
+0.9,0.0,0.1,0.99,0.01
+0.9,0.02,0.0816327,0.9734694,0.0265306
+0.9,0.05,0.0526316,0.9473684,0.0526316
+0.9,0.075,0.027027,0.9243243,0.0756757
+0.9,0.1,0.0,0.9,0.1

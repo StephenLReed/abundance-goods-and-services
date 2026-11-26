@@ -1,0 +1,4 @@
+denominator_case,acs_2024_own_child_6_to_17_stock,acs_2024_own_under_6_only_stock,inclusion_fraction_in_under_6_only_stock,acs_2024_related_but_no_own_under_18_stock,inclusion_fraction_in_related_but_no_own,additional_unrelated_eligible_households,population_scale_5_to_17_2024_to_2036,structural_household_per_child_factor,u_s_eligible_households_2036
+lower,26585183,7086509,0.15,3654186,0.65,80000,0.92789238,0.97,27094716
+central,26585183,7086509,0.21,3654186,0.75,200000,0.92789238,1.0,28777644
+upper,26585183,7086509,0.28,3654186,0.89,400000,0.92789238,1.03,30795152

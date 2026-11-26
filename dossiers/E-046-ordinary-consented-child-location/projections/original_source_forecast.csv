@@ -1,0 +1,9 @@
+event,source_restricted_percent,source_central_percent,source_rapid_percent
+at_least_one_qualified_offering,94,98.4,99.8
+one_quarter_any_tech,67.68,88.56,98.0036
+one_quarter_strict_fleet,14.8896,46.0512,78.40288
+majority_strict_fleet,2.23344,15.196896,49.393814
+majority_any_tech,27.072,62.8776,88.20324
+quarter_strict_dual_context,6.70032,30.854304,67.426477
+ordered_standalone_after_fleet_absent,45.399744,39.958272,19.208706
+strict_share_of_ordered,24.696902,53.54201,80.321285

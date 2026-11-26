@@ -1,0 +1,5 @@
+scope,child_device_linkage,live_given_linkage,accurate_given_both,original_first_attempt_completion,child_linkage_needed_for_90_percent_at_other_given_rates
+source_ordinary_chain,0.92,0.96,0.97,0.856704,0.96649485
+source_better_chain,0.98,0.995,0.98,0.955598,0.92298226
+source_three_99_percent_stages,0.99,0.99,0.99,0.970299,0.91827365
+severe_indoor_positioning,0.98,0.99,0.88,0.853776,1.03305785

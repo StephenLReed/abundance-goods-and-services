@@ -1,0 +1,4 @@
+scenario,u_s_original_eligible_households,any_exact_rate,strict_fleet_rate,strict_dual_context_rate,any_exact_households,strict_fleet_households,strict_dual_context_households
+base,28777644,0.280288266,0.110325897,0.054379567,8066036,3174919,1564916
+central,28777644,0.476116646,0.27377233,0.188309287,13701515,7878523,5419098
+high,28777644,0.787500032,0.675993539,0.590990331,22662396,19453501,17007309
