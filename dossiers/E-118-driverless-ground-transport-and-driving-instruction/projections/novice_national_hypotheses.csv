@@ -1,0 +1,5 @@
+case,original_novice_risk_set,first_starts_any_original_program,expect_to_learn_for_everyday_trips,starts_fraction,expectation_yes_fraction,starts_under_tenth_and_expectations_under_fifth,strict_under_five_percent_annual_starts
+base,12000000,3876000,7197600,0.323,0.5998,False,False
+central,11800000,2957080,5510600,0.2506,0.467,False,False
+series_high,12400000,535680,1162500,0.0432,0.09375,True,True
+high_coverage_uneven,12400000,1073840,2077620,0.0866,0.16755,True,False

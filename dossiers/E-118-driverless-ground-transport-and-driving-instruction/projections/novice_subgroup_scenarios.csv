@@ -1,0 +1,13 @@
+case,subcohort,original_cohort_weight_fraction,eligible_never_started_16_to_24,conditional_first_start_fraction,conditional_expectation_yes_fraction,modeled_unique_first_starts,modeled_unique_expected_yes
+base,reliable_non_driving_access,0.06,720000,0.18,0.41,129600,295200
+base,mixed_or_intermittent_access,0.24,2880000,0.28,0.53,806400,1526400
+base,persistent_coverage_gaps,0.7,8400000,0.35,0.64,2940000,5376000
+central,reliable_non_driving_access,0.2,2360000,0.12,0.27,283200,637200
+central,mixed_or_intermittent_access,0.34,4012000,0.22,0.43,882640,1725160
+central,persistent_coverage_gaps,0.46,5428000,0.33,0.58,1791240,3148240
+series_high,reliable_non_driving_access,0.78,9672000,0.02,0.055,193440,531960
+series_high,mixed_or_intermittent_access,0.17,2108000,0.08,0.155,168640,326740
+series_high,persistent_coverage_gaps,0.05,620000,0.28,0.49,173600,303800
+high_coverage_uneven,reliable_non_driving_access,0.65,8060000,0.03,0.075,241800,604500
+high_coverage_uneven,mixed_or_intermittent_access,0.23,2852000,0.13,0.24,370760,684480
+high_coverage_uneven,persistent_coverage_gaps,0.12,1488000,0.31,0.53,461280,788640

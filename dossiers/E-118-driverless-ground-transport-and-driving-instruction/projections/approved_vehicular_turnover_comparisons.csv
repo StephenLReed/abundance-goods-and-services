@@ -1,0 +1,4 @@
+source_illustration,private_l4_equipped_equivalent_count,shared_fleet_active_end_units,shared_vehicle_occupied_miles_each,shared_driverless_mile_fraction,driverless_occupied_mile_fraction,approximate_any_part_driverless_extrapolated_person_trip_fraction_in_source
+Slower,3259347,600000,20160.0,0.0043544,0.0100981,0.0149075
+Mixed expansion,29918754,1800000,49520.64,0.0320879,0.1233982,0.1577932
+Rapid industrial rollout,98493097,7000000,72352.0,0.1823189,0.5213639,0.6033275

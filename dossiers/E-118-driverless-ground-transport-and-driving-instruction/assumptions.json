@@ -1,0 +1,103 @@
+{
+  "start": 2027, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.065,
+  "cases": {
+    "base": {"new_account_multiplier": 0.53, "churn": 0.075, "price_multiplier": 0.98, "cost_multiplier": 1.10, "robot_year": 2042, "accepted_yield": 0.94},
+    "central": {"new_account_multiplier": 1, "churn": 0.054, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2035, "accepted_yield": 0.96},
+    "series_high": {"new_account_multiplier": 1, "churn": 0.048, "price_multiplier": 0.94, "cost_multiplier": 0.90, "robot_year": 2031, "accepted_yield": 0.975},
+    "weak_demand_and_authority_delayed": {"new_account_multiplier": 0.29, "churn": 0.128, "price_multiplier": 0.88, "cost_multiplier": 1.23, "robot_year": 2047, "accepted_yield": 0.91},
+    "physical_automation_delayed": {"new_account_multiplier": 1, "churn": 0.054, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2047, "accepted_yield": 0.96},
+    "series_automation_delayed": {"new_account_multiplier": 1, "churn": 0.048, "price_multiplier": 0.94, "cost_multiplier": 0.90, "robot_year": 2047, "accepted_yield": 0.95}
+  },
+  "suppliers": {
+    "independent_odd_trip_and_safety_evidence": {
+      "unit": "agency, transit, operator or OEM contract, evidence access rather than trip ownership",
+      "annual_us_tam": 145, "us_sam": 540, "export_sam": 1080, "price": 420000, "annual_us_fee": 236000,
+      "initial_investment": 14200000, "material": 34600, "assembly_manual": 111000, "assembly_robot": 76300,
+      "manual_inputs": 48, "robot_inputs": 118, "manual_field_hours": 41500, "robot_field_hours": 109000,
+      "field_hours_initial": 710, "robot_field_initial": 520, "retained_hours": 98, "capex_each_added_slot": 105000,
+      "annual_account_cost": 101000, "acquisition_and_onboarding_cost": 38000, "first_year_fixed_opex": 3960000,
+      "fixed_opex_annual_growth": 0.05, "ongoing_capex_per_active_account": 12400,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "high": 210, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.40, "export_price_fraction": 0.91, "central_us_new": [5,10,16,23,31,40,47,55,62,69]
+    },
+    "driving_school_and_access_education_transition": {
+      "unit": "school, employer or accessibility provider annual program and onboarding",
+      "annual_us_tam": 540, "us_sam": 2300, "export_sam": 3600, "price": 56500, "annual_us_fee": 41100,
+      "initial_investment": 5950000, "material": 6600, "assembly_manual": 18700, "assembly_robot": 12200,
+      "manual_inputs": 147, "robot_inputs": 425, "manual_field_hours": 35000, "robot_field_hours": 124000,
+      "field_hours_initial": 190, "robot_field_initial": 136, "retained_hours": 22, "capex_each_added_slot": 12500,
+      "annual_account_cost": 18100, "acquisition_and_onboarding_cost": 3200, "first_year_fixed_opex": 2260000,
+      "fixed_opex_annual_growth": 0.04, "ongoing_capex_per_active_account": 2800,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "high": 1250, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.34, "export_price_fraction": 0.90, "central_us_new": [19,36,64,88,124,156,190,210,240,276]
+    },
+    "qualified_private_l4_retaining_manual_controls": {
+      "unit": "new passenger vehicle released for private L4 within its independent operating domain",
+      "annual_us_tam": 5900000, "us_sam": 38000000, "export_sam": 68000000, "price": 43500, "annual_us_fee": 1040,
+      "initial_investment": 2070000000, "material": 23000, "assembly_manual": 9200, "assembly_robot": 5900,
+      "manual_inputs": 245000, "robot_inputs": 1320000, "manual_field_hours": 2270000, "robot_field_hours": 9800000,
+      "field_hours_initial": 7, "robot_field_initial": 4.5, "retained_hours": 0.9, "capex_each_added_slot": 1640,
+      "annual_account_cost": 410, "acquisition_and_onboarding_cost": 660, "first_year_fixed_opex": 120000000,
+      "fixed_opex_annual_growth": 0.071, "ongoing_capex_per_active_account": 126,
+      "first": {"base": 2033, "central": 2031, "series_high": 2028, "weak_demand_and_authority_delayed": 2038, "physical_automation_delayed": 2031, "series_automation_delayed": 2028}, "high": 2850000, "export_open_year": 5,
+      "export_new_fraction_of_us": 0.42, "export_price_fraction": 0.92, "central_us_new": [12000,32000,69000,118000,185000,270000,360000,460000,550000,660000]
+    },
+    "purpose_built_private_l4_without_conventional_controls": {
+      "unit": "whole passenger car, independently authorized for private use without pedals or steering",
+      "annual_us_tam": 4200000, "us_sam": 29000000, "export_sam": 49300000, "price": 46800, "annual_us_fee": 1210,
+      "initial_investment": 3140000000, "material": 23400, "assembly_manual": 10100, "assembly_robot": 6350,
+      "manual_inputs": 182000, "robot_inputs": 1470000, "manual_field_hours": 1510000, "robot_field_hours": 11200000,
+      "field_hours_initial": 6.9, "robot_field_initial": 4.4, "retained_hours": 0.92, "capex_each_added_slot": 1950,
+      "annual_account_cost": 475, "acquisition_and_onboarding_cost": 720, "first_year_fixed_opex": 184000000,
+      "fixed_opex_annual_growth": 0.068, "ongoing_capex_per_active_account": 142,
+      "first": {"base": 2041, "central": 2036, "series_high": 2029, "weak_demand_and_authority_delayed": 2046, "physical_automation_delayed": 2036, "series_automation_delayed": 2029}, "high": 4550000, "export_open_year": 5,
+      "export_new_fraction_of_us": 0.45, "export_price_fraction": 0.91, "central_us_new": [8000,24000,48000,92000,162000,258000,374000,500000,620000,750000]
+    },
+    "approved_legacy_platform_conversion_and_continued_support": {
+      "unit": "one authorized compatible legacy vehicle conversion with manual controls retained",
+      "annual_us_tam": 1600000, "us_sam": 9500000, "export_sam": 17800000, "price": 9850, "annual_us_fee": 730,
+      "initial_investment": 585000000, "material": 3160, "assembly_manual": 2950, "assembly_robot": 1200,
+      "manual_inputs": 48500, "robot_inputs": 410000, "manual_field_hours": 3750000, "robot_field_hours": 16800000,
+      "field_hours_initial": 47, "robot_field_initial": 24, "retained_hours": 1.8, "capex_each_added_slot": 790,
+      "annual_account_cost": 330, "acquisition_and_onboarding_cost": 240, "first_year_fixed_opex": 63500000,
+      "fixed_opex_annual_growth": 0.063, "ongoing_capex_per_active_account": 87,
+      "first": {"base": 2042, "central": 2033, "series_high": 2029, "weak_demand_and_authority_delayed": 2048, "physical_automation_delayed": 2033, "series_automation_delayed": 2029}, "high": 1150000, "export_open_year": 5,
+      "export_new_fraction_of_us": 0.36, "export_price_fraction": 0.92, "central_us_new": [5000,12000,24000,42000,69000,98000,142000,196000,253000,312000]
+    },
+    "dedicated_automated_ride_fleet_vehicle_supply": {
+      "unit": "serial qualified commercial robotaxi and independent continued-service documentation",
+      "annual_us_tam": 2600000, "us_sam": 16300000, "export_sam": 29700000, "price": 52300, "annual_us_fee": 1480,
+      "initial_investment": 2360000000, "material": 28200, "assembly_manual": 10700, "assembly_robot": 6400,
+      "manual_inputs": 169000, "robot_inputs": 1110000, "manual_field_hours": 1420000, "robot_field_hours": 9250000,
+      "field_hours_initial": 7.2, "robot_field_initial": 5.1, "retained_hours": 1.05, "capex_each_added_slot": 1730,
+      "annual_account_cost": 520, "acquisition_and_onboarding_cost": 950, "first_year_fixed_opex": 156000000,
+      "fixed_opex_annual_growth": 0.067, "ongoing_capex_per_active_account": 182,
+      "first": {"base": 2031, "central": 2029, "series_high": 2028, "weak_demand_and_authority_delayed": 2035, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "high": 2660000, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.43, "export_price_fraction": 0.94, "central_us_new": [8300,22000,48000,89000,161000,245000,348000,460000,570000,690000]
+    }
+  },
+  "operators": {
+    "geofenced_shared_driverless_fleet": {
+      "unit": "one revenue vehicle with independent certified ODD and passenger service",
+      "us_sam": 13200000, "export_sam": 25600000, "annual_us_tam": 1900000,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2031, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "high": 1750000, "initial_investment": 1010000000,
+      "central_us_new": [3900,7900,15500,29200,51000,81500,116000,149000,177000,203000],
+      "manual_launch_cap": 93000, "robot_launch_cap": 430000, "manual_depot_units": 1275, "robot_depot_units": 1900,
+      "new_depots_manual": 51, "new_depots_robot": 255, "depot_cost": 2600000, "manual_sustaining_site_opex": 95000,
+      "robot_sustaining_site_opex": 67000, "vehicle_cost": 57400, "manual_depot_labour_each": 12100, "robot_depot_labour_each": 8200,
+      "annual_total_miles": 76100, "base_occupied_fraction": 0.59, "high_occupied_fraction": 0.69, "average_people": 1.42,
+      "price_per_passenger_mile": 1.07, "variable_cost_per_total_mile": 0.235, "annual_cover_and_continuity": 11900, "first_opex": 56000000
+    },
+    "licensed_driver_and_transit_connections": {
+      "unit": "equivalent vehicle allocated to ordinary assisted rides and contracted transit connection",
+      "us_sam": 2100000, "export_sam": 4020000, "annual_us_tam": 320000,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "high": 55000, "initial_investment": 52000000,
+      "central_us_new": [2400,3900,5900,9100,13300,19000,25500,30900,34800,39800],
+      "manual_launch_cap": 16800, "robot_launch_cap": 63200, "manual_depot_units": 265, "robot_depot_units": 375,
+      "new_depots_manual": 42, "new_depots_robot": 118, "depot_cost": 820000, "manual_sustaining_site_opex": 51100,
+      "robot_sustaining_site_opex": 39700, "vehicle_cost": 38200, "manual_depot_labour_each": 8400, "robot_depot_labour_each": 5600,
+      "annual_total_miles": 54500, "base_occupied_fraction": 0.62, "high_occupied_fraction": 0.68, "average_people": 1.26,
+      "price_per_passenger_mile": 2.68, "variable_cost_per_total_mile": 1.19, "annual_cover_and_continuity": 13100, "first_opex": 7200000
+    }
+  }
+}

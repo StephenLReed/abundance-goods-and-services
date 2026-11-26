@@ -1,0 +1,6 @@
+year,quarter,actual_operator_reported_trips,period_one_available_vehicle_miles,period_two_enroute_pickup_miles,period_three_passenger_occupied_vehicle_miles,reported_passenger_person_miles,occupied_fraction_of_scoped_vehicle_miles,occupied_vehicle_miles_per_reported_trip,passengers_reported_per_trip
+2025,3,2676001,4892379.81,2557902.28,9565041.30,12853475.54,0.562143,3.574,1.404
+2025,4,3748532,7629470.56,3210085.11,13896692.45,17342731.50,0.561795,3.707,1.295
+2026,1,3905934,7598817.87,3765605.39,15025144.01,18299750.67,0.569359,3.847,1.256
+2026,2,4220075,7392671.68,4170888.10,16579724.92,25192266.02,0.589118,3.929,1.579
+2026,3,4083283,11113520.38,4828218.98,17359443.32,27056229.01,0.521286,4.251,1.627
