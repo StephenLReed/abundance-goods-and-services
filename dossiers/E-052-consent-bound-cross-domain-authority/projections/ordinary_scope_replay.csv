@@ -1,0 +1,10 @@
+case,program,independent_site_authorities,same_principals_with_real_effect_in_all_domains,ordinary_field_passes
+authorized_recurring,observed-program,6,12,True
+shared_operator,observed-program,2,12,False
+different_principals,observed-program,6,0,False
+terminal_ack_only,observed-program,6,12,False
+affirmative_only_reporting,observed-program,6,12,False
+presence_without_choice,observed-program,6,12,False
+terminal_scope_mismatch,observed-program,6,12,False
+revoked_action_went_through,observed-program,6,12,False
+missed_endpoint_clock,observed-program,6,12,False

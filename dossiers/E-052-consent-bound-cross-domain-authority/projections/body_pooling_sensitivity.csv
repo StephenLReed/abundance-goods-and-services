@@ -1,0 +1,4 @@
+case,total_nonmatch_observations,pooled_false_matches_and_unresolved,pooled_false_match_upper,unsafe_to_conclude_strata_pass_from_pooled_result
+independently_proved_wear,19500,1,0.00024325,False
+motion_group_error_hidden_when_pooled,19500,6,0.00060721,True
+withdrawn_or_missing_independent_assessments,19500,7,0.00067416,True

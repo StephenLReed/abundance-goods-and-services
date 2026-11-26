@@ -1,0 +1,9 @@
+case,original_transfer_events,verified_complete_all_three_same_program,passes_durable_transfer_gate
+durable_lawful_transfer,12,12,True
+temporary_device_recovery,12,2,False
+authority_lingers,12,2,False
+withdrawal_before_effect_respected,12,2,False
+successor_only_self_attested,12,2,False
+outside_agreed_cutover_clock,12,2,False
+prior_recourse_removed,12,2,False
+different_program_same_vendor,12,0,False

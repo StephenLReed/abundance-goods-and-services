@@ -1,0 +1,4 @@
+case,in_one_domain,in_two_domains,all_three_endpoints,main_body_verified_and_recovery,with_wearable,with_durable_transfer,joint_body_worn_and_durable_transfer,ordered_independent_sector_alternative,ordered_device_federation,main_share_of_ordered_paths
+restricted,0.86,0.4902,0.166668,0.04666704,0.01446678,0.02706688,0.00679939,0.80079969,0.0976213,0.04937851
+central,0.963,0.76077,0.4412466,0.21179837,0.11225314,0.16308474,0.07969973,0.74090953,0.0383066,0.21371874
+rapid,0.992,0.91264,0.7483648,0.56875725,0.44931823,0.5175691,0.39090686,0.42089293,0.00941834,0.56928753

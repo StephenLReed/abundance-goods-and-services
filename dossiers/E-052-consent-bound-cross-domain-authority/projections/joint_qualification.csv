@@ -1,0 +1,7 @@
+case,ordinary_gate,all_domains_emergency_gate,all_supported_wear_strata_gate,same_program_transfer_gate,broad_scoped_body_present_qualification,strict_wearable_and_durable_successor
+strict_all_qualifying,True,True,True,True,True,True
+basic_qualified_presence_wear_limited,True,True,False,True,True,False
+ordinary_terminal_observation_missing,False,True,True,True,False,False
+emergency_independence_failed,True,False,True,True,False,False
+separate_succession_program,True,True,True,False,True,False
+old_holder_keeps_authority,True,True,True,False,True,False
