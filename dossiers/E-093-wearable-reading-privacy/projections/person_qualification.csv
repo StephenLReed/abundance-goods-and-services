@@ -1,0 +1,11 @@
+case,adult,us_resident,device_records,max_distinct_authenticated_clinical_days,qualifying_systems,in_person_year_denominator,strict,any_strict
+device_meets_minimum,True,True,1,30,1,True,passes,passes
+short_run_companion,True,True,2,30,1,True,passes,passes
+sustained_companion,True,True,2,30,2,True,below,passes
+only_wellness,True,True,1,0,0,False,outside,outside
+clinical_and_wellness,True,True,2,41,1,True,passes,passes
+unverified_readings,True,True,1,0,0,False,outside,outside
+two_short_device_histories,True,True,2,29,0,False,outside,outside
+not_an_adult,False,True,1,75,0,False,outside,outside
+not_us_resident,True,False,1,75,0,False,outside,outside
+unaudited_sustained_companion,True,True,2,85,2,True,unresolved,passes

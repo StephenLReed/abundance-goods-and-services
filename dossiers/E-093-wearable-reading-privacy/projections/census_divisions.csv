@@ -1,0 +1,418 @@
+scenario,path,division,certain_users
+base,strict,New England,0
+base,strict,Middle Atlantic,0
+base,strict,West North Central,0
+base,strict,South Atlantic,0
+base,strict,Pacific,0
+base,managed,New England,309800
+base,managed,Middle Atlantic,743520
+base,managed,West North Central,526660
+base,managed,South Atlantic,867440
+base,managed,Pacific,650580
+base,local,New England,48300
+base,local,Middle Atlantic,115920
+base,local,West North Central,82110
+base,local,South Atlantic,135240
+base,local,Pacific,101430
+base,any_strict,New England,0
+base,any_strict,Middle Atlantic,0
+base,any_strict,West North Central,0
+base,any_strict,South Atlantic,0
+base,any_strict,Pacific,0
+central,strict,New England,34700
+central,strict,Middle Atlantic,83280
+central,strict,West North Central,58990
+central,strict,South Atlantic,97160
+central,strict,Pacific,72870
+central,managed,New England,275100
+central,managed,Middle Atlantic,660240
+central,managed,West North Central,467670
+central,managed,South Atlantic,770280
+central,managed,Pacific,577710
+central,local,New England,48300
+central,local,Middle Atlantic,115920
+central,local,West North Central,82110
+central,local,South Atlantic,135240
+central,local,Pacific,101430
+central,any_strict,New England,57300
+central,any_strict,Middle Atlantic,137520
+central,any_strict,West North Central,97410
+central,any_strict,South Atlantic,160440
+central,any_strict,Pacific,120330
+depicted_high,strict,New England,70910
+depicted_high,strict,Middle Atlantic,170184
+depicted_high,strict,West North Central,120547
+depicted_high,strict,South Atlantic,198548
+depicted_high,strict,Pacific,148911
+depicted_high,managed,New England,238890
+depicted_high,managed,Middle Atlantic,573336
+depicted_high,managed,West North Central,406113
+depicted_high,managed,South Atlantic,668892
+depicted_high,managed,Pacific,501669
+depicted_high,local,New England,48300
+depicted_high,local,Middle Atlantic,115920
+depicted_high,local,West North Central,82110
+depicted_high,local,South Atlantic,135240
+depicted_high,local,Pacific,101430
+depicted_high,any_strict,New England,93510
+depicted_high,any_strict,Middle Atlantic,224424
+depicted_high,any_strict,West North Central,158967
+depicted_high,any_strict,South Atlantic,261828
+depicted_high,any_strict,Pacific,196371
+local_only_leads,strict,New England,0
+local_only_leads,strict,Middle Atlantic,0
+local_only_leads,strict,West North Central,0
+local_only_leads,strict,South Atlantic,0
+local_only_leads,strict,Pacific,0
+local_only_leads,managed,New England,0
+local_only_leads,managed,Middle Atlantic,0
+local_only_leads,managed,West North Central,0
+local_only_leads,managed,South Atlantic,0
+local_only_leads,managed,Pacific,0
+local_only_leads,local,New England,129000
+local_only_leads,local,Middle Atlantic,309600
+local_only_leads,local,West North Central,219300
+local_only_leads,local,South Atlantic,361200
+local_only_leads,local,Pacific,270900
+local_only_leads,any_strict,New England,0
+local_only_leads,any_strict,Middle Atlantic,0
+local_only_leads,any_strict,West North Central,0
+local_only_leads,any_strict,South Atlantic,0
+local_only_leads,any_strict,Pacific,0
+companions_remain_managed,strict,New England,49372
+companions_remain_managed,strict,Middle Atlantic,118491
+companions_remain_managed,strict,West North Central,83931
+companions_remain_managed,strict,South Atlantic,138239
+companions_remain_managed,strict,Pacific,103679
+companions_remain_managed,managed,New England,260429
+companions_remain_managed,managed,Middle Atlantic,625030
+companions_remain_managed,managed,West North Central,442729
+companions_remain_managed,managed,South Atlantic,729200
+companions_remain_managed,managed,Pacific,546900
+companions_remain_managed,local,New England,48300
+companions_remain_managed,local,Middle Atlantic,115920
+companions_remain_managed,local,West North Central,82110
+companions_remain_managed,local,South Atlantic,135240
+companions_remain_managed,local,Pacific,101430
+companions_remain_managed,any_strict,New England,93510
+companions_remain_managed,any_strict,Middle Atlantic,224424
+companions_remain_managed,any_strict,West North Central,158967
+companions_remain_managed,any_strict,South Atlantic,261828
+companions_remain_managed,any_strict,Pacific,196371
+limited_geography,strict,New England,208559
+limited_geography,strict,Middle Atlantic,500541
+limited_geography,managed,New England,238890
+limited_geography,managed,Middle Atlantic,573336
+limited_geography,managed,West North Central,406113
+limited_geography,managed,South Atlantic,668892
+limited_geography,managed,Pacific,501669
+limited_geography,local,New England,48300
+limited_geography,local,Middle Atlantic,115920
+limited_geography,local,West North Central,82110
+limited_geography,local,South Atlantic,135240
+limited_geography,local,Pacific,101430
+limited_geography,any_strict,New England,93510
+limited_geography,any_strict,Middle Atlantic,224424
+limited_geography,any_strict,West North Central,158967
+limited_geography,any_strict,South Atlantic,261828
+limited_geography,any_strict,Pacific,196371
+coverage_ambiguous,strict,New England,0
+coverage_ambiguous,strict,Middle Atlantic,0
+coverage_ambiguous,strict,West North Central,0
+coverage_ambiguous,strict,South Atlantic,0
+coverage_ambiguous,strict,Pacific,0
+coverage_ambiguous,managed,New England,222290
+coverage_ambiguous,managed,Middle Atlantic,533496
+coverage_ambiguous,managed,West North Central,377893
+coverage_ambiguous,managed,South Atlantic,622412
+coverage_ambiguous,managed,Pacific,466809
+coverage_ambiguous,local,New England,48300
+coverage_ambiguous,local,Middle Atlantic,115920
+coverage_ambiguous,local,West North Central,82110
+coverage_ambiguous,local,South Atlantic,135240
+coverage_ambiguous,local,Pacific,101430
+coverage_ambiguous,any_strict,New England,0
+coverage_ambiguous,any_strict,Middle Atlantic,0
+coverage_ambiguous,any_strict,West North Central,0
+coverage_ambiguous,any_strict,South Atlantic,0
+coverage_ambiguous,any_strict,Pacific,0
+uncertain_denominator,strict,New England,70910
+uncertain_denominator,strict,Middle Atlantic,170184
+uncertain_denominator,strict,West North Central,120547
+uncertain_denominator,strict,South Atlantic,198548
+uncertain_denominator,strict,Pacific,148911
+uncertain_denominator,managed,New England,238890
+uncertain_denominator,managed,Middle Atlantic,573336
+uncertain_denominator,managed,West North Central,406113
+uncertain_denominator,managed,South Atlantic,668892
+uncertain_denominator,managed,Pacific,501669
+uncertain_denominator,local,New England,48300
+uncertain_denominator,local,Middle Atlantic,115920
+uncertain_denominator,local,West North Central,82110
+uncertain_denominator,local,South Atlantic,135240
+uncertain_denominator,local,Pacific,101430
+uncertain_denominator,any_strict,New England,93510
+uncertain_denominator,any_strict,Middle Atlantic,224424
+uncertain_denominator,any_strict,West North Central,158967
+uncertain_denominator,any_strict,South Atlantic,261828
+uncertain_denominator,any_strict,Pacific,196371
+high_bundled_team,strict,New England,0
+high_bundled_team,strict,Middle Atlantic,0
+high_bundled_team,strict,West North Central,0
+high_bundled_team,strict,South Atlantic,0
+high_bundled_team,strict,Pacific,0
+high_bundled_team,managed,New England,222290
+high_bundled_team,managed,Middle Atlantic,533496
+high_bundled_team,managed,West North Central,377893
+high_bundled_team,managed,South Atlantic,622412
+high_bundled_team,managed,Pacific,466809
+high_bundled_team,local,New England,48300
+high_bundled_team,local,Middle Atlantic,115920
+high_bundled_team,local,West North Central,82110
+high_bundled_team,local,South Atlantic,135240
+high_bundled_team,local,Pacific,101430
+high_bundled_team,any_strict,New England,0
+high_bundled_team,any_strict,Middle Atlantic,0
+high_bundled_team,any_strict,West North Central,0
+high_bundled_team,any_strict,South Atlantic,0
+high_bundled_team,any_strict,Pacific,0
+high_support_plaintext,strict,New England,0
+high_support_plaintext,strict,Middle Atlantic,0
+high_support_plaintext,strict,West North Central,0
+high_support_plaintext,strict,South Atlantic,0
+high_support_plaintext,strict,Pacific,0
+high_support_plaintext,managed,New England,222290
+high_support_plaintext,managed,Middle Atlantic,533496
+high_support_plaintext,managed,West North Central,377893
+high_support_plaintext,managed,South Atlantic,622412
+high_support_plaintext,managed,Pacific,466809
+high_support_plaintext,local,New England,48300
+high_support_plaintext,local,Middle Atlantic,115920
+high_support_plaintext,local,West North Central,82110
+high_support_plaintext,local,South Atlantic,135240
+high_support_plaintext,local,Pacific,101430
+high_support_plaintext,any_strict,New England,0
+high_support_plaintext,any_strict,Middle Atlantic,0
+high_support_plaintext,any_strict,West North Central,0
+high_support_plaintext,any_strict,South Atlantic,0
+high_support_plaintext,any_strict,Pacific,0
+high_status_cue,strict,New England,0
+high_status_cue,strict,Middle Atlantic,0
+high_status_cue,strict,West North Central,0
+high_status_cue,strict,South Atlantic,0
+high_status_cue,strict,Pacific,0
+high_status_cue,managed,New England,222290
+high_status_cue,managed,Middle Atlantic,533496
+high_status_cue,managed,West North Central,377893
+high_status_cue,managed,South Atlantic,622412
+high_status_cue,managed,Pacific,466809
+high_status_cue,local,New England,48300
+high_status_cue,local,Middle Atlantic,115920
+high_status_cue,local,West North Central,82110
+high_status_cue,local,South Atlantic,135240
+high_status_cue,local,Pacific,101430
+high_status_cue,any_strict,New England,0
+high_status_cue,any_strict,Middle Atlantic,0
+high_status_cue,any_strict,West North Central,0
+high_status_cue,any_strict,South Atlantic,0
+high_status_cue,any_strict,Pacific,0
+high_timing_pattern_only,strict,New England,0
+high_timing_pattern_only,strict,Middle Atlantic,0
+high_timing_pattern_only,strict,West North Central,0
+high_timing_pattern_only,strict,South Atlantic,0
+high_timing_pattern_only,strict,Pacific,0
+high_timing_pattern_only,managed,New England,222290
+high_timing_pattern_only,managed,Middle Atlantic,533496
+high_timing_pattern_only,managed,West North Central,377893
+high_timing_pattern_only,managed,South Atlantic,622412
+high_timing_pattern_only,managed,Pacific,466809
+high_timing_pattern_only,local,New England,48300
+high_timing_pattern_only,local,Middle Atlantic,115920
+high_timing_pattern_only,local,West North Central,82110
+high_timing_pattern_only,local,South Atlantic,135240
+high_timing_pattern_only,local,Pacific,101430
+high_timing_pattern_only,any_strict,New England,0
+high_timing_pattern_only,any_strict,Middle Atlantic,0
+high_timing_pattern_only,any_strict,West North Central,0
+high_timing_pattern_only,any_strict,South Atlantic,0
+high_timing_pattern_only,any_strict,Pacific,0
+high_status_uncertain,strict,New England,0
+high_status_uncertain,strict,Middle Atlantic,0
+high_status_uncertain,strict,West North Central,0
+high_status_uncertain,strict,South Atlantic,0
+high_status_uncertain,strict,Pacific,0
+high_status_uncertain,managed,New England,222290
+high_status_uncertain,managed,Middle Atlantic,533496
+high_status_uncertain,managed,West North Central,377893
+high_status_uncertain,managed,South Atlantic,622412
+high_status_uncertain,managed,Pacific,466809
+high_status_uncertain,local,New England,48300
+high_status_uncertain,local,Middle Atlantic,115920
+high_status_uncertain,local,West North Central,82110
+high_status_uncertain,local,South Atlantic,135240
+high_status_uncertain,local,Pacific,101430
+high_status_uncertain,any_strict,New England,0
+high_status_uncertain,any_strict,Middle Atlantic,0
+high_status_uncertain,any_strict,West North Central,0
+high_status_uncertain,any_strict,South Atlantic,0
+high_status_uncertain,any_strict,Pacific,0
+high_stale_relay,strict,New England,0
+high_stale_relay,strict,Middle Atlantic,0
+high_stale_relay,strict,West North Central,0
+high_stale_relay,strict,South Atlantic,0
+high_stale_relay,strict,Pacific,0
+high_stale_relay,managed,New England,222290
+high_stale_relay,managed,Middle Atlantic,533496
+high_stale_relay,managed,West North Central,377893
+high_stale_relay,managed,South Atlantic,622412
+high_stale_relay,managed,Pacific,466809
+high_stale_relay,local,New England,48300
+high_stale_relay,local,Middle Atlantic,115920
+high_stale_relay,local,West North Central,82110
+high_stale_relay,local,South Atlantic,135240
+high_stale_relay,local,Pacific,101430
+high_stale_relay,any_strict,New England,0
+high_stale_relay,any_strict,Middle Atlantic,0
+high_stale_relay,any_strict,West North Central,0
+high_stale_relay,any_strict,South Atlantic,0
+high_stale_relay,any_strict,Pacific,0
+high_grant_drift,strict,New England,0
+high_grant_drift,strict,Middle Atlantic,0
+high_grant_drift,strict,West North Central,0
+high_grant_drift,strict,South Atlantic,0
+high_grant_drift,strict,Pacific,0
+high_grant_drift,managed,New England,222290
+high_grant_drift,managed,Middle Atlantic,533496
+high_grant_drift,managed,West North Central,377893
+high_grant_drift,managed,South Atlantic,622412
+high_grant_drift,managed,Pacific,466809
+high_grant_drift,local,New England,48300
+high_grant_drift,local,Middle Atlantic,115920
+high_grant_drift,local,West North Central,82110
+high_grant_drift,local,South Atlantic,135240
+high_grant_drift,local,Pacific,101430
+high_grant_drift,any_strict,New England,0
+high_grant_drift,any_strict,Middle Atlantic,0
+high_grant_drift,any_strict,West North Central,0
+high_grant_drift,any_strict,South Atlantic,0
+high_grant_drift,any_strict,Pacific,0
+high_restore_leak,strict,New England,0
+high_restore_leak,strict,Middle Atlantic,0
+high_restore_leak,strict,West North Central,0
+high_restore_leak,strict,South Atlantic,0
+high_restore_leak,strict,Pacific,0
+high_restore_leak,managed,New England,222290
+high_restore_leak,managed,Middle Atlantic,533496
+high_restore_leak,managed,West North Central,377893
+high_restore_leak,managed,South Atlantic,622412
+high_restore_leak,managed,Pacific,466809
+high_restore_leak,local,New England,48300
+high_restore_leak,local,Middle Atlantic,115920
+high_restore_leak,local,West North Central,82110
+high_restore_leak,local,South Atlantic,135240
+high_restore_leak,local,Pacific,101430
+high_restore_leak,any_strict,New England,0
+high_restore_leak,any_strict,Middle Atlantic,0
+high_restore_leak,any_strict,West North Central,0
+high_restore_leak,any_strict,South Atlantic,0
+high_restore_leak,any_strict,Pacific,0
+high_emergency_persists,strict,New England,0
+high_emergency_persists,strict,Middle Atlantic,0
+high_emergency_persists,strict,West North Central,0
+high_emergency_persists,strict,South Atlantic,0
+high_emergency_persists,strict,Pacific,0
+high_emergency_persists,managed,New England,222290
+high_emergency_persists,managed,Middle Atlantic,533496
+high_emergency_persists,managed,West North Central,377893
+high_emergency_persists,managed,South Atlantic,622412
+high_emergency_persists,managed,Pacific,466809
+high_emergency_persists,local,New England,48300
+high_emergency_persists,local,Middle Atlantic,115920
+high_emergency_persists,local,West North Central,82110
+high_emergency_persists,local,South Atlantic,135240
+high_emergency_persists,local,Pacific,101430
+high_emergency_persists,any_strict,New England,0
+high_emergency_persists,any_strict,Middle Atlantic,0
+high_emergency_persists,any_strict,West North Central,0
+high_emergency_persists,any_strict,South Atlantic,0
+high_emergency_persists,any_strict,Pacific,0
+high_representative_overreach,strict,New England,0
+high_representative_overreach,strict,Middle Atlantic,0
+high_representative_overreach,strict,West North Central,0
+high_representative_overreach,strict,South Atlantic,0
+high_representative_overreach,strict,Pacific,0
+high_representative_overreach,managed,New England,222290
+high_representative_overreach,managed,Middle Atlantic,533496
+high_representative_overreach,managed,West North Central,377893
+high_representative_overreach,managed,South Atlantic,622412
+high_representative_overreach,managed,Pacific,466809
+high_representative_overreach,local,New England,48300
+high_representative_overreach,local,Middle Atlantic,115920
+high_representative_overreach,local,West North Central,82110
+high_representative_overreach,local,South Atlantic,135240
+high_representative_overreach,local,Pacific,101430
+high_representative_overreach,any_strict,New England,0
+high_representative_overreach,any_strict,Middle Atlantic,0
+high_representative_overreach,any_strict,West North Central,0
+high_representative_overreach,any_strict,South Atlantic,0
+high_representative_overreach,any_strict,Pacific,0
+high_history_released,strict,New England,0
+high_history_released,strict,Middle Atlantic,0
+high_history_released,strict,West North Central,0
+high_history_released,strict,South Atlantic,0
+high_history_released,strict,Pacific,0
+high_history_released,managed,New England,222290
+high_history_released,managed,Middle Atlantic,533496
+high_history_released,managed,West North Central,377893
+high_history_released,managed,South Atlantic,622412
+high_history_released,managed,Pacific,466809
+high_history_released,local,New England,48300
+high_history_released,local,Middle Atlantic,115920
+high_history_released,local,West North Central,82110
+high_history_released,local,South Atlantic,135240
+high_history_released,local,Pacific,101430
+high_history_released,any_strict,New England,0
+high_history_released,any_strict,Middle Atlantic,0
+high_history_released,any_strict,West North Central,0
+high_history_released,any_strict,South Atlantic,0
+high_history_released,any_strict,Pacific,0
+high_handoff_cannot_revoke,strict,New England,0
+high_handoff_cannot_revoke,strict,Middle Atlantic,0
+high_handoff_cannot_revoke,strict,West North Central,0
+high_handoff_cannot_revoke,strict,South Atlantic,0
+high_handoff_cannot_revoke,strict,Pacific,0
+high_handoff_cannot_revoke,managed,New England,222290
+high_handoff_cannot_revoke,managed,Middle Atlantic,533496
+high_handoff_cannot_revoke,managed,West North Central,377893
+high_handoff_cannot_revoke,managed,South Atlantic,622412
+high_handoff_cannot_revoke,managed,Pacific,466809
+high_handoff_cannot_revoke,local,New England,48300
+high_handoff_cannot_revoke,local,Middle Atlantic,115920
+high_handoff_cannot_revoke,local,West North Central,82110
+high_handoff_cannot_revoke,local,South Atlantic,135240
+high_handoff_cannot_revoke,local,Pacific,101430
+high_handoff_cannot_revoke,any_strict,New England,0
+high_handoff_cannot_revoke,any_strict,Middle Atlantic,0
+high_handoff_cannot_revoke,any_strict,West North Central,0
+high_handoff_cannot_revoke,any_strict,South Atlantic,0
+high_handoff_cannot_revoke,any_strict,Pacific,0
+high_broken_patient_access,strict,New England,0
+high_broken_patient_access,strict,Middle Atlantic,0
+high_broken_patient_access,strict,West North Central,0
+high_broken_patient_access,strict,South Atlantic,0
+high_broken_patient_access,strict,Pacific,0
+high_broken_patient_access,managed,New England,222290
+high_broken_patient_access,managed,Middle Atlantic,533496
+high_broken_patient_access,managed,West North Central,377893
+high_broken_patient_access,managed,South Atlantic,622412
+high_broken_patient_access,managed,Pacific,466809
+high_broken_patient_access,local,New England,48300
+high_broken_patient_access,local,Middle Atlantic,115920
+high_broken_patient_access,local,West North Central,82110
+high_broken_patient_access,local,South Atlantic,135240
+high_broken_patient_access,local,Pacific,101430
+high_broken_patient_access,any_strict,New England,0
+high_broken_patient_access,any_strict,Middle Atlantic,0
+high_broken_patient_access,any_strict,West North Central,0
+high_broken_patient_access,any_strict,South Atlantic,0
+high_broken_patient_access,any_strict,Pacific,0
