@@ -1,0 +1,44 @@
+{
+  "first_year": 2031, "operating_years": 10, "discount": 0.12, "reserve": 0.12,
+  "illustrative_all_item_weights": {"core_goods": 0.20, "broad_energy": 0.07, "food": 0.13, "nonenergy_services": 0.60},
+  "energy_weights": {"motor_fuel": 0.48, "electricity": 0.40, "other_fuels": 0.12},
+  "electricity_bill_shares": {"generation": 0.41, "network": 0.39, "other": 0.20},
+  "goods_eligible_cost_share": 0.64,
+  "depicted_end": {"core_goods": 0.91, "broad_energy": 0.92, "electricity": 0.95, "relative_services": 1.08, "relative_land": 1.12},
+  "sector_cases": {
+    "base": {"goods_potential": 0.04, "pass_through": 0.52, "slow_goods_cost": 1.11, "generation": 0.94, "network": 1.17, "other_power": 1.065, "motor_fuel": 1.065, "other_fuels": 1.06, "services": 1.24, "food": 1.10, "land_nominal": 1.27},
+    "central": {"goods_potential": 0.17, "pass_through": 0.69, "slow_goods_cost": 1.115, "generation": 0.83, "network": 1.15, "other_power": 1.065, "motor_fuel": 1.04, "other_fuels": 1.04, "services": 1.22, "food": 1.085, "land_nominal": 1.24},
+    "depicted_high": {"pass_through": 0.83, "slow_goods_cost": 1.08, "network": 1.10, "other_power": 1.055, "other_fuels": 0.955, "food": 0.99},
+    "late_robotics": {"goods_potential": 0.09, "pass_through": 0.59, "slow_goods_cost": 1.13, "generation": 0.86, "network": 1.17, "other_power": 1.07, "motor_fuel": 1.02, "other_fuels": 1.04, "services": 1.24, "food": 1.10, "land_nominal": 1.26},
+    "network_stress": {"goods_potential": 0.22, "pass_through": 0.65, "slow_goods_cost": 1.12, "generation": 0.76, "network": 1.32, "other_power": 1.085, "motor_fuel": 1.12, "other_fuels": 1.08, "services": 1.25, "food": 1.10, "land_nominal": 1.31}
+  },
+  "service_cases": {
+    "base": {"uptake": 0.61, "cost": 1.11, "price": 1, "churn": 0.20, "automation": 2039},
+    "central": {"uptake": 1, "cost": 1, "price": 1, "churn": 0.14, "automation": 2037},
+    "depicted_high": {"uptake": 1, "cost": 1, "price": 0.91, "churn": 0.09, "automation": 2033},
+    "depicted_high_funded": {"uptake": 1, "cost": 1, "price": 0.91, "churn": 0.09, "automation": 2033, "fund": true},
+    "late_robotics": {"uptake": 0.82, "cost": 1.15, "price": 1, "churn": 0.18, "automation": 2041},
+    "downside": {"uptake": 0.47, "cost": 1.27, "price": 0.88, "churn": 0.25, "automation": 2041}
+  },
+  "ramp": [0.055, 0.13, 0.29, 0.50, 0.73, 1, 1.18, 1.34, 1.55, 1.72],
+  "offers": {
+    "public_prices_and_land_observatory": {
+      "public": true, "market_us": 20, "market_foreign": 0, "central_2036": 13, "high_2036": 20, "foreign_share": 0,
+      "init": 4900000, "fixed_yr1": 2300000, "fixed_growth": 0.07, "support_before": 225000, "support_after": 156000,
+      "onboard_cost": 142000, "capital_per_new": 32000, "setup_price": 0, "annual_price": 0,
+      "before_slots": 4, "after_first_slots": 6, "growth": 1.42, "max_slots": 18, "expansion_cost": 100000
+    },
+    "manufactured_goods_pass_through": {
+      "public": false, "market_us": 4300, "market_foreign": 5800, "central_2036": 180, "high_2036": 1070, "foreign_share": 0.52,
+      "init": 3800000, "fixed_yr1": 1950000, "fixed_growth": 0.09, "support_before": 29000, "support_after": 19900,
+      "onboard_cost": 15500, "capital_per_new": 3700, "setup_price": 29000, "annual_price": 61000,
+      "before_slots": 52, "after_first_slots": 115, "growth": 1.55, "max_slots": 625, "expansion_cost": 9400
+    },
+    "delivered_energy_program": {
+      "public": false, "market_us": 460, "market_foreign": 340, "central_2036": 32, "high_2036": 170, "foreign_share": 0.31,
+      "init": 6200000, "fixed_yr1": 1850000, "fixed_growth": 0.085, "support_before": 114000, "support_after": 79000,
+      "onboard_cost": 136000, "capital_per_new": 27800, "setup_price": 188000, "annual_price": 221000,
+      "before_slots": 10, "after_first_slots": 19, "growth": 1.53, "max_slots": 95, "expansion_cost": 43900
+    }
+  }
+}

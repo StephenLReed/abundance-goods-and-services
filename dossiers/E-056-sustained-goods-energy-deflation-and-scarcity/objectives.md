@@ -1,0 +1,12 @@
+# E-056 · Consullo Seed AI objectives
+
+| Stage | Independent acceptance |
+|---|---|
+| 1. Establish reference data | Register national official BLS CPI-U unadjusted levels and annual averages, time and publication cadence. Establish fixed 20-metro 2020 population weights, harmonized boundaries, quality adjustments and matched 2031 land baselines. Freeze actual indices before future scoring. |
+| 2. Qualify cost and comparable output | Audit changed manufacturing or delivered energy input and actual realized nominal buyer prices, unchanged or transparently adjusted quality, in-stock supply, tariffs, debt and fee terms. Report the cost-to-price transfer and lost supply or substitution separately. |
+| 3. Prove both sustained price declines | Score all five annual year-over-year comparisons, 2032–2036. Core goods and broad consumer energy each decline in at least four and have a 2036 nominal level at most 95% of 2031. Test 90% separately. Strict electricity must meet the same 95% and four-of-five tests in addition to the main ones. |
+| 4. Verify breadth, goods cash and services | At least two of new vehicles, apparel and medical commodities decline cumulatively in their own indexes. CPI-U services less energy services rises at least 5% relative to all items. Report shelter and relevant separate services. Report a fixed-specification delivered cash basket or unresolved comparability independently. |
+| 5. Verify residential development land | At least 15 of the original 20 mainland metros have sufficient comparable data. Population-weighted median of relative 2036-to-2031 site ratios is at least 1.05. Preserve all 20 weights and test conservative missing values, zoning/access and method changes. A potentially gate-changing missing result is unresolved. |
+| 6. Resolve primary, alternatives and scaling | Audited CPI and metro evidence through September 2038. Preserve the full nominal and relative conjunction. Score ≥5% relative cheapening of core goods or electricity separately. Track actual private procurement, authorized public support and capacity. A model arithmetic pass needs field data. |
+
+The replay's 95 endpoint with only three negative years fails. Another fixture has four negatives but fails the endpoint. The synthetic 16-of-20 metro example remains unresolved because missing high-weight metros can flip the rank. [Cadence](projections/synthetic_cadence.csv) · [Land bounds](projections/synthetic_land_bounds.csv)

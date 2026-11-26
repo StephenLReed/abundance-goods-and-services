@@ -1,0 +1,9 @@
+# E-056 · dependencies
+
+| Dependency | Observable readiness | Alternative and reuse |
+|---|---|---|
+| [E-055 price and release measures](../E-055-public-ai-growth-and-price-dashboards/README.md) and [E-054 real output](../E-054-global-real-output-acceleration/README.md) | Original price series, comparable delivered good units, national weights and archived matched method. | Start with official CPI and independent narrow procurement receipts. |
+| [E-053 verified history](../E-053-verifiable-origination-and-edit-history/README.md) and [E-034 protected data](../E-034-fleet-privacy-and-sealed-boundaries/README.md) | Materially valid customer quotes, purchase and availability, power bills, audit and comparison rights. | Aggregate sample observations without revealing individual contracts or addresses. |
+| [E-133 production](../E-133-household-robot-form/README.md) and [E-073 industrial capacity](../E-073-industrial-site-displacement/README.md) | Comparable quality, operating demand, warranty, measured cash costs and real throughput. | Buy existing robots and staffing, and deploy eligible standardized goods at narrow scale. |
+| [E-099 generation](../E-099-vance-field-solar-build/README.md), [E-107 margins](../E-107-vance-field-colocated-power-margin/README.md), [E-057 constraints](../E-057-land-compute-and-energy-bottlenecks/README.md) | Generation, scheduling, firm utility service, actual metering and price pass-through priced separately. | Buy daytime or bounded contracted savings with fully stated costs. E-057 tests whether another constraint still commands a premium. |
+| Independent appraisers, supply evidence and buyers | Matched residential land price/scope, known legal access, comparable goods and services, competitive actual contracts and funded support. | Independent land and output panels. Reuse price/quality attribution to evaluate transfers, household budgets and real debt. |

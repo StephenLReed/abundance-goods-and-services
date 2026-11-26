@@ -1,0 +1,4 @@
+fixture,original_metros,verified_metros,median_low,median_high,result
+all_seen,20,20,1.11,1.11,pass
+major_metros_missing,20,16,1.025,1.11,unresolved
+small_metros_missing,20,17,1.11,1.11,pass

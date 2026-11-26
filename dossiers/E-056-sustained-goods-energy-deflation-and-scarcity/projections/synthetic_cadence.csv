@@ -1,0 +1,4 @@
+fixture,final_level,negative_annual_changes,both_basic_price_gates
+broad_decline,95,5,True
+same_end_fewer_declines,95,3,False
+four_declines_but_inadequate_end,102,4,False

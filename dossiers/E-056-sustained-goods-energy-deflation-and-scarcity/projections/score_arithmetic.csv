@@ -1,0 +1,6 @@
+case,goods_nominal_change_pct,energy_nominal_change_pct,electricity_nominal_change_pct,goods_relative_change_pct,services_relative_change_pct,illustrative_land_reference_relative_change_pct,goods_declining_years,energy_declining_years,goods_groups_declining,arithmetic_point_gates_if_land_reference_verified,strict_electric_in_arithmetic,deep_10_pct_in_arithmetic
+base,2.6288,6.028,5.47,-12.018169,6.302978,8.874824,0,0,0,False,False,False
+central,-3.3672,2.472,0.18,-15.088845,7.201291,8.958689,5,0,2,False,False,False
+depicted_high,-9.0,-8.0,-5.0,-14.604106,8.0,12.0,5,5,3,True,True,False
+late_robotics,1.2816,2.356,2.29,-12.779436,6.784943,8.507281,0,0,1,False,False,False
+network_stress,-4.832,8.456,4.34,-17.905911,7.827854,13.003591,5,0,2,False,False,False

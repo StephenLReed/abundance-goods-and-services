@@ -1,0 +1,7 @@
+illustrative_household_budget,goods_spend_weight,energy_spend_weight,services_spend_weight,goods_cash_price_ratio,energy_cash_price_ratio,services_cash_price_ratio,fixed_quantity_nominal_basket_ratio,nominal_income_ratio,basket_cost_to_income_ratio_vs_baseline
+goods_and_fuel_heavy,0.37,0.18,0.45,0.91,0.95,1.15,1.0252,1.06,0.96717
+goods_and_fuel_heavy,0.37,0.18,0.45,0.98,0.95,1.15,1.0511,1.06,0.991604
+goods_and_fuel_heavy,0.37,0.18,0.45,1.04,0.95,1.15,1.0733,1.0,1.0733
+service_heavy,0.15,0.05,0.8,0.91,0.95,1.15,1.104,1.06,1.041509
+service_heavy,0.15,0.05,0.8,0.98,0.95,1.15,1.1145,1.06,1.051415
+service_heavy,0.15,0.05,0.8,1.04,0.95,1.15,1.1235,1.0,1.1235

@@ -1,0 +1,25 @@
+# E-056 · price observatory and supplier businesses
+
+Fund the observatory through public contracting and member data commitments. Sell manufacturing savings verification to OEMs and distributors, and delivered-energy work to utilities, cooperative buyers and major customers. Pay for complete and defensible evidence. Procurement terms should independently verify durable real purchaser gains, whether from a lower rate, lower use at constant service or higher quality. Classify those outcomes separately.
+
+| Offering | Serviceable market assumption and pricing | First-year fixed cost and initial cash |
+|---|---|---|
+| Public price and land observatory | The exact 20-metro observation frame, with CPI releases covering the national market. $225k annual operating cost per actively supported metro before the gate, $156k after, $142k integration and $32k initial equipment per new metro | $2.30m fixed, $4.90m initial program |
+| Goods pass-through service | 4,300 U.S. and 5,800 international manufacturing and distribution accounts screened for paid operating data. $29k setup and $61k per year before international adjustments | $1.95m fixed, $3.80m initial capital |
+| Delivered-energy program | 460 U.S. and 340 foreign potential buyers with measurable utility contracts and relevant deployment. $188k setup and $221k yearly | $1.85m fixed, $6.20m initial capital |
+
+The commercial screens are underwriting assumptions and not Census or EIA counts. One-time fees fund comparability and integration support. At stated recurring prices the U.S. frames imply potential of **$262.3m** and **$101.66m** yearly. Avoid counting overlap if the same participant buys both. The goods offer needs $15.5k initial field integration and $3.7k activation capital, with $29k annual direct support before and $19.9k after verified physical automation. The energy offer needs $136k setup expense and $27.8k capital with $114k direct annual support before the gate and $79k after. No energy infrastructure capex or OEM plant depreciation sits inside these provider costs. Those are customer/project expenditures and must be bid separately. The same measurement service can inform equipment contracts, household procurement and land banking without taking a financed position in the assets.
+
+The public plan begins with federal statistical and local partners. Propose 60% federal, 30% metropolitan/state and 10% independent research or data support allocations, conditional on actual municipal and federal authority. The exact independent 20-metro population denominator remains fixed. Participating accounts and data from other available channels are separately audited for adequate evidence. No partial party cohort can by itself resolve the source gate where observation quality or counts are insufficient.
+
+| Delivery | Base / central 2036 US + foreign active | Central 2036 outlay or receipts | Central ten-year cost or NPV |
+|---|---:|---:|---:|
+| Public | 8 / 12 metros | $6.28m outlay, $7.04m authority | $59.15m cash / $32.27m present cost |
+| Goods | 110+37 / 163+18 accounts | $11.43m revenue | +$10.18m NPV |
+| Energy | 20+4 / 30+4 accounts | $8.58m revenue | −$4.30m NPV |
+
+Ten operating years start in 2031, in constant 2026 dollars. Use 12% real discount across all offers, 10% working capital for private sales and 12% annual public fiscal reserve. Central private peak deficits are approximately $7.84m and $11.92m. Private revenue includes setup and retained accounts at a 15% foreign discount and respects annual signed capacity, cost and churn. Direct/initial costs, timing and late technology gates enter separately. Excludes tax, debt, terminal ownership and customer physical plant. Domestic rates and standards do not transfer automatically to foreign utility services. Use local project partnerships and verified tariffs before foreign expansion. [Ten-year model](projections/funding.csv)
+
+Goods has ten-year NPV of **−$5.68m** in base, **−$7.03m** with late robotics and **−$19.23m** in downside. Energy equivalents are **−$15.13m, −$16.06m and −$25.19m**. The central goods project is suitable for priced pilots. Energy requires matching funding or a larger independently demonstrated service value before assuming a standalone return. Public output must continue even when prices rise. No program relies on a favorable statistical result for its revenue.
+
+The depicted high funds all 20 metro service engagements with **$7.00m** operational cash and **$7.84m** budget authority in 2036. It supports 1,070 U.S. and 556 overseas goods accounts with **118** additional slots, and 170 U.S. and 53 overseas energy accounts with **7** additional slots. Those targets reflect required broad supplier and geographic reach alongside the price high, without treating customers as the national price denominator. In the funded path, the 2036 goods and energy providers receive **$87.74m** and **$49.71m**, with **+$153.79m** and **+$57.36m** NPV. Successful signed scope, actual savings pass-through and wide enough operations matter more than projected unit learning alone. [Funding scenarios](projections/funding.csv)
