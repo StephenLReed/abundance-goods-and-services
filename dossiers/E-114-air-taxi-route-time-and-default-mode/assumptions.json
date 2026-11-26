@@ -1,0 +1,86 @@
+{
+  "program_start": 2027, "report_year": 2036, "operating_years": 10, "discount_rate": 0.12,
+  "working_capital_fraction_of_revenue": 0.06,
+  "cases": {
+    "base": {"new_account_multiplier": 0.53, "churn": 0.075, "price_multiplier": 0.98, "cost_multiplier": 1.09, "robot_year": 2042, "fill_multiplier": 0.82},
+    "central": {"new_account_multiplier": 1.0, "churn": 0.05, "price_multiplier": 1.0, "cost_multiplier": 1.0, "robot_year": 2035, "fill_multiplier": 1.0},
+    "series_high": {"new_account_multiplier": 1.0, "churn": 0.042, "price_multiplier": 0.92, "cost_multiplier": 0.84, "robot_year": 2031, "fill_multiplier": 1.15},
+    "weak_demand_and_delayed_authority": {"new_account_multiplier": 0.32, "churn": 0.103, "price_multiplier": 0.86, "cost_multiplier": 1.22, "robot_year": 2046, "fill_multiplier": 0.70},
+    "physical_automation_delayed": {"new_account_multiplier": 1.0, "churn": 0.05, "price_multiplier": 1.0, "cost_multiplier": 1.0, "robot_year": 2047, "fill_multiplier": 1.0},
+    "series_automation_delayed": {"new_account_multiplier": 1.0, "churn": 0.042, "price_multiplier": 0.92, "cost_multiplier": 0.84, "robot_year": 2047, "fill_multiplier": 1.15}
+  },
+  "suppliers": {
+    "independent_journey_and_route_audit": {
+      "unit": "public authority or private corridor program covering independently declared markets",
+      "annual_us_tam": 75, "us_sam": 212, "export_sam": 375, "price": 252000, "annual_us_fee": 272000,
+      "initial_investment": 8200000, "manual_delivery_limit": 23, "qualified_delivery_limit": 49,
+      "manual_delivery_cash": 105000, "qualified_delivery_cash": 70000, "annual_account_cost": 98000,
+      "acquisition_and_onboarding_cost": 24000, "first_year_fixed_opex": 2510000, "fixed_opex_annual_growth": 0.041,
+      "ongoing_capex_per_active_account": 5100, "first_years": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_delayed_authority": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 75,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.4, "export_price_fraction": 0.91,
+      "central_us_new": [4, 6, 10, 14, 20, 26, 34, 38, 42, 46]
+    },
+    "multimodal_transfer_and_procurement_system": {
+      "unit": "licensed route-portfolio hub and service procurement program",
+      "annual_us_tam": 95, "us_sam": 270, "export_sam": 525, "price": 485000, "annual_us_fee": 305000,
+      "initial_investment": 14500000, "manual_delivery_limit": 37, "qualified_delivery_limit": 72,
+      "manual_delivery_cash": 222000, "qualified_delivery_cash": 136000, "annual_account_cost": 137000,
+      "acquisition_and_onboarding_cost": 44000, "first_year_fixed_opex": 4200000, "fixed_opex_annual_growth": 0.056,
+      "ongoing_capex_per_active_account": 13000, "first_years": {"base": 2030, "central": 2029, "series_high": 2028, "weak_demand_and_delayed_authority": 2031, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 105,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.45, "export_price_fraction": 0.93,
+      "central_us_new": [4, 7, 12, 18, 24, 32, 39, 46, 52, 58]
+    }
+  },
+  "operators": {
+    "incumbent_fast_rotorcraft": {
+      "addressable_us_pairs": 155, "addressable_abroad_pairs": 245, "annual_boardings_per_pair_tam": 14000,
+      "first_years": {"base": 2030, "central": 2029, "series_high": 2028, "weak_demand_and_delayed_authority": 2031, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 12, "initial_investment": 13800000,
+      "central_us_new": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9], "annual_manual_new_pairs": 8, "annual_qualified_new_pairs": 16,
+      "capital_per_vehicle": 3000000, "vehicles_per_pair": 2, "site_cofinancing_per_pair": 540000,
+      "days": 265, "daily_rotations_per_vehicle": 5, "weather": 0.85, "technical": 0.93, "occupied_legs": 0.71, "seats": 4,
+      "central_fill": 0.69, "central_fare": 456, "high_fare": 430, "high_funded_fraction": 0.20, "public_rate": 305,
+      "variable_per_rotation": 545, "annual_per_vehicle": 371000, "annual_pair_overhead": 232000, "first_year_common_opex": 1900000,
+      "human_field_fraction_of_annual_pair_cost": 0.55
+    },
+    "piloted_battery_winged": {
+      "addressable_us_pairs": 220, "addressable_abroad_pairs": 405, "annual_boardings_per_pair_tam": 18500,
+      "first_years": {"base": 2037, "central": 2034, "series_high": 2031, "weak_demand_and_delayed_authority": 2040, "physical_automation_delayed": 2034, "series_automation_delayed": 2031}, "series_target": 18, "initial_investment": 25200000,
+      "central_us_new": [1, 2, 3, 4, 6, 8, 10, 12, 14, 17], "annual_manual_new_pairs": 5, "annual_qualified_new_pairs": 23,
+      "capital_per_vehicle": 3090000, "vehicles_per_pair": 3, "site_cofinancing_per_pair": 960000,
+      "days": 295, "daily_rotations_per_vehicle": 6, "weather": 0.85, "technical": 0.94, "occupied_legs": 0.78, "seats": 4,
+      "central_fill": 0.68, "central_fare": 340, "high_fare": 320, "high_funded_fraction": 0.40, "public_rate": 240,
+      "variable_per_rotation": 265, "annual_per_vehicle": 389000, "annual_pair_overhead": 264000, "first_year_common_opex": 2350000,
+      "human_field_fraction_of_annual_pair_cost": 0.62
+    },
+    "piloted_extended_range_hybrid": {
+      "addressable_us_pairs": 198, "addressable_abroad_pairs": 340, "annual_boardings_per_pair_tam": 16500,
+      "first_years": {"base": 2040, "central": 2036, "series_high": 2032, "weak_demand_and_delayed_authority": 2045, "physical_automation_delayed": 2036, "series_automation_delayed": 2032}, "series_target": 15, "initial_investment": 32200000,
+      "central_us_new": [1, 1, 2, 3, 4, 6, 7, 9, 11, 14], "annual_manual_new_pairs": 4, "annual_qualified_new_pairs": 18,
+      "capital_per_vehicle": 3820000, "vehicles_per_pair": 3, "site_cofinancing_per_pair": 980000,
+      "days": 300, "daily_rotations_per_vehicle": 6, "weather": 0.88, "technical": 0.94, "occupied_legs": 0.77, "seats": 4,
+      "central_fill": 0.70, "central_fare": 405, "high_fare": 370, "high_funded_fraction": 0.38, "public_rate": 275,
+      "variable_per_rotation": 370, "annual_per_vehicle": 418000, "annual_pair_overhead": 289000, "first_year_common_opex": 2790000,
+      "human_field_fraction_of_annual_pair_cost": 0.57
+    },
+    "approved_pilotless_long_route_network": {
+      "addressable_us_pairs": 180, "addressable_abroad_pairs": 360, "annual_boardings_per_pair_tam": 25000,
+      "first_years": {"base": 2047, "central": 2041, "series_high": 2032, "weak_demand_and_delayed_authority": 2050, "physical_automation_delayed": 2041, "series_automation_delayed": 2032}, "series_target": 24, "initial_investment": 63800000,
+      "central_us_new": [1, 2, 3, 5, 7, 10, 12, 15, 18, 22], "annual_manual_new_pairs": 4, "annual_qualified_new_pairs": 20,
+      "capital_per_vehicle": 3450000, "vehicles_per_pair": 5, "site_cofinancing_per_pair": 1300000,
+      "days": 300, "daily_rotations_per_vehicle": 7, "weather": 0.86, "technical": 0.93, "occupied_legs": 0.85, "seats": 5,
+      "central_fill": 0.67, "central_fare": 335, "high_fare": 330, "high_funded_fraction": 0.65, "public_rate": 240,
+      "variable_per_rotation": 290, "annual_per_vehicle": 363000, "annual_pair_overhead": 376000, "first_year_common_opex": 4800000,
+      "human_field_fraction_of_annual_pair_cost": 0.68
+    },
+    "surface_express_and_matched_transfer": {
+      "addressable_us_pairs": 460, "addressable_abroad_pairs": 780, "annual_boardings_per_pair_tam": 42000,
+      "first_years": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_delayed_authority": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 66, "initial_investment": 7800000,
+      "central_us_new": [2, 4, 6, 10, 14, 21, 29, 36, 44, 49], "annual_manual_new_pairs": 18, "annual_qualified_new_pairs": 45,
+      "capital_per_vehicle": 196000, "vehicles_per_pair": 4, "site_cofinancing_per_pair": 260000,
+      "days": 320, "daily_rotations_per_vehicle": 4, "weather": 0.98, "technical": 0.97, "occupied_legs": 0.87, "seats": 14,
+      "central_fill": 0.69, "central_fare": 43, "high_fare": 36, "high_funded_fraction": 0.25, "public_rate": 31,
+      "variable_per_rotation": 114, "annual_per_vehicle": 105000, "annual_pair_overhead": 100000, "first_year_common_opex": 1400000,
+      "human_field_fraction_of_annual_pair_cost": 0.60
+    }
+  }
+}

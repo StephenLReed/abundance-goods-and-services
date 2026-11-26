@@ -1,0 +1,4 @@
+case,us_ordinary_air_pairs_requiring_multi_mode_audit,independently_timed_150_to_170_km_approved_pairs,timed_battery_pairs,timed_pilotless_any_energy_pairs,majority_air_eligible_pairs,independent_markets_with_two_majority_pairs,modeled_air_boardings_for_coverage_scenario
+base,38,8,0,0,0,0,52000
+central,106,21,4,0,1,0,198000
+series_high,174,36,21,36,120,60,7423200

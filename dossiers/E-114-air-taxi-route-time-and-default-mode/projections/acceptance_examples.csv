@@ -1,0 +1,15 @@
+fixture,timed_flight,timed_door_to_door,piloted_conventional,piloted_battery_winged,piloted_nonbattery_electric,pilotless_any,one_or_more_air_majority_pairs,two_pair_majority_markets,air_default,surface_default,joint_linked_timed_service_and_default,unserved_weighted_journeys,unknown_weighted_journeys
+linked_two_markets_and_loaded_route,True,False,True,False,False,False,True,2,True,False,True,0,0
+flight_clock_valid_door_clock_only_on_19,True,False,True,False,False,False,True,2,True,False,True,0,0
+20_linked_door_journeys_with_limits_met,True,True,True,False,False,False,True,2,True,False,True,0,0
+19_loaded_trips,False,False,False,False,False,False,True,2,True,False,False,0,0
+400_kg_required_per_four_excluding_crew,False,False,False,False,False,False,True,2,True,False,False,0,0
+p90_exceeds_50_at_third_slowest,False,False,False,False,False,False,True,2,True,False,False,0,0
+median_above_40_despite_valid_p90,False,False,False,False,False,False,True,2,True,False,False,0,0
+different_operator_cannot_score_joint,True,False,True,False,False,False,True,2,True,False,False,0,0
+different_endpoints_cannot_score_joint,True,False,True,False,False,False,True,2,True,False,False,0,0
+exactly_half_one_pair_blocks_default,True,False,True,False,False,False,True,1,False,False,False,0,0
+four_pairs_in_one_market_do_not_count,True,False,True,False,False,False,True,1,False,False,False,0,0
+longest_surface_stage_reverses_booked_air_mode,True,False,True,False,False,False,False,0,False,True,False,0,0
+missing_mode_stays_and_unserved_stays_separate,True,False,True,False,False,False,True,1,False,False,False,1.0,1.0
+customer_pair_just_over_100_miles,True,False,True,False,False,False,True,1,False,False,False,0,0

@@ -1,0 +1,6 @@
+offer,addressable_us_pairs,addressable_abroad_pairs,annual_boardings_per_pair_tam,central_fare,annual_us_addressable_boardings,annual_us_nominal_gross_fare_ceiling,annual_later_abroad_addressable_boardings
+incumbent_fast_rotorcraft,155,245,14000,456,2170000,989520000,3430000
+piloted_battery_winged,220,405,18500,340,4070000,1383800000,7492500
+piloted_extended_range_hybrid,198,340,16500,405,3267000,1323135000,5610000
+approved_pilotless_long_route_network,180,360,25000,335,4500000,1507500000,9000000
+surface_express_and_matched_transfer,460,780,42000,43,19320000,830760000,32760000

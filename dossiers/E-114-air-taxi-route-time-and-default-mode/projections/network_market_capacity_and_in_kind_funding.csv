@@ -1,0 +1,13 @@
+cohort,scenario,planned_majority_market_share,public_procurement_per_boarding,corridors,baseline_person_journeys_per_pair_day,person_journeys_per_pair_open_day_with_induced_demand,person_journeys_per_pair_closed_day,target_air_person_journeys_per_pair_open_day,minimum_dispatched_legs_per_pair_day,minimum_aircraft_per_pair,total_eligible_person_journeys_annually,total_air_boardings_annually,operating_movements_annually,assigned_aircraft_all_pairs,funded_boardings_annually,annual_fare_free_procurement_cost,network_site_average_movements_hour_at_four_sites_for_two_routes,within_e113_short_distance_class
+constrained_surface_short,series_capacity,0.57,180,48,260,318,91,193,60,8,4863120,2779200,1728000,384,1806480,325166400,5.0,True
+constrained_surface_short,more_induced_trips_and_bad_weather,0.57,180,48,299,365,105,222,75,11,5583600,3196800,2160000,528,2077920,374025600,6.25,True
+constrained_surface_short,farefree_all_riders,0.57,180,48,315,385,111,234,73,9,5890320,3369600,2102400,432,3369600,606528000,6.08,True
+constrained_surface_short,surface_demand_persists_on_days_without_air,0.57,180,48,260,318,260,214,67,9,5390400,3081600,1929600,432,2003040,360547200,5.58,True
+airport_and_corridor_short,series_capacity,0.56,180,36,370,437,130,261,81,10,5023800,2818800,1749600,360,1832220,329799600,6.75,True
+airport_and_corridor_short,more_induced_trips_and_bad_weather,0.56,180,36,425,502,149,300,101,14,5770260,3240000,2181600,504,2106000,379080000,8.42,True
+airport_and_corridor_short,farefree_all_riders,0.56,180,36,448,529,157,316,98,12,6080580,3412800,2116800,432,3412800,614304000,8.17,True
+airport_and_corridor_short,surface_demand_persists_on_days_without_air,0.56,180,36,370,437,370,290,90,11,5585400,3132000,1944000,396,2035800,366444000,7.5,True
+limited_long_connection,series_capacity,0.55,240,36,240,288,84,169,53,11,3306960,1825200,1144800,396,1186380,284731200,4.42,False
+limited_long_connection,more_induced_trips_and_bad_weather,0.55,240,36,276,332,97,195,66,15,3812580,2106000,1425600,540,1368900,328536000,5.5,False
+limited_long_connection,farefree_all_riders,0.55,240,36,290,348,102,204,64,13,3997080,2203200,1382400,468,2203200,528768000,5.33,False
+limited_long_connection,surface_demand_persists_on_days_without_air,0.55,240,36,240,288,240,188,59,12,3672000,2030400,1274400,432,1319760,316742400,4.92,False

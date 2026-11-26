@@ -1,0 +1,13 @@
+offer,case,first_paid_year,us_active_2036,export_active_2036,receipts_2036,cost_2036_before_working_capital,cash_2036,peak_financing,paid_ten_year_npv_at_2027,2036_series_target,series_gap
+independent_journey_and_route_audit,base,2029,69,18,25997244,15624152,10078861,14837007,5362011,,
+independent_journey_and_route_audit,central,2028,160,26,56506200,25079121,30724201,10777770,41712788,,
+independent_journey_and_route_audit,series_high,2028,79,29,29462779,13325652,15816022,10459805,16443233,75,0
+independent_journey_and_route_audit,weak_demand_and_delayed_authority,2030,30,10,10947112,10534356,211316,23587690,-14313625,,
+independent_journey_and_route_audit,physical_automation_delayed,2028,127,9,40119680,19522321,20295439,10777770,30832104,,
+independent_journey_and_route_audit,series_automation_delayed,2028,79,26,28585394,13670724,14626718,10459805,14115957,75,0
+multimodal_transfer_and_procurement_system,base,2030,64,25,36386028,27554277,8279124,27389044,-2230231,,
+multimodal_transfer_and_procurement_system,central,2029,165,59,90047725,47385306,41384938,19594650,59550631,,
+multimodal_transfer_and_procurement_system,series_high,2028,106,44,53284675,28022167,24622265,18842404,23742756,105,0
+multimodal_transfer_and_procurement_system,weak_demand_and_delayed_authority,2031,27,10,13828994,17036442,-3426762,50003891,-29585747,,
+multimodal_transfer_and_procurement_system,physical_automation_delayed,2029,154,21,66285975,39992306,25725088,19594650,35528785,,
+multimodal_transfer_and_procurement_system,series_automation_delayed,2028,106,43,52739230,30480847,21650867,18842404,17235192,105,0

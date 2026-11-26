@@ -1,0 +1,9 @@
+year,majority_pairs_at_target_capacity,candidate_independent_two_pair_markets,e113_short_tail_ceiling_at_year_end,allocated_short_tails,minimum_short_tails,short_tail_gap,separately_qualified_long_tails,minimum_long_tails,long_tail_gap,net_long_tail_additions,gross_long_starts_at_955_yield_and_four_percent_attrition,released_sites_including_diversions_and_ordinary_routes_outside_majority_panel,possible_eligible_annual_journeys_at_full_year_service,target_annual_air_boardings_at_full_year_service,public_ride_procurement_at_full_year_service,first_day_e114_short_tails_brought_forward,first_day_e114_long_tails_brought_forward,first_day_gap_short_for_full_year_target,first_day_gap_long_for_full_year_target,previous_year_released_sites_including_diversions,earlier_e113_national_underwritten_short_boardings_same_year
+2029,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2030,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46142
+2031,2,1,35,9,18,9,0,0,0,0,0,2,240865,136200,15935400,0,0,18,0,0,203025
+2032,10,5,105,55,62,7,38,33,0,38,40,12,1099490,618600,78308100,9,0,53,33,2,599847
+2033,26,13,240,170,168,0,96,77,0,58,63,38,2873885,1618200,203170500,55,38,113,39,12,1522689
+2034,52,26,460,330,334,4,180,154,0,84,92,91,5709535,3216000,403954200,170,96,164,58,38,3183805
+2035,85,42,850,755,540,0,405,264,0,225,244,336,9378965,5279100,665109900,330,180,210,84,91,5813905
+2036,120,60,1200,765,744,0,440,396,0,35,54,360,13193880,7423200,939697200,755,405,0,0,336,9689842
