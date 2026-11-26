@@ -1,0 +1,60 @@
+{
+  "first_year": 2031,
+  "operating_years": 10,
+  "discount_rate": 0.12,
+  "working_capital_fraction": 0.10,
+  "households_2036": 143310000,
+  "e133_path": "../E-133-household-robot-form/projections/depicted-high.csv",
+  "ramp": [0.02, 0.06, 0.15, 0.34, 0.63, 1, 1.4, 1.82, 2.25, 2.7],
+  "high_ramp": [0.10, 0.23, 0.43, 0.65, 0.83, 1, 1, 1, 1, 1],
+  "cases": {
+    "base": {"churn": 0.21, "cost": 1.13, "price": 1, "robotics": 2039},
+    "central": {"churn": 0.15, "cost": 1, "price": 1, "robotics": 2037},
+    "depicted_high": {"churn": 0.08, "cost": 1, "price": 0.82, "robotics": 2033},
+    "depicted_high_funded": {"churn": 0.08, "cost": 1, "price": 0.82, "robotics": 2033, "extra_capacity": true},
+    "late_robotics": {"churn": 0.19, "cost": 1.12, "price": 1, "robotics": 2041},
+    "downside": {"churn": 0.29, "cost": 1.25, "price": 0.83, "robotics": 2041}
+  },
+  "offers": {
+    "tiered_and_queued": {
+      "base_channel": 195593, "central_channel": 687800, "base_attach": 0.22, "central_attach": 0.44, "depicted_attach": 0.80,
+      "seller_share": 0.10, "export_attach": 0.50, "export_price": 0.87,
+      "base_fee": 96, "premium_fee": 144, "premium_share": 0.38, "job_price": 8,
+      "requests_per_account_year": 3.2, "fraction_completed_before": 0.88, "fraction_completed_after": 0.94,
+      "shared_hours_per_request": 0.5, "resource_cost_per_hour": 4, "physical_support_before_per_request": 7, "physical_support_after_per_request": 2,
+      "activation_cost_before": 45, "activation_cost_after": 15, "yearly_service_cost": 41,
+      "initial_cash": 4200000, "fixed_opex": 1050000, "fixed_growth": 0.13, "per_new_capex": 3,
+      "pre_cap": 21000, "auto_first_cap": 210000, "auto_growth": 2.1, "auto_max_cap": 3400000, "extra_capacity_cost": 10
+    },
+    "inclusive": {
+      "base_channel": 310000, "central_channel": 930000, "base_attach": 0.27, "central_attach": 0.48, "depicted_attach": 0.36,
+      "seller_share": 0.11, "export_attach": 0.56, "export_price": 0.88,
+      "base_fee": 168, "premium_fee": 0, "premium_share": 0, "job_price": 0,
+      "requests_per_account_year": 2.4, "fraction_completed_before": 0.91, "fraction_completed_after": 0.95,
+      "shared_hours_per_request": 0.24, "resource_cost_per_hour": 3, "physical_support_before_per_request": 5, "physical_support_after_per_request": 1.75,
+      "activation_cost_before": 32, "activation_cost_after": 13, "yearly_service_cost": 35,
+      "initial_cash": 2850000, "fixed_opex": 780000, "fixed_growth": 0.11, "per_new_capex": 2,
+      "pre_cap": 33000, "auto_first_cap": 240000, "auto_growth": 2.0, "auto_max_cap": 2750000, "extra_capacity_cost": 8
+    },
+    "metered": {
+      "base_channel": 330000, "central_channel": 1050000, "base_attach": 0.21, "central_attach": 0.39, "depicted_attach": 0.24,
+      "seller_share": 0.11, "export_attach": 0.42, "export_price": 0.85,
+      "base_fee": 60, "premium_fee": 0, "premium_share": 0, "job_price": 22,
+      "requests_per_account_year": 5, "fraction_completed_before": 0.89, "fraction_completed_after": 0.94,
+      "shared_hours_per_request": 0.36, "resource_cost_per_hour": 3.5, "physical_support_before_per_request": 9, "physical_support_after_per_request": 3,
+      "activation_cost_before": 29, "activation_cost_after": 12, "yearly_service_cost": 26,
+      "initial_cash": 2750000, "fixed_opex": 750000, "fixed_growth": 0.11, "per_new_capex": 2,
+      "pre_cap": 28000, "auto_first_cap": 190000, "auto_growth": 2.0, "auto_max_cap": 1900000, "extra_capacity_cost": 8
+    },
+    "staffed_appointments": {
+      "base_channel": 420000, "central_channel": 1150000, "base_attach": 0.08, "central_attach": 0.17, "depicted_attach": 0.03,
+      "seller_share": 0.08, "export_attach": 0, "export_price": 1,
+      "base_fee": 60, "premium_fee": 0, "premium_share": 0, "job_price": 64,
+      "requests_per_account_year": 5, "fraction_completed_before": 0.92, "fraction_completed_after": 0.95,
+      "shared_hours_per_request": 0.05, "resource_cost_per_hour": 3, "physical_support_before_per_request": 43, "physical_support_after_per_request": 31,
+      "activation_cost_before": 27, "activation_cost_after": 20, "yearly_service_cost": 21,
+      "initial_cash": 1950000, "fixed_opex": 680000, "fixed_growth": 0.11, "per_new_capex": 2,
+      "pre_cap": 20000, "auto_first_cap": 55000, "auto_growth": 1.8, "auto_max_cap": 275000, "extra_capacity_cost": 29
+    }
+  }
+}

@@ -1,0 +1,3 @@
+fixture,baseline_accepted,premium_accepted,rare_accepted_within_24h,baseline_families_pass,first_release_day_accepted,second_release_day_accepted,baseline_denied_by_entitlement,block_1_positive_waits,block_2_positive_waits,block_3_positive_waits,illustrative_track_gates
+delay_before_eligibility,27,27,27,True,9,9,True,0,0,0,False
+genuine_queue,27,27,27,True,9,9,True,6,6,6,True
