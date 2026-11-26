@@ -1,0 +1,295 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "real_discount": 0.08,
+    "receivables_share": 0.08
+  },
+  "source": {
+    "target_year": 2036,
+    "days": 90,
+    "blocks": 3,
+    "minimum_scheduled": 100,
+    "minimum_pass_fraction": 0.9,
+    "min_independent_sites": 2
+  },
+  "operations": {
+    "service_days": 250,
+    "speed_mps": 0.8,
+    "empty_return_travel_fraction": 0.4,
+    "site_minutes_per_robot_day": 420,
+    "cost_per_site_hour": 78,
+    "annualized_capital_share": 0.16,
+    "opportunity_cost_sqft": 18,
+    "buyer_value_per_scheduled_transfer": 1.5,
+    "external_site_robot_capital_per_cart": 6500,
+    "robot_prep_qualified_year": 2032,
+    "physical_delay_years": 3,
+    "delayed_output_fraction": 0.68
+  },
+  "sites": {
+    "nonresidential": {
+      "daily_requests": 148,
+      "carts": 4,
+      "setup_cost_multiplier": 1.0,
+      "space_multiplier": 1.0,
+      "residence": false
+    },
+    "residential_complex": {
+      "daily_requests": 54,
+      "carts": 2,
+      "setup_cost_multiplier": 0.82,
+      "space_multiplier": 0.72,
+      "residence": true
+    }
+  },
+  "offers": {
+    "integrated_new_building": {
+      "core": true,
+      "retrofit": false,
+      "distance_m": 230,
+      "wait_min": 1.5,
+      "handle_min": 1.5,
+      "chain": [
+        0.99,
+        0.96,
+        0.98,
+        0.98
+      ],
+      "install_billed": 52000,
+      "buyer_extra_per_install": 8000,
+      "internal_space_sqft": 180,
+      "service_billed": 12000,
+      "fixed_install_items": 24100,
+      "install_hours_staffed": 188,
+      "install_hours_qualified": 132,
+      "annual_support_cost": 4650,
+      "startup_capex": 1340000,
+      "base_opex": 710000,
+      "central_new": [
+        8,
+        13,
+        20,
+        29,
+        41,
+        56,
+        73,
+        96,
+        121,
+        150
+      ],
+      "high_new": [
+        12,
+        24,
+        42,
+        70,
+        113,
+        165,
+        225,
+        300,
+        382,
+        478
+      ]
+    },
+    "integrated_occupied_retrofit": {
+      "core": true,
+      "retrofit": true,
+      "distance_m": 230,
+      "wait_min": 1.5,
+      "handle_min": 1.5,
+      "chain": [
+        0.988,
+        0.945,
+        0.98,
+        0.98
+      ],
+      "install_billed": 188000,
+      "buyer_extra_per_install": 32000,
+      "internal_space_sqft": 360,
+      "service_billed": 12000,
+      "fixed_install_items": 103000,
+      "install_hours_staffed": 420,
+      "install_hours_qualified": 330,
+      "annual_support_cost": 5900,
+      "startup_capex": 1790000,
+      "base_opex": 970000,
+      "central_new": [
+        4,
+        8,
+        14,
+        21,
+        33,
+        44,
+        58,
+        68,
+        83,
+        100
+      ],
+      "high_new": [
+        8,
+        14,
+        26,
+        45,
+        68,
+        96,
+        136,
+        182,
+        238,
+        306
+      ]
+    },
+    "ordinary_corridors_and_charging": {
+      "core": false,
+      "retrofit": false,
+      "distance_m": 180,
+      "wait_min": 6,
+      "handle_min": 2,
+      "chain": [
+        0.974,
+        0.985,
+        0.983,
+        0.973
+      ],
+      "install_billed": 34000,
+      "buyer_extra_per_install": 4800,
+      "internal_space_sqft": 65,
+      "service_billed": 9100,
+      "fixed_install_items": 16500,
+      "install_hours_staffed": 111,
+      "install_hours_qualified": 97,
+      "annual_support_cost": 3890,
+      "startup_capex": 820000,
+      "base_opex": 525000,
+      "central_new": [
+        10,
+        16,
+        24,
+        35,
+        49,
+        67,
+        86,
+        107,
+        129,
+        164
+      ],
+      "high_new": [
+        18,
+        31,
+        53,
+        79,
+        111,
+        158,
+        219,
+        292,
+        375,
+        462
+      ]
+    },
+    "staffed_service_routes": {
+      "core": false,
+      "retrofit": false,
+      "staffed": true,
+      "distance_m": 180,
+      "wait_min": 5.4,
+      "handle_min": 2.0,
+      "chain": [
+        0.985,
+        0.993,
+        0.99,
+        0.984
+      ],
+      "install_billed": 7200,
+      "buyer_extra_per_install": 1800,
+      "internal_space_sqft": 53,
+      "service_billed": 62500,
+      "fixed_install_items": 2700,
+      "install_hours_staffed": 52,
+      "install_hours_qualified": 47,
+      "annual_support_cost": 43600,
+      "startup_capex": 480000,
+      "base_opex": 390000,
+      "central_new": [
+        6,
+        10,
+        14,
+        19,
+        25,
+        34,
+        44,
+        52,
+        64,
+        73
+      ],
+      "high_new": [
+        9,
+        16,
+        23,
+        36,
+        53,
+        73,
+        95,
+        123,
+        152,
+        190
+      ]
+    }
+  },
+  "cases": {
+    "base": {
+      "scale": 0.53,
+      "price": 0.95,
+      "cost": 1.07,
+      "renewal": 0.84,
+      "request_factor": 0.78,
+      "chain_add": -0.012,
+      "residential_share": 0.08
+    },
+    "central": {
+      "scale": 1.0,
+      "price": 1.0,
+      "cost": 1.0,
+      "renewal": 0.89,
+      "request_factor": 1.0,
+      "chain_add": 0,
+      "residential_share": 0.13
+    },
+    "depicted_high": {
+      "scale": 1.0,
+      "price": 0.96,
+      "cost": 0.92,
+      "renewal": 0.94,
+      "request_factor": 1.12,
+      "chain_add": 0.015,
+      "residential_share": 0.22,
+      "all_rooms_packaged": true
+    },
+    "downside": {
+      "scale": 0.32,
+      "price": 0.87,
+      "cost": 1.21,
+      "renewal": 0.73,
+      "request_factor": 0.57,
+      "chain_add": -0.031,
+      "residential_share": 0.05
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "cost": 1.07
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "cost": 1.01
+    }
+  },
+  "market": {
+    "u_s_nonres_buildings_2018": 5918000,
+    "stock_fit_fraction": 0.01,
+    "eligible_stock_annual_renewal": 0.013,
+    "initial_regional_share": 0.23,
+    "u_s_2010_2018_built_stock": 537000,
+    "years_in_construction_band": 9,
+    "new_stock_fit_fraction": 0.014
+  }
+}

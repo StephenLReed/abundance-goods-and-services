@@ -1,0 +1,9 @@
+# Dependencies and readiness
+
+| Dependency | Starting path | Evidence before scale |
+|---|---|---|
+| [E-148 building acceptance](../E-148-week-long-robot-built-housing/README.md) and [E-144 inspection](../E-144-sensor-masts-and-inspection-crawlers/README.md) | Design and safety survey with licensed trades, as-built references, inspected occupied-site scope. | Approved and maintained routes, unchanged egress obligations, measured sensor support and concealed bay operation over recurrent use. |
+| [E-146 transport interfaces](../E-146-household-floor-carts-and-hatches/README.md) and [E-133 hand fleet](../E-133-household-robot-form/README.md) | Contract existing carts or ordinary attended service and rated loading interfaces. | Demonstrate stable custody, authorized level changes and travel, charging interoperability and vehicle recovery after faults. Assess cart and route capacity separately. |
+| [E-138 physical safety](../E-138-robot-safety-kernel/README.md) and [E-139 stop states](../E-139-machine-state-and-manual-stop-conventions/README.md) | Local safe states, staffed service and approved emergency response. | Independently test protections before commissioning shared circulation and sensor-dependent routings. Provide documented fallback. |
+| [E-053 signed history](../E-053-verifiable-origination-and-edit-history/README.md) and [E-034 data boundaries](../E-034-fleet-privacy-and-sealed-boundaries/README.md) | Scope minimal permissioned route, handoff and sensor evidence. | Reconstruct actual person access, room use, device version, power/cycle evidence, missing requests and performance without requiring unrestricted personal data. |
+| [E-149 retrofit](../E-149-extensive-existing-building-retrofits/README.md) downstream use | Pilot in known layouts with otherwise usable ordinary circulation. | Only count the machine-ready component in a broader renovation where the complete physical scope and denominators are independently verified. |

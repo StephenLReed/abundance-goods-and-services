@@ -206,7 +206,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-147](../dossiers/E-147-motes-for-inspection-and-repair/README.md) | small inspection and repair motes | B | Scaffolded |
 | [E-148](../dossiers/E-148-week-long-robot-built-housing/README.md) | one-week robot-built home | A | Design complete |
 | [E-149](../dossiers/E-149-extensive-existing-building-retrofits/README.md) | extensive existing-building retrofits | A | Scaffolded |
-| [E-150](../dossiers/E-150-machine-ready-building-infrastructure/README.md) | machine-ready building infrastructure | B | Scaffolded |
+| [E-150](../dossiers/E-150-machine-ready-building-infrastructure/README.md) | machine-ready building infrastructure | B | Design complete |
 | [E-151](../dossiers/E-151-concealed-ceiling-rail-kitchens/README.md) | concealed rail-arm kitchen | B | Scaffolded |
 | [E-152](../dossiers/E-152-on-demand-room-reconfiguration/README.md) | on-demand room reconfiguration | B | Scaffolded |
 | [E-153](../dossiers/E-153-networked-carts-tubes-tunnels-lockers/README.md) | networked local freight | B | Scaffolded |
