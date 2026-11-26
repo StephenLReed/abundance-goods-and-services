@@ -389,4 +389,4 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-300](../dossiers/E-300-three-digit-household-robot-dexterity/README.md) | three-digit domestic dexterity | B | Scaffolded |
 | [E-301](../dossiers/E-301-automatic-glider-formation/README.md) | automatic hang-glider formation | B | Scaffolded |
 | [E-302](../dossiers/E-302-primary-ai-hardware-design/README.md) | primary AI hardware design | A | Design complete |
-| [E-303](../dossiers/E-303-nationally-allocated-ai-design-access/README.md) | nationally allocated design access | B | Scaffolded |
+| [E-303](../dossiers/E-303-nationally-allocated-ai-design-access/README.md) | nationally allocated design access | B | Design complete |

@@ -1,0 +1,59 @@
+{
+  "term": {"first_year": 2031, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+  "target_year": 2036,
+  "us_ready_hardware_firms": 1800,
+  "depicted_public_lessee_floor": 0.15,
+  "private_qualified_use": {"base": 0.23, "central": 0.40, "depicted_high": 0.65},
+  "project_price_bridge": {"annual_reservation": 240000, "on_demand_equivalent_bundle": 3000},
+  "public_program": {
+    "initial_launch_cost": 5500000, "prelaunch_annual_admin": 550000,
+    "first_active_year_fixed_opex": 4800000, "fixed_opex_growth": 0.045,
+    "capacity_cost_per_firm": 144000, "admin_and_independent_review_per_firm": 24000,
+    "new_firm_onboarding": 18000, "firm_copay": 137000, "annual_churn": 0.10,
+    "reserved_model_service_hours_per_firm": 3600, "utilization": 0.70,
+    "active_firm_targets": {
+      "base": [0, 0, 0, 0, 0, 0, 8, 12, 20, 25],
+      "central": [0, 8, 18, 24, 34, 45, 54, 68, 79, 95],
+      "depicted_high": [8, 24, 68, 143, 224, 270, 320, 370, 420, 470]
+    }
+  },
+  "enterprise_cases": {
+    "base": {"churn": 0.17, "price_multiplier": 0.89, "cost_multiplier": 1.17, "new_account_multiplier": 0.56},
+    "central": {"churn": 0.11, "price_multiplier": 1.00, "cost_multiplier": 1.00, "new_account_multiplier": 1.00},
+    "depicted_high": {"churn": 0.08, "price_multiplier": 0.90, "cost_multiplier": 0.94, "new_account_multiplier": 1.00},
+    "downside": {"churn": 0.25, "price_multiplier": 0.75, "cost_multiplier": 1.30, "new_account_multiplier": 0.31},
+    "robotics_delay": {"churn": 0.11, "price_multiplier": 1.00, "cost_multiplier": 1.05, "new_account_multiplier": 1.00}
+  },
+  "offers": {
+    "public_operator": {
+      "us_tam": 800, "us_sam": 320, "export_tam": 950, "export_sam": 340,
+      "annual_us_fee": 24000, "export_price_fraction": 0.86,
+      "annual_account_cost": 13200, "acquisition_and_onboarding_cost": 4500,
+      "first_year_fixed_opex": 2050000, "fixed_opex_annual_growth": 0.09,
+      "initial_investment": 3800000, "ongoing_capex_per_active_account": 600,
+      "central_us_new": [0, 3, 4, 5, 6, 9, 11, 13, 15, 19],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.28,
+      "robot_dependent_new_account_fraction": 0.13, "high_footprint_share": 0.38
+    },
+    "direct_private": {
+      "us_tam": 1800, "us_sam": 850, "export_tam": 3200, "export_sam": 1300,
+      "annual_us_fee": 240000, "export_price_fraction": 0.87,
+      "annual_account_cost": 136000, "acquisition_and_onboarding_cost": 39500,
+      "first_year_fixed_opex": 3650000, "fixed_opex_annual_growth": 0.10,
+      "initial_investment": 4800000, "ongoing_capex_per_active_account": 4300,
+      "central_us_new": [8, 19, 32, 45, 62, 77, 93, 111, 125, 149],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.45,
+      "robot_dependent_new_account_fraction": 0.17, "high_footprint_share": 0.31
+    },
+    "managed_design": {
+      "us_tam": 2300, "us_sam": 960, "export_tam": 3800, "export_sam": 1550,
+      "annual_us_fee": 390000, "export_price_fraction": 0.83,
+      "annual_account_cost": 216000, "acquisition_and_onboarding_cost": 87000,
+      "first_year_fixed_opex": 4900000, "fixed_opex_annual_growth": 0.12,
+      "initial_investment": 7900000, "ongoing_capex_per_active_account": 9400,
+      "central_us_new": [5, 10, 18, 28, 42, 57, 76, 88, 105, 122],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.31,
+      "robot_dependent_new_account_fraction": 0.22, "high_footprint_share": 0.215
+    }
+  }
+}
