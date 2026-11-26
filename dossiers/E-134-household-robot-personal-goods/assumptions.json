@@ -1,0 +1,330 @@
+{
+  "first_year": 2031,
+  "target_year": 2036,
+  "operating_years": 10,
+  "discount_rate": 0.12,
+  "working_capital_fraction": 0.1,
+  "us_households_2036": 143310000,
+  "e133_high_path": "../E-133-household-robot-form/projections/depicted-high.csv",
+  "ordinary_channel_ramp": [
+    0.015,
+    0.05,
+    0.13,
+    0.3,
+    0.6,
+    1,
+    1.4,
+    1.8,
+    2.25,
+    2.75
+  ],
+  "high_activation_ramp": [
+    0.12,
+    0.24,
+    0.43,
+    0.62,
+    0.8,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "cases": {
+    "base": {
+      "cost": 1.15,
+      "price": 1,
+      "churn": 0.23,
+      "automation_year": 2039
+    },
+    "central": {
+      "cost": 1,
+      "price": 1,
+      "churn": 0.17,
+      "automation_year": 2037
+    },
+    "depicted_high": {
+      "cost": 1,
+      "price": 0.9,
+      "churn": 0.09,
+      "automation_year": 2033
+    },
+    "late_robotics": {
+      "cost": 1.15,
+      "price": 1,
+      "churn": 0.2,
+      "automation_year": 2041
+    },
+    "downside": {
+      "cost": 1.25,
+      "price": 0.85,
+      "churn": 0.3,
+      "automation_year": 2041
+    },
+    "depicted_high_funded": {
+      "cost": 1,
+      "price": 0.9,
+      "churn": 0.09,
+      "automation_year": 2033,
+      "fund_high_capacity": true
+    }
+  },
+  "offers": {
+    "full_retrieval": {
+      "base": {
+        "channel_us_homes_2036": 195593,
+        "service_active_fraction": 0.12
+      },
+      "central": {
+        "channel_us_homes_2036": 687800,
+        "service_active_fraction": 0.25
+      },
+      "depicted_active_per_e133_home": 0.7,
+      "seller_share": 0.08,
+      "annual_fee": 72,
+      "activation_fee": 29,
+      "first_investment": 3100000,
+      "fixed_year_one": 950000,
+      "fixed_growth": 0.12,
+      "support_per_active_year": 13,
+      "support_capex_per_new": 3,
+      "activation_manual": 40,
+      "activation_automated": 12,
+      "pre_automation_capacity": 12000,
+      "post_automation_capacity_start": 140000,
+      "post_automation_capacity_growth": 2.4,
+      "foreign_fraction": 0.5,
+      "effective_us_price_fraction_foreign": 0.85,
+      "attempts_weekly": 3,
+      "seconds_avoided_on_success": 65,
+      "seconds_lost_on_failure": 75,
+      "seconds_weekly_setup": 30,
+      "maximum_standard_annual_capacity": 2500000,
+      "incremental_capacity_cost_per_activation": 8
+    },
+    "organized_retrieval": {
+      "base": {
+        "channel_us_homes_2036": 240000,
+        "service_active_fraction": 0.18
+      },
+      "central": {
+        "channel_us_homes_2036": 840000,
+        "service_active_fraction": 0.31
+      },
+      "depicted_active_per_e133_home": 0.12,
+      "seller_share": 0.12,
+      "annual_fee": 72,
+      "activation_fee": 109,
+      "first_investment": 2100000,
+      "fixed_year_one": 700000,
+      "fixed_growth": 0.1,
+      "support_per_active_year": 13,
+      "support_capex_per_new": 4,
+      "activation_manual": 75,
+      "activation_automated": 47,
+      "pre_automation_capacity": 24000,
+      "post_automation_capacity_start": 110000,
+      "post_automation_capacity_growth": 2.3,
+      "foreign_fraction": 0.45,
+      "effective_us_price_fraction_foreign": 0.85,
+      "attempts_weekly": 5,
+      "seconds_avoided_on_success": 55,
+      "seconds_lost_on_failure": 30,
+      "seconds_weekly_setup": 60,
+      "maximum_standard_annual_capacity": 1350000,
+      "incremental_capacity_cost_per_activation": 12
+    },
+    "preloaded_follower": {
+      "base": {
+        "channel_us_homes_2036": 300000,
+        "service_active_fraction": 0.1
+      },
+      "central": {
+        "channel_us_homes_2036": 1000000,
+        "service_active_fraction": 0.18
+      },
+      "depicted_active_per_e133_home": 0.02,
+      "seller_share": 0.1,
+      "annual_fee": 60,
+      "activation_fee": 949,
+      "first_investment": 4200000,
+      "fixed_year_one": 900000,
+      "fixed_growth": 0.1,
+      "support_per_active_year": 20,
+      "support_capex_per_new": 25,
+      "activation_manual": 650,
+      "activation_automated": 465,
+      "pre_automation_capacity": 18000,
+      "post_automation_capacity_start": 85000,
+      "post_automation_capacity_growth": 1.9,
+      "foreign_fraction": 0.65,
+      "effective_us_price_fraction_foreign": 0.9,
+      "attempts_weekly": 4,
+      "seconds_avoided_on_success": 300,
+      "seconds_lost_on_failure": 55,
+      "seconds_weekly_setup": 110,
+      "maximum_standard_annual_capacity": 600000,
+      "incremental_capacity_cost_per_activation": 35
+    }
+  },
+  "task_stages": [
+    "availability",
+    "identity",
+    "pickup",
+    "transit",
+    "handoff",
+    "on_time"
+  ],
+  "task_rates": {
+    "base": {
+      "neither": [
+        0.98,
+        0.97,
+        0.95,
+        0.99,
+        0.98,
+        0.96
+      ],
+      "cross_only": [
+        0.98,
+        0.94,
+        0.93,
+        0.96,
+        0.98,
+        0.91
+      ],
+      "untagged_only": [
+        0.98,
+        0.84,
+        0.85,
+        0.99,
+        0.97,
+        0.9
+      ],
+      "both": [
+        0.97,
+        0.8,
+        0.81,
+        0.94,
+        0.96,
+        0.82
+      ],
+      "organized": [
+        0.98,
+        0.97,
+        0.95,
+        0.96,
+        0.98,
+        0.95
+      ],
+      "preloaded": [
+        0.99,
+        0.99,
+        1,
+        0.93,
+        0.98,
+        0.97
+      ]
+    },
+    "central": {
+      "neither": [
+        0.99,
+        0.985,
+        0.975,
+        0.99,
+        0.985,
+        0.98
+      ],
+      "cross_only": [
+        0.99,
+        0.96,
+        0.94,
+        0.99,
+        0.97,
+        0.96
+      ],
+      "untagged_only": [
+        0.98,
+        0.91,
+        0.92,
+        0.985,
+        0.98,
+        0.94
+      ],
+      "both": [
+        0.975,
+        0.86,
+        0.88,
+        0.95,
+        0.97,
+        0.89
+      ],
+      "organized": [
+        0.99,
+        0.985,
+        0.97,
+        0.985,
+        0.985,
+        0.96
+      ],
+      "preloaded": [
+        0.99,
+        0.99,
+        1,
+        0.965,
+        0.98,
+        0.97
+      ]
+    },
+    "depicted_high": {
+      "neither": [
+        0.995,
+        0.99,
+        0.99,
+        0.995,
+        0.995,
+        0.99
+      ],
+      "cross_only": [
+        0.995,
+        0.985,
+        0.985,
+        0.99,
+        0.99,
+        0.98
+      ],
+      "untagged_only": [
+        0.99,
+        0.97,
+        0.97,
+        0.99,
+        0.99,
+        0.975
+      ],
+      "both": [
+        0.99,
+        0.955,
+        0.95,
+        0.98,
+        0.985,
+        0.96
+      ],
+      "organized": [
+        0.995,
+        0.99,
+        0.99,
+        0.99,
+        0.995,
+        0.99
+      ],
+      "preloaded": [
+        0.995,
+        0.995,
+        1,
+        0.985,
+        0.99,
+        0.985
+      ]
+    }
+  }
+}

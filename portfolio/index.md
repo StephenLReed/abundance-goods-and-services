@@ -190,7 +190,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
 | [E-133](../dossiers/E-133-household-robot-form/README.md) | household hand | A | Pilot approved |
-| [E-134](../dossiers/E-134-household-robot-personal-goods/README.md) | household robot carry and delivery | B | Scaffolded |
+| [E-134](../dossiers/E-134-household-robot-personal-goods/README.md) | household robot carry and delivery | B | Design complete |
 | [E-135](../dossiers/E-135-humanoid-household-luxury-and-identity/README.md) | rare household humanoids and identity markers | B | Scaffolded |
 | [E-136](../dossiers/E-136-humanoid-persona-continuity/README.md) | humanoid persona continuity | B | Scaffolded |
 | [E-137](../dossiers/E-137-wheel-legged-property-sentinel/README.md) | wheel-legged property sentinel | B | Scaffolded |

@@ -1,0 +1,3 @@
+supplier,homes,multi_floor_homes,all_scheduled,natural_scheduled,cross_room_scheduled,both_scheduled,missed_scheduled,human_takeover,whole_task_rate,natural_rate,observed_point_gates
+A,50,10,1000,500,500,250,26,20,0.889,0.856,True
+B,50,10,1000,500,500,250,54,61,0.733,0.624,False

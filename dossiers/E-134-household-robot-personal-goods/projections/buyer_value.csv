@@ -1,0 +1,10 @@
+embodiment,case,rate,attempts_per_week,net_owner_minutes_per_week,annual_time_value_at_25_usd_per_hour
+full_retrieval,base,0.661108,3,0.38,8.18
+full_retrieval,central,0.770456,3,1.14,24.77
+full_retrieval,depicted_high,0.901379,3,2.06,44.63
+organized_retrieval,base,0.807128,5,2.22,48.04
+organized_retrieval,central,0.881022,5,2.74,59.38
+organized_retrieval,depicted_high,0.951014,5,3.24,70.12
+preloaded_follower,base,0.866465,4,15.01,325.14
+preloaded_follower,central,0.899074,4,15.78,341.86
+preloaded_follower,depicted_high,0.950942,4,17.01,368.46
