@@ -1,0 +1,6 @@
+cargo_offer,usable_load_kg_per_leg,event_cargo_legs_min_for_scope,pad_occupancy_minutes_before_separation,min_cargo_legs_due_mass_only
+P2_payload_marketing,3.629,276,1380,276
+light_cargo_published_envelope,30,34,204,34
+Elroy_demonstration_mass,96.615,11,66,11
+qualified_if_100_kg_repeated,100,10,60,10
+heavier_aircraft_design_sensitivity,227,10,80,5

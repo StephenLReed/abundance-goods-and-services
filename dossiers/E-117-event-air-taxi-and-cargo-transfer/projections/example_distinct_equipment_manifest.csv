@@ -1,0 +1,5 @@
+equipment,verified_separate_crates,eligible_equipment_kg_per_crate,additional_package_mass_per_leg_kg,loaded_mass_kg_per_leg,delivered_total_kg,cargo_only_legs_if_one_crate_each
+modular_tables,3,99,5,104,297,3
+stacked_chairs,4,93,5,98,372,4
+sound_and_stage,3,106,5,111,318,3
+accessibility_and_shelter,1,73,5,78,73,1

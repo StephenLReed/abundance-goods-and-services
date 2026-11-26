@@ -1,0 +1,4 @@
+track,request_preparation,sites_and_fleet,two_passenger_events,linked_air_cargo,linked_no_pilot_any_guests,linked_100_legs,linked_90_min,linked_180_min,linked_no_pilot_dependence_lower,linked_no_pilot_dependence_upper,ordered_air_guests_surface_cargo,ordered_surface_both,unresolved,ordering_share_among_linked_and_surface,linked_given_early_broad_ai,linked_otherwise
+slow,57.44,22.66,9.14,1.752,0.167,1.181,0.714,2.846,0.141,0.939,6.65,83.84,7.76,2.05,5.9,1.4
+central,69.02,40.05,26.11,8.611,1.386,6.064,3.85,10.446,0.872,4.397,15.75,69.45,6.18,11.03,21.77,6.01
+rapid,82.49,66.08,60.87,33.759,10.21,24.776,16.418,34.631,5.721,16.7,24.4,38.49,3.35,46.73,59.75,20.39

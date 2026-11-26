@@ -1,0 +1,12 @@
+key,tails_ready,venue_pads,origin_loading_positions,charge_positions,installed_grid_kw,charger_kw,dwell_min,stage_min,loading_min,one_mov_every_min,restore_whole_turn_kwh,instant_refuel_min,individual_single_loaded_turn,park_after_venue
+reference_300kw_five_pads,43,5,12,16,4800,300,6,8,4,0.5,95.49,0,False,False
+bounded_300kw_with_slack,56,7,16,20,6000,300,6,8,4,0.5,95.49,0,False,False
+faster_charging_but_reduced_origin_grid,56,7,16,20,3000,500,6,8,4,0.5,95.49,0,False,False
+faster_500kw_with_slack,56,7,16,14,7000,500,6,8,4,0.5,95.49,0,False,False
+bounded_300kw_approved_one_minute_airport_spacing,56,7,16,20,6000,300,6,8,4,1,95.49,0,False,False
+bounded_300kw_close_one_pad_two_chargers,56,6,16,18,5400,300,6,8,4,0.5,95.49,0,False,False
+robust_series_300kw_eleven_pads,56,11,16,20,6000,300,6,8,4,0.5,95.49,0,False,False
+robust_series_one_pad_and_two_bays_lost,56,10,16,18,5400,300,6,8,4,0.5,95.49,0,False,False
+pilot_flown_fuel_supported,38,7,14,10,0,0,6,8,4,0.5,95.49,6,False,False
+park_all_visits_at_venue_one_minute_movement_spacing,100,7,18,0,0,0,6,8,4,1,95.49,0,True,True
+staged_without_peak_charge,105,7,18,0,0,0,6,8,4,0.5,95.49,0,True,False

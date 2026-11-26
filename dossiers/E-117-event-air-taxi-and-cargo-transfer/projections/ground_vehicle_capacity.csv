@@ -1,0 +1,7 @@
+seats_per_vehicle,assumed_seat_fill,coach_departures_for_400_including_spare_trip,peak_surface_coaches_for_320_guests,vehicle_bay_minutes_at_8_per_drop,needed_freight_vehicle_trips_if_1200kg_verified_payload
+40,0.8,13,10,104,1
+40,0.9,12,9,96,1
+48,0.8,11,9,88,1
+48,0.9,10,8,80,1
+56,0.8,9,8,72,1
+56,0.9,8,7,64,1

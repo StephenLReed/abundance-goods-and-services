@@ -1,0 +1,12 @@
+case,ready_tail_count,venue_pads,origin_bays,installed_grid_kw_for_chargers,charger_kw,number_of_energized_charge_bays,single_airport_movement_spacing_min,parked_aircraft_at_end_of_arrival_plan,aircraft_visits_completed_to_180_min,visits_touching_down_in_declared_120min,visits_already_clear_of_pad_by_declared_120min,guest_peak_gate_and_400_guests,additional_peak_pad_clearance_margin_pass,last_venue_touchdown_minute,last_return_energy_restore_minute
+reference_300kw_five_pads,43,5,16,4800,300,16,0.5,0,100,65,61,False,False,175.5,209.0
+bounded_300kw_with_slack,56,7,20,6000,300,20,0.5,0,100,80,74,True,False,145.5,179.0
+faster_charging_but_reduced_origin_grid,56,7,20,3000,500,6,0.5,0,100,80,74,True,False,145.5,223.0
+faster_500kw_with_slack,56,7,14,7000,500,14,0.5,0,100,80,74,True,False,145.5,171.0
+bounded_300kw_approved_one_minute_airport_spacing,56,7,20,6000,300,20,1,0,73,48,48,False,False,180.0,213.5
+bounded_300kw_close_one_pad_two_chargers,56,6,18,5400,300,18,0.5,0,100,73,72,False,False,157.5,191.0
+robust_series_300kw_eleven_pads,56,11,20,6000,300,20,0.5,0,100,88,88,True,True,133.5,167.0
+robust_series_one_pad_and_two_bays_lost,56,10,18,5400,300,18,0.5,0,100,81,80,True,True,135.5,173.5
+pilot_flown_fuel_supported,38,7,10,0,0,0,0.5,0,100,80,74,True,False,145.5,165.5
+park_all_visits_at_venue_one_minute_movement_spacing,100,7,0,0,0,0,1,100,100,100,100,True,True,111.0,
+staged_without_peak_charge,105,7,0,0,0,0,0.5,0,100,80,74,True,False,145.5,159.5

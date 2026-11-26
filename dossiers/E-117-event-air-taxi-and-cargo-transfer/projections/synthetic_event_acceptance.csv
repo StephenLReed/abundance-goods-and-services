@@ -1,0 +1,14 @@
+fixture,guest_air_qualified,linked_air_guest_and_air_cargo,pilotless_guest_and_air_cargo,linked_at_least_100_guest_legs,linked_90_min_window,linked_three_hour_window,air_guests_surface_cargo,surface_guests_and_surface_cargo
+both_events_at_exact_guest_and_cargo_thresholds,True,True,True,True,True,True,False,False
+only_one_event_has_cargo,True,False,False,False,False,False,False,False
+400_guests_not_enough_if_89_legs,False,False,False,False,False,False,False,False
+outside_window_increases_all_guest_denominator,False,False,False,False,False,True,False,False
+one_loaded_leg_has_standby_pilot,True,True,False,True,True,True,False,False
+one_cargo_flight_has_crew,True,False,False,False,False,False,False,False
+one_guest_leg_arrives_after_90_but_inside_120,True,True,True,True,False,True,False,False
+no_movement_reposition_cannot_add_guests,False,False,False,False,False,False,False,False
+cargo_time_outside_guest_window_is_permitted,True,True,True,True,True,True,False,False
+cargo_just_below_one_ton_at_first_event,True,False,False,False,False,False,False,False
+second_window_declared_after_dispatch,False,False,False,False,False,False,False,False
+air_guests_and_one_surface_cargo_delivery_per_event,True,False,False,False,False,False,True,False
+all_surface_with_matching_origin_and_cargo,False,False,False,False,False,False,False,True

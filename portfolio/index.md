@@ -168,7 +168,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-114](../dossiers/E-114-air-taxi-route-time-and-default-mode/README.md) | air-taxi route time and default mode | A | Design complete |
 | [E-115](../dossiers/E-115-rooftop-air-taxi-access/README.md) | rooftop air taxi | B | Design complete |
 | [E-116](../dossiers/E-116-automated-jetport-tower/README.md) | automated jetport tower | B | Design complete |
-| [E-117](../dossiers/E-117-event-air-taxi-and-cargo-transfer/README.md) | event air taxi and separate cargo | B | Scaffolded |
+| [E-117](../dossiers/E-117-event-air-taxi-and-cargo-transfer/README.md) | event air taxi and separate cargo | B | Design complete |
 | [E-118](../dossiers/E-118-driverless-ground-transport-and-driving-instruction/README.md) | driverless ground travel and novice instruction | A | Scaffolded |
 | [E-119](../dossiers/E-119-quiet-electric-vehicle-sound/README.md) | quiet EVs and exterior safety sound | B | Scaffolded |
 | [E-120](../dossiers/E-120-cabless-work-machines/README.md) | cab-free work machines | A | Scaffolded |

@@ -1,0 +1,11 @@
+ready_tails_needed,independent_readiness_per_assigned_tail,assigned_for_at_least_95_percent,independent_probability_reaches_required_roster,after_illustrative_10_percent_common_cause
+27,0.8,39,0.964505,0.868054
+27,0.9,33,0.958296,0.862467
+34,0.8,48,0.956267,0.860641
+34,0.9,41,0.952337,0.857103
+43,0.8,60,0.957303,0.861572
+43,0.9,52,0.968487,0.871638
+56,0.8,77,0.954594,0.859135
+56,0.9,67,0.967281,0.870553
+100,0.8,135,0.962956,0.86666
+100,0.9,117,0.95693,0.861237

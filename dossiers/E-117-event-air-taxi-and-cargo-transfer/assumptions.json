@@ -1,0 +1,111 @@
+{
+  "program_start": 2027, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.065,
+  "cases": {
+    "base": {"new_account_multiplier": 0.53, "churn": 0.075, "price_multiplier": 0.97, "cost_multiplier": 1.10, "robot_year": 2042, "events_multiplier": 0.8},
+    "central": {"new_account_multiplier": 1, "churn": 0.052, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2035, "events_multiplier": 1},
+    "series_high": {"new_account_multiplier": 1, "churn": 0.042, "price_multiplier": 0.94, "cost_multiplier": 0.90, "robot_year": 2031, "events_multiplier": 1.05},
+    "weak_demand_and_authority_delayed": {"new_account_multiplier": 0.28, "churn": 0.12, "price_multiplier": 0.88, "cost_multiplier": 1.23, "robot_year": 2047, "events_multiplier": 0.72},
+    "physical_automation_delayed": {"new_account_multiplier": 1, "churn": 0.052, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2047, "events_multiplier": 1},
+    "series_automation_delayed": {"new_account_multiplier": 1, "churn": 0.042, "price_multiplier": 0.94, "cost_multiplier": 0.90, "robot_year": 2047, "events_multiplier": 1.05}
+  },
+  "suppliers": {
+    "independent_event_access_manifest_and_coordination": {
+      "unit": "one venue or terminal program with independent passenger equipment and timing audit",
+      "annual_us_tam": 210, "us_sam": 950, "export_sam": 1550, "price": 185000, "annual_us_fee": 162000,
+      "initial_investment": 7200000, "materials": 11400, "manual_assembly": 55800, "qualified_assembly": 42200,
+      "manual_site_cap": 43, "qualified_site_cap": 102, "manual_hours": 29500, "qualified_hours": 81500,
+      "install_hours": 478, "qualified_install_hours": 331, "hourly_retained_annual": 48,
+      "annual_account_cost": 60000, "acquisition_and_onboarding_cost": 23800, "first_year_fixed_opex": 2250000,
+      "fixed_opex_annual_growth": 0.048, "ongoing_capex_per_active_account": 5100,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 180,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.44, "export_price_fraction": 0.93,
+      "central_us_new": [4,9,15,22,30,39,51,61,71,82]
+    },
+    "permitted_venue_terminal_and_modular_access_fitout": {
+      "unit": "one permitted facility pair or prepared ground and small aviation fit-out",
+      "annual_us_tam": 135, "us_sam": 535, "export_sam": 1040, "price": 1740000, "annual_us_fee": 208000,
+      "initial_investment": 29400000, "materials": 662000, "manual_assembly": 408000, "qualified_assembly": 262000,
+      "manual_site_cap": 26, "qualified_site_cap": 73, "manual_hours": 38100, "qualified_hours": 129000,
+      "install_hours": 1350, "qualified_install_hours": 970, "hourly_retained_annual": 71,
+      "annual_account_cost": 98000, "acquisition_and_onboarding_cost": 67200, "first_year_fixed_opex": 4800000,
+      "fixed_opex_annual_growth": 0.049, "ongoing_capex_per_active_account": 13000,
+      "first": {"base": 2030, "central": 2029, "series_high": 2028, "weak_demand_and_authority_delayed": 2032, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 86,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.43, "export_price_fraction": 0.94,
+      "central_us_new": [3,6,11,15,22,28,36,44,52,63]
+    },
+    "high_throughput_air_and_heavy_cargo_site_equipment": {
+      "unit": "duty-rated linked origin and venue equipment package, land and utility upgrades separate",
+      "annual_us_tam": 31, "us_sam": 98, "export_sam": 165, "price": 5960000, "annual_us_fee": 478000,
+      "initial_investment": 59500000, "materials": 2450000, "manual_assembly": 1510000, "qualified_assembly": 998000,
+      "manual_site_cap": 5, "qualified_site_cap": 28, "manual_hours": 25800, "qualified_hours": 110000,
+      "install_hours": 3700, "qualified_install_hours": 2430, "hourly_retained_annual": 145,
+      "annual_account_cost": 213000, "acquisition_and_onboarding_cost": 126000, "first_year_fixed_opex": 8270000,
+      "fixed_opex_annual_growth": 0.052, "ongoing_capex_per_active_account": 24000,
+      "first": {"base": 2042, "central": 2037, "series_high": 2031, "weak_demand_and_authority_delayed": 2047, "physical_automation_delayed": 2037, "series_automation_delayed": 2031}, "series_target": 12,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.40, "export_price_fraction": 0.94,
+      "central_us_new": [1,1,2,3,5,7,10,13,16,20]
+    }
+  },
+  "services": {
+    "ground_coach_and_truck_event": {
+      "unit": "400-guest venue control event with accessible coaches and verified truck loads",
+      "us_venue_stock": 1600, "later_foreign_venues": 2600, "annual_events_per_customer": 6.2,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target_venues": 185,
+      "demand_pace": [4,8,13,20,29,38,51,62,73,85], "initial_investment": 8100000,
+      "contract_price": 32900, "price_per_attendee": 90, "billable_attendees": 400, "retainer": 33000,
+      "manual_launch_cap": 29, "qualified_launch_cap": 95, "manual_event_cap": 640, "qualified_event_cap": 1800,
+      "pool_contract_year_cost": 180000, "events_per_pool": 90, "field_mobilization": 34000,
+      "readiness_per_reserved_date": 0.96, "common_fallback_cost": 16500,
+      "vehicle_and_fuel_per_event": 17400, "manual_handlers": 14000, "qualified_handlers": 8600, "cost_per_active_site": 12500,
+      "fixed_first_opex": 1900000, "coaching_and_dispatch_equipment_investment": 11500
+    },
+    "piloted_air_guests_and_ground_cargo": {
+      "unit": "leased piloted aircraft and authorized premium guests with separate surface staging",
+      "us_venue_stock": 240, "later_foreign_venues": 380, "annual_events_per_customer": 3.6,
+      "first": {"base": 2030, "central": 2029, "series_high": 2028, "weak_demand_and_authority_delayed": 2033, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target_venues": 48,
+      "demand_pace": [1,2,4,6,8,11,14,17,22,27], "initial_investment": 14900000,
+      "contract_price": 169000, "price_per_attendee": 625, "billable_attendees": 400, "retainer": 108000,
+      "manual_launch_cap": 9, "qualified_launch_cap": 26, "manual_event_cap": 112, "qualified_event_cap": 330,
+      "pool_contract_year_cost": 480000, "events_per_pool": 48, "field_mobilization": 329000,
+      "readiness_per_reserved_date": 0.87, "common_fallback_cost": 27000,
+      "vehicle_and_fuel_per_event": 198000, "manual_handlers": 55000, "qualified_handlers": 39000, "cost_per_active_site": 84000,
+      "fixed_first_opex": 3220000, "coaching_and_dispatch_equipment_investment": 34500
+    },
+    "piloted_air_guests_and_uncrewed_air_cargo": {
+      "unit": "qualified 400-guest package and separate approved uncrewed cargo aircraft",
+      "us_venue_stock": 105, "later_foreign_venues": 175, "annual_events_per_customer": 3.2,
+      "first": {"base": 2041, "central": 2038, "series_high": 2032, "weak_demand_and_authority_delayed": 2046, "physical_automation_delayed": 2038, "series_automation_delayed": 2032}, "series_target_venues": 12,
+      "demand_pace": [1,1,2,3,5,7,10,12,15,19], "initial_investment": 24700000,
+      "contract_price": 213000, "price_per_attendee": 705, "billable_attendees": 400, "retainer": 151000,
+      "manual_launch_cap": 4, "qualified_launch_cap": 13, "manual_event_cap": 21, "qualified_event_cap": 90,
+      "pool_contract_year_cost": 690000, "events_per_pool": 21, "field_mobilization": 660000,
+      "readiness_per_reserved_date": 0.82, "common_fallback_cost": 82000,
+      "vehicle_and_fuel_per_event": 249000, "manual_handlers": 88000, "qualified_handlers": 57300, "cost_per_active_site": 124000,
+      "fixed_first_opex": 4200000, "coaching_and_dispatch_equipment_investment": 117000
+    },
+    "pilotless_guest_air_and_uncrewed_cargo": {
+      "unit": "one verified series-style linked event with separately leased ready fleets",
+      "us_venue_stock": 68, "later_foreign_venues": 110, "annual_events_per_customer": 3.4,
+      "first": {"base": 2048, "central": 2043, "series_high": 2032, "weak_demand_and_authority_delayed": 2052, "physical_automation_delayed": 2043, "series_automation_delayed": 2032}, "series_target_venues": 10,
+      "demand_pace": [1,1,2,3,5,7,10,13,17,23], "initial_investment": 45400000,
+      "contract_price": 247000, "price_per_attendee": 670, "billable_attendees": 400, "retainer": 195000,
+      "manual_launch_cap": 2, "qualified_launch_cap": 8, "manual_event_cap": 13, "qualified_event_cap": 62,
+      "pool_contract_year_cost": 1550000, "events_per_pool": 15, "field_mobilization": 815000,
+      "readiness_per_reserved_date": 0.81, "common_fallback_cost": 93000,
+      "vehicle_and_fuel_per_event": 312000, "manual_handlers": 99000, "qualified_handlers": 66900, "cost_per_active_site": 142000,
+      "fixed_first_opex": 5760000, "coaching_and_dispatch_equipment_investment": 143000
+    },
+    "independent_heavy_air_cargo_staging": {
+      "unit": "one approved staging package moving 1,000 kg over ten or more separate deliveries",
+      "us_venue_stock": 165, "later_foreign_venues": 290, "annual_events_per_customer": 5.5,
+      "first": {"base": 2037, "central": 2033, "series_high": 2030, "weak_demand_and_authority_delayed": 2042, "physical_automation_delayed": 2033, "series_automation_delayed": 2030}, "series_target_venues": 39,
+      "demand_pace": [1,3,4,7,10,13,17,22,28,34], "initial_investment": 15400000,
+      "contract_price": 104000, "price_per_attendee": 0, "billable_attendees": 0, "retainer": 118000,
+      "manual_launch_cap": 5, "qualified_launch_cap": 17, "manual_event_cap": 73, "qualified_event_cap": 240,
+      "pool_contract_year_cost": 270000, "events_per_pool": 43, "field_mobilization": 230000,
+      "readiness_per_reserved_date": 0.89, "common_fallback_cost": 28000,
+      "vehicle_and_fuel_per_event": 41500, "manual_handlers": 27000, "qualified_handlers": 16300, "cost_per_active_site": 76000,
+      "fixed_first_opex": 2150000, "coaching_and_dispatch_equipment_investment": 58000
+    }
+  }
+}

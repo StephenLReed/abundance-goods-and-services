@@ -1,0 +1,5 @@
+case,premium_event_air_transfer_offers_across_all_scopes,events_with_exact_guest_arrival_threshold,linked_original_guest_and_uncrewed_cargo_events,fully_pilotless_linked_events,dedicated_eligible_venues,other_surface_first_matched_packages
+base,120,0,0,0,0,950
+central,320,1,0,0,1,2750
+central_conditional_on_normal_linked_cargo_release,320,3,2,0,1,2750
+series_high,680,48,48,48,16,8200
