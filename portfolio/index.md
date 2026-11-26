@@ -68,7 +68,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-034](../dossiers/E-034-fleet-privacy-and-sealed-boundaries/README.md) | verified fleet separation and low exposure | A | Design complete |
 | [E-035](../dossiers/E-035-camera-free-bedroom-and-bathroom/README.md) | camera-free bedroom and bathroom automation | B | Scaffolded |
 | [E-036](../dossiers/E-036-local-home-health-and-care/README.md) | care with local home medical data | B | Scaffolded |
-| [E-037](../dossiers/E-037-broad-superintelligence/README.md) | broad superintelligence | A | Scaffolded |
+| [E-037](../dossiers/E-037-broad-superintelligence/README.md) | broad superintelligence | A | Design complete |
 | [E-038](../dossiers/E-038-federal-superintelligence-allocation/README.md) | national operating permission | A | Scaffolded |
 | [E-039](../dossiers/E-039-national-compute-board/README.md) | national compute board | A | Scaffolded |
 | [E-040](../dossiers/E-040-coordinated-specialist-persona/README.md) | persistent specialist organization | A | Design complete |

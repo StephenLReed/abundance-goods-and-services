@@ -1,0 +1,14 @@
+# E-037 Consullo acceptance objectives
+
+| Gate | Required evidence |
+|---|---|
+| Lock version and governance | One versioned integrated system across both rounds. Pin harness, allowed tools, memory isolation, resource caps, original attempts and unused sealed tasks. Distinct independent technical leads, assessors and comparison groups, with no outcome-contingent assessor fee. |
+| Recruit and blind | Each task has ≥3 matched top specialists independently attempting it. At least two recruitment signals per person and ≥2 organizations represented in each family. Match data, general categories of tools, testing service and common deadline up to ten business days. Three independent raters for quality, with genuine ties, majority or predeclared resolution. |
+| Test four family baskets | Each round has 12 tasks per family with ≥2 subfields, four sustained 16–80-hour tasks and the remaining tasks of at least two expert hours. Three benign assumption-reconsideration variants per family. Each round obtains at least one engineering validation from independent measurement or a withheld field-matched dataset. |
+| Qualify each cell | ≥10/12 absolute passes, ≥9/12 strict median-specialist wins, ≥3/4 sustained passes and ≥3/4 sustained wins in every family and round. Score critical failure as a non-win and retain allocated requests, missing artifacts, timeouts and ties. Prespecify equivalent shared setup failure remedies. |
+| Verify cost | AI incremental compute and third-party inference cap ≤10× median matched human loaded labor and ordinary tool costs per task. Report 2×, best human, tool-assisted human and 8/10 strict win sensitivities separately. Shared experiments are charged to the program rather than a single arm. |
+| Replicate and attest | Independent round two starts ≥90 days after close of round one. Finish both attestations within one year of the first round's close. Include unseen late changes in at least one sustained task per family during round two. Score by the later of the second round's close and dated independent attestations. Test cumulative cutoffs at 23:59 UTC on 31 Dec 2028, 31 Dec 2030, 31 Dec 2032 and 30 Sep 2036. |
+| Label partial and unresolved scope | A qualifying one-round result in at least two families can establish partial capability. Publish mixed, over-budget or unverifiable outcomes separately. Release enough independent evidence for adjudication and preserve protected access. |
+| Demonstrate fundability | Obtain independent budget authority for both rounds, assessor recruitment and instrumentation. Pay the same fees for positive and negative evidence. Expand assisted service only at the buyer's independently verified scope and under its application-specific controls. |
+
+Maintain a registry of accepted results, assigned attempts, attestations, held-out validation, bounds, disclosures and sources. Reevaluate deployments when exact version, allowed tools, scope or control changes.
