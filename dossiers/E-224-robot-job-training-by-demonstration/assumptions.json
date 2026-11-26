@@ -1,0 +1,28 @@
+{
+  "term": {"first_year": 2027, "years": 10, "discount_rate_real": 0.08, "score_year": 2036, "seller_receivables_fraction": 0.10},
+  "source_test": {"teaching_days": 30, "employee_max_paid_hours": 160, "integration_max_hours": 80, "scheduled_cycles": 400, "scheduled_production_hours": 160, "minimum_weeks": 4, "quality_minimum": 0.98, "assistance_maximum": 0.01, "output_per_scheduled_hour_minimum": 0.90, "improvement_points": 0.05, "throughput_improvement": 0.10, "one_sided_alpha": 0.05, "role_weighted_threshold": 0.90, "wearable_effect_minimum_role_task_share": 0.50, "role_followup_months": 2},
+  "readiness": {"first_robot_support_year": 2032, "robotics_delay_years": 3, "late_install_throughput_fraction": 0.72, "staff_available_hours_year": 1600, "staffed_full_loaded_specialist_hour": 110, "demonstrator_loaded_hour": 48.62},
+  "market": {"us_2025_annual_robots": 38500, "global_2025_annual_robots_floor": 600000, "qualified_us_flow_fraction": 0.15, "revenue_per_eligible_first_year": 39000},
+  "high_adoption": {"minimum_independent_operators": 3, "minimum_wearable_whole_role_cases": 1, "seller_2036_wearable_pilots": 2200, "wearable_whole_role_yield": 0.18},
+  "buyer": {"common_robot_ready_sunk_basis": 0, "greenfield_incremental_robot_capital": 90000, "hours_per_full_shift_year": 2000, "beneficial_redeployment_fraction": 0.55, "incremental_operating_cost": 18000},
+  "cases": {
+    "base": {"pilot_scale": 0.48, "yield_factor": 0.86, "price": 0.96, "cost": 1.06, "shifts": 1.5, "cash_fraction": 0.35, "paid_retention": 0.86},
+    "central": {"pilot_scale": 1.00, "yield_factor": 1.00, "price": 1.00, "cost": 1.00, "shifts": 2.0, "cash_fraction": 0.47, "paid_retention": 0.90},
+    "depicted_high": {"pilot_scale": 1.00, "yield_factor": 1.09, "price": 0.96, "cost": 0.91, "shifts": 2.5, "cash_fraction": 0.60, "paid_retention": 0.94},
+    "downside": {"pilot_scale": 0.34, "yield_factor": 0.66, "price": 0.84, "cost": 1.23, "shifts": 1.0, "cash_fraction": 0.23, "paid_retention": 0.75},
+    "robotics_delay": {"inherit": "central", "delay": true, "cost": 1.06},
+    "depicted_robotics_delay": {"inherit": "depicted_high", "delay": true, "cost": 1.01}
+  },
+  "offers": {
+    "wearable_and_cell_sensors": {"arm_labor_hours": 144, "integration_hours_staffed": 78, "integration_hours_robot_supported": 55, "pilot_fee": 9000, "acceptance_fee": 30000, "annual_service_fee": 8500, "attempt_equipment_and_qa": 3600, "successful_site_install_cost": 8600, "annual_variable_support_cost": 3650, "startup_capital": 1400000, "base_annual_opex": 850000, "lab_capital_per_new_pilot_capacity": 1350, "qualified_yield": 0.77, "productive_hours_reallocated": 0.65, "buyer_site_work": 11000, "central_pilots": [8,17,30,53,84,120,164,218,283,360], "depicted_pilots": [12,28,60,125,230,380,640,1000,1550,2200]},
+    "teleoperation_and_targeted_examples": {"arm_labor_hours": 124, "integration_hours_staffed": 74, "integration_hours_robot_supported": 52, "pilot_fee": 8000, "acceptance_fee": 28500, "annual_service_fee": 7700, "attempt_equipment_and_qa": 3250, "successful_site_install_cost": 7650, "annual_variable_support_cost": 3350, "startup_capital": 1120000, "base_annual_opex": 730000, "lab_capital_per_new_pilot_capacity": 1220, "qualified_yield": 0.82, "productive_hours_reallocated": 0.62, "buyer_site_work": 8800, "central_pilots": [10,21,40,68,100,136,190,260,325,410], "depicted_pilots": [10,26,60,110,204,330,520,830,1200,1780]},
+    "fixed_program_and_fixture": {"arm_labor_hours": 40, "integration_hours_staffed": 79, "integration_hours_robot_supported": 68, "pilot_fee": 6600, "acceptance_fee": 24800, "annual_service_fee": 5100, "attempt_equipment_and_qa": 4600, "successful_site_install_cost": 6600, "annual_variable_support_cost": 2800, "startup_capital": 720000, "base_annual_opex": 600000, "lab_capital_per_new_pilot_capacity": 1050, "qualified_yield": 0.87, "productive_hours_reallocated": 0.51, "buyer_site_work": 12300, "central_pilots": [12,26,46,77,112,153,205,255,328,390], "depicted_pilots": [12,28,56,98,160,246,390,600,870,1320]}
+  },
+  "benchmark": {
+    "scheduled_cycles": 400, "completed_first_pass": 393, "assisted_attempts": 3, "scheduled_hours": 160,
+    "incumbent_first_pass_per_hour": 2.55,
+    "pretrained_only_first_pass_by_block_of_50": [40,41,43,44,42,43,45,42],
+    "enabled_first_pass_by_block_of_50": [49,48,50,49,49,50,49,49],
+    "trained_without_wearable_first_pass_by_block_of_50": [46,45,46,47,43,46,47,45]
+  }
+}

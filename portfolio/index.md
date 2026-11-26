@@ -295,7 +295,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
 | [E-223](../dossiers/E-223-insurance-claims-employment/README.md) | claims adjustment employment | B | Scaffolded |
-| [E-224](../dossiers/E-224-robot-job-training-by-demonstration/README.md) | worker demonstrations for a plant robot | B | Scaffolded |
+| [E-224](../dossiers/E-224-robot-job-training-by-demonstration/README.md) | worker demonstrations for a plant robot | B | Design complete |
 | [E-225](../dossiers/E-225-home-service-venue-employment/README.md) | home-service venue employment | B | Scaffolded |
 | [E-226](../dossiers/E-226-digital-circles-and-social-contact/README.md) | digital circles and social contact | B | Scaffolded |
 | [E-227](../dossiers/E-227-archived-personal-assistant-reinstatement/README.md) | archived personal assistant reinstatement | B | Scaffolded |
