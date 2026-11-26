@@ -1,0 +1,15 @@
+case,timely_recurring_statute,in_force_through_2036,statutory_population_scope,observed_population_scope,minimum_original_filers,minimum_original_total_value_coverage,minimum_original_illiquid_value_coverage,minimum_original_quoted_value_coverage,original_years_net_posted_by_2036,original_years_incremental_vs_prior_law,illiquid_net_2034_by_end_2036,illiquid_net_2035_by_end_2036,individual_bracket_positive_both_original_years,reconciled_incremental_health_disbursement,health_disbursement_share_of_posted,broad_base_live,broad_collection,broad_collection_with_health,tradable_only_alternative,realization_alternative,expanded_broad_if_combined_scope_verified
+broad_and_health,True,True,True,True,120,0.8,0.625,0.916667,1210000000,1210000000,100000000,100000000,True,315000000,0.260331,True,True,True,False,False,True
+late_enactment,False,True,True,True,120,0.8,0.625,0.916667,1210000000,1210000000,100000000,100000000,True,315000000,0.260331,False,False,False,False,False,False
+late_second_tax_year_cash,True,True,True,True,120,0.8,0.625,0.916667,605000000,605000000,100000000,0,False,315000000,0.520661,True,False,False,False,False,False
+law_blocked_at_close,True,False,True,True,120,0.8,0.625,0.916667,1210000000,1210000000,100000000,100000000,True,315000000,0.260331,False,False,False,False,False,False
+illiquid_refunded_in_one_year,True,True,True,True,120,0.8,0.625,0.916667,1110000000,1110000000,0,100000000,True,315000000,0.283784,True,False,False,False,False,False
+paper_only,True,True,True,True,120,0.8,0.625,0.916667,0,0,0,0,False,315000000,0,True,False,False,False,False,False
+large_uncovered_class,True,True,True,True,120,0.4,0.625,0.34375,1210000000,1210000000,100000000,100000000,True,315000000,0.260331,False,False,False,False,False,False
+duplicate_filings_excluded,True,True,True,True,99,0.8,0.625,0.916667,1210000000,1210000000,100000000,100000000,True,315000000,0.260331,True,False,False,False,False,False
+replacement_health_accounting,True,True,True,True,120,0.8,0.625,0.916667,1210000000,1210000000,100000000,100000000,True,0,0.0,True,True,False,False,False,True
+no_new_bracket_cash_in_one_year,True,True,True,True,120,0.8,0.625,0.916667,1210000000,1210000000,100000000,100000000,False,315000000,0.260331,True,True,True,False,False,False
+marked_and_collected_tradable_only,True,True,True,True,120,0.55,0.0,0.916667,1010000000,1010000000,0,0,True,315000000,0.311881,False,False,False,True,False,False
+incremental_reform,False,True,True,True,120,0.8,0.625,0.916667,1210000000,1010000000,0,0,True,315000000,0.260331,False,False,False,False,True,False
+reform_with_only_gross_cash,False,True,True,True,120,0.8,0.625,0.916667,1210000000,210000000,0,0,True,315000000,0.260331,False,False,False,False,False,False
+ordinary_transfer_charge,False,True,True,True,120,0.8,0.625,0.916667,1210000000,1210000000,100000000,100000000,True,315000000,0.260331,False,False,False,False,False,False
