@@ -1,0 +1,13 @@
+case,capacity_multiplier,clinical_only_passes,confirmed_indications_ten_percent,possible_indications_ten_percent,confirmed_indications_twenty_percent,possible_indications_twenty_percent,confirmed_indications_forty_percent,possible_indications_forty_percent,clinical_and_stock_four_indication_gate,stock_twenty_percent_two_indication_gate,stock_twenty_percent_six_indication_gate,2036_total_unique_completions,total_documented_stock_all_indications
+base,0.59,3,1,2,0,0,0,0,below,False,False,582,2889
+central,1.0,5,4,5,1,1,0,0,below,False,False,1125,5292
+depicted_high,2.352,5,5,6,5,5,0,0,passes,True,False,2838,12376
+high_blood_capacity_loss,2.352,5,5,6,4,4,0,0,passes,True,False,2196,9943
+high_late_capacity,2.352,5,5,6,4,4,0,0,passes,True,False,2889,8688
+high_lost_outcomes,2.352,5,5,6,3,5,0,0,unresolved,True,False,2838,7775
+high_clinical_followup_incomplete,2.352,3,3,6,3,5,0,0,unresolved,True,False,2838,12376
+high_retreatment_or_failure,2.352,5,5,6,5,5,0,0,passes,True,False,2838,10006
+high_narrowed_label,2.352,5,5,6,5,5,0,0,passes,True,False,1792,10587
+high_discontinued_access,2.352,3,3,4,3,3,0,0,below,True,False,2522,11182
+high_cost_and_payer_stress,2.352,5,5,6,4,4,0,0,passes,True,False,1885,8496
+high_no_registry_replication,2.352,3,3,6,3,5,0,0,unresolved,True,False,2838,12376
