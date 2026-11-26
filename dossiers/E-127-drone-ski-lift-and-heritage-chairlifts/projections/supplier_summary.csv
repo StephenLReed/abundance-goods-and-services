@@ -1,0 +1,13 @@
+offer,case,year,commercial_year,u_s_paid_accounts_end,export_paid_accounts_end,new_integrations,receipts,outlay,net_cash,end_of_year_peak_external_financing,net_cash_npv_to_date_2027,ten_operating_year_npv_2027,ten_operating_year_peak_external_cash
+paired_winter_terminal_booking_and_approval,base,2036,8,7,8,1,3227625,3184135,40946,9099553,-7827155,-7807113,9099553
+paired_winter_terminal_booking_and_approval,central,2036,8,12,15,4,6710000,4635827,2068818,6405918,-2698841,-1573811,6405918
+paired_winter_terminal_booking_and_approval,series_high,2036,8,36,44,14,20152500,10807488,9227202,5546000,14253245,19487475,5546000
+paired_winter_terminal_booking_and_approval,slow_authority_and_weather_demand,2036,6,7,9,3,3536550,3872687,-365597,11775491,-8706731,-9234016,13725169
+paired_winter_terminal_booking_and_approval,central_delayed_physical_automation,2036,8,12,15,4,6710000,4917981,1786664,6799958,-3558140,-2573028,6799958
+paired_winter_terminal_booking_and_approval,series_delayed_physical_automation,2036,8,36,44,14,20152500,12295741,7738949,6136000,9999768,14475581,6136000
+ski_gear_custody_and_weather_alternate,base,2036,9,24,29,9,4683500,3642413,1012119,3261048,-1664458,-1337072,3261048
+ski_gear_custody_and_weather_alternate,central,2036,9,43,53,15,8862000,5414574,3395388,2431564,4495431,5588852,2431564
+ski_gear_custody_and_weather_alternate,series_high,2036,9,98,121,37,20258000,10672266,9452048,2069457,19907264,22948933,2069457
+ski_gear_custody_and_weather_alternate,slow_authority_and_weather_demand,2036,7,27,33,11,4842420,4370356,436438,4554063,-3433393,-3058638,4554063
+ski_gear_custody_and_weather_alternate,central_delayed_physical_automation,2036,9,43,53,15,8862000,5703697,3106265,2569230,3712760,4725320,2569230
+ski_gear_custody_and_weather_alternate,series_delayed_physical_automation,2036,9,98,121,37,20258000,11986545,8137769,2289612,16196972,18850629,2289612

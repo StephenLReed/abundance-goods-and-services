@@ -1,0 +1,16 @@
+case,paid_uphill_target_per_hour,usable_seats_per_craft,average_load_fraction,minutes_round_trip,dispatchability,max_target_equivalent_per_flying_craft,integer_concurrently_active_craft,mean_equivalent_owned_craft,uphill_loaded_legs_per_hour,takeoffs_and_landings_at_each_end_per_hour,occupied_min_equivalent_per_movement,pad_equivalents_per_end_at_stated_occupancy
+four_seats_reference,25,4,0.8,12,0.8,16.0,2,2,7.812,15.625,2,1
+four_seats_reference,50,4,0.8,12,0.8,16.0,4,4,15.625,31.25,2,2
+four_seats_reference,300,4,0.8,12,0.8,16.0,19,24,93.75,187.5,2,7
+four_seats_reference,494,4,0.8,12,0.8,16.0,31,39,154.375,308.75,2,11
+four_seats_reference,2770,4,0.8,12,0.8,16.0,174,217,865.625,1731.25,2,58
+six_seats_short_turn,25,6,0.85,8,0.8,38.25,1,1,4.902,9.804,2,1
+six_seats_short_turn,50,6,0.85,8,0.8,38.25,2,2,9.804,19.608,2,1
+six_seats_short_turn,300,6,0.85,8,0.8,38.25,8,10,58.824,117.647,2,4
+six_seats_short_turn,494,6,0.85,8,0.8,38.25,13,17,96.863,193.725,2,7
+six_seats_short_turn,2770,6,0.85,8,0.8,38.25,73,91,543.137,1086.275,2,37
+two_usable_seats_cold_and_gear,25,2,0.78,15,0.65,6.24,5,7,16.026,32.051,3,2
+two_usable_seats_cold_and_gear,50,2,0.78,15,0.65,6.24,9,13,32.051,64.103,3,4
+two_usable_seats_cold_and_gear,300,2,0.78,15,0.65,6.24,49,74,192.308,384.615,3,20
+two_usable_seats_cold_and_gear,494,2,0.78,15,0.65,6.24,80,122,316.667,633.333,3,32
+two_usable_seats_cold_and_gear,2770,2,0.78,15,0.65,6.24,444,683,1775.641,3551.282,3,178

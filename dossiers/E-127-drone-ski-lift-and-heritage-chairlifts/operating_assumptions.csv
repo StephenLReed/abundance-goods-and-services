@@ -1,0 +1,6 @@
+offer,unit,annual_us_candidate_resorts,annual_ex_us_candidate_resorts,market_mature_paid_per_site,gross_ticket,net_receipt_per_paid,variable_cost_per_paid,fixed_site_cost,nonseasonal_overhead,capital_per_site,initial_development,vehicles_per_site,base_site_tgt,central_site_tgt,series_site_tgt,base_first,central_first,series_first,base_paid,central_paid,series_paid,physically_automatable_fraction
+contracted_piloted_ski_ascent,one_paid_verified_piloted_air_seat,48,130,2750,208,188,83,142000,475000,1450000,1300000,0,3,5,8,2028,2028,2028,1050,1700,2800,0.08
+four_seat_pilotless_approved_ski_ascent,one_paid_verified_unpiloted_air_seat,32,95,5240,169,154,78,268000,780000,16000000,9200000,3,0,1,12,2038,2034,2030,0,1300,3600,0.21
+larger_cabin_pilotless_ski_ascent,one_paid_verified_unpiloted_air_seat,23,75,7640,189,172,91,379000,1320000,38300000,17000000,5,0,0,6,2040,2037,2032,0,0,6800,0.23
+modern_fixed_lift_connection,one_paid_uphill_event_allocated_to_new_lift,95,330,175000,19,16,2,394000,660000,11200000,1800000,0,4,7,12,2029,2028,2028,58000,88000,132000,0.13
+preserved_heritage_chair,one_paid_uphill_event_using_historical_chair,34,115,72000,33,26,5,225000,410000,3900000,1600000,0,2,5,6,2029,2028,2028,19000,32500,51000,0.08

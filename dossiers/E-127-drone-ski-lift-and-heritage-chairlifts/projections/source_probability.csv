@@ -1,0 +1,31 @@
+track,forecast_stage,probability_pct
+constrained,Winter configuration and routine US authorization path,6.6
+constrained,At least one qualifying resort,2.31
+constrained,Two qualifying resorts,0.901
+constrained,Two resorts with sustained 300 pax/h,0.036
+constrained,Two resorts plus one working conventional chairlift,0.811
+constrained,Two resorts plus a heritage chairlift,0.146
+constrained,"Comparable paid piloted ski lift, ordered",22.793
+constrained,"Comparable conventional ropeway at two resorts, ordered",73.254
+constrained,"Other or unresolved, ordered",3.052
+constrained,"Two-site autonomous share vs two-site piloted, ordered",3.802
+central,Winter configuration and routine US authorization path,20.25
+central,At least one qualifying resort,10.733
+central,Two qualifying resorts,4.293
+central,Two resorts with sustained 300 pax/h,0.386
+central,Two resorts plus one working conventional chairlift,4.035
+central,Two resorts plus a heritage chairlift,1.09
+central,"Comparable paid piloted ski lift, ordered",45.939
+central,"Comparable conventional ropeway at two resorts, ordered",48.772
+central,"Other or unresolved, ordered",0.995
+central,"Two-site autonomous share vs two-site piloted, ordered",8.546
+fast,Winter configuration and routine US authorization path,45.0
+fast,At least one qualifying resort,30.6
+fast,Two qualifying resorts,17.748
+fast,Two resorts with sustained 300 pax/h,3.55
+fast,Two resorts plus one working conventional chairlift,16.151
+fast,Two resorts plus a heritage chairlift,5.491
+fast,"Comparable paid piloted ski lift, ordered",57.576
+fast,"Comparable conventional ropeway at two resorts, ordered",24.429
+fast,"Other or unresolved, ordered",0.247
+fast,"Two-site autonomous share vs two-site piloted, ordered",23.562

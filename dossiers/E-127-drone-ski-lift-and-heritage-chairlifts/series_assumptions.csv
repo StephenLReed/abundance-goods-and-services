@@ -1,0 +1,5 @@
+case,product,sites,owned_aircraft_per_site,paid_seats_with_gear,booked_seat_fraction,round_trip_minutes,dispatchability,offered_days,weather_and_site_open_fraction,bookable_hours_per_open_day,expected_price_paid,underwritten_site_demand,conventional_coexisting_sites,verified_heritage_candidates
+base,pilotless_cabin,0,3,4,0.75,12,0.75,38,0.60,3,185,900,0,0
+central,pilotless_cabin,1,3,4,0.78,12,0.80,48,0.64,3,199,1300,1,0
+series_high,pilotless_cabin,12,3,4,0.80,12,0.80,64,0.72,4,169,3600,10,5
+series_high,high_altitude_larger_cabin,6,5,6,0.82,10,0.82,70,0.73,4,189,6800,4,1
