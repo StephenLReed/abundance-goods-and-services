@@ -1,0 +1,13 @@
+# E-019 · Consullo Seed AI objectives
+
+| Stage | Objective and independent acceptance evidence |
+|---|---|
+| 1 · Freeze the test frame | Declare allowed product pairs, adult body geometry, six regions and exclusions including separate jaw areas. Preassign calibration, marker and matched manual protocols. Retain all originally assigned participants and attempts. |
+| 2 · Verify cleansing and placement separately | Demonstrate meaningful manual baseline and per-region paired removal within the margin. Confirm ≥90% qualifying placement at one and ten minutes by region against matched load, appropriate comfort and paired outcome bounds. Require independent original cohorts and calibration validity. |
+| 3 · Qualify product and body interaction | Certify relevant product safety, fault isolation, local stop, hygiene and safe exit. Test exclusion and detection bounds before representative trials. For active masks require unpowered removal and verified contact and leaks. For air-gap require ≥5 mm minimum measured clearance and <1 mm uncertainty. |
+| 4 · Verify first-20 field routine | Enroll at least ten original unrelated occupied paid U.S. homes per independently controlled offer, two or more original strata per offer and ≥40 paired adult participants for the co-tested outcomes. Verify at least 18 of 20 full outcomes per original home, all time and record gates and ten or more independently inspected originals. Disclose missing and safely aborted results. |
+| 5 · Verify voluntary private settings | Independently audit at least two consented profiles, 20 authorized and ten denied, wrong-user or revoked trials per participating home. Require ≥90% correct physically applied authorized settings, no wrong-user or unauthorized access, five-second cessation upon revocation and no independent reopening of protected data. |
+| 6 · Resolve alternatives and national reach | Score the matched guided route with the same physical results and timing. Audit same-type installed repeat users by probability survey and ≥6 independently recorded natural sessions in three weeks during the last 90 days. Resolve the 1% lower-bound condition and report both form-specific and joint technical outcomes. |
+| 7 · Stage manufacture and support | Compare batch-specific measured qualification, repeat use, return costs, field leakage, hygiene, trained staffing and robotic production. Secure supplier contracts and inspection capacity before release. Publish technical, market and paid-operation evidence used for 2036 adjudication through September 2038. |
+
+Use the fixtures to test evidence collection before human use. Final decisions require qualified product evaluation, direct observation, enrolled users and actual paid deployments.

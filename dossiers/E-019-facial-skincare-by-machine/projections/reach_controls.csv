@@ -1,0 +1,11 @@
+case,reported_event_days,meets_six_in_three_weeks,same_qualified_type,documented_natural_use,operating_equipment,counts_at_national_reach
+qualifying_originals,3|4|9|10|17|20,True,True,True,True,True
+only_five_uses,3|4|9|10|17,False,True,True,True,False
+six_uses_two_weeks,3|4|5|8|9|10,False,True,True,True,False
+different_appointments_on_same_day,3|3|9|9|17|17,True,True,True,True,True
+six_spread_out,3|4|36|37|65|66,False,True,True,True,False
+repeated_copy,3|3|9|9|17|17,False,True,True,True,False
+last_outside_90,73|74|80|82|89|92,False,True,True,True,False
+wrong_device_type,3|4|9|10|17|20,True,False,True,True,False
+marketing_demo_not_natural,3|4|9|10|17|20,True,True,False,True,False
+not_operating,3|4|9|10|17|20,True,True,True,False,False

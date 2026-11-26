@@ -1,0 +1,61 @@
+{
+  "reach": {"occupied_us_homes_2036":145000000,"probability_sample_completed":32000,"planning_design_effect":1.8},
+  "finance": {"years":10,"discount":0.12,"working_capital":0.075,"export_price_factor":0.84,"installed_before_final_90_share":0.71,
+    "exit_before_final_90_share":0.75,"forecast_multipliers":[0.023,0.059,0.124,0.215,0.346,0.512,0.701,0.874,1,1.14,1.27,1.38,1.48,1.57,1.65]},
+  "cases":{
+    "base":{"index":0,"robot_year":2036,"output_cost":1.06,"export_sales_share":0.16,"price_factor":1},
+    "central":{"index":1,"robot_year":2034,"output_cost":1,"export_sales_share":0.26,"price_factor":1},
+    "high":{"index":2,"robot_year":2033,"output_cost":0.97,"export_sales_share":0.25,"price_factor":1}
+  },
+  "products":{
+    "guided":{"launch":2028,"us_tam":31000000,"us_sam":19500000,"export_sam":48000000,
+      "ready_target":[155000,430000,1020000],"eligible_repeat_fraction":[0.68,0.73,0.79],
+      "price":[89,74,62],"paid_sets_per_active_home":[3.3,4.0,4.4],"unit_refill_receipts":9.5,"unit_refill_cost":4.2,
+      "hardware_floor":17,"hardware_learnable":24,"learning_rate":0.89,"reference_units":55000,
+      "field_delivery_and_warranty":9.0,"robot_assembly_savings":3.4,"robot_refill_savings":0.25,"returns_fraction":[0.10,0.085,0.072],
+      "retirement":0.105,"initial":[3200000,5800000,9500000],"fixed":[2000000,3950000,5700000],
+      "block":200000,"block_capex":3100000,"per_block_fixed":225000,"annual_sales_ceiling":[100000,300000,650000]},
+    "automatic_cleansing":{"launch":2029,"us_tam":23600000,"us_sam":12200000,"export_sam":31200000,
+      "ready_target":[134000,390000,660000],"eligible_repeat_fraction":[0.60,0.68,0.74],
+      "price":[179,149,123],"paid_sets_per_active_home":[3.7,4.4,4.9],"unit_refill_receipts":12,"unit_refill_cost":5.3,
+      "hardware_floor":40,"hardware_learnable":48,"learning_rate":0.87,"reference_units":42000,
+      "field_delivery_and_warranty":16.5,"robot_assembly_savings":7.2,"robot_refill_savings":0.43,"returns_fraction":[0.13,0.102,0.080],
+      "retirement":0.09,"initial":[6500000,11600000,15500000],"fixed":[3550000,4800000,6400000],
+      "block":130000,"block_capex":4200000,"per_block_fixed":340000,"annual_sales_ceiling":[100000,230000,450000]},
+    "open_contact":{"launch":2030,"us_tam":21100000,"us_sam":10600000,"export_sam":27900000,
+      "ready_target":[0,715000,1150000],"eligible_repeat_fraction":[0,0.69,0.81],
+      "price":[449,349,295],"paid_sets_per_active_home":[0,4.2,4.8],"unit_refill_receipts":18.0,"unit_refill_cost":7.7,
+      "hardware_floor":87,"hardware_learnable":101,"learning_rate":0.87,"reference_units":36000,
+      "field_delivery_and_warranty":36,"robot_assembly_savings":17.0,"robot_refill_savings":0.7,"returns_fraction":[0.21,0.12,0.088],
+      "retirement":0.085,"initial":[12500000,21000000,36000000],"fixed":[3900000,9300000,12600000],
+      "block":140000,"block_capex":8300000,"per_block_fixed":590000,"annual_sales_ceiling":[0,460000,720000]},
+    "fitted_mask":{"launch":2031,"us_tam":18200000,"us_sam":8900000,"export_sam":23500000,
+      "ready_target":[0,248000,2240000],"eligible_repeat_fraction":[0,0.70,0.86],
+      "price":[429,329,229],"paid_sets_per_active_home":[0,4.5,5.5],"unit_refill_receipts":17.5,"unit_refill_cost":7.0,
+      "hardware_floor":60,"hardware_learnable":92,"learning_rate":0.85,"reference_units":40000,
+      "field_delivery_and_warranty":24,"robot_assembly_savings":13,"robot_refill_savings":0.65,"returns_fraction":[0.22,0.14,0.082],
+      "retirement":0.083,"initial":[14500000,28800000,66000000],"fixed":[4200000,10100000,16900000],
+      "block":240000,"block_capex":11700000,"per_block_fixed":630000,"annual_sales_ceiling":[0,220000,1650000]},
+    "air_gap":{"launch":2032,"us_tam":11300000,"us_sam":5300000,"export_sam":14800000,
+      "ready_target":[0,58000,540000],"eligible_repeat_fraction":[0,0.59,0.75],
+      "price":[720,629,488],"paid_sets_per_active_home":[0,4.1,5],"unit_refill_receipts":23,"unit_refill_cost":10.1,
+      "hardware_floor":166,"hardware_learnable":148,"learning_rate":0.88,"reference_units":24000,
+      "field_delivery_and_warranty":48,"robot_assembly_savings":22,"robot_refill_savings":0.8,"returns_fraction":[0.24,0.19,0.123],
+      "retirement":0.092,"initial":[17800000,39000000,69000000],"fixed":[4900000,12500000,15900000],
+      "block":100000,"block_capex":12800000,"per_block_fixed":840000,"annual_sales_ceiling":[0,73000,410000]}
+  },
+  "adjacent": {
+    "term":{"first_year":2028,"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.075},
+    "offer":{"us_tam":14800,"us_sam":5350,"export_sam":16300,"annual_us_fee":18300,"export_price_fraction":0.86,
+      "annual_account_cost":5690,"acquisition_and_onboarding_cost":7800,"first_year_fixed_opex":3050000,"fixed_opex_annual_growth":0.11,
+      "initial_investment":6800000,"ongoing_capex_per_active_account":810,"central_us_new":[50,105,185,265,390,530,690,850,1030,1240],
+      "export_open_year":4,"export_new_fraction_of_us":0.37,"robot_dependent_new_account_fraction":0.04},
+    "cases":{
+      "base":{"churn":0.16,"price_multiplier":0.92,"cost_multiplier":1.10,"new_account_multiplier":0.56},
+      "central":{"churn":0.105,"price_multiplier":1,"cost_multiplier":1,"new_account_multiplier":1},
+      "high":{"churn":0.085,"price_multiplier":0.94,"cost_multiplier":0.95,"new_account_multiplier":1.60},
+      "downside":{"churn":0.23,"price_multiplier":0.83,"cost_multiplier":1.19,"new_account_multiplier":0.39},
+      "robotics_delay":{"churn":0.115,"price_multiplier":1,"cost_multiplier":1.03,"new_account_multiplier":1}
+    }
+  }
+}

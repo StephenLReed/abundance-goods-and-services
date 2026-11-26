@@ -1,0 +1,9 @@
+world,selected_fixtures,automatic_cleansing,automatic_two_step,fitted_active_mask,air_gap_route,private_user_settings,one_percent_same_type,matched_guided,ordered_guided_without_integrated_auto,both_integrated_and_guided
+base,cleanse_only,True,False,False,False,False,False,True,True,False
+central,open_contact|central_mask_one_offer,True,True,False,False,True,False,True,False,True
+depicted_high,fitted_mask,True,True,True,False,True,True,True,False,True
+alternative_air_gap,air_gap,True,True,False,True,True,False,True,False,True
+both_distinct_variants,fitted_mask|air_gap,True,True,True,True,True,True,True,False,True
+shared_parent_blocks_high,same_controlling_parent,False,False,False,False,False,False,True,True,False
+one_percent_missed_after_hygiene_loss,fitted_mask,True,True,True,False,True,False,True,False,True
+without_resolved_or_qualified_outcome,likely_serious_event_pending,False,False,False,False,False,False,False,False,False

@@ -1,0 +1,26 @@
+metric,unit,condition,independent_reference,lower_frechet,upper_frechet,illustrative_measure
+six_region_reliability,fraction,0.95 each,0.735092,0.7,0.95,
+six_region_reliability,fraction,0.97 each,0.832972,0.82,0.97,
+six_region_reliability,fraction,0.98 each,0.885842,0.88,0.98,
+six_region_reliability,fraction,0.99 each,0.94148,0.94,0.99,
+six_region_reliability,fraction,0.995 each,0.970373,0.97,0.995,
+independent_field_pass_reference,fraction,"0.9 cycle, 1 homes",0.6769268,,,
+independent_field_pass_reference,fraction,"0.9 cycle, 20 homes",0.0004082,,,
+independent_field_pass_reference,fraction,"0.95 cycle, 1 homes",0.9245163,,,
+independent_field_pass_reference,fraction,"0.95 cycle, 20 homes",0.2081094,,,
+independent_field_pass_reference,fraction,"0.97 cycle, 1 homes",0.9789916,,,
+independent_field_pass_reference,fraction,"0.97 cycle, 20 homes",0.6540029,,,
+independent_field_pass_reference,fraction,"0.98 cycle, 1 homes",0.9929313,,,
+independent_field_pass_reference,fraction,"0.98 cycle, 20 homes",0.8677289,,,
+independent_field_pass_reference,fraction,"0.99 cycle, 1 homes",0.9989964,,,
+independent_field_pass_reference,fraction,"0.99 cycle, 20 homes",0.9801187,,,
+phantom_supply,g,0.55 transfer,,,,0.636364
+phantom_supply,g,0.7 transfer,,,,0.5
+phantom_supply,g,0.8 transfer,,,,0.4375
+phantom_supply,g,0.9 transfer,,,,0.388889
+pre_stop_relative_motion,mm,30 mm/s × 35 ms,,,,1.05
+pre_stop_relative_motion,mm,50 mm/s × 80 ms,,,,4.0
+pre_stop_relative_motion,mm,85 mm/s × 130 ms,,,,11.05
+net_time_saved,hours per year,1 min × 7/week,,,,6.0667
+net_time_saved,hours per year,0.8 min × 4/week,,,,2.7733
+net_time_saved,hours per year,-1.4 min × 5/week,,,,-6.0667
