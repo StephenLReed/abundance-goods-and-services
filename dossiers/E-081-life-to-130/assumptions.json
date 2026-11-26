@@ -1,0 +1,49 @@
+{
+  "comparison_year":2036,
+  "population_adults":279000000,
+  "surveys": {
+    "weights_age":{"18–34":0.281,"35–49":0.245,"50–64":0.239,"65+":0.235},
+    "weights_region":{"Northeast":0.170,"Midwest":0.207,"South":0.390,"West":0.233},
+    "age_effect":{"18–34":1.15,"35–49":1.04,"50–64":0.96,"65+":0.835},
+    "age_ranges":{"18–34":[18,34],"35–49":[35,49],"50–64":[50,64],"65+":[65,101]},
+    "frames":{"A":{"n":4600,"seed":815017,"design_effect":1.27,"age_composition":[1.27,1.08,0.94,0.82]},
+              "B":{"n":5200,"seed":815018,"design_effect":1.38,"age_composition":[0.83,0.96,1.12,1.22]}}
+  },
+  "scenarios": {
+    "base":{"background_130":0.015,"salient_exposure":0.025,"exposed_130":0.20,"p120_if_below130":0.046,"p140_if130":0.10,"unknown":0.057,"age_center":88},
+    "central":{"background_130":0.022,"salient_exposure":0.135,"exposed_130":0.25,"p120_if_below130":0.090,"p140_if130":0.15,"unknown":0.072,"age_center":91},
+    "depicted_high":{"background_130":0.047,"salient_exposure":1.0,"exposed_130":0.84,"p120_if_below130":0.43,"p140_if130":0.17,"unknown":0.055,"age_center":99,"high_lower_target":0.65},
+    "high_many_uncertain":{"inherit":"depicted_high","unknown":0.35},
+    "high_conflicting_surveys":{"inherit":"depicted_high","b_effect":0.32},
+    "high_unmatched_prompt":{"inherit":"depicted_high","common_instrument":false},
+    "high_no_independent_replication":{"inherit":"depicted_high","independent":false},
+    "visible_hype_no_validation":{"inherit":"central","salient_exposure":0.54,"exposed_130":0.71,"p120_if_below130":0.27},
+    "longer_horizon_but_not_130":{"inherit":"central","salient_exposure":0.22,"p120_if_below130":0.56},
+    "narrow_pilot_selection":{"inherit":"central","salient_exposure":0.046,"exposed_130":0.84,"p120_if_below130":0.068}
+  },
+  "provider": {
+    "first_year":2031,"discount":0.04,"years":10,"reserve":0.12,
+    "plans":{
+      "base_observatory":{"case":"base","national_waves":0.58,"messages_per_1000_adults":21,"staff_cost":7600000,"startup":14200000,"robot_year":2043,"funds2036":11000000},
+      "central_horizon_planning":{"case":"central","national_waves":1,"messages_per_1000_adults":86,"staff_cost":14700000,"startup":27500000,"robot_year":2039,"funds2036":36000000},
+      "high_public_evidence":{"case":"depicted_high","national_waves":1,"messages_per_1000_adults":155,"staff_cost":25500000,"startup":58000000,"robot_year":2035,"funds2036":64000000},
+      "high_staffed_fieldwork":{"inherit":"high_public_evidence","robot_year":2043},
+      "high_budget_stress":{"inherit":"high_public_evidence","funds2036":39000000}
+    }
+  },
+  "vendor": {
+    "term":{"first_year":2031,"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.10},
+    "offer":{"us_tam":2880,"us_sam":1020,"export_sam":3260,"annual_us_fee":138000,"export_price_fraction":0.82,"annual_account_cost":41500,
+             "acquisition_and_onboarding_cost":61900,"first_year_fixed_opex":3750000,"fixed_opex_annual_growth":0.077,"initial_investment":7250000,
+             "ongoing_capex_per_active_account":4700,"central_us_new":[7,17,30,43,62,79,94,111,129,147],"export_open_year":4,
+             "export_new_fraction_of_us":0.38,"robot_dependent_new_account_fraction":0.02},
+    "high_target":355,
+    "cases":{
+      "base":{"churn":0.14,"price_multiplier":0.93,"cost_multiplier":1.08,"new_account_multiplier":0.60},
+      "central":{"churn":0.10,"price_multiplier":1.0,"cost_multiplier":1.0,"new_account_multiplier":1.0},
+      "depicted_high":{"churn":0.08,"price_multiplier":0.96,"cost_multiplier":0.95,"new_account_multiplier":1.0},
+      "downside":{"churn":0.20,"price_multiplier":0.81,"cost_multiplier":1.22,"new_account_multiplier":0.37},
+      "robotics_delay":{"churn":0.10,"price_multiplier":1.0,"cost_multiplier":1.025,"new_account_multiplier":1.0}
+    }
+  }
+}

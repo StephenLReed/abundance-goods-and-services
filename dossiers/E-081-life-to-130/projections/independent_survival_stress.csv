@@ -1,0 +1,5 @@
+scenario,treated_population_fraction,treated_reduction,effect_duration,risk_floor_hazard,equal_sex_mean_attained_age,survival_age_130,population_median_at_least_130
+underlying_actuarial,0,0,lifelong,0.002,84.506123,9.947360468576629e-10,False
+moderate_gains,0.5,0.15,20,0.002,84.685696,1.0019442850627656e-09,False
+sustained_large_effect,0.82,0.45,lifelong,0.002,88.691435,8.330062668870446e-06,False
+extreme_throughout_life,0.9,0.98,lifelong,0.002,147.314763,0.5072614138847413,True
