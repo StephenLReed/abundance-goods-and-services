@@ -1,0 +1,12 @@
+# E-080 · Dependencies and broader applications
+
+| Need | Evidence and fallback |
+|---|---|
+| [E-079 maintenance and longitudinal clinical evidence](../E-079-aging-maintenance/README.md) | Reuse study calendars, relevant outcome measurements, voluntary consent and monitored follow-up. Retain separate three-year above-baseline, matched care and physical delivery criteria. |
+| [E-083 resistance training adjunct](../E-083-resistance-training-adjunct/README.md) and [E-084 validated age scales](../E-084-clinical-biological-age/README.md) | Match initially prescribed rehabilitation across arms and require an independent contrast for incremental training. Use age-equivalent gradients only with validated portable calibration. Favor clinically observed function if scales remain uncertain. |
+| [E-037 broad AI evidence](../E-037-broad-superintelligence/README.md) and [E-040 independent specialist coordination](../E-040-coordinated-specialist-persona/README.md) | Demonstrate trial setup and data-processing improvements independently. Preserve original elapsed outcomes and accountable clinical judgment. |
+| [E-068 fair-use reservations](../E-068-fair-use-reservations/README.md) and [E-076 public provision](../E-076-inequality-and-public-provision/README.md) | Contract real funded capacity with appropriate clinical eligibility, consent and independent appeals. Record cash and awards separately from courses. Use covered or premium access when the funded lane does not exist. |
+| [E-093 private readings](../E-093-wearable-reading-privacy/README.md) and [E-096 mobile care transfer](../E-096-mobile-clinical-care-and-air-transfer/README.md) | Validate participant identity, transport, secure trial linkage and recognized referrals. Use staffed assessment and qualified facility transfer until automated tasks pass. |
+| Independent therapeutic suppliers, trial sites, providers and payer contracts | Require authorized scope, independent controlled cohorts, measured clinical effects and harms, regulated supply and quality release, actual course completion and timed follow-up. Hold contingency care and quality review in reserve. |
+
+The same monitoring, provider-control and payer-role services can support cardiac and orthopedic procedures, tissue-specific therapies, complex rehabilitation, regulated treatment surveillance and optional outcome-linked clinical procurement. Carry durable, patient-relevant outcomes and evidence gaps forward into E-081 and E-082. Life expectancy and repeatable longevity advances still require distinct population evidence.

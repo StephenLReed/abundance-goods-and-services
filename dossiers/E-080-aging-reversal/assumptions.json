@@ -1,0 +1,89 @@
+{
+  "as_of": "2036-09",
+  "comparison_scope_age_55_79": 94000000,
+  "outcomes": ["physical_function","cognition_or_neurology","independent_organ_function"],
+  "functional_margin": 0.10,
+  "serious_harm_margin": 0.015,
+  "morbidity_noninferiority_margin": 0.025,
+  "base_timeline": {"ready":"2030-12","bridge":12,"enroll":6,"observe":36,"analysis_review":9,"rollout":6},
+  "timelines": {
+    "incumbent": {"ready":"2029-01","bridge":6,"enroll":6,"observe":36,"analysis_review":8,"rollout":6},
+    "local": {"ready":"2030-05","bridge":12,"enroll":9,"observe":36,"analysis_review":10,"rollout":8},
+    "fast": {"ready":"2030-12","bridge":12,"enroll":6,"observe":36,"analysis_review":9,"rollout":6},
+    "delayed": {"ready":"2031-06","bridge":12,"enroll":10,"observe":36,"analysis_review":9,"rollout":6}
+  },
+  "clinical": {
+    "conventional": {"n":1500,"independent":true,"ordinary_aging_scope":false,"conventional_path":true,"baseline_decline_verified":true,"matched_care":true,"retention_validated":true,
+      "observed_years":3,"physical":[0.26,0.21,0.19],"cognition":[0.064,0.045,0.036],"organ":[0.072,0.045,0.019],
+      "control":[0.018,0.001,-0.017],"sd":0.48,"harm":[0.026,0.027],"morbidity":[0.26,0.24],"mechanism":false},
+    "local": {"inherit":"conventional","n":1500,"ordinary_aging_scope":false,"conventional_path":false,"new_local_indication":true,
+      "physical":[0.06,0.03,0.019],"cognition":[0.03,0.01,0.001],"organ":[0.33,0.27,0.24]},
+    "durable_systemic": {"inherit":"conventional","n":2650,"ordinary_aging_scope":true,"conventional_path":false,
+      "physical":[0.34,0.312,0.279,0.255,0.235],"cognition":[0.29,0.268,0.244,0.223,0.200],
+      "organ":[0.30,0.275,0.245,0.225,0.208],
+      "control":[0.018,0.002,-0.016,-0.027,-0.038],"sd":0.52,"observed_years":3,
+      "harm":[0.023,0.025],"morbidity":[0.24,0.205],"mechanism":true,"causal_tissues":3,
+      "normative_gradient":[0.031,0.026,0.025]},
+    "no_matching": {"inherit":"durable_systemic","matched_care":false},
+    "weak_independent_system": {"inherit":"durable_systemic","organ":[0.26,0.212,0.124]},
+    "wanes_after_two": {"inherit":"durable_systemic","cognition":[0.29,0.25,0.104]},
+    "adverse_signal": {"inherit":"durable_systemic","harm":[0.023,0.041]},
+    "missing_mechanism": {"inherit":"durable_systemic","mechanism":false,"normative_gradient":null},
+    "replication_missing": {"inherit":"durable_systemic","independent":false},
+    "five_year_data": {"inherit":"durable_systemic","observed_years":5}
+  },
+  "networks": {
+    "conventional": {"sites":16,"states":5,"groups":10,"months":12,"lag":1,"daily_patient_slots":4,"yield":0.94,"demand":0.92,"clinical_stock":18000,"route_mix":[0.16,0.81,0.03],"trial_fraction":0.018,"duplicate_fraction":0.015},
+    "organ_specific": {"sites":8,"states":4,"groups":7,"months":8,"lag":1,"daily_patient_slots":2,"yield":0.89,"demand":0.92,"clinical_stock":3500,"route_mix":[0.20,0.68,0.12],"trial_fraction":0.025,"duplicate_fraction":0.018},
+    "depicted_clinical": {"sites":9,"states":4,"groups":7,"months":6,"lag":1,"daily_patient_slots":6,"yield":0.89,"demand":0.93,"clinical_stock":3200,"route_mix":[0.39,0.26,0.35],"trial_fraction":0.025,"duplicate_fraction":0.019,"completion_target":1500},
+    "clinical_empty": {"inherit":"depicted_clinical","clinical_stock":410,"completion_target":null},
+    "clinical_concentrated": {"inherit":"depicted_clinical","groups":2},
+    "clinical_one_state": {"inherit":"depicted_clinical","states":1},
+    "queue_unfunded": {"inherit":"depicted_clinical","queue_funded":false},
+    "longer_clinical_course": {"inherit":"depicted_clinical","lag":5},
+    "batch_release_delay": {"inherit":"depicted_clinical","clinical_stock":1350,"completion_target":null},
+    "trial_only": {"inherit":"depicted_clinical","trial_fraction":1,"completion_target":null}
+  },
+  "scenarios": {
+    "base":["conventional","incumbent","conventional"],"central":["local","local","organ_specific"],
+    "depicted_high":["durable_systemic","fast","depicted_clinical"],
+    "high_biology_narrow_delivery":["durable_systemic","fast","clinical_empty"],
+    "high_concentrated_affiliation":["durable_systemic","fast","clinical_concentrated"],
+    "high_one_state_only":["durable_systemic","fast","clinical_one_state"],
+    "high_unfunded_queue":["durable_systemic","fast","queue_unfunded"],
+    "high_long_completion_window":["durable_systemic","fast","longer_clinical_course"],
+    "high_batch_release_delay":["durable_systemic","fast","batch_release_delay"],
+    "high_trial_only":["durable_systemic","fast","trial_only"],
+    "high_unequal_rehab":["no_matching","fast","depicted_clinical"],
+    "high_weak_third_system":["weak_independent_system","fast","depicted_clinical"],
+    "high_waning_by_year_three":["wanes_after_two","fast","depicted_clinical"],
+    "high_safety_signal":["adverse_signal","fast","depicted_clinical"],
+    "high_mechanism_unverified":["missing_mechanism","fast","depicted_clinical"],
+    "high_replication_missing":["replication_missing","fast","depicted_clinical"],
+    "high_late_candidate":["durable_systemic","delayed","depicted_clinical"],
+    "high_five_year_clock":["five_year_data","fast","depicted_clinical"]
+  },
+  "business": {
+    "first_year":2032,"years":10,"discount":0.12,"working_capital_fraction":0.10,
+    "domestic_clinically_relevant_fraction":0.10,"domestic_annual_eligible_seek_fraction":0.02,
+    "domestic_systemic_sam":23500,"global_commercial_sam_outside_us":26000,
+    "comparison_markets": {"rehabilitation":[900000,110000],"organ_specific":[36000,12000]},
+    "queue_indicative_purchase_fraction":0.86,
+    "plans":{
+      "base_conventional":{"scenario":"base","clinical_market":"rehabilitation","list":[3800,3220,2910],"cost_per_start":2110,"monitoring_per_course":380,"late_reserve_per_course":80,"staff_logistics":145,"robot_logistics":113,"capex":5800000,"fixed":2100000,"robot_year":2039,"begin_commercial":2032,"export_fraction":0.18},
+      "central_local":{"scenario":"central","clinical_market":"organ_specific","list":[62000,55400,48900],"cost_per_start":25500,"monitoring_per_course":5100,"late_reserve_per_course":1950,"staff_logistics":1090,"robot_logistics":740,"capex":22700000,"fixed":5800000,"robot_year":2037,"begin_commercial":2036,"export_fraction":0.19},
+      "depicted_high":{"scenario":"depicted_high","clinical_market":"systemic","list":[170000,151000,128000],"cost_per_start":68200,"monitoring_per_course":10800,"late_reserve_per_course":8200,"staff_logistics":6200,"robot_logistics":3700,"capex":44000000,"fixed":11900000,"robot_year":2035,"begin_commercial":2036,"export_fraction":0.22},
+      "high_automation_delay":{"inherit":"depicted_high","robot_year":2043},
+      "high_approval_or_supply_delay":{"inherit":"depicted_high","scenario":"high_batch_release_delay","cost_per_start":84500,"robot_year":2038},
+      "high_downside":{"inherit":"depicted_high","scenario":"high_biology_narrow_delivery","list":[126000,113250,96000],"cost_per_start":96600,"robot_year":2043,"export_fraction":0.04}
+    }
+  },
+  "research": {"first_year":2029,"years":10,"discount":0.12,"followup_per_year":4200,
+    "case_budget": {
+      "incumbent": {"new_participants":5640,"enroll_year":2030,"nondirect":48000000,"enroll_per_person":5100},
+      "central_local": {"new_participants":5640,"enroll_year":2031,"nondirect":126000000,"enroll_per_person":8100},
+      "depicted_high": {"new_participants":10240,"enroll_year":2032,"nondirect":390000000,"enroll_per_person":12100},
+      "high_difficult_recruitment": {"new_participants":10240,"enroll_year":2032,"nondirect":513000000,"enroll_per_person":17500}
+    }
+  }
+}
