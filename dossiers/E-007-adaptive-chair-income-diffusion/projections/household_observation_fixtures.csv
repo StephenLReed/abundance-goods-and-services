@@ -1,0 +1,11 @@
+case,all_occupied_home_denominator,original_distinct_days,original_distinct_weeks,qualified_active_household_count,indeterminate_within_denominator_if_no_evidence,owned_eligible_units_are_separate_from_household_count
+original_paid_recurrent_use,1,6,5,1,0,1
+duplicates_same_day_are_one,1,4,3,0,0,1
+affordable_continuous_furnished_access,1,6,5,1,0,0
+third_party_hotel_or_work_use,1,6,5,0,0,0
+cannot_substitute_an_unqualified_configuration,1,6,5,0,0,1
+moved_and_brought_original_asset,1,6,5,1,0,1
+moved_and_access_discontinued,1,6,5,0,0,1
+unverified_telemetry_opt_out_remains_in_denominator,1,6,5,0,1,1
+household_has_two_paid_qualified_chairs,1,6,5,1,0,2
+vacant_home_outside_occupied_frame,0,6,5,0,0,1

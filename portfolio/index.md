@@ -18,7 +18,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-004](../dossiers/E-004-private-furniture-profile-recall/README.md) | private furniture profile recall | A | Design complete |
 | [E-005](../dossiers/E-005-temporary-guest-furniture-settings/README.md) | guest furniture settings and departure erasure | B | Design complete |
 | [E-006](../dossiers/E-006-adaptive-furniture-beyond-chairs/README.md) | fit, heat and cooling beyond chairs | B | Design complete |
-| [E-007](../dossiers/E-007-adaptive-chair-income-diffusion/README.md) | adaptive chairs across household incomes | A | Scaffolded |
+| [E-007](../dossiers/E-007-adaptive-chair-income-diffusion/README.md) | adaptive chairs across household incomes | A | Design complete |
 
 ## Orbital GPU compute and servicing
 
