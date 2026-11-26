@@ -1,0 +1,4 @@
+case,suitable_approved_venue,repeated_full,repeated_with_sensors,repeated_with_physical_robot,scaled_when_full_sensor_misses
+constrained,0.156,0.04524,0.02714,0.00516,0.42806
+central,0.3306,0.15869,0.11426,0.03542,0.60231
+fast,0.6083,0.3954,0.34795,0.17049,0.56729

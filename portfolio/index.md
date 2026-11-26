@@ -182,7 +182,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-128](../dossiers/E-128-private-orbital-station-trips/README.md) | private orbital station trips | B | Design complete |
 | [E-129](../dossiers/E-129-wearable-fins-for-cabin-steering/README.md) | wearable cabin steering fins | C | Design complete |
 | [E-130](../dossiers/E-130-wrist-reel-microgravity-recovery/README.md) | wrist reel microgravity recovery | C | Design complete |
-| [E-131](../dossiers/E-131-ringball-in-microgravity/README.md) | Ringball with sensor officiating | C | Scaffolded |
+| [E-131](../dossiers/E-131-ringball-in-microgravity/README.md) | Ringball with sensor officiating | C | Design complete |
 | [E-132](../dossiers/E-132-dog-cabin-flight/README.md) | dog in an orbital cabin | C | Scaffolded |
 
 ## Physical robots, buildings and public safety

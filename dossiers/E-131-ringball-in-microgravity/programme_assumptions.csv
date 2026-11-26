@@ -1,0 +1,6 @@
+scenario,fit_year,bookable_candidate_cabins,approved_hosts_target,ground_or_analogue_sessions,booked_increments,full_game_days,scaled_game_days,sensor_game_days,robot_game_days,ref_events,planned_contribution_share
+base,2030,0,0,3,0,0,0,0,0,40,.48
+central,2034,1,1,4,1,0,2,0,0,100,.63
+series_high,2036,1,1,5,2,4,0,4,3,100,.75
+series_high_robot_route_delayed,2036,1,1,5,2,4,0,4,0,100,.70
+series_high_second_window_lost,2036,1,1,5,1,2,0,2,1,100,.70
