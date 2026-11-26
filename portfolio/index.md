@@ -283,7 +283,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-214](../dossiers/E-214-household-robot-pest-exclusion/README.md) | household robot pest exclusion | B | Scaffolded |
 | [E-215](../dossiers/E-215-regional-birdsong-and-learned-motifs/README.md) | regional birdsong and learned motifs | C | Scaffolded |
 | [E-216](../dossiers/E-216-long-lived-functional-dogs/README.md) | long-lived functional dogs | B | Design complete |
-| [E-217](../dossiers/E-217-working-horse-health-and-long-service/README.md) | working horse health and long service | B | Scaffolded |
+| [E-217](../dossiers/E-217-working-horse-health-and-long-service/README.md) | working horse health and long service | B | Design complete |
 | [E-218](../dossiers/E-218-gentle-low-allergen-pets/README.md) | gentle low-allergen pets | C | Scaffolded |
 | [E-219](../dossiers/E-219-soil-river-and-waste-remediation/README.md) | soil, river and waste remediation | B | Scaffolded |
 | [E-220](../dossiers/E-220-reef-and-forest-restoration/README.md) | reef and forest restoration | B | Scaffolded |

@@ -1,0 +1,7 @@
+original_pairs,qualifying_pairs,one_sided95_lower,passes_at_five_pct
+1000,50,0.0391635,False
+1000,62,0.049929,False
+1000,63,0.0508328,True
+1000,70,0.0571835,True
+1000,75,0.0617436,True
+1500,100,0.0563766,True

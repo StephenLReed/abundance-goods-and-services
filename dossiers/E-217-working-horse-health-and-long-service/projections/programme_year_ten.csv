@@ -1,0 +1,7 @@
+case,year,operating_year,delivery_sites,audited_original_pair_record_target,pair_followup_target,documented_historical_season_files_target,successor_horses_in_supported_stock,retired_horses_covered,approved_workdays_target_on_successor_path,same_pair_target,two_generation_target,same_pair_30_seasons_target,original_pairs_with_30_seasons_target,original_pair_upper_bound_assumption,funded_evidence_and_care,site_and_administration_cost,preparation_spend,total_budget,assumed_partner_funding,unallocated,real_discounted_cash_after_partner,peak_residual_funding
+base,2037,10,4,115,2,20,5,5,60,0,0,0,0,,109256,329000,0,438256,205980,232276,-1610203,2500319
+central,2038,10,14,435,16,146,12,12,144,0,0,0,0,,424628,876000,0,1300628,689333,611295,-3513116,6190469
+depicted_high_one_pair_two_generations,2039,10,23,650,28,255,18,18,216,0,0,0,0,,754895,1638500,0,2393395,1436037,957358,-4821553,9539165
+series_high_strict_and_original_cohort,2039,10,35,1000,125,2400,28,30,336,0,0,0,0,0.14,3667974,2776500,0,6444474,4124463,2320011,-9664891,20518927
+original_cohort_history_insufficient,2039,10,22,1000,22,352,24,28,288,0,0,0,0,0.038,1013715,1669200,0,2682915,1582920,1099995,-5733593,11229367
+series_high_manual_delivery,2039,10,31,1000,125,2400,26,30,312,0,0,0,0,0.14,4072400,2871300,0,6943700,4235657,2708043,-11249112,23900371

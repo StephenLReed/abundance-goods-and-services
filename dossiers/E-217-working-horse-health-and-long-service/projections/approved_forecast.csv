@@ -1,0 +1,4 @@
+scenario,favorable_weight,alive_at34_pct,pair_calendar_pct,generations_pct,paid_pct,thirty_seasons_pct,consecutive_pct,cohort_pct,successor_ordered_pct,successor_conditional_pct
+limited,0.27,74.13,17.0595,5.01048,2.84643,2.69532,0.97537,0.06696,72.72851,87.68757
+central,0.53,88.54,42.9275,18.5282,11.70351,13.24838,6.41983,0.88152,53.34281,93.46499
+strong,0.77,97.084,75.41924,48.53684,33.76899,43.71981,29.90338,9.78148,23.69402,96.39255

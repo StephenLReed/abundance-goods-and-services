@@ -1,0 +1,7 @@
+case,first_service,sites,original_pairs_to_audit,pair_followup_cases,prior_seasons_to_verify,successor_horses,retirement_cases,ordinary_final_workdays_target,original_pair_pass,second_adult_generation_pass,strict_career_pass,optional_population_pass_targets,credible_stock_ceiling,prelaunch_development,annual_overhead,cost_per_site,original_file_unit_cost,followup_per_pair,retirement_per_case,successor_per_case,partner_fraction,robotics_ready
+base,2028,4,115,2,20,5,5,60,0,0,0,0,-1,925000,215000,28500,1180,5200,7200,18400,.47,2044
+central,2029,14,435,16,146,12,12,144,0,0,0,0,-1,2110000,365000,36500,1390,7800,7200,20300,.53,2035
+depicted_high_one_pair_two_generations,2030,23,650,28,255,18,18,216,1,1,0,0,-1,3140000,500000,49500,1540,9350,8300,23600,.60,2033
+series_high_strict_and_original_cohort,2030,35,1000,125,2400,28,30,336,1,1,1,75,.14,5820000,715000,58900,1740,11300,9600,29800,.64,2033
+original_cohort_history_insufficient,2030,22,1000,22,352,24,28,288,1,1,0,0,.038,3990000,534000,51600,1530,10900,9500,26100,.59,2033
+series_high_manual_delivery,2030,31,1000,125,2400,26,30,312,1,1,1,75,.14,6270000,785000,67300,1880,12400,9600,32500,.61,2044
