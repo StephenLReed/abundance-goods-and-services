@@ -1,0 +1,4 @@
+case,qualified_bench,installed_and_paid,qualifies_each_building_scope,buildings_25,buildings_90,five_settings_90,buildings_and_vehicle_25,ordered_matched_fallback,strict_share_in_ordered_outcomes
+restricted,0.91,0.6188,0.327964,0.0983892,0.00137745,3.444e-05,0.01771006,0.84882917,0.00162013
+central,0.987,0.86856,0.6427344,0.34707658,0.01735383,0.00260307,0.1318891,0.9236874,0.01844109
+rapid,0.999,0.964035,0.8676315,0.66807626,0.12025373,0.04329134,0.42088804,0.86655008,0.12186184

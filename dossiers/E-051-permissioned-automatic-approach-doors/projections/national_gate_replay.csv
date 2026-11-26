@@ -1,0 +1,8 @@
+case,buildings_25,buildings_90,buildings_and_vehicle_25,five_settings_90
+base,below,below,below,below
+central,below,below,below,below
+series_high,passes,passes,passes,passes
+near_90_in_each_setting,passes,unresolved,passes,unresolved
+residence_is_only_shortfall,passes,below,passes,below
+transport_lags_buildings,passes,passes,unresolved,below
+insufficient_independent_fallback_audit,passes,unresolved,passes,unresolved

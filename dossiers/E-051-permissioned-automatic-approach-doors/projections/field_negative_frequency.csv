@@ -1,0 +1,10 @@
+independent_negative_approaches_per_door_day,per_original_unintended_open_risk,one_or_more_in_30_days_if_independent,independent_zero_error_observations_to_bound_at_95_percent
+12,0.001,0.30244933,2995
+12,0.0001,0.03536144,29956
+12,0.00014247122,0.05,21026
+40,0.001,0.69898657,2995
+40,0.0001,0.11308489,29956
+40,4.27435e-05,0.05,70085
+100,0.001,0.95028761,2995
+100,0.0001,0.25919289,29956
+100,1.709762e-05,0.05,175212

@@ -82,7 +82,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-048](../dossiers/E-048-shared-room-displays/README.md) | three shared projection scales | B | Design complete |
 | [E-049](../dossiers/E-049-private-lens-and-surface-displays/README.md) | private lens and surface display mix | B | Design complete |
 | [E-050](../dossiers/E-050-reflowed-digital-reports-and-contracts/README.md) | section-native reports and contracts | C | Design complete |
-| [E-051](../dossiers/E-051-permissioned-automatic-approach-doors/README.md) | authorized approach-opening doors | B | Scaffolded |
+| [E-051](../dossiers/E-051-permissioned-automatic-approach-doors/README.md) | authorized approach-opening doors | B | Design complete |
 | [E-052](../dossiers/E-052-consent-bound-cross-domain-authority/README.md) | consent-bound cross-domain authority | A | Scaffolded |
 | [E-053](../dossiers/E-053-verifiable-origination-and-edit-history/README.md) | verifiable media and digital log history | B | Design complete |
 

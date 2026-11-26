@@ -1,0 +1,4 @@
+case,operable_and_recognized_intent,correct_local_scope_given_intent,measured_traversable_opening_given_scope,on_time_given_safe_travel,joint_original_success
+source_illustrative,0.97,0.995,0.97,0.98,0.91747159
+source_high_reliability,0.995,0.999,0.995,0.996,0.985078835
+storm_interlock_and_clearance_pressure,0.94,0.996,0.95,0.982,0.873418296
