@@ -1,5 +1,7 @@
 # E-120 projections and replays
 
+All modeled monetary inputs and outputs are in constant 2026 U.S. dollars. Discounting uses real rates.
+
 From this directory's parent run:
 
 ```sh
