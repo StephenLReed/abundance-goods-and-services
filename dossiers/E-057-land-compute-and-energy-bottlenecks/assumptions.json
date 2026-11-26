@@ -1,0 +1,225 @@
+{
+  "first_year": 2031,
+  "years": 10,
+  "discount": 0.12,
+  "reserve": 0.12,
+  "resource_use_per_full_family": {
+    "land_thousand_m2": [
+      80,
+      12,
+      16
+    ],
+    "compute_100k_normalized_hours": [
+      20,
+      110,
+      15
+    ],
+    "energy_gwh": [
+      4.3,
+      8.3,
+      6.3
+    ],
+    "firm_mw": [
+      3,
+      8,
+      7
+    ],
+    "earlier_connection_mw": [
+      3.5,
+      6.2,
+      14
+    ],
+    "finance_musd": [
+      55,
+      90,
+      20
+    ],
+    "equipment_musd": [
+      18,
+      28,
+      63
+    ]
+  },
+  "family_value_musd": [
+    100,
+    128,
+    41
+  ],
+  "original_projects_per_family": 8,
+  "obligation_annual_budget_musd": 210,
+  "market_scenarios": {
+    "base": {
+      "limits": [
+        95,
+        130,
+        20,
+        11.5,
+        16,
+        105,
+        80
+      ],
+      "energy_margin": 0.085
+    },
+    "central": {
+      "limits": [
+        93,
+        129,
+        21,
+        11.7,
+        16.5,
+        166,
+        104
+      ],
+      "energy_margin": 0.067
+    },
+    "depicted_high": {
+      "limits": [
+        60,
+        80,
+        21,
+        20,
+        25,
+        170,
+        122
+      ],
+      "energy_margin": 0.034
+    },
+    "grid_stress": {
+      "limits": [
+        93,
+        129,
+        18,
+        10.3,
+        11.6,
+        168,
+        116
+      ],
+      "energy_margin": 0.047
+    }
+  },
+  "ramp": [
+    0.05,
+    0.14,
+    0.31,
+    0.52,
+    0.75,
+    1,
+    1.18,
+    1.36,
+    1.55,
+    1.73
+  ],
+  "cases": {
+    "base": {
+      "uptake": 0.63,
+      "cost": 1.1,
+      "price": 1,
+      "churn": 0.19,
+      "auto": 2039
+    },
+    "central": {
+      "uptake": 1,
+      "cost": 1,
+      "price": 1,
+      "churn": 0.14,
+      "auto": 2037
+    },
+    "depicted_high": {
+      "uptake": 1,
+      "cost": 1,
+      "price": 0.91,
+      "churn": 0.09,
+      "auto": 2033
+    },
+    "depicted_high_funded": {
+      "uptake": 1,
+      "cost": 1,
+      "price": 0.91,
+      "churn": 0.09,
+      "auto": 2033,
+      "buy": true
+    },
+    "late_robotics": {
+      "uptake": 0.84,
+      "cost": 1.13,
+      "price": 1,
+      "churn": 0.17,
+      "auto": 2041
+    },
+    "downside": {
+      "uptake": 0.48,
+      "cost": 1.24,
+      "price": 0.87,
+      "churn": 0.24,
+      "auto": 2041
+    }
+  },
+  "offers": {
+    "public_constraint_register": {
+      "public": true,
+      "us_sam": 10,
+      "foreign_sam": 0,
+      "central_active": 5,
+      "high_active": 10,
+      "foreign_attach": 0,
+      "initial": 6700000,
+      "fixed": 2800000,
+      "fixed_growth": 0.075,
+      "annual_pre": 442000,
+      "annual_post": 301000,
+      "onboard": 270000,
+      "initial_price": 0,
+      "annual_price": 0,
+      "capex_per_new": 95000,
+      "manual_cap": 3,
+      "auto_first_cap": 5,
+      "auto_growth": 1.4,
+      "max_auto_cap": 10,
+      "extra_capex": 105000
+    },
+    "site_and_compute_match": {
+      "public": false,
+      "us_sam": 420,
+      "foreign_sam": 390,
+      "central_active": 38,
+      "high_active": 210,
+      "foreign_attach": 0.36,
+      "initial": 5200000,
+      "fixed": 2300000,
+      "fixed_growth": 0.096,
+      "annual_pre": 93000,
+      "annual_post": 66000,
+      "onboard": 114000,
+      "initial_price": 193000,
+      "annual_price": 219000,
+      "capex_per_new": 22800,
+      "manual_cap": 12,
+      "auto_first_cap": 23,
+      "auto_growth": 1.55,
+      "max_auto_cap": 126,
+      "extra_capex": 48500
+    },
+    "firm_power_and_connection": {
+      "public": false,
+      "us_sam": 300,
+      "foreign_sam": 290,
+      "central_active": 29,
+      "high_active": 143,
+      "foreign_attach": 0.35,
+      "initial": 7900000,
+      "fixed": 3050000,
+      "fixed_growth": 0.09,
+      "annual_pre": 179000,
+      "annual_post": 132000,
+      "onboard": 164000,
+      "initial_price": 264000,
+      "annual_price": 339000,
+      "capex_per_new": 35000,
+      "manual_cap": 10,
+      "auto_first_cap": 20,
+      "auto_growth": 1.48,
+      "max_auto_cap": 100,
+      "extra_capex": 53000
+    }
+  }
+}

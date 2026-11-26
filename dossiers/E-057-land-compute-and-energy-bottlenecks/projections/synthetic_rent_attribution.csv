@@ -1,0 +1,5 @@
+fixture,pre_realignment_land_musd,post_land_musd,compute_musd,post_connection_musd,robust_gap_musd,passes_ranking_only
+powers_only,0.3,0.3,0.2,8.0,-8.21,False
+robust_separate,8.7,8.7,7.8,0.8,6.15,True
+weak_confidence,5.4,5.4,4.8,0.8,1.8825,False
+split_power_rent,11.0,5.0,7.2,6.3,-1.865,False

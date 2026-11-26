@@ -1,0 +1,5 @@
+case,fixed_regions,unresolved_region_quarters,largest_common_quarter_n,example_trio,example_common_quarters,meets_synthetic_common_quarter_gate
+base,10,0,0,,,False
+central,10,0,0,,,False
+depicted_high,10,1,6,fixture_R01|fixture_R02|fixture_R03,2035Q3|2035Q4|2036Q1|2036Q2|2036Q3|2036Q4,True
+grid_stress,10,0,0,,,False
