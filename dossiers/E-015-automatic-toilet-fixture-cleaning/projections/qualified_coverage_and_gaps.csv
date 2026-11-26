@@ -1,0 +1,10 @@
+case,scope,verified_independent_scope_denominator,lead_sites_or_distinct_home_coverage_after_overlap,other_qualified_providers_needed
+base,home_full_automatic,447294,283444,163850
+base,same_home_with_e014,116296,51020,65276
+base,public_facing_sites,1200,1112,88
+central,home_full_automatic,5059198,2512527,2546671
+central,same_home_with_e014,2883743,1005011,1878732
+central,public_facing_sites,14000,11347,2653
+series_high,home_full_automatic,97268325,26422896,70845429
+series_high,same_home_with_e014,83650760,16382196,67268564
+series_high,public_facing_sites,135000,37382,97618

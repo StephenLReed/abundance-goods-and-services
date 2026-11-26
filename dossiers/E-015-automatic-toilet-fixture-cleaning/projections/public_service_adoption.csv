@@ -1,0 +1,4 @@
+case,independently_eligible_public_facing_sites,qualified_fixtures_in_those_sites,site_daily_demand_before_uptime,active_days_per_year,available_qualified_use_fraction,model_completed_post_use_cycles_annually,qualified_capacity_at_reference_operating_hours_and_utilization,verified_cycle_time_s_assumption
+base,1200,1560,95,305,0.91,31640700,81635132,55
+central,14000,29400,190,328,0.93,811406400,1728061440,45
+series_high,135000,459000,320,349,0.96,14473728000,30181780935,34

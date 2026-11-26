@@ -1,0 +1,12 @@
+# Dependencies and readiness
+
+| Dependency | Owner, release evidence and interim path |
+|---|---|
+| Empty-fixture authority and safe operation | Local OEM controls, [E-139 approved local stop](../E-139-machine-state-and-manual-stop-conventions/README.md), and [E-034 data boundaries](../E-034-fleet-privacy-and-sealed-boundaries/README.md). Prove vacancy, independent local stop, safe re-entry, ordinary access, and limited scope of evidence. Use passive toilets and controlled ordinary cleaning where uncertain. |
+| Installed water, power and surface boundary | Independent OEM, conformance labs and professional plumbers with [E-149 installed retrofit](../E-149-extensive-existing-building-retrofits/README.md) patterns. Verify original wet area, pressure, leak, water backflow and electrical scope. Use separately verified bowl and wand capability pending full safety. |
+| Original household and public outcomes | Independent outcome stewards, two vendors, municipal or independently governed facility operators. Require same ordinary references, verified utility and original timing, surface and operating minimums. Record unavailable occupants or sites rather than replacing them with stronger samples. |
+| E-014 same product proof | [E-014 independent original personal hygiene](../E-014-prestand-automated-toilet-hygiene/README.md). Confirm the same paid installed unit, authorized population, shared original window and original combined paired endpoints. Operate independently verified fixture scope where occupant wash is out of range. |
+| Maintenance, assembly and installation | Conventional manufacturers, existing authorized trades and [E-224 validated physical work](../E-224-robot-job-training-by-demonstration/README.md). Demonstrate actual installed outcomes, warranties, safe service and repeatable capacity before recognizing automation savings. |
+| Public service continuity and governance | Facility stewards, independent public operators and [E-060 accountable government execution](../E-060-human-governance-machine-execution/README.md). Fund ordinary cleaning, fallback, privacy and supervised access through outages. Measure accessibility, recurrent uptime and total active work. |
+
+The contact and transfer measurements also support small care sites, public facilities, hospitality, schools and washable service fixtures, with appropriate separate consent and site approvals. Benefits or obligations beyond eligible sanitation and independently evidenced operation have their own acceptance requirements.

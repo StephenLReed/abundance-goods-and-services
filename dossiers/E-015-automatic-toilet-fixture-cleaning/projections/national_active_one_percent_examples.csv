@@ -1,0 +1,4 @@
+scenario,original_occupied_population_observations,owned_or_installed,original_households_with_six_successful_cycles_across_three_weeks_in_final_13,illustrative_equal_weight_one_sided_lower,one_percent_use_evidence_gate
+near_boundary,1400,47,17,0.008182589885978392,False
+sufficient_headroom,1800,67,34,0.0142879085525769,True
+working_inventory_without_original_household_use,1800,105,0,1.0825749760188736e-19,False

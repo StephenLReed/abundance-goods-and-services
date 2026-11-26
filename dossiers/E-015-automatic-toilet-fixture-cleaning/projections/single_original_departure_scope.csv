@@ -1,0 +1,11 @@
+case,eligible_original_departure,seconds_since_original_independent_unload,later_flush_seconds_since_first_unload,timely_readiness_from_original_departure,automatic_without_manual_cleaning,transfer_evidence_sensitive_enough_in_all_prespecified_locations,original_exterior_transfer_and_detection_limit_pass,verified_safe_interlock_in_controlled_test,clean_and_dry_skin_contact,bowl_and_wand_automatic_scope,full_fixture_automatic_verified_scope,full_physical_scope_with_manual_intervention_for_comparator
+all_original_regions_qualified,True,103,22,True,True,True,True,True,True,True,True,False
+later_flush_does_not_restart_clock,True,144,48,False,True,True,True,True,True,False,False,False
+safe_interruption_fails_timely_readiness,True,103,22,False,True,True,True,True,True,False,False,False
+dry_internal_surfaces_but_exterior_floor_transfer,True,103,22,True,True,True,False,True,True,False,False,False
+floor_result_below_ceiling_but_measurement_too_noisy,True,103,22,True,True,False,False,True,True,False,False,False
+underside_missing_original_optical_record,True,103,22,True,True,True,True,True,True,True,False,False
+entire_fixture_still_left_wet,True,103,22,True,True,True,True,True,False,True,False,False
+wand_free_model_not_in_principal_two_scores,True,103,22,True,True,True,True,True,True,False,False,False
+short_manual_outside_cleaning_may_match_when_separately_scored,True,103,22,True,False,True,True,True,True,False,False,True
+under_120_seconds_but_occupied_start_is_unsafe,True,103,22,True,True,True,True,False,True,False,False,False

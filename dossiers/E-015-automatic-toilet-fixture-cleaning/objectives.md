@@ -1,0 +1,12 @@
+# Consullo Seed AI objectives
+
+| Objective | Deliverable, accountable evidence and pass gate |
+|---|---|
+| E-015.1 · Establish independent measurement | Deliver a local event register, saturation and sensitivity qualification for original region and transfer measurements, and matched reference schedule. Prove all applicable per-region limits, independently witnessed unload timing, 120-second readiness, dry contact and motion permission with faults and interrupted cases retained. |
+| E-015.2 · Qualify retrofit and integrated production | Build two independently governed fixture offers and approved compatible layouts with independently measured removal, drying, containment, stop and manual operation. Verify the original controlled ordinary and fault samples and the paired noninferiority bound before release. |
+| E-015.3 · Operate in original occupied homes | Retain the original cohort for every 90-day window, deployments and independent physical inspections. Report the full and partial outcomes, the one-sided savings bound and the exact matched E-014 serials and event pairs. Distinct offers under common control are one offer. |
+| E-015.4 · Maintain permanent public access | Contract with independent stewards, qualified service providers and accessible fallback facilities. Collect original visits, surface scope, accessible status, downtime and hands-on minutes. Require verified site and operator minimums and deliver a cash schedule with a matched manual reference. |
+| E-015.5 · Determine sustained national use | Commission a representative tenure-sensitive evaluation, preserve design and sample weights, and verify original repeat use under the specified lower bound. Publish coverage, qualified manufacture, fit and procurement gaps against the series ramp. |
+| E-015.6 · Scale on independently verified capacity | Deliver interoperable compatibility records, installation curriculum, stock and repair tracking, subscription accounting and failure review. Tie any physical automation savings to measured local acceptance. Continue trained human maintenance and installation through the verified transition. |
+
+The authorized work is prototype, validation and commercial design. A separately authorized manufacturer and site steward own approval to operate. The [source replay](projections/approved_forecast.csv), [physical cases](projections/single_original_departure_scope.csv), [independent study budgets](projections/independent_study_budget.csv) and [supply gaps](projections/qualified_coverage_and_gaps.csv) are inputs to those decisions.

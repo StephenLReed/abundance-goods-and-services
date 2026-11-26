@@ -1,0 +1,7 @@
+case,tenure,original_occupied_homes,scope_bowl_recurring_share,scope_full_recurring_share,bowl_and_wand_original_recurring_homes,full_fixture_original_recurring_homes
+base,own,94090946,0.042,0.004,3951820,376364
+base,rent,50664355,0.022,0.0014,1114616,70930
+central,own,94090946,0.212,0.043,19947281,4045911
+central,rent,50664355,0.126,0.02,6383709,1013287
+series_high,own,94090946,0.912,0.743,85810943,69909573
+series_high,rent,50664355,0.8,0.54,40531484,27358752
