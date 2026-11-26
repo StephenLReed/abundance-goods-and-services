@@ -1,0 +1,39 @@
+{
+  "term": {"first_year": 2030, "years": 10, "annual_hours": 8760, "discount_rate": 0.08, "owned_plant_years": 40},
+  "target_year": 2036,
+  "literal_net_gw": 15,
+  "tolerant_net_gw": 13.5,
+  "compact_production": {"mature_acceptances_per_year": 572, "workdays": 250, "factory_acceptance_workdays": 10, "campuses": 70, "high_factory_robotic_share": 0.60, "high_automatic_transport_share": 0.70, "capacity_lost_cm_gw": 1},
+  "overheads": {"working_capital_fraction": 0.075, "robotics_delay_start": 2032, "robotics_delay_years": 3, "delayed_throughput_fraction": 0.70, "delayed_additional_cost_fraction": 0.09},
+  "cases": {
+    "base": {"volume_scale": 0.60, "capital_factor": 1.20, "cost_factor": 1.10, "price_factor": 0.94},
+    "central": {"volume_scale": 1.00, "capital_factor": 1.00, "cost_factor": 1.00, "price_factor": 1.00},
+    "depicted_high": {"volume_scale": 1.00, "capital_factor": 0.76, "cost_factor": 0.94, "price_factor": 1.02},
+    "downside": {"volume_scale": 0.35, "capital_factor": 1.42, "cost_factor": 1.18, "price_factor": 0.86},
+    "robotics_delay": {"volume_scale": 1.00, "capital_factor": 1.00, "cost_factor": 1.02, "price_factor": 1.00},
+    "depicted_robotics_delay": {"volume_scale": 1.00, "capital_factor": 0.76, "cost_factor": 1.02, "price_factor": 1.02}
+  },
+  "offers": {
+    "compact": {
+      "unit_mwe": 5, "capital_per_net_kw": 9340, "setup": 2200000000, "capex_shares_by_lead_year": [0.45, 0.25, 0.20, 0.10],
+      "availability_factor_for_sales": 0.90, "billing_price_per_mwh": 135,
+      "fixed_overhead": 74000000, "fixed_unit_opex_per_kw": 170, "variable_opex_per_mwh": 33,
+      "power_reservation_per_kw_year": 0, "procured_mwh_cost": 0, "delay_exposed_fraction": 1.0,
+      "central_units": [0, 0, 0, 2, 8, 18, 30, 35, 44, 52], "depicted_units": [143, 286, 429, 572, 572, 572, 426, 0, 0, 0]
+    },
+    "large_stations": {
+      "unit_mwe": 300, "capital_per_net_kw": 10400, "setup": 1900000000, "capex_shares_by_lead_year": [0.25, 0.25, 0.20, 0.18, 0.12],
+      "availability_factor_for_sales": 0.91, "billing_price_per_mwh": 124,
+      "fixed_overhead": 64000000, "fixed_unit_opex_per_kw": 120, "variable_opex_per_mwh": 29,
+      "power_reservation_per_kw_year": 0, "procured_mwh_cost": 0, "delay_exposed_fraction": 0.60,
+      "central_units": [0, 0, 0, 1, 1, 2, 2, 3, 4, 4], "depicted_units": [0, 0, 2, 7, 10, 16, 15, 4, 5, 5]
+    },
+    "contracted": {
+      "unit_mwe": 100, "capital_per_net_kw": 820, "setup": 280000000, "capex_shares_by_lead_year": [0.60, 0.30, 0.10],
+      "availability_factor_for_sales": 0.94, "billing_price_per_mwh": 112,
+      "fixed_overhead": 38000000, "fixed_unit_opex_per_kw": 32, "variable_opex_per_mwh": 8,
+      "power_reservation_per_kw_year": 132, "procured_mwh_cost": 58, "delay_exposed_fraction": 0.25,
+      "central_units": [3, 5, 7, 9, 12, 16, 20, 26, 28, 32], "depicted_units": [8, 12, 20, 24, 28, 30, 28, 0, 0, 0]
+    }
+  }
+}
