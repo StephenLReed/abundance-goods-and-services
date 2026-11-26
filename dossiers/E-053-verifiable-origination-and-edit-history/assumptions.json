@@ -1,0 +1,81 @@
+{
+  "dollar_year": 2026,
+  "term": {
+    "first_year": 2031,
+    "operating_years": 10,
+    "discount_rate": 0.12,
+    "working_capital_fraction_of_revenue": 0.08
+  },
+  "resolution_year": 2036,
+  "classes": {
+    "images": {"annual_us_units": 1200000000},
+    "video": {"annual_us_units": 48000000},
+    "audio": {"annual_us_units": 24000000},
+    "log_stream_months": {"annual_us_units": 12000000}
+  },
+  "depicted_high_lower_bound_target": 0.90,
+  "national_cases": {
+    "base": {
+      "images": [0.48, 0.80, 0.77, 0.73],
+      "video": [0.40, 0.74, 0.66, 0.70],
+      "audio": [0.33, 0.70, 0.64, 0.62],
+      "log_stream_months": [0.43, 0.80, 0.83, 0.84]
+    },
+    "central": {
+      "images": [0.63, 0.85, 0.80, 0.80],
+      "video": [0.55, 0.82, 0.72, 0.77],
+      "audio": [0.50, 0.80, 0.70, 0.75],
+      "log_stream_months": [0.57, 0.85, 0.87, 0.90]
+    },
+    "depicted_high": {
+      "images": [0.98, 0.98, 0.99, 0.98],
+      "video": [0.98, 0.98, 0.99, 0.98],
+      "audio": [0.98, 0.98, 0.99, 0.98],
+      "log_stream_months": [0.98, 0.98, 0.99, 0.98]
+    }
+  },
+  "enterprise_cases": {
+    "base": {"churn": 0.14, "price_multiplier": 0.90, "cost_multiplier": 1.12, "new_account_multiplier": 0.62},
+    "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+    "depicted_high": {"churn": 0.08, "price_multiplier": 0.90, "cost_multiplier": 0.95, "new_account_multiplier": 1.0},
+    "downside": {"churn": 0.20, "price_multiplier": 0.78, "cost_multiplier": 1.25, "new_account_multiplier": 0.42},
+    "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.04, "new_account_multiplier": 1.0}
+  },
+  "offers": {
+    "managed_media": {
+      "us_tam": 27348, "us_sam": 7000, "export_sam": 18000,
+      "annual_us_fee": 14000, "export_price_fraction": 0.83,
+      "annual_account_cost": 3100, "acquisition_and_onboarding_cost": 4800,
+      "first_year_fixed_opex": 2100000, "fixed_opex_annual_growth": 0.09,
+      "initial_investment": 3900000, "ongoing_capex_per_active_account": 350,
+      "central_us_new": [22, 70, 140, 225, 320, 410, 515, 600, 680, 760],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.58,
+      "robot_dependent_new_account_fraction": 0.05,
+      "depicted_high_vendor_shares": {"images": 0.12, "recordings": 0.14},
+      "verified_units_per_us_account": {"images": 100000, "recordings": 10000}
+    },
+    "verified_logs": {
+      "us_tam": 260000, "us_sam": 25000, "export_sam": 45000,
+      "annual_us_fee": 25000, "export_price_fraction": 0.80,
+      "annual_account_cost": 6800, "acquisition_and_onboarding_cost": 9000,
+      "first_year_fixed_opex": 3400000, "fixed_opex_annual_growth": 0.11,
+      "initial_investment": 5700000, "ongoing_capex_per_active_account": 580,
+      "central_us_new": [30, 90, 220, 370, 550, 740, 930, 1100, 1300, 1500],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.50,
+      "robot_dependent_new_account_fraction": 0.20,
+      "depicted_high_vendor_shares": {"log_stream_months": 0.06},
+      "verified_units_per_us_account": {"log_stream_months": 120}
+    },
+    "shared_verification": {
+      "us_tam": 3000, "us_sam": 1050, "export_sam": 2500,
+      "annual_us_fee": 60000, "export_price_fraction": 0.80,
+      "annual_account_cost": 14500, "acquisition_and_onboarding_cost": 12500,
+      "first_year_fixed_opex": 1900000, "fixed_opex_annual_growth": 0.08,
+      "initial_investment": 2250000, "ongoing_capex_per_active_account": 1800,
+      "central_us_new": [10, 15, 20, 24, 31, 38, 45, 52, 58, 63],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.70,
+      "robot_dependent_new_account_fraction": 0.03,
+      "depicted_high_us_payer_target": 350
+    }
+  }
+}

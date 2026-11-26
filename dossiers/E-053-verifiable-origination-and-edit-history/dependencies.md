@@ -1,0 +1,13 @@
+# E-053 dependencies
+
+| Dependency | First capability available | Readiness or alternative |
+|---|---|---|
+| Standard claim formats and validation | C2PA and signed syslog provide existing profiles. | Two independently implemented readers agree on declared strength and scope across control fixtures. Fall back to an authentic publisher, emitter or recipient receipt with narrower facts. |
+| Authorized capture and original emitters | Commercial capture clients, synthetic origin profiles and existing log emitters. | Independently sample source anchors and reconcile the actual selected assets or scheduled stream-months. Treat unsigned legacy receipts as dated later custody. |
+| Purpose and visibility policy · E-034, E-032 and E-052 | A tiny access matrix, consent register and synthetic or consented test data suffice for pilot. | Export only justified scope and show absence of accessible evidence. Treat policy authorization and validation as distinct events. Future E-034/032 designs can use E-053 proofs to test those decisions. |
+| Independent governance · E-060 and E-041 | External assessor, separately held reference files and named legal/technical owners. | Define rule change, corrections, disputed issuer decision, withdrawal and version replay. Pilot independently with extant human sign-off. Move to shared topology only after two organizations can operate and independently settle disputes. |
+| Publisher and editor integration | Existing adapters and supported tools. | Confirm strong custody through ordinary publication, editing, export and transfer in all scoped media. Outside support, use a detachable proof where it can actually be retrieved and label the remaining gap honestly. |
+| Audit context and legal authorization · E-053 supports E-040 and E-302 | Independent in-house control data through commercial logging and capture tools. | Ensure investigator, customer and signer permissions are managed independently. Evidence records track both planned scope and observed output. Retain independent backups and regulator/auditor access where authorized. |
+| Verified operators for derivative physical work · E-133 and E-138 later | Conventional cloud and staffed equipment service. | A new automated workcell or captured action uses its own accepted emitter and independent field validation. Until then preserve software and traditional operator cases. |
+
+The [business model](business-plan.md) keeps the current digital offer available through conventional services and models slower robotics as a smaller demand and cost shock. The core receives no presumed adoption from superintelligence or automated field operations.

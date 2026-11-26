@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | Pilot ready for creator review |
+| Status | Creator approved the revised pilot on November 25, 2026 |
 | Dossier tier | A |
 | Source dossier | `dossiers/E-133-household-robot-form.md` |
 | Source SHA-256 | `2f965e8f9aab5f6ca97215d5ca274f39336e4aaf7165b0caa36e96bce969213c` |

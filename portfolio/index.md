@@ -6,7 +6,7 @@ relative to that directory and the hash of that source. Tier is the source repor
 
 Register SHA-256 `366ca9a86b5dc0971faf69f45dcb4a2f5f1f303fd9d3ee77e2fd1238ee0277fe`. Inventory SHA-256 `315204c49e2150123a68f1bafe208123088dbc07aedff12668c7585a3af09e35`.
 
-E-133 is the design pilot. There are 298 other design scaffolds and four source entries recorded as external scope. The 298 designs follow creator review of the pilot. The creator assigns Halo orbiting GPU infrastructure to SpaceX as a planning premise. E-011 and E-012 retain generic inspection and servicing. Halo optical and appearance outcomes remain observable consequences of an external fleet.
+The creator approved the revised E-133 design pilot on November 25, 2026. The remaining in-scope designs follow the [dependency sequence](sequence.md). Four source entries remain recorded as external scope. The creator assigns Halo orbiting GPU infrastructure to SpaceX as a planning premise. E-011 and E-012 retain generic inspection and servicing. Halo optical and appearance outcomes remain observable consequences of an external fleet.
 
 ## Adaptive furniture
 
@@ -84,7 +84,7 @@ E-133 is the design pilot. There are 298 other design scaffolds and four source 
 | [E-050](../dossiers/E-050-reflowed-digital-reports-and-contracts/README.md) | section-native reports and contracts | C | Scaffolded |
 | [E-051](../dossiers/E-051-permissioned-automatic-approach-doors/README.md) | authorized approach-opening doors | B | Scaffolded |
 | [E-052](../dossiers/E-052-consent-bound-cross-domain-authority/README.md) | consent-bound cross-domain authority | A | Scaffolded |
-| [E-053](../dossiers/E-053-verifiable-origination-and-edit-history/README.md) | verifiable media and digital log history | B | Scaffolded |
+| [E-053](../dossiers/E-053-verifiable-origination-and-edit-history/README.md) | verifiable media and digital log history | B | Design complete |
 
 ## Employment, prices, business and public finance
 
@@ -189,7 +189,7 @@ E-133 is the design pilot. There are 298 other design scaffolds and four source 
 
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
-| [E-133](../dossiers/E-133-household-robot-form/README.md) | household hand | A | Pilot ready for creator review |
+| [E-133](../dossiers/E-133-household-robot-form/README.md) | household hand | A | Pilot approved |
 | [E-134](../dossiers/E-134-household-robot-personal-goods/README.md) | household robot carry and delivery | B | Scaffolded |
 | [E-135](../dossiers/E-135-humanoid-household-luxury-and-identity/README.md) | rare household humanoids and identity markers | B | Scaffolded |
 | [E-136](../dossiers/E-136-humanoid-persona-continuity/README.md) | humanoid persona continuity | B | Scaffolded |
