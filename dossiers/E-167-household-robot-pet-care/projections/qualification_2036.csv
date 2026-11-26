@@ -1,0 +1,7 @@
+case,year,service_year,home_sites,independent_provider_offerings_target,same_home_core_target,expanded_home_target,controlled_walk_home_target,public_route_home_target,veterinary_validation_animals,field_exam_visits,scheduled_original_job_target,operational_scope_and_training,development,programme_cost,assumed_partner_funding,unfunded,real_discounted_cash_after_partner,peak_residual_funding
+base,2036,9,9,2,0,0,0,0,24,0,360,82200,0,666200,299790,366410,-2670085,3867050
+central,2036,7,15,2,0,0,5,0,36,5,1200,232100,0,1334600,734030,600570,-4281383,6286551
+series_high_controlled_route_and_home_check,2036,6,21,3,12,12,12,0,60,12,2376,537154,0,3109154,1896584,1212570,-9956713,14391681
+series_high_public_and_full_check,2036,6,21,3,12,12,12,7,60,12,2376,598630,0,3483630,2159851,1323779,-10891625,15743878
+series_legal_or_welfare_delay,2036,6,18,2,0,0,0,0,44,0,1296,347800,0,2525800,1490222,1035578,-8090280,11836823
+series_no_qualified_robotic_delivery,2036,6,15,3,0,0,5,0,50,6,1200,409600,0,3009600,1865952,1143648,-10257096,14666225

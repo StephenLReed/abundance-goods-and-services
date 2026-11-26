@@ -1,0 +1,7 @@
+case,first_service,home_sites_2036,independent_offerings,full_core_home_target,public_home_target,controlled_walk_home_target,indoor_other_core_sites,expanded_home_target,exam_validation_animals_target,field_vet_visits_target,scheduled_jobs_per_home_family,initial_validation_and_integration,site_cost,per_job_cost,per_exam_validation_cost,per_field_vet_cost,annual_oversight,sponsor_fraction,robot_start
+base,2028,9,2,0,0,0,9,0,24,0,20,1500000,16000,105,1850,670,440000,.45,2044
+central,2030,15,2,0,0,5,15,0,36,5,24,4100000,23500,138,2140,855,750000,.55,2035
+series_high_controlled_route_and_home_check,2031,21,3,12,0,12,21,12,60,12,24,13700000,32000,165,2800,950,1900000,.61,2033
+series_high_public_and_full_check,2031,21,3,12,7,12,21,12,60,12,24,15300000,35000,190,2900,950,2150000,.62,2033
+series_legal_or_welfare_delay,2031,18,2,0,0,0,18,0,44,0,24,9500000,31000,175,2750,895,1620000,.59,2040
+series_no_qualified_robotic_delivery,2031,15,3,0,0,5,15,0,50,6,24,14700000,36000,214,2930,1050,2060000,.62,2044

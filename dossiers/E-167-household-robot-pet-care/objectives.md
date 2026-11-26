@@ -1,0 +1,12 @@
+# Consullo Seed objectives
+
+| Stage | Accountable owner | Objective and evidence |
+|---|---|---|
+| 2027–2029 · Paid specialty work | Product and care lead | Install compatible devices in at least five willing homes. Record actual cleaned area, independently verified animal intake or two dimensions of nonclinical observations, backup effort, renewal, cost and interrupted jobs. No health or walking claim without its own gate. |
+| 2028–2031 · Controls and ordinary handling | Operator and independent animal welfare reviewer | Test lawful private route and custody with surrogates before actual eligible dogs. Validate allowed weather and conditions, single actionable stop, recoverability and safe handoff. Freeze a routine voluntary grooming procedure before contact. |
+| 2030–2034 · Validate two providers and site evidence | Operations and external auditor | Confirm independent provider control, independent original sites, privacy and prospective job schedule. In each 90-day workload count every original admitted job and every properly declined handling event. Publish accepted 30-day blocks and actual support. |
+| 2031–2036 · Core and expanded duties | Home service lead | Produce accepted field outcomes across the four task families and report optional feeding and play separately. Verify common-time same-home comparison, actual animal and consent and outcomes across intended animal profiles. |
+| 2033–2036 · Public and veterinarian-led branches | Route and veterinary authorities | Hold formal place permissions, observe at least five walks on each of two ordinary public routes per site and independently resolve variations. For home exam verify at least 30 independent reference animals, 90% disposition agreement with no missed urgent cases among at least five and one paid separately qualified visit at each of five qualifying homes. |
+| By September 2038 · Audited release | Independent evidence custodian | Clear duplicate and original evidence records, issue de-identified first outcomes and resumed schedule, report welfare and intervention, matched comparator and freeze each claimed scope. |
+
+Suspend contact, walking or referrals where the agreed physical or professional scope is lost. Start the approved staffed backup and preserve actual denied or interrupted jobs and near misses. Restore only after independent verification, further review and explicit site permission. Control unit investment through actual first-work results, takeovers and paid retained use.

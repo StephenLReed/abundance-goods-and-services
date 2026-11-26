@@ -1,0 +1,4 @@
+case,walk_pct,public_pct,groom_pct,cleanup_pct,outside_cleanup_pct,observation_pct,exam_pct,all_four_pct,same_home_pct,expanded_pct,ordered_specialty_pct,ordered_staff_pct,pair_core_share_pct
+restricted,13.68,3.557,36.56,73.6,17.664,46.4,11.136,2.806,0.505,0.87,75.811,16.892,3.569
+central,36.43,16.393,61.01,90.2,42.394,71.56,31.486,18.511,7.219,10.551,73.34,7.171,20.153
+fast,77.5,55.8,88.39,98.01,70.567,91.39,60.317,64.213,44.307,50.086,34.713,1.009,64.91
