@@ -1,0 +1,14 @@
+# E-096 · Consullo Seed AI objectives
+
+| Stage | Objective and independent acceptance evidence |
+|---|---|
+| 1 · Define scope and adjudication | Register exact clinical indications, operator independence, intended-trip eligibility, market boundaries, distance, elapsed and follow-up rules. Reconcile test denominators across independent operators and introduce escrowed linkage records. |
+| 2 · Verify base comparator | Independently qualify both campus or fixed clinical modalities and an accepted ground or conventional air cohort at matched clinical scope, 15–40 miles and scheduled timing. Record at least 1,000 medically appropriate completed transfers and independent market and operator contributions. |
+| 3 · Demonstrate ground connection | Use relocatable units in two qualifying markets. Document occupied sites, protected connections, real moves and separate utility or procedure outcomes. Obtain at least 250 earned completions per modality, with two qualifying operator parents and markets at 10% each. Keep physically distinct coverage at ground, campus and roof sites. |
+| 4 · Demonstrate actual clinical roof use | Independently commission occupied residential roof docking for both modalities. Verify the modality-specific count, utility and matched safety and follow-up for each. Include unresolved evidence and inadequate market or operator concentration tests. Score major surgery independently. |
+| 5 · Demonstrate scheduled flight timing | Audit at least 1,000 qualifying patient air completions, with two qualifying U.S. markets and operators each at 100 trips and 10%. Record scheduled readiness before dispatch and accepted handoff. Score every eligible intended start at a median of 30 minutes or less and 90th percentile of 60 or less. Replay failures, weather, fallback and crew-only records. |
+| 6 · Qualify stricter and joint branches | Resolve urgent time from dispatch with its own eligible cohort. Exercise 20-minute scheduled median and legal pilotless scope separately. Demonstrate a shared qualifying market by intersecting all three qualifying market sets. Preserve either-branch resolution and distinct overlap status. |
+| 7 · Release finance and capacity | Verify actual local payer terms, supply and staffing, replacement lead times, ground contingency and qualified ancillary savings. Compare independent annual resource cost and ten-year cash for the same service obligations. Stage deployment against signed funding and independent clinical and air readiness. |
+| 8 · Publish evidence | Reconcile 2036 cohorts to authoritative material available through September 2038. Record actual governance status and adjudicate technical failures, harm and missing data with independent release. |
+
+Use synthetic data to validate the instrumentation before clinical or dispatch deployment. Field authority, utility and safety conclusions, counts, and financing need separate primary evidence.

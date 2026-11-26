@@ -1,0 +1,17 @@
+case,service,intended_mode,total_planned_attempts,distance_eligible_intended_starts,actual_passenger_air_completed,mode_qualifying_completed,actual_ground_fallback,no_accepted_handoff,eligible_operator_parents,eligible_markets,lawful_and_staffed_scope,median_all_starts,p90_all_starts,share_over_60,median_cruise_only,both_time_gates,full_gate,median_20_sensitivity,pilotless_sensitivity
+depicted_scheduled,scheduled,evtol,1940,1940,1716,1716,197,29,2,River|Lake,True,26.59656,45.07428,0.029381,14.21139,True,True,False,False
+base_conventional,scheduled,ground,1765,1765,0,1757,0,8,2,River|Lake,True,27.31396,31.60773,0.004533,,True,True,False,False
+paired_high_ground,scheduled,ground,1940,1940,0,1932,0,8,2,River|Lake,True,33.3848,40.73675,0.004124,,False,False,False,False
+central_scheduled,scheduled,evtol,1950,1950,1498,1498,428,29,2,River|Lake,True,43.11364,86.65768,0.231795,15.31075,False,False,False,False
+urgent_air,urgent,evtol,1675,1675,1478,1478,170,29,2,River|Lake,True,50.75207,68.1043,0.12597,14.77624,False,False,False,False
+urgent_exceptionally_prepositioned,urgent,evtol,1840,1840,1628,1628,185,29,2,River|Lake,True,27.27088,44.92565,0.02663,12.5275,True,True,False,False
+fast_subcase,scheduled,evtol,1555,1555,1375,1375,154,28,2,River|Lake,True,16.58201,37.52103,0.018006,8.87786,True,True,True,False
+pilotless_subcase,scheduled,evtol,1940,1940,1716,1716,197,29,2,River|Lake,True,26.59656,45.07428,0.029381,14.21139,True,True,False,True
+pilotless_unapproved,scheduled,evtol,1940,1940,1716,1716,197,29,2,River|Lake,False,26.59656,45.07428,0.029381,14.21139,True,False,False,False
+mostly_bad_weather,scheduled,evtol,1940,1940,1427,1427,493,26,2,River|Lake,True,27.75831,73.45155,0.226289,14.27845,False,False,False,False
+no_receiving_handoff,scheduled,evtol,1940,1940,1444,1444,197,328,2,River|Lake,False,27.63432,over_threshold,0.181959,14.20769,False,False,False,False
+single_parent,scheduled,evtol,1940,1940,1716,1716,197,29,1,River|Lake,True,26.59656,45.07428,0.029381,14.21139,True,False,False,False
+thin_market,scheduled,evtol,1940,1940,1715,1715,202,24,1,River,True,26.3604,44.11301,0.024742,14.00982,True,False,False,False
+wrong_distance,scheduled,evtol,1940,0,0,0,0,0,0,,True,over_threshold,over_threshold,,,False,False,False,False
+medic_only,scheduled,evtol,1940,1940,0,0,197,1940,0,,True,over_threshold,over_threshold,1.0,,False,False,False,False
+incompatible_acuity,scheduled,evtol,1940,1940,1716,1716,197,29,2,River|Lake,False,26.59656,45.07428,0.029381,14.21139,True,False,False,False
