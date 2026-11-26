@@ -1,0 +1,7 @@
+fixture,gross_loss_share,qualifying_industries,qualifying_divisions,observed_months,u3_mean_lower,u3_mean_upper,leading_attribution_lower,leading_attribution_upper,alternate_attribution_point,gross_route,raw_u3,attribution,unemployment_route,union
+both_pass,0.048,5,6,24,0.086,0.086,0.021,0.029,0.022,pass,pass,pass,pass,pass
+gross_resolves_union,0.045,5,7,23,0.079292,0.082625,0.015,0.029,0.022,pass,unresolved,unresolved,unresolved,pass
+raw_recession_only,0.026,4,4,24,0.089,0.089,0.006,0.016,0.01,fail,pass,fail,fail,fail
+credible_designs_disagree,0.043,4,7,24,0.089,0.089,0.021,0.029,0.016,fail,pass,unresolved,unresolved,unresolved
+missing_month_can_flip,0.039,5,6,23,0.078733,0.081858,0.021,0.033,0.024,fail,unresolved,pass,unresolved,unresolved
+national_layoff_coverage_missing,,5,6,24,0.073,0.073,0.01,0.016,0.014,unresolved,fail,fail,fail,unresolved

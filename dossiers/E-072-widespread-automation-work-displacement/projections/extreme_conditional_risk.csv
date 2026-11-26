@@ -1,0 +1,4 @@
+case,conditional_on_early_e037_and_50m_qualified_world_worksite_output,sufficient_net_employment_drop,job_search_and_recall_given_loss,duration_given_qualifying_month,chance_one_75pct_month,chance_75pct_24_month_mean
+slower,True,0.005,0.05,0.15,0.00025,3.75e-05
+central,True,0.025,0.12,0.25,0.003,0.00075
+faster,True,0.1,0.35,0.45,0.035,0.01575

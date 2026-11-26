@@ -1,0 +1,7 @@
+case,unique_direct_losses_m,other_search_per_month_m,direct_share_average_employment,u3_24_month_mean,u3_counterfactual,difference_pp,last_month_added_search_m,last_month_added_exits_m,last_month_employment_m,extra_annual_log_points_at_fixed_output
+incremental,0.9,0.012,0.005383,0.044493,0.044,0.04934,0.08527,0.03627,167.17846,0.0109
+uneven,3.8,0.044,0.02283,0.047792,0.044,0.37922,0.66141,0.48546,166.15313,0.10318
+broad_absorption,7.7,0.09,0.046372,0.049523,0.044,0.55235,0.94898,0.65568,165.69534,0.14457
+broad_persistent,10.5,0.26,0.064606,0.066875,0.044,2.28755,4.13,2.96761,160.20239,0.65026
+severe_mismatch,16,0.52,0.10305,0.106887,0.044,6.28867,12.16362,7.72104,147.41534,1.89802
+depicted,15.639604,0.560873,0.1,0.1,0.044,5.6,10.48126,6.74953,150.06922,1.63038

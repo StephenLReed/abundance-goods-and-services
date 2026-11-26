@@ -1,0 +1,12 @@
+fixture_person,month,residence_at_cutoff,principal_sector,observed_cause,attachment,evidence,adds_unique_loss,adds_principal_job_loss_for_breadth
+p2,2034-02,inside,R,direct_automation,ongoing,E101,False,False
+p8,2034-11,outside,nonprincipal,direct_automation,ongoing,E130,True,False
+p1,2034-12,outside,P,direct_automation,ongoing,E113,True,True
+p4,2035-01,outside,S,direct_automation,fixed_term_end,E123,False,False
+p5,2035-01,outside,R,direct_automation,temporary_suspension,E124,False,False
+p1,2035-02,outside,P,direct_automation,ongoing,E112,False,False
+p2,2035-04,outside,P,direct_automation,ongoing,E128,True,True
+p3,2035-06,outside,P,possible,ongoing,E116,False,False
+p8,2035-11,outside,R,direct_automation,ongoing,E131,False,True
+p6,2036-08,outside,R,direct_automation,ongoing,E126,True,True
+p7,2036-10,outside,S,direct_automation,ongoing,E127,False,False

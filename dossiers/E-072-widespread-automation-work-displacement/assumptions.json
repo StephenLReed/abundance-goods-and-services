@@ -1,0 +1,59 @@
+{
+  "first_year": 2031,
+  "last_year": 2040,
+  "target_year": 2036,
+  "discount_rate": 0.12,
+  "appropriation_reserve": 0.12,
+  "public_federal_share": 0.60,
+  "labor_force_m": 175,
+  "baseline_u3": 0.044,
+  "depicted_gross_floor": 0.10,
+  "depicted_average_u3": 0.10,
+  "annual_service_demand_ramp": [0.18, 0.32, 0.55, 1, 1, 1, 0.81, 0.72, 0.65, 0.60],
+  "response_paths": {
+    "incremental": {"unique_direct_m": 0.9, "enter_search": 0.40, "exit_immediate": 0.05, "new_search_m": 0.012, "find_work": 0.24, "leave_search": 0.018, "regain_work": 0.070},
+    "uneven": {"unique_direct_m": 3.8, "enter_search": 0.60, "exit_immediate": 0.13, "new_search_m": 0.044, "find_work": 0.14, "leave_search": 0.022, "regain_work": 0.045},
+    "broad_absorption": {"unique_direct_m": 7.7, "enter_search": 0.52, "exit_immediate": 0.09, "new_search_m": 0.09, "find_work": 0.19, "leave_search": 0.022, "regain_work": 0.050},
+    "broad_persistent": {"unique_direct_m": 10.5, "enter_search": 0.69, "exit_immediate": 0.14, "new_search_m": 0.26, "find_work": 0.085, "leave_search": 0.025, "regain_work": 0.026},
+    "severe_mismatch": {"unique_direct_m": 16, "enter_search": 0.76, "exit_immediate": 0.18, "new_search_m": 0.52, "find_work": 0.04, "leave_search": 0.024, "regain_work": 0.018},
+    "depicted": {"enter_search": 0.74, "exit_immediate": 0.16, "find_work": 0.055, "leave_search": 0.025, "regain_work": 0.022}
+  },
+  "service_cases": {
+    "base": {"macro": "incremental", "intake_scale": 0.68, "cost": 1.10, "automation": 2039},
+    "central": {"macro": "uneven", "intake_scale": 1, "cost": 1, "automation": 2037},
+    "depicted_high": {"macro": "depicted", "intake_scale": 1, "cost": 1, "automation": 2033},
+    "depicted_high_funded": {"macro": "depicted", "intake_scale": 1, "cost": 1, "automation": 2033, "expand": true},
+    "late_robotics": {"macro": "uneven", "intake_scale": 0.90, "cost": 1.12, "automation": 2041},
+    "downside": {"macro": "broad_persistent", "intake_scale": 1.20, "cost": 1.25, "automation": 2041, "fiscal_share": 0.65}
+  },
+  "offers": {
+    "public_observatory": {
+      "public": true, "service_unit": "state_or_dc_feed", "addressable_units": 51, "reach": 1, "initial": 9800000,
+      "fixed": 5400000, "fixed_growth": 0.045, "variable_before": 285000, "variable_after": 185000,
+      "admin_per_new_permanent_unit": 145000, "benefit_per_unit": 0, "delivery_after": 0,
+      "capacity_before": 18, "first_after_capacity": 26, "capacity_growth": 1.35, "capacity_limit": 51, "extra_slot_capex": 130000,
+      "fee_per_active": 0, "outcome_fee": 0
+    },
+    "work_sharing": {
+      "public": true, "service_unit": "at_risk_worker_spell", "addressable_units": 0, "reach": 0.112,
+      "initial": 18000000, "fixed": 8500000, "fixed_growth": 0.07, "variable_before": 220, "variable_after": 145,
+      "admin_per_new_permanent_unit": 6, "benefit_per_unit": 1680, "delivery_after": 0,
+      "capacity_before": 125000, "first_after_capacity": 180000, "capacity_growth": 1.5, "capacity_limit": 1500000,
+      "extra_slot_capex": 65, "fee_per_active": 0, "outcome_fee": 0
+    },
+    "reemployment_and_bridge": {
+      "public": true, "service_unit": "displaced_worker_enrollment", "addressable_units": 0, "reach": 0.165,
+      "initial": 23000000, "fixed": 13000000, "fixed_growth": 0.075, "variable_before": 1000, "variable_after": 680,
+      "admin_per_new_permanent_unit": 12, "benefit_per_unit": 1260, "delivery_after": 0.15,
+      "capacity_before": 110000, "first_after_capacity": 165000, "capacity_growth": 1.55, "capacity_limit": 1850000,
+      "extra_slot_capex": 105, "fee_per_active": 0, "outcome_fee": 0
+    },
+    "employer_redeployment": {
+      "public": false, "service_unit": "employer_funded_worker", "addressable_units": 0, "reach": 0.065,
+      "initial": 4200000, "fixed": 2600000, "fixed_growth": 0.10, "variable_before": 760, "variable_after": 490,
+      "admin_per_new_permanent_unit": 35, "benefit_per_unit": 0, "delivery_after": 0.57,
+      "capacity_before": 68000, "first_after_capacity": 105000, "capacity_growth": 1.65, "capacity_limit": 1000000,
+      "extra_slot_capex": 110, "fee_per_active": 840, "outcome_fee": 750
+    }
+  }
+}

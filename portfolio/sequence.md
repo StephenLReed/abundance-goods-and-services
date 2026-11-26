@@ -35,4 +35,6 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 
 [E-158 funded baseline fleet](../dossiers/E-158-state-issued-baseline-household-fleet/README.md) uses E-133 hardware, verified inclusive entitlement and independent procurement evidence. Keep public commitment, actual effective supply, achieved repeat use and incremental adoption separate.
 
-Next design [E-072 widespread automation work displacement](../dossiers/E-072-widespread-automation-work-displacement/README.md) using E-037 capability, E-133/E-224 deployment, and E-158's dated entitlement and financing exposure. Route comparable employment and household-income measures into the policy and commercial demand designs. The [portfolio index](index.md) retains the full scope and progress.
+[E-072 widespread automation work displacement](../dossiers/E-072-widespread-automation-work-displacement/README.md) separates distinct losses, hours, exits and net search, and prices measurement and transition programs. Its 75% U-3 stress is distinct from the depicted high and from funded household access.
+
+Next design [E-073 industrial-site displacement](../dossiers/E-073-industrial-site-displacement/README.md) using E-072's worker accounting, E-224's demonstration and E-138's independent actuation safety. Local operating changes will supply observed inputs for later comparisons of real output and household resources. The [portfolio index](index.md) retains the full scope and progress.
