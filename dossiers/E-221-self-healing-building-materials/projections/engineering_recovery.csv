@@ -1,0 +1,6 @@
+pristine_index,damaged_index,healed_index,baseline_loss_fraction,fraction_of_lost_property_restored,clears_numeric_gate_for_one_property
+100,60,85,0.4,0.625,False
+100,60,92,0.4,0.8,True
+100,75,90,0.25,0.6,False
+100,75,95,0.25,0.8,True
+100,95,99,0.05,0.8,False

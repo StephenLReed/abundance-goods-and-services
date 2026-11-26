@@ -1,0 +1,4 @@
+case,enabling_weight,ordinary_sealing_pct,biological_pct,nonliving_pct,both_mechanisms_pct,repeat_pct,repeat_biological_pct,installed_50_pct,safe_structural_pct,substantial_regrowth_pct,external_repair_ordered_pct
+limited,0.29,43.44,12.9534,35.47717,4.99057,7.19703,2.3624,6.0423,2.6532,0.04241,52.9604
+central,0.57,75.52,40.8562,58.72522,24.06142,28.0124,15.43788,24.3412,13.81129,0.78442,23.77197
+strong,0.77,92.558,72.38018,71.57141,51.39359,62.62244,46.69346,56.8993,43.94635,9.72222,7.30292

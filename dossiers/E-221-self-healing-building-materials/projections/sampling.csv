@@ -1,0 +1,6 @@
+raw_original_cracks,joint_initial_and_durable_successes,independent_project_blocks,selected_within_project_correlation,approx_effective_n,wilson_illustrative_lower,reference_bound_clears_90_pct
+30,29,3,0,30.0,0.863596,False
+30,30,3,0.05,20.6897,0.884355,False
+90,89,9,0.05,62.069,0.938873,True
+120,114,12,0.1,63.1579,0.883631,False
+150,147,15,0.05,103.4483,0.942287,True
