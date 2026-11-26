@@ -145,7 +145,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
-| [E-099](../dossiers/E-099-vance-field-solar-build/README.md) | Vance Field photovoltaic build | A | Scaffolded |
+| [E-099](../dossiers/E-099-vance-field-solar-build/README.md) | Vance Field photovoltaic build | A | Design complete |
 | [E-100](../dossiers/E-100-vance-field-firm-power/README.md) | Vance Field firm solar power | A | Scaffolded |
 | [E-101](../dossiers/E-101-vance-field-reactor-fleet/README.md) | Vance Field container reactors | A | Scaffolded |
 | [E-102](../dossiers/E-102-vance-field-compute-load/README.md) | Vance Field compute campuses | A | Scaffolded |
