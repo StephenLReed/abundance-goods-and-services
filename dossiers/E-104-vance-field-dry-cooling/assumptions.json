@@ -1,0 +1,52 @@
+{
+  "term": {"first_year": 2030, "years": 10, "discount_rate": 0.10, "working_capital_fraction": 0.11, "life_years": 20},
+  "target_year": 2036,
+  "fleet_timing": {"revised_target_year_sites_by_june": 5, "revised_peak_annual_campus_rate": 15, "sites_moved_from_2036_into_2033_35": 3},
+  "weather": {
+    "checkpoint": "checkpoints/2026-11-24-r2-vance-field-dry-cooling/snapshot",
+    "script": "analysis/vance-field-dry-cooling-weather.py",
+    "sha256": "24850d510e891e6bd74032be52a84a309321e3f9c3a50667ac4ccfddcb43956b",
+    "station_inputs_sha256": "bdd64c16ee2954a1df234e43888822b749d18abfd8ad30729ef3cefffc5fb6a5",
+    "approach_k": 5, "loop_rise_k": 12, "climate_stress_k": 2, "water_mj_per_l": 2.43, "cycles_of_concentration": 5,
+    "electric_rate_per_mwh": 70, "water_price_per_thousand_l": 2.5
+  },
+  "national": {
+    "no_tower_june_west_texas": {"base": 2, "central": 5, "depicted_high": 70},
+    "hybrid_june_west_texas": {"base": 3, "central": 7, "comparator_high": 50}
+  },
+  "cases": {
+    "base": {"volume_scale": 0.57, "price": 0.94, "cost": 1.09, "service_penetration": 0.59},
+    "central": {"volume_scale": 1.0, "price": 1.0, "cost": 1.0, "service_penetration": 0.74},
+    "depicted_high": {"volume_scale": 1.0, "price": 0.93, "cost": 0.93, "service_penetration": 0.81},
+    "downside": {"volume_scale": 0.32, "price": 0.86, "cost": 1.19, "service_penetration": 0.48},
+    "robotics_delay": {"volume_scale": 1.0, "price": 1.0, "cost": 1.0, "service_penetration": 0.72},
+    "depicted_robotics_delay": {"volume_scale": 1.0, "price": 0.93, "cost": 0.93, "service_penetration": 0.78}
+  },
+  "robotics_delay": {"first_year": 2032, "years": 3, "throughput": 0.72, "overhead": 0.075},
+  "offers": {
+    "dry_with_chiller": {
+      "warm_supply_c": 45, "warm_fraction": 0.85, "cool_supply_c": 32, "cop": 4, "summer_design_cop": 3,
+      "thermal_trim_capacity_gw": 0.75, "wet_share_of_trim": 0,
+      "installed_price": 980000000, "delivery_cost": 793000000, "maintenance_fee": 28000000, "maintenance_cost": 17500000,
+      "first_year_fixed_overhead": 36000000, "annual_fixed_growth": 0.10, "setup": 155000000,
+      "central_installations": [0, 0, 1, 1, 2, 2, 3, 4, 5, 6], "depicted_installations": [1, 1, 2, 2, 3, 4, 5, 5, 6, 7],
+      "series_share": 0.20
+    },
+    "warm_fluid_only": {
+      "warm_supply_c": 52, "warm_fraction": 1.0, "cool_supply_c": 32, "cop": 0, "summer_design_cop": 0,
+      "thermal_trim_capacity_gw": 0, "wet_share_of_trim": 0,
+      "installed_price": 810000000, "delivery_cost": 708000000, "maintenance_fee": 22000000, "maintenance_cost": 15600000,
+      "first_year_fixed_overhead": 41000000, "annual_fixed_growth": 0.095, "setup": 195000000,
+      "central_installations": [0, 0, 0, 1, 1, 2, 2, 3, 4, 4], "depicted_installations": [0, 1, 1, 2, 3, 4, 5, 5, 6, 6],
+      "series_share": 0.18
+    },
+    "hybrid": {
+      "warm_supply_c": 45, "warm_fraction": 0.85, "cool_supply_c": 32, "cop": 4, "summer_design_cop": 3,
+      "thermal_trim_capacity_gw": 0.78, "wet_share_of_trim": 0.96,
+      "installed_price": 870000000, "delivery_cost": 719000000, "maintenance_fee": 32000000, "maintenance_cost": 21200000,
+      "first_year_fixed_overhead": 31500000, "annual_fixed_growth": 0.10, "setup": 121000000,
+      "central_installations": [0, 1, 1, 2, 3, 3, 3, 4, 5, 6], "depicted_installations": [1, 1, 1, 2, 3, 4, 5, 6, 6, 7],
+      "series_share": 0.26
+    }
+  }
+}

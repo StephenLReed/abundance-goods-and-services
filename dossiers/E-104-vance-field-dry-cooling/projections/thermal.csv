@@ -1,0 +1,7 @@
+offer,temperature_shift_k,usable_observations,summer_hours,unmet_without_trim_hours,thermal_trim_gwh_per_year_per_gw_heat,summer_trim_heat_share,peak_thermal_trim_mw,trim_electric_gwh_per_year,peak_trim_electric_mw,max_base_heat_within_1gw_meter_mw,evaporative_makeup_million_l_year,owner_trim_electric_plus_water_cost
+dry_with_chiller,0,78659,26274,18574,121.215,0.034086,504.1667,30.3037,168.0556,856.1237,0.0,2121262
+dry_with_chiller,2,78659,26274,23300,185.4863,0.050722,645.8333,46.3716,215.2778,822.8571,0.0,3246010
+warm_fluid_only,0,78659,26274,0,0.0,0.0,0.0,0,0,1000.0,0.0,0
+warm_fluid_only,2,78659,26274,0,0.0,0.0,0.0,0,0,1000.0,0.0,0
+hybrid,0,78659,26274,18574,121.215,0.034086,504.1667,1.2121,6.7222,993.3227,215.4933,623584
+hybrid,2,78659,26274,23300,185.4863,0.050722,645.8333,1.8549,8.6111,991.4624,329.7534,954224
