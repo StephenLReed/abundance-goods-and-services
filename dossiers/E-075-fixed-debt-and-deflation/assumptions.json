@@ -1,0 +1,51 @@
+{
+  "original_households": 18000000,
+  "fixture_households": 3600,
+  "cash_gate": 0.10,
+  "cpi_ceiling": 0.90,
+  "cohort_floor": 1000000,
+  "scenarios": {
+    "base": {"cpi_ratio": 1.10, "core_goods_ratio": 1.02, "income_change": 0.102, "essentials_ratio": 1.09, "collateral_ratio": 1.07},
+    "central": {"cpi_ratio": 1.08, "core_goods_ratio": 0.96, "income_change": 0.062, "essentials_ratio": 1.04, "collateral_ratio": 1.04},
+    "selective_goods": {"inherit": "central", "core_goods_ratio": 0.92},
+    "cash_squeeze": {"inherit": "central", "income_change": -0.142, "collateral_ratio": 0.89, "attrition_scale": 1.12},
+    "depicted_high": {"cpi_ratio": 0.88, "core_goods_ratio": 0.74, "income_change": -0.115, "essentials_ratio": 0.94, "collateral_ratio": 0.85, "attrition_scale": 1.26},
+    "high_price_only": {"inherit": "depicted_high", "income_change": 0.015},
+    "high_missing_cpi": {"inherit": "depicted_high", "missing_month": "2036-03"},
+    "high_official_reconstruction": {"inherit": "high_missing_cpi", "official_reconstruction": true},
+    "high_contract_coverage_gap": {"inherit": "depicted_high", "contract_unknown_rate": 0.93},
+    "high_unjoined_income": {"inherit": "depicted_high", "cash_unknown_rate": 0.48},
+    "high_collateral_stress": {"inherit": "depicted_high", "collateral_ratio": 0.70},
+    "high_continuity_loss": {"inherit": "depicted_high", "attrition_scale": 1.98},
+    "high_cash_bridge": {"inherit": "depicted_high", "bridge_active": true}
+  },
+  "transition_probabilities": {
+    "refinance": 0.128, "modify": 0.064, "prepay_or_sale": 0.092,
+    "maturity": 0.049, "foreclosure": 0.023, "household_exit": 0.029,
+    "second_contract_changes": 0.077, "temporary_terms_change": 0.027
+  },
+  "bridge": {"per_month": 350, "months": 6, "takeup": 0.60, "capacity": 0.92, "max_baseline_cash": 85000},
+  "public": {
+    "first_year": 2031, "years": 10, "discount": 0.04, "reserve": 0.12,
+    "plans": {
+      "base_observatory": {"scenario": "base", "capacity": 0.36, "base_admin": 16000000, "link_cost": 4.5, "field_fraction": 0.006, "staff_field": 136, "robot_field": 111, "robot_year": 2040, "startup": 46000000, "annual_funds_2036": 43000000},
+      "central_joined_registry": {"scenario": "central", "capacity": 0.69, "base_admin": 21000000, "link_cost": 3, "field_fraction": 0.005, "staff_field": 136, "robot_field": 111, "robot_year": 2038, "startup": 72000000, "annual_funds_2036": 71000000},
+      "depicted_high_monitoring": {"scenario": "depicted_high", "capacity": 0.92, "base_admin": 29000000, "link_cost": 2.75, "field_fraction": 0.007, "staff_field": 136, "robot_field": 111, "robot_year": 2035, "startup": 98000000, "annual_funds_2036": 88000000},
+      "high_targeted_bridge": {"inherit": "depicted_high_monitoring", "scenario": "high_cash_bridge", "startup": 135000000, "fund_bridge": true, "base_admin": 42000000, "annual_funds_2036": 1850000000},
+      "high_bridge_robotics_delay": {"inherit": "high_targeted_bridge", "robot_year": 2042},
+      "high_bridge_appropriation_stress": {"inherit": "high_targeted_bridge", "annual_funds_2036": 1250000000, "link_cost": 3.75}
+    }
+  },
+  "vendor": {
+    "term": {"first_year": 2031, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+    "offer": {"us_tam": 2200, "us_sam": 930, "export_sam": 1400, "annual_us_fee": 142000, "export_price_fraction": 0.84, "annual_account_cost": 42000, "acquisition_and_onboarding_cost": 58000, "first_year_fixed_opex": 3900000, "fixed_opex_annual_growth": 0.08, "initial_investment": 7800000, "ongoing_capex_per_active_account": 4200, "central_us_new": [8,16,27,40,57,74,91,110,127,146], "export_open_year": 5, "export_new_fraction_of_us": 0.25, "robot_dependent_new_account_fraction": 0.03},
+    "high_target": 330,
+    "cases": {
+      "base": {"churn": 0.15, "price_multiplier": 0.90, "cost_multiplier": 1.06, "new_account_multiplier": 0.62},
+      "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+      "depicted_high": {"churn": 0.08, "price_multiplier": 0.96, "cost_multiplier": 0.95, "new_account_multiplier": 1.0},
+      "downside": {"churn": 0.22, "price_multiplier": 0.82, "cost_multiplier": 1.18, "new_account_multiplier": 0.43},
+      "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.05, "new_account_multiplier": 1.0}
+    }
+  }
+}
