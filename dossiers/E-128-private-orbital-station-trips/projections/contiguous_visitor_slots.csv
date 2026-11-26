@@ -1,0 +1,5 @@
+layout,nominal_free_visitor_port_days,longest_contiguous_free_span,compatible_sixteen_day_visit_blocks
+one_empty_compatible_visitor_port,365,365,22
+other_traffic_reserved_in_two_contiguous_blocks,130,87,7
+same_reserved_days_with_no_contiguous_16_day_window,130,15,0
+escape_occupies_the_only_compatible_port,0,0,0

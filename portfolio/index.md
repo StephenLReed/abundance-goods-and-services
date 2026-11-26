@@ -179,7 +179,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-125](../dossiers/E-125-integrated-electric-mountain-bike/README.md) | integrated electric mountain bike | C | Design complete |
 | [E-126](../dossiers/E-126-autonomous-water-ski-tow-and-spotting/README.md) | autonomous water-ski tow and spotting | B | Design complete |
 | [E-127](../dossiers/E-127-drone-ski-lift-and-heritage-chairlifts/README.md) | passenger drone ski lift and heritage chairlift | B | Design complete |
-| [E-128](../dossiers/E-128-private-orbital-station-trips/README.md) | private orbital station trips | B | Scaffolded |
+| [E-128](../dossiers/E-128-private-orbital-station-trips/README.md) | private orbital station trips | B | Design complete |
 | [E-129](../dossiers/E-129-wearable-fins-for-cabin-steering/README.md) | wearable cabin steering fins | C | Scaffolded |
 | [E-130](../dossiers/E-130-wrist-reel-microgravity-recovery/README.md) | wrist reel microgravity recovery | C | Scaffolded |
 | [E-131](../dossiers/E-131-ringball-in-microgravity/README.md) | Ringball with sensor officiating | C | Scaffolded |

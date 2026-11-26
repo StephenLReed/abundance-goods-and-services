@@ -1,0 +1,43 @@
+source_track,event,likelihood_pct
+constrained,Station ready and compatible transport,36.48
+constrained,At least one paid discretionary station visit,18.605
+constrained,"Repeat paid station service, four guests",3.751
+constrained,Repeat service with four personally paying guests,2.063
+constrained,Repeat at a post-ISS commercial station,3.188
+constrained,Repeat with qualifying seats at $25m or less on both flights,0.375
+constrained,Repeat with qualifying seats at $10m or less on both flights,0.068
+constrained,Repeat with qualifying seats at $2m or less on both flights,0.003
+constrained,"Paid station visit below repeat threshold, ordered",14.854
+constrained,"Paid discretionary free flight with no station visit, ordered",32.558
+constrained,None of the ordered orbital pathways,48.837
+constrained,Repeat share of repeat vs free-flight ordered pair,10.33
+constrained,Full E-009 Halo with two completed privileged guest visits,0.15
+constrained,Full E-009 Halo with repeat paid guest service,0.03
+central,Station ready and compatible transport,64.08
+central,At least one paid discretionary station visit,46.804
+central,"Repeat paid station service, four guests",20.641
+central,Repeat service with four personally paying guests,14.036
+central,Repeat at a post-ISS commercial station,18.989
+central,Repeat with qualifying seats at $25m or less on both flights,5.573
+central,Repeat with qualifying seats at $10m or less on both flights,1.56
+central,Repeat with qualifying seats at $2m or less on both flights,0.14
+central,"Paid station visit below repeat threshold, ordered",26.163
+central,"Paid discretionary free flight with no station visit, ordered",32.982
+central,None of the ordered orbital pathways,20.214
+central,Repeat share of repeat vs free-flight ordered pair,38.493
+central,Full E-009 Halo with two completed privileged guest visits,1.5
+central,Full E-009 Halo with repeat paid guest service,0.4
+fast,Station ready and compatible transport,86.45
+fast,At least one paid discretionary station visit,75.557
+fast,"Repeat paid station service, four guests",53.313
+fast,Repeat service with four personally paying guests,44.25
+fast,Repeat at a post-ISS commercial station,51.714
+fast,Repeat with qualifying seats at $25m or less on both flights,26.657
+fast,Repeat with qualifying seats at $10m or less on both flights,11.462
+fast,Repeat with qualifying seats at $2m or less on both flights,2.063
+fast,"Paid station visit below repeat threshold, ordered",22.244
+fast,"Paid discretionary free flight with no station visit, ordered",19.799
+fast,None of the ordered orbital pathways,4.644
+fast,Repeat share of repeat vs free-flight ordered pair,72.92
+fast,Full E-009 Halo with two completed privileged guest visits,8.75
+fast,Full E-009 Halo with repeat paid guest service,2.5

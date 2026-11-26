@@ -1,0 +1,13 @@
+offer,case,year,commercial_year,us_active_accounts,foreign_active_accounts,gross_receipts,outlay_before_working_capital,net_cash,peak_external_cash,npv_as_of_2027,ten_year_full_term_npv_2027,ten_year_peak_external_cash
+flight_readiness_and_private_payment_attestation,base,2036,8,4,5,7908600,6313000,1541269,9841897,-7169155,-6270283,9841897
+flight_readiness_and_private_payment_attestation,central,2036,8,8,9,15260000,9618800,5530320,7884780,1787831,5247034,7884780
+flight_readiness_and_private_payment_attestation,market_expansion,2036,8,19,22,36489600,19397378,16826110,6538350,27838565,37801816,6538350
+flight_readiness_and_private_payment_attestation,delayed_station_weak_bookings,2036,5,5,6,9281400,7889000,1289282,12709789,-8899815,-7387030,12709789
+flight_readiness_and_private_payment_attestation,central_delayed_robotics,2036,8,8,9,15260000,9970400,5178720,8179230,790076,4049715,8179230
+flight_readiness_and_private_payment_attestation,expansion_delayed_robotics,2036,8,19,22,36489600,21960600,14262888,7328700,20995257,29487911,7328700
+orbital_slot_and_return_capacity_assurance,base,2036,7,3,4,18134900,13792300,4178989,19794630,-12813800,-8829916,19794630
+orbital_slot_and_return_capacity_assurance,central,2036,7,6,7,34360000,21391600,12634500,16220730,3491496,14957158,16220730
+orbital_slot_and_return_capacity_assurance,market_expansion,2036,7,14,17,81148800,44348668,36156322,13752375,46083248,78389167,13752375
+orbital_slot_and_return_capacity_assurance,delayed_station_weak_bookings,2036,4,4,5,22096800,18319500,3466773,24280908,-15955139,-9550459,24280908
+orbital_slot_and_return_capacity_assurance,central_delayed_robotics,2036,7,6,7,34360000,22258300,11767800,16853805,1549783,12464330,16853805
+orbital_slot_and_return_capacity_assurance,expansion_delayed_robotics,2036,7,14,17,81148800,50377800,30127190,15456352,32507096,60011530,15456352
