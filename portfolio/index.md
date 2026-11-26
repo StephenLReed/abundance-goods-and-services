@@ -53,7 +53,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 |---|---|---|---|
 | [E-025](../dossiers/E-025-humanoid-jump-shot/README.md) | humanoid beats matched human jump-shot benchmark | A | Design complete |
 | [E-026](../dossiers/E-026-networked-camera-jump-shots/README.md) | networked view improves humanoid jump shots | A | Design complete |
-| [E-027](../dossiers/E-027-competitive-jump-shot-transfer/README.md) | competitive jump-shot transfer | B | Scaffolded |
+| [E-027](../dossiers/E-027-competitive-jump-shot-transfer/README.md) | competitive jump-shot transfer | B | Design complete |
 
 ## Ambient intelligence, institutions and privacy
 

@@ -1,0 +1,12 @@
+event,central_percent,reported_low_percent,reported_high_percent
+e025_recreational_and_trained,53.55,19.28,80.9
+moving_open,39.65,9.94,71.25
+live_noncontact_guard,20.99,3.31,51.51
+guarded_two_seconds,13.7,2.01,35.98
+guarded_and_scrimmage,8.52,0.75,31.85
+elite_same_unit,3.54,0.32,13.45
+matched_human_fallback_ordered,75.06,47.52,86.05
+guarded_given_si_by_2030,43.91,8.57,78.88
+guarded_without_si_by_2030,16.47,2.86,37.42
+robot_share_in_ordered_comparison,21.86,3.7,52.01
+central_elite_under_unknown_overlap,3.54,0.64,7.61
