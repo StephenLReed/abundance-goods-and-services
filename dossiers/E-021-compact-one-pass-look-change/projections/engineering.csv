@@ -1,0 +1,16 @@
+kind,condition,unit,value
+optical_sensitivity,old/new contrast 0.15 under linear mixing,effective old optical fraction,0.133333
+optical_sensitivity,old/new contrast 0.25 under linear mixing,effective old optical fraction,0.08
+optical_sensitivity,old/new contrast 0.5 under linear mixing,effective old optical fraction,0.04
+optical_sensitivity,old/new contrast 0.8 under linear mixing,effective old optical fraction,0.025
+serial_clearance_budget,"3 s total, 2.5 s fresh placement, 0.8 s checks and settling",seconds remaining,-0.3
+serial_clearance_budget,"5 s total, 2.5 s fresh placement, 0.8 s checks and settling",seconds remaining,1.7
+serial_clearance_budget,"60 s total, 2.5 s fresh placement, 0.8 s checks and settling",seconds remaining,56.7
+serial_clearance_budget,"180 s total, 2.5 s fresh placement, 0.8 s checks and settling",seconds remaining,176.7
+independent_seven_site_recovery_reference,each region success probability 0.9,fraction,0.4782969
+independent_seven_site_recovery_reference,each region success probability 0.97,fraction,0.8079828
+independent_seven_site_recovery_reference,each region success probability 0.99,fraction,0.9320653
+loaded_headroom,net new module mass 8 g on 321 g bare reference,grams remaining of 350 g,21
+loaded_headroom,net new module mass 12 g on 321 g bare reference,grams remaining of 350 g,17
+loaded_headroom,net new module mass 21 g on 321 g bare reference,grams remaining of 350 g,8
+loaded_headroom,net new module mass 27 g on 321 g bare reference,grams remaining of 350 g,2

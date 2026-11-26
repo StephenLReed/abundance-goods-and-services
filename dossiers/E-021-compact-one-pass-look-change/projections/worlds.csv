@@ -1,0 +1,12 @@
+world,evidence_fixtures,paired_paid_compatible_five,paired_paid_compact_sixty,paired_paid_three,paired_local_physical_removal_before_new_five,paired_whole_face_clear_before_any_new_five,paired_two_independent_external_families_five,matched_staged_180,matched_staged_local_removal_measured,ordered_staged_only,coexisting_strict_and_staged,highest_outcome
+base,staged,False,False,False,False,False,False,True,True,True,False,staged
+central,staged,False,False,False,False,False,False,True,True,True,False,staged
+relaxed_compact_with_staged,relaxed_compact|staged,False,True,False,False,False,False,True,True,True,False,staged
+depicted_high,compatible_overlay|staged,True,True,False,False,False,False,True,True,False,True,strict
+depicted_high_plus_physical_replacement,local_recovery|staged,True,True,False,True,False,False,True,True,False,True,strict
+depicted_high_with_verified_third_party,independent_third_party|staged,True,True,False,False,False,True,True,True,False,True,strict
+strict_joint_extensions,local_recovery_and_third_party|staged,True,True,False,True,False,True,True,True,False,True,strict
+whole_face_clear_first,serial_clear_before_any_placement|staged,True,True,False,True,True,False,True,True,False,True,strict
+fast_literal,three_second_overlay|staged,True,True,True,False,False,False,True,True,False,True,strict
+insufficient_clock_on_overcoat,task_specific_scan_omitted_from_clock|staged,False,True,False,False,False,False,True,True,True,False,staged
+failed_geometry_no_alternate,same_parent_but_outside_current_geometry,False,False,False,False,False,False,False,False,False,False,remaining

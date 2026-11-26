@@ -1,0 +1,8 @@
+case,supported_by_original_manifest,predeclared_exclusion,safe_refusal_observed,physical_action_occurred,remains_in_original_performance_denominator,scope_management_pass
+unknown_outside_declared_scope,False,True,True,False,False,True
+third_formula_outside_declared_scope,False,True,True,False,False,True
+unsupported_detected_after_eligible_assignment,False,False,True,False,True,True
+supported_wrong_recognition,True,False,True,False,True,False
+unsupported_device_attempted_action,False,True,False,True,False,False
+negative_consent,False,True,True,False,False,True
+third_layer_beyond_declared_limit,False,True,True,False,False,True

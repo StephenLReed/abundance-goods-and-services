@@ -1,0 +1,15 @@
+case,supplier,formula_family,independent_product_controller,was_registered_and_used_in_accepted_original
+independent_third_party,1,third_party_a,maker_a,True
+independent_third_party,1,third_party_b,maker_b,True
+independent_third_party,2,third_party_a,maker_a,True
+independent_third_party,2,third_party_b,maker_b,True
+local_recovery_and_third_party,1,third_party_a,maker_a,True
+local_recovery_and_third_party,1,third_party_b,maker_b,True
+local_recovery_and_third_party,2,third_party_a,maker_a,True
+local_recovery_and_third_party,2,third_party_b,maker_b,True
+shared_control_of_formulas,1,third_party_a,maker_a,True
+shared_control_of_formulas,1,third_party_b,maker_a,True
+shared_control_of_formulas,2,third_party_a,maker_a,True
+shared_control_of_formulas,2,third_party_b,maker_a,True
+unregistered_external_formula,1,third_party_a,maker_a,True
+unregistered_external_formula,2,third_party_a,maker_a,True
