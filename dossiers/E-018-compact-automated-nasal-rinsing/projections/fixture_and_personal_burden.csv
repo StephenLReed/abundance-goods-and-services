@@ -1,0 +1,4 @@
+case,nonhuman_bench_inlet_ml,bench_capture_share,bench_ml_returned,bench_ml_unassigned_before_independent_reconciliation,illustrative_metered_cycle_seconds,setup_and_cleanup_seconds,total_elapsed_seconds,conventional_workflow_sensitivity_seconds,annual_hours_delta_at_68_appropriate_events
+lower_overhead_bench_example,230,0.97,223.1,6.9,45,30,75,70,0.094
+reference_bench_example,230,0.95,218.5,11.5,60,60,120,70,0.944
+higher_overhead_bench_example,230,0.9,207.0,23.0,60,120,180,70,2.078

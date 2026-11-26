@@ -1,0 +1,7 @@
+case,segment,occupied_homes,technical_and_indicated_fit,activation_given_eligible,actual_qualified_use_given_activation,active_independently_qualified_homes
+base,frequent_suitable_use_opportunities,40531484,0.38,0.14,0.4,862510
+base,seasonal_occasional_or_other,104223817,0.11,0.035,0.23,92290
+central,frequent_suitable_use_opportunities,40531484,0.59,0.27,0.52,3357466
+central,seasonal_occasional_or_other,104223817,0.25,0.081,0.38,802002
+series_high,frequent_suitable_use_opportunities,40531484,0.93,0.91,0.88,30185580
+series_high,seasonal_occasional_or_other,104223817,0.67,0.75,0.59,30899756

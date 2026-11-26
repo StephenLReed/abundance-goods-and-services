@@ -1,0 +1,62 @@
+{
+  "working_capital_fraction_of_revenue": 0.063, "discount_rate": 0.12, "operating_years": 10, "reference_year": 2036,
+  "cases": {
+    "base": {"new_account_multiplier": 0.44, "churn": 0.155, "price_multiplier": 1, "cost_multiplier": 1.08, "yield_rate": 0.932, "delay": 1, "robot_year": 2039},
+    "central": {"new_account_multiplier": 1, "churn": 0.108, "price_multiplier": 1, "cost_multiplier": 1, "yield_rate": 0.962, "delay": 0, "robot_year": 2034},
+    "series_high": {"new_account_multiplier": 1, "churn": 0.080, "price_multiplier": 0.83, "cost_multiplier": 0.84, "yield_rate": 0.975, "delay": 0, "robot_year": 2032},
+    "low_retention_and_supply": {"new_account_multiplier": 0.24, "churn": 0.225, "price_multiplier": 0.90, "cost_multiplier": 1.24, "yield_rate": 0.905, "delay": 2, "robot_year": 2041},
+    "physical_automation_delayed": {"new_account_multiplier": 1, "churn": 0.108, "price_multiplier": 1, "cost_multiplier": 1, "yield_rate": 0.962, "delay": 0, "robot_year": 2042}
+  },
+  "offers": {
+    "matched_manual_kit": {
+      "first_year": 2027, "annual_us_tam": 9100000, "us_sam": 45500000, "export_sam": 112000000, "sale": 17, "annual_us_fee": 25,
+      "materials": 4.1, "conventional": 3.0, "robotic": 1.1, "freight": 1.7, "resupply_boxes_year": 1.3, "cost_per_resupply_box": 4.1,
+      "support_hours_per_new": 0.015, "support_hours_per_retained": 0.005, "support_hour_cost": 40, "warranty": 0.014,
+      "manual_capacity": [2400000, 8600000, 102000], "qualified_capacity": [9200000, 29000000, 545000], "automation_tooling_per_added_unit": 3,
+      "annual_account_cost": 6, "acquisition_and_onboarding_cost": 5, "first_year_fixed_opex": 4200000, "fixed_opex_annual_growth": 0.05,
+      "ongoing_capex_per_active_account": 0.7, "initial_investment": 9700000, "high_paid_target": 16500000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.36, "export_price_fraction": 0.87,
+      "central_us_new": [39000, 87000, 151000, 246000, 370000, 510000, 680000, 887000, 1065000, 1250000]
+    },
+    "regulated_gravity": {
+      "first_year": 2028, "annual_us_tam": 4900000, "us_sam": 32100000, "export_sam": 83900000, "sale": 36, "annual_us_fee": 31,
+      "materials": 8.5, "conventional": 5.4, "robotic": 2.1, "freight": 3.2, "resupply_boxes_year": 1.48, "cost_per_resupply_box": 4.4,
+      "support_hours_per_new": 0.025, "support_hours_per_retained": 0.009, "support_hour_cost": 42, "warranty": 0.018,
+      "manual_capacity": [330000, 3400000, 86000], "qualified_capacity": [3850000, 18600000, 501000], "automation_tooling_per_added_unit": 6,
+      "annual_account_cost": 9, "acquisition_and_onboarding_cost": 7, "first_year_fixed_opex": 5500000, "fixed_opex_annual_growth": 0.054,
+      "ongoing_capex_per_active_account": 0.8, "initial_investment": 13900000, "high_paid_target": 10600000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.35, "export_price_fraction": 0.88,
+      "central_us_new": [21000, 45000, 88000, 146000, 225000, 332000, 475000, 638000, 817000, 985000]
+    },
+    "powered_local_hold": {
+      "first_year": 2028, "annual_us_tam": 5700000, "us_sam": 38200000, "export_sam": 93000000, "sale": 72, "annual_us_fee": 43,
+      "materials": 16, "conventional": 10, "robotic": 3.7, "freight": 4.8, "resupply_boxes_year": 1.56, "cost_per_resupply_box": 5,
+      "support_hours_per_new": 0.054, "support_hours_per_retained": 0.018, "support_hour_cost": 44, "warranty": 0.023,
+      "manual_capacity": [465000, 5900000, 141000], "qualified_capacity": [4860000, 21500000, 550000], "automation_tooling_per_added_unit": 8,
+      "annual_account_cost": 12, "acquisition_and_onboarding_cost": 12, "first_year_fixed_opex": 8100000, "fixed_opex_annual_growth": 0.06,
+      "ongoing_capex_per_active_account": 1.3, "initial_investment": 20600000, "high_paid_target": 15200000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.39, "export_price_fraction": 0.89,
+      "central_us_new": [31000, 65000, 117000, 197000, 302000, 441000, 598000, 735000, 950000, 1210000]
+    },
+    "verified_endpoint_and_adaptation": {
+      "first_year": 2030, "annual_us_tam": 3500000, "us_sam": 25000000, "export_sam": 64000000, "sale": 119, "annual_us_fee": 57,
+      "materials": 24, "conventional": 15.5, "robotic": 5.8, "freight": 6.4, "resupply_boxes_year": 1.70, "cost_per_resupply_box": 5.6,
+      "support_hours_per_new": 0.070, "support_hours_per_retained": 0.022, "support_hour_cost": 48, "warranty": 0.028,
+      "manual_capacity": [195000, 2300000, 94000], "qualified_capacity": [5230000, 21500000, 821000], "automation_tooling_per_added_unit": 9,
+      "annual_account_cost": 16, "acquisition_and_onboarding_cost": 20, "first_year_fixed_opex": 9900000, "fixed_opex_annual_growth": 0.063,
+      "ongoing_capex_per_active_account": 1.5, "initial_investment": 25800000, "high_paid_target": 16800000,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.31, "export_price_fraction": 0.90,
+      "central_us_new": [17000, 41000, 84000, 148000, 245000, 374000, 520000, 674000, 840000, 1026000]
+    },
+    "supervised_access_and_support": {
+      "first_year": 2031, "annual_us_tam": 740000, "us_sam": 8400000, "export_sam": 19400000, "sale": 199, "annual_us_fee": 148,
+      "materials": 44, "conventional": 37, "robotic": 15, "freight": 12, "resupply_boxes_year": 1.76, "cost_per_resupply_box": 6.3,
+      "support_hours_per_new": 0.59, "support_hours_per_retained": 0.31, "support_hour_cost": 68, "warranty": 0.027,
+      "manual_capacity": [97000, 840000, 112000], "qualified_capacity": [996000, 3400000, 740000], "automation_tooling_per_added_unit": 18,
+      "annual_account_cost": 46, "acquisition_and_onboarding_cost": 18, "first_year_fixed_opex": 8150000, "fixed_opex_annual_growth": 0.058,
+      "ongoing_capex_per_active_account": 2.4, "initial_investment": 26400000, "high_paid_target": 3400000,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.20, "export_price_fraction": 0.91,
+      "central_us_new": [5300, 14100, 27900, 51100, 83300, 141000, 203500, 267000, 339000, 410000]
+    }
+  }
+}

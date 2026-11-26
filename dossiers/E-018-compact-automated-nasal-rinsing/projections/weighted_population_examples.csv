@@ -1,0 +1,4 @@
+case,original_households,observed_used_six_times_across_three_weeks,point_share,assumed_residual_cluster_and_design_effect,weighted_effective_n,synthetic_wilson_one_sided_lower,meets_one_percent_active
+reported_above_one_percent_but_lower_bound_below,2400,32,0.013291666666666667,1.6,1470.6,0.009197155188621109,False
+adequate_measured_headroom,2400,54,0.022125000000000002,1.6,1470.6,0.016638499829812158,True
+installed_devices_with_inadequate_original_use,2400,21,0.008625,1.6,1470.6,0.005463305735677594,False

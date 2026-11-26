@@ -1,0 +1,10 @@
+case,device_governed_observed_rinse,matched_manual_rinse,independently_detected_completion_stop,authorized_supervised_hands_free
+observed_endpoint_ends_cycle,True,False,True,False
+user_release_ends_rinse,True,False,False,False
+timer_only_ends_rinse,True,False,False,False
+supply_exhaustion_ends_rinse,True,False,False,False
+unseen_actual_recovery,False,False,False,False
+verified_gravity_regulation_and_return,True,False,False,False
+manual_vessel,False,True,False,False
+supported_alignment_nonhand_stop_and_removal,True,False,True,True
+unexpected_restart,False,False,False,False

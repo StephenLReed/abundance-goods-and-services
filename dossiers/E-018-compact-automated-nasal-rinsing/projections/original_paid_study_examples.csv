@@ -1,0 +1,8 @@
+case,two_independent_offers_and_original_comparison_n,lowest_original_paid_homes_per_maker,worst_maker_one_sided_lower_vs_manual,original_primary_compact_device_rinse,original_verified_automatic_stop,original_verified_stop_and_adaptation,original_supervised_hands_free
+two_independent_original_offers_all_scopes,True,12,-0.078865,True,True,True,True
+one_maker_fails_endpoint_while_primary_passes,True,12,-0.078865,True,False,False,True
+one_post_fault_restart_blocks_adaptation,True,12,-0.078865,True,True,False,True
+ten_completions_per_maker_not_pooled,True,12,-0.078865,False,False,False,False
+two_labels_one_originator,False,12,-0.078865,False,False,False,False
+supervised_subgroup_19_original_trials,True,12,-0.078865,True,True,True,False
+one_original_unresolved_serious_event,True,12,-0.078865,False,False,False,False

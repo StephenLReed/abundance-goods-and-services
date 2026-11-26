@@ -1,0 +1,6 @@
+offer,annual_us_tam,us_sam,export_sam,sale,annual_us_fee,materials,conventional,robotic,freight,resupply_boxes_year,cost_per_resupply_box,support_hours_per_new,support_hours_per_retained,support_hour_cost,first_year_us_addressable_list
+matched_manual_kit,9100000,45500000,112000000,17,25,4.1,3.0,1.1,1.7,1.3,4.1,0.015,0.005,40,382200000
+regulated_gravity,4900000,32100000,83900000,36,31,8.5,5.4,2.1,3.2,1.48,4.4,0.025,0.009,42,328300000
+powered_local_hold,5700000,38200000,93000000,72,43,16,10,3.7,4.8,1.56,5,0.054,0.018,44,655500000
+verified_endpoint_and_adaptation,3500000,25000000,64000000,119,57,24,15.5,5.8,6.4,1.7,5.6,0.07,0.022,48,616000000
+supervised_access_and_support,740000,8400000,19400000,199,148,44,37,15,12,1.76,6.3,0.59,0.31,68,256780000

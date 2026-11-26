@@ -1,0 +1,5 @@
+case,original_design_and_measurement,matched_coverage_and_clearance
+both_directions_all_geometries,True,True
+one_original_region_missing,False,False
+regional_shortfall_concealed_by_strong_averages,True,False
+weak_active_comparator,True,False
