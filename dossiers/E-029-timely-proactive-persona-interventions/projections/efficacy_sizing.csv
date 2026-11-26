@@ -1,0 +1,7 @@
+presumed_effect_pp,one_sided_alpha,assumed_equal_variance_upper,effective_independent_opportunities_per_arm,purpose
+3,0.05,0.25,3435,80 percent illustrative power to exclude zero under independent arms
+3,0.0025,0.25,7396,80 percent illustrative power to exclude zero under independent arms
+5,0.05,0.25,1237,80 percent illustrative power to exclude zero under independent arms
+5,0.0025,0.25,2663,80 percent illustrative power to exclude zero under independent arms
+10,0.05,0.25,310,80 percent illustrative power to exclude zero under independent arms
+10,0.0025,0.25,666,80 percent illustrative power to exclude zero under independent arms

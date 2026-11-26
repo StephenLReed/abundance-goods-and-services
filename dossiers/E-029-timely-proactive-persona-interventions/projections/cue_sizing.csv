@@ -1,0 +1,13 @@
+scenario,base_opportunity_share,recall,negative_false_rate,useful_cues_per_1000,false_cues_per_1000,natural_precision,max_false_rate_at_85_percent_precision
+per_thousand_natural_windows,0.01,0.9,0.0016,9.0,1.584,0.8503401,0.0016043
+per_thousand_natural_windows,0.01,0.9,0.003,9.0,2.97,0.7518797,0.0016043
+per_thousand_natural_windows,0.01,0.9,0.005,9.0,4.95,0.6451613,0.0016043
+per_thousand_natural_windows,0.01,0.9,0.01,9.0,9.9,0.4761905,0.0016043
+per_thousand_natural_windows,0.03,0.9,0.0016,27.0,1.552,0.945643,0.0049121
+per_thousand_natural_windows,0.03,0.9,0.003,27.0,2.91,0.9027081,0.0049121
+per_thousand_natural_windows,0.03,0.9,0.005,27.0,4.85,0.8477237,0.0049121
+per_thousand_natural_windows,0.03,0.9,0.01,27.0,9.7,0.7356948,0.0049121
+per_thousand_natural_windows,0.1,0.9,0.0016,90.0,1.44,0.984252,0.0176471
+per_thousand_natural_windows,0.1,0.9,0.003,90.0,2.7,0.9708738,0.0176471
+per_thousand_natural_windows,0.1,0.9,0.005,90.0,4.5,0.952381,0.0176471
+per_thousand_natural_windows,0.1,0.9,0.01,90.0,9.0,0.9090909,0.0176471

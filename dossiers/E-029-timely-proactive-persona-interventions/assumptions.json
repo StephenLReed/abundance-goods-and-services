@@ -1,0 +1,66 @@
+{
+  "target_year":2036,
+  "term":{"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.057,"prelaunch_fixed_fraction":0.48,"ramp_growth":0.064},
+  "cases":{
+    "base":{"churn":0.252,"price_multiplier":0.94,"cost_multiplier":1.13,"new_account_multiplier":0.48,"verified_physical":2039},
+    "central":{"churn":0.148,"price_multiplier":1,"cost_multiplier":1,"new_account_multiplier":1,"verified_physical":2034},
+    "high":{"churn":0.099,"price_multiplier":0.94,"cost_multiplier":0.94,"new_account_multiplier":1.52,"verified_physical":2032},
+    "fatigue_and_rights_downside":{"churn":0.34,"price_multiplier":0.81,"cost_multiplier":1.23,"new_account_multiplier":0.37,"verified_physical":2039},
+    "robotics_delay":{"churn":0.162,"price_multiplier":1,"cost_multiplier":1.049,"new_account_multiplier":1,"verified_physical":2039}
+  },
+  "national_scenarios":{
+    "base":{"adult_population":280000000,"covered":0.53,"repeat_opted_in":0.43,"verified_two_context_and_cadence":0.58,"privacy_scope_fulfills":0.67},
+    "central":{"adult_population":283000000,"covered":0.76,"repeat_opted_in":0.59,"verified_two_context_and_cadence":0.73,"privacy_scope_fulfills":0.70},
+    "high":{"adult_population":288000000,"covered":0.955,"repeat_opted_in":0.84,"verified_two_context_and_cadence":0.87,"privacy_scope_fulfills":0.86}
+  },
+  "offers":{
+    "narrow_proactive_service":{
+      "unit":"funded adult in a personally enabled recurring routine","start":2028,"us_tam":181000000,"us_sam":78300000,"export_sam":184000000,
+      "annual_us_fee":43,"export_price_fraction":0.83,"annual_account_cost":9.4,"acquisition_and_onboarding_cost":15.8,
+      "initial_investment":34200000,"first_year_fixed_opex":20800000,"fixed_opex_annual_growth":0.113,"ongoing_capex_per_active_account":1.13,
+      "central_us_new":[145000,275000,440000,615000,816000,1040000,1330000,1560000,1810000,2040000],
+      "export_open_year":3,"export_new_fraction_of_us":0.36,"robot_dependent_new_account_fraction":0.11,"high_target":23100000,
+      "launch":{"base":2028,"central":2028,"high":2028,"fatigue_and_rights_downside":2028,"robotics_delay":2028},
+      "annual_manual_cap":6200000,"annual_automated_cap":16100000,"service_robot_share":0.048,"setup_robot_share":0.067
+    },
+    "paid_cross_context_persona":{
+      "unit":"funded adult multi-context subscription","start":2030,"us_tam":137000000,"us_sam":49700000,"export_sam":117000000,
+      "annual_us_fee":74,"export_price_fraction":0.87,"annual_account_cost":21,"acquisition_and_onboarding_cost":24,
+      "initial_investment":45200000,"first_year_fixed_opex":24500000,"fixed_opex_annual_growth":0.106,"ongoing_capex_per_active_account":2.25,
+      "central_us_new":[160000,300000,491000,695000,934000,1190000,1480000,1690000,1940000,2150000],
+      "export_open_year":3,"export_new_fraction_of_us":0.29,"robot_dependent_new_account_fraction":0.15,"high_target":14500000,
+      "launch":{"base":2034,"central":2032,"high":2031,"fatigue_and_rights_downside":2035,"robotics_delay":2034},
+      "annual_manual_cap":4050000,"annual_automated_cap":13700000,"service_robot_share":0.073,"setup_robot_share":0.083,
+      "narrow_parent_fit":{"base":0.46,"central":0.68,"high":0.78,"fatigue_and_rights_downside":0.42,"robotics_delay":0.63},
+      "work_channel_fit":{"base":0.47,"central":0.70,"high":0.77,"fatigue_and_rights_downside":0.42,"robotics_delay":0.68}
+    },
+    "private_offline_routine":{
+      "unit":"funded adult account with separately validated local support","start":2030,"us_tam":108000000,"us_sam":34200000,"export_sam":82300000,
+      "annual_us_fee":112,"export_price_fraction":0.86,"annual_account_cost":36,"acquisition_and_onboarding_cost":38,
+      "initial_investment":50900000,"first_year_fixed_opex":21700000,"fixed_opex_annual_growth":0.115,"ongoing_capex_per_active_account":3.7,
+      "central_us_new":[79000,136000,217000,328000,472000,644000,830000,992000,1160000,1320000],
+      "export_open_year":3,"export_new_fraction_of_us":0.30,"robot_dependent_new_account_fraction":0.18,"high_target":8400000,
+      "launch":{"base":2034,"central":2033,"high":2031,"fatigue_and_rights_downside":2035,"robotics_delay":2035},
+      "annual_manual_cap":2600000,"annual_automated_cap":9600000,"service_robot_share":0.085,"setup_robot_share":0.12,
+      "narrow_parent_fit":{"base":0.24,"central":0.41,"high":0.54,"fatigue_and_rights_downside":0.20,"robotics_delay":0.35}
+    },
+    "explicit_rules_and_prompts":{
+      "unit":"funded adult with a matched reminder or prompt service","start":2028,"us_tam":205000000,"us_sam":81400000,"export_sam":199000000,
+      "annual_us_fee":31,"export_price_fraction":0.84,"annual_account_cost":6.2,"acquisition_and_onboarding_cost":8.2,
+      "initial_investment":21300000,"first_year_fixed_opex":13400000,"fixed_opex_annual_growth":0.10,"ongoing_capex_per_active_account":0.79,
+      "central_us_new":[194000,365000,505000,686000,878000,1070000,1270000,1480000,1670000,1870000],
+      "export_open_year":3,"export_new_fraction_of_us":0.42,"robot_dependent_new_account_fraction":0.013,"high_target":16900000,
+      "launch":{"base":2028,"central":2028,"high":2028,"fatigue_and_rights_downside":2028,"robotics_delay":2028},
+      "annual_manual_cap":8150000,"annual_automated_cap":14600000,"service_robot_share":0.016,"setup_robot_share":0.025
+    },
+    "attention_and_outcome_integration":{
+      "unit":"institutional product or workflow deployment","start":2028,"us_tam":18100,"us_sam":6960,"export_sam":18100,
+      "annual_us_fee":57200,"export_price_fraction":0.86,"annual_account_cost":20800,"acquisition_and_onboarding_cost":17100,
+      "initial_investment":12600000,"first_year_fixed_opex":7130000,"fixed_opex_annual_growth":0.103,"ongoing_capex_per_active_account":2230,
+      "central_us_new":[32,62,106,166,224,291,367,448,546,635],
+      "export_open_year":4,"export_new_fraction_of_us":0.38,"robot_dependent_new_account_fraction":0.078,"high_target":3950,
+      "launch":{"base":2028,"central":2028,"high":2028,"fatigue_and_rights_downside":2028,"robotics_delay":2028},
+      "annual_manual_cap":1320,"annual_automated_cap":3750,"service_robot_share":0.057,"setup_robot_share":0.065
+    }
+  }
+}

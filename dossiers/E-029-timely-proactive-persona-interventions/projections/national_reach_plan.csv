@@ -1,0 +1,4 @@
+case,all_us_adults,covered_channel_share,repeated_standing_opt_in_given_covered,useful_six_week_two_context_given_repeated,private_scope_given_independently_useful,verified_active_share,active_and_independently_private_share,independently_verified_private_people
+base,280000000,0.53,0.43,0.58,0.67,0.132182,0.0885619,24797343
+central,283000000,0.76,0.59,0.73,0.7,0.327332,0.2291324,64844469
+high,288000000,0.955,0.84,0.87,0.86,0.697914,0.600206,172859340

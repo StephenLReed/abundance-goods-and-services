@@ -1,0 +1,15 @@
+# Reproduce E-029
+
+From this directory run `PYTHONDONTWRITEBYTECODE=1 python model.py`. It uses the standard library and checked-in E-028 original adult weights, qualification and paid work-channel projections. [Runner](../model.py), [Cue study](../benchmark.py), [Authority replay](../policy.py), [Commercial inputs](../assumptions.json), [E-028 replay](../../E-028-ambient-ai-routine-across-life/projections/README.md)
+
+| Output | Scope |
+|---|---|
+| [Scope results](qualification.csv), [Context gates](offer_context_gates.csv), [Accuracy originals](accuracy_examples.csv), [Randomized originals](assigned_effect_examples.csv) | Original scopes and representative timing examples, separate accuracy and outcome assignment, bound and persistence gates |
+| [Permission cases](permission_originals.csv), [Permission gates](permission_gates.csv) | Recipient, purpose, expired and revoked scope, separate private retained copies and ordinary offline help |
+| [Adult reach](reach_originals.csv), [Weekly observations](reach_week_examples.csv), [Reach summary](reach_summary.csv), [Matched explicit alternative](explicit_alternative.csv) | Original adult weights, same-person usage, lack of coverage, independent fallbacks and qualified reach |
+| [Challenge split](separate_challenge.csv), [Cue sizing](cue_sizing.csv), [Independent negative sizing](negative_window_sizing.csv), [Effect sizing](efficacy_sizing.csv), [Worlds](worlds.csv) | Base-rate and power examples and source report conditional event probabilities |
+| [National plan](national_reach_plan.csv), [Annual](annual.csv), [Admissions](admissions.csv), [Summary](summary.csv), [Markets](markets.csv), [Trial budget](independent_audit_budget.csv) | Independent national adoption assumptions, paid cohort adoption, upstream caps, scenario real cash and funded verification |
+
+All measured-looking task and permission data in this replay are synthetic. Opportunity, nonopportunity, actual cue and randomized assignment use separate denominators. Natural negatives have per-block compressed counts derived from distinct fixture windows. Accuracy rates derive from that natural-scope validation, and an artificially balanced challenge has its own outcome. The efficacy panel uses original assignment and retains missing outcomes conservatively. The point and interval gates use illustrative independent and clustered planning assumptions. The national reach fixture reuses the adult frame, with separate measured weeks and permission scope for the cue. E-028 and E-029 nationally can coexist across different people.
+
+Cash is in constant 2026 dollars before debt and tax and excludes terminal value. The model has ten full launched years plus scheduled preparation. Narrow and matched work channels impose an upper size for expansion in the separately scoped products. Existing context data rights and technical fit must be independently verified. After a parent series ends the last modeled stock is retained as a ceiling. Real joint audience, installation and retention can be below modeled compatibility.

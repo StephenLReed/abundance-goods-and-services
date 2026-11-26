@@ -1,0 +1,10 @@
+source_event,central_percent,low_percent,high_percent
+narrow_logic,93.58,74.2,98.51
+paid_narrow,80.14,49.03,93.86
+paid_three_context,54.18,20.82,82.32
+three_context_and_private_quarter_of_adults,30.04,6.04,68.22
+private_and_offline_narrow,55.61,22.06,82.47
+national_overlap_e028,33.82,4.52,75.03
+national_overlap_fixed_within_state_margins,33.82,14.02,44.82
+ordered_prompted_or_rule,40.47,16.61,59.41
+proactive_share_ordered_pair,57.24,25.95,83.21
