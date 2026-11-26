@@ -1,0 +1,14 @@
+case,original_eligible_jobs,original_attempts,unique_original_clients_with_verified_physical_effect,duplicate_success_visits_not_counted,actual_restorations,actual_module_exchanges,verified_approved_removed_clients,distinct_approved_depot_clients,depot_clients_plane_classes_with_actual_completed_jobs,independent_subscale_depot_pilot,generic_110_job_and_four_plane_heavy_direct_delivery,generic_110_job_and_four_plane_carrier_supported_delivery,generic_110_job_and_four_plane_depot_delivery,matched_independently_deployed_tender_service_ordered
+independent_depot_and_qualified_jobs,110,110,110,0,0,110,0,110,4,True,False,True,True,False
+one_approved_round_trip,110,110,110,0,0,110,0,0,0,False,False,True,False,False
+single_plane_can_qualify_for_pilot,110,110,110,0,0,110,0,110,1,True,False,False,False,False
+repeat_visits_on_same_assets,110,110,9,101,0,9,0,9,4,False,False,False,False,False
+optical_inspection_alone_is_not_physical_work,110,110,0,0,0,0,0,0,0,False,False,False,False,False
+old_incidental_inventory_is_insufficient,110,110,110,0,0,110,0,110,4,True,False,False,False,True
+returned_hardware_or_tender_unverified,110,110,110,0,0,110,0,0,0,False,False,True,False,False
+one_shuttle_loses_docking_witness,110,110,110,0,0,110,0,0,0,False,False,True,False,False
+authorized_cargo_and_jobs_without_service_commitment,110,110,110,0,0,110,0,110,4,False,False,True,False,False
+return_record_reuses_first_mission_id,110,110,110,0,0,110,0,0,0,False,False,True,False,False
+jobs_at_another_unmatched_depot,110,110,110,0,0,110,0,0,0,False,False,True,False,False
+heavy_support_equals_only_half,110,110,110,0,0,110,0,110,4,True,False,False,False,False
+unauthorized_client_and_unattempted_job_retained,110,109,108,0,0,108,0,108,4,True,False,False,False,False

@@ -1,0 +1,7 @@
+offer,unit,us_tam,us_sam,export_sam,fee,cost_per_asset_or_charter,attempts_per_slot,us_tam_at_list
+ground_owner_diagnostics,annual owner-authorized monitored asset,10400,6800,10100,44000,0,1,457600000
+service_ready_oem_hardware,approved service-ready interface installation,3900,1600,2800,98000,0,1,382200000
+independent_resident_tender,verified original customer intervention,470,300,680,3450000,8950000,8,1621500000
+depot_supported_robotic_service,verified job with linked physical supply and return,280,190,360,6450000,18100000,13,1806000000
+direct_large_servicing,qualified direct repair from existing carrier,72,46,92,9680000,18800000,4,696960000
+shared_carrier_cargo_and_return,per independently accepted delivery and return mission,43,26,55,28700000,16900000,1,1234100000

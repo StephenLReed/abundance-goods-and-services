@@ -1,0 +1,4 @@
+case,external_original_fleet_direct,external_original_fleet_heavy_supported_resident,external_original_fleet_either_heavy,external_original_same_fleet_pilot,any_qualified_near_polar_depot_pilot,external_original_fleet_110_depot_jobs,external_original_matched_resident_alternative_ordered,external_original_heavy_given_early_si,external_original_heavy_without_early_si,external_original_heavy_share_of_ordered_pair
+restricted,0.0003,0.0045,0.004755,0.0027349012302875985,0.025,0.0018,0.01539945,0.013672807216826946,0.0039869082086517035,0.235928045667334
+central,0.005000000000000001,0.034999999999999996,0.03825,0.029240905723785963,0.08,0.020999999999999998,0.04446,0.08042825554824252,0.029915374652143684,0.4624591947769314
+fast_transfer,0.0375,0.15,0.165,0.1522775716922694,0.21,0.108,0.07225,0.26079320247471804,0.11571792990964455,0.6954689146469968

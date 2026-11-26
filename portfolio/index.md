@@ -28,7 +28,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-009](../dossiers/E-009-halo-orbits-and-illumination/README.md) | Halo eight-plane geometry and illumination | A | External scope |
 | [E-010](../dossiers/E-010-halo-usable-compute/README.md) | productive orbital compute and Jennifer-class service | A | External scope |
 | [E-011](../dossiers/E-011-halo-inspection-spacecraft/README.md) | large spacecraft Halo-class inspection | A | Design complete |
-| [E-012](../dossiers/E-012-starship-style-fleet-servicing/README.md) | Starship-style carrier and automated Halo repair | A | Scaffolded |
+| [E-012](../dossiers/E-012-starship-style-fleet-servicing/README.md) | Starship-style carrier and automated Halo repair | A | Design complete |
 | [E-013](../dossiers/E-013-halo-fleet-sustainment/README.md) | sustain a 10,000-node Halo-scale compute fleet | A | External scope |
 
 ## Personal hygiene and makeup

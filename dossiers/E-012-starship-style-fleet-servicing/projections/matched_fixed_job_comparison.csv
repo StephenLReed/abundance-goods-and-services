@@ -1,0 +1,13 @@
+case,original_task,original_preauthorized_requests,actual_attempts,verified_completed_same_original_clients,original_unattempted,original_attempted_but_unverified,median_down_time_for_completed_jobs_days,allocated_cost_including_failures_real_2026,allocated_cost_per_original_completed_job,separately_delivered_replacement_assets_in_whole_case
+independent_resident_tenders,restoration,8,7,6,1,1,23,16500000,2750000,0
+independent_resident_tenders,module_exchange,6,6,5,0,1,29,15800000,3160000,0
+independent_resident_tenders,verified_removal,2,2,1,0,1,37,9300000,9300000,0
+depot_supported_tenders,restoration,8,8,7,0,1,19,22200000,3171429,0
+depot_supported_tenders,module_exchange,6,6,5,0,1,22,18700000,3740000,0
+depot_supported_tenders,verified_removal,2,2,2,0,0,30,11800000,5900000,0
+direct_large_carrier,restoration,8,8,6,0,2,25,46800000,7800000,0
+direct_large_carrier,module_exchange,6,5,4,1,1,30,39700000,9925000,0
+direct_large_carrier,verified_removal,2,2,1,0,1,45,20600000,20600000,0
+new_asset_and_separate_retirement,restoration,8,0,0,8,0,,0,,16
+new_asset_and_separate_retirement,module_exchange,6,0,0,6,0,,0,,16
+new_asset_and_separate_retirement,verified_removal,2,0,0,2,0,,0,,16
