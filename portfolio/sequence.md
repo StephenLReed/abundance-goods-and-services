@@ -33,4 +33,6 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 
 [E-157 skill royalties](../dossiers/E-157-install-royalties-for-recorded-physical-skills/README.md) established separate unique activation, lineage, physical-use and receipt contracts for recording, installs, use and funding.
 
-Next design [E-158 funded baseline fleet](../dossiers/E-158-state-issued-baseline-household-fleet/README.md) using E-133 hardware, verified inclusive entitlement and procurement capabilities. The [portfolio index](index.md) retains the full scope and progress.
+[E-158 funded baseline fleet](../dossiers/E-158-state-issued-baseline-household-fleet/README.md) uses E-133 hardware, verified inclusive entitlement and independent procurement evidence. Keep public commitment, actual effective supply, achieved repeat use and incremental adoption separate.
+
+Next design [E-072 widespread automation work displacement](../dossiers/E-072-widespread-automation-work-displacement/README.md) using E-037 capability, E-133/E-224 deployment, and E-158's dated entitlement and financing exposure. Route comparable employment and household-income measures into the policy and commercial demand designs. The [portfolio index](index.md) retains the full scope and progress.

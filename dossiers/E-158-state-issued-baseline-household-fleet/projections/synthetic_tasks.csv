@@ -1,0 +1,5 @@
+state,family,original_scheduled_trials,succeeded_in_original_window,passes_85_pct
+A,carry_put_away,30,27,True
+A,surface_care,30,27,True
+B,carry_put_away,30,27,True
+B,surface_care,30,25,False

@@ -1,0 +1,5 @@
+case,state,occupied_recipient_frame,independent_audit_n,audit_joint_eligibility_and_activity_pass,point_estimated_qualifying_households,simultaneous_conservative_lower_households
+tight_fails_confidence,A,6500,500,465,6045,5875
+tight_fails_confidence,B,5200,500,390,4056,3853
+sufficient_margin,A,6500,500,465,6045,5875
+sufficient_margin,B,5200,500,435,4524,4354

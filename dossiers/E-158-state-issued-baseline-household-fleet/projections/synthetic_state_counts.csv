@@ -1,0 +1,3 @@
+case,total_point_count,total_simultaneous_lower_count,smallest_state_lower_count,count_gates_pass
+sufficient_margin,10569,10229,4354,True
+tight_fails_confidence,10101,9728,3853,False

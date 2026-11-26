@@ -1,0 +1,65 @@
+{
+  "first_year": 2031,
+  "final_year": 2040,
+  "target_year": 2036,
+  "us_occupied_homes_2036": 143310000,
+  "e133_path": "../E-133-household-robot-form/projections/depicted-high.csv",
+  "real_discount_rate": 0.12,
+  "public_appropriation_reserve": 0.12,
+  "federal_fraction_of_public_budget": 0.65,
+  "national_rollout_fraction": [0.018, 0.065, 0.17, 0.36, 0.64, 1, 1, 1.01, 1.02, 1.03],
+  "cases": {
+    "base": {"placement_factor": 0.36, "cost_factor": 1.13, "conversion_delta": -0.10, "retention_delta": -0.02, "routine_automation": 2039},
+    "central": {"placement_factor": 1, "cost_factor": 1, "conversion_delta": 0, "retention_delta": 0, "routine_automation": 2037},
+    "depicted_high": {"placement_factor": 1, "cost_factor": 1, "conversion_delta": 0.04, "retention_delta": 0.025, "routine_automation": 2033},
+    "depicted_high_funded": {"placement_factor": 1, "cost_factor": 1, "conversion_delta": 0.04, "retention_delta": 0.025, "routine_automation": 2033, "added_supply": true},
+    "late_robotics": {"placement_factor": 1, "cost_factor": 1.10, "conversion_delta": -0.035, "retention_delta": -0.015, "routine_automation": 2041},
+    "downside": {"placement_factor": 0.55, "cost_factor": 1.25, "conversion_delta": -0.16, "retention_delta": -0.035, "routine_automation": 2041}
+  },
+  "offers": {
+    "public_standard_issue": {
+      "public": true, "central_gross_intake": [300, 900, 1600, 2600, 3200, 4200, 5100, 5600, 6250, 7100],
+      "serviceable_households_base": 11000, "serviceable_households_central": 42000,
+      "depicted_fraction_all_us_homes": 0.15, "depicted_intended_availability_fraction": 0.85,
+      "conversion": 0.82, "retention": 0.90, "annual_swap_rate": 0.06, "replacement_cost_fraction": 0.64,
+      "acquisition_before": 2850, "acquisition_after": 1800, "support_before": 600, "support_after": 430,
+      "setup_cost": 3900000, "first_year_administration": 1700000, "admin_growth": 0.10, "admin_per_active": 35,
+      "regular_pre_automation_slots": 6000, "regular_post_first_slots": 220000,
+      "post_supply_growth": 2.6, "regular_max_slots": 6500000, "expansion_capex_per_slot": 95,
+      "private_equipment_price": 0, "private_annual_price": 0
+    },
+    "targeted_assistive_loan": {
+      "public": true, "central_gross_intake": [600, 1800, 2800, 4200, 5600, 7500, 8500, 9800, 11400, 12700],
+      "serviceable_households_base": 22000, "serviceable_households_central": 88000,
+      "depicted_fraction_all_us_homes": 0.04, "depicted_intended_availability_fraction": 0.14,
+      "conversion": 0.85, "retention": 0.91, "annual_swap_rate": 0.08, "replacement_cost_fraction": 0.63,
+      "acquisition_before": 2460, "acquisition_after": 1690, "support_before": 760, "support_after": 540,
+      "setup_cost": 2400000, "first_year_administration": 1160000, "admin_growth": 0.10, "admin_per_active": 41,
+      "regular_pre_automation_slots": 10500, "regular_post_first_slots": 92000,
+      "post_supply_growth": 2.35, "regular_max_slots": 2450000, "expansion_capex_per_slot": 75,
+      "private_equipment_price": 0, "private_annual_price": 0
+    },
+    "choice_voucher": {
+      "public": true, "central_gross_intake": [800, 2400, 4800, 6700, 8500, 12000, 14800, 18300, 21500, 26500],
+      "serviceable_households_base": 51000, "serviceable_households_central": 150000,
+      "depicted_fraction_all_us_homes": 0.06, "depicted_intended_availability_fraction": 0.22,
+      "conversion": 0.82, "retention": 0.90, "annual_swap_rate": 0.035, "replacement_cost_fraction": 0.52,
+      "acquisition_before": 1500, "acquisition_after": 1200, "support_before": 160, "support_after": 115,
+      "setup_cost": 1600000, "first_year_administration": 940000, "admin_growth": 0.11, "admin_per_active": 24,
+      "regular_pre_automation_slots": 19000, "regular_post_first_slots": 150000,
+      "post_supply_growth": 2.35, "regular_max_slots": 3400000, "expansion_capex_per_slot": 55,
+      "private_equipment_price": 0, "private_annual_price": 0
+    },
+    "private_baseline_companion": {
+      "public": false, "central_gross_intake": [650, 2100, 4500, 6500, 9500, 14000, 16200, 21800, 28600, 37000],
+      "serviceable_households_base": 44000, "serviceable_households_central": 180000,
+      "depicted_fraction_all_us_homes": 0.10, "depicted_intended_availability_fraction": 0.35,
+      "conversion": 0.84, "retention": 0.89, "annual_swap_rate": 0.055, "replacement_cost_fraction": 0.55,
+      "acquisition_before": 1930, "acquisition_after": 1330, "support_before": 275, "support_after": 170,
+      "setup_cost": 5500000, "first_year_administration": 1650000, "admin_growth": 0.12, "admin_per_active": 23,
+      "regular_pre_automation_slots": 18000, "regular_post_first_slots": 182000,
+      "post_supply_growth": 2.45, "regular_max_slots": 4300000, "expansion_capex_per_slot": 90,
+      "private_equipment_price": 2890, "private_annual_price": 225
+    }
+  }
+}
