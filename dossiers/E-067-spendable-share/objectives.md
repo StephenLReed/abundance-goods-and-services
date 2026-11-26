@@ -1,0 +1,10 @@
+# E-067 · Consullo Seed AI objectives
+
+| Milestone | Independent acceptance | If unmet |
+|---|---|---|
+| **Reproduce** original logic | Verify 12 transaction examples and 660 case, month and channel counts using the original E-064 fixture. Distinguish the $25 variant, three full months and actual gifts or services. | Compare paid and available populations separately and rectify original evidence. |
+| **Prove** balance continuity and settlement | Audit exact value, signed custodian authority, no expiry and no reversal errors for three complete months across distinct operators. Exercise provider exit and lost token, including later authorized terms. | Keep the original retention gate unresolved or failed and restore lawful access under actual rules. |
+| **Measure** free access | Show at least 95% of paid original citizen-months have a usable free face-value route. Independently confirm outages, rural and disability access, custody, alternatives and fees in original groups. | Publish bounds and limitations with evidence of actual service. |
+| **Verify** actual use and protection | Show 1,000 distinct recipients per use or one-sided lower count, ≥3 sellers and categories and lawful gifts of at least one typical installment to adults including nonrecipients. Audit separate retention of other means-tested benefits and qualifying income/resource disregard. | Report each observed use and missing evidence through September 2038 without overclaiming verified linkage. |
+| **Fund** accessible delivery | Prove scope and cash carryover with funded contracts, approved field capacity, contingency and independently reconciled outlays distinct from transfers. | Use qualified narrower channels, retaining manual service and paid reserves as needed. |
+| **Commercialize** independently | Verify ten paid destination clients, at least eight renewals, ≥55% recurring gross contribution and contractually authorized evidence exports. | Refine legal scope, cost and account delivery before expansion. |

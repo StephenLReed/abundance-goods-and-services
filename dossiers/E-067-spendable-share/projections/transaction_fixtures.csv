@@ -1,0 +1,13 @@
+fixture,use,credited,typical_installment_cents,trace,adult,gift_recipient_adult,gift_recipient_covered_by_share,cleared,consideration,human_hours_verified,seller_unrelated,amount_cents,intact_available_cents,occurred,three_complete_months_end,qualifies
+saving_at_first_valid_date,save,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,True,True,25000,25000,2036-02-01,2036-02-01,True
+saving_before_third_complete_month,save,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,True,True,25000,25000,2036-01-31,2036-02-01,False
+deposit_frozen_on_card_cancellation,save,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,True,True,25000,0,2036-02-01,2036-02-01,False
+gift_paid_to_adult_nonrecipient,gift,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,True,True,25000,25000,2036-02-01,2036-02-01,True
+gift_below_typical_installment,gift,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,True,True,24999,25000,2036-02-01,2036-02-01,False
+gift_with_return_consideration,gift,2035-10-16,25000,scoped_purpose_link,True,True,False,True,True,True,True,25000,25000,2036-02-01,2036-02-01,False
+gift_via_ordinary_move_unknown_origin,gift,2035-10-16,25000,unlinked_general_balance,True,True,False,True,False,True,True,25000,25000,2036-02-01,2036-02-01,False
+reversed_gift,gift,2035-10-16,25000,scoped_purpose_link,True,True,False,False,False,True,True,25000,25000,2036-02-01,2036-02-01,False
+partial_funding_human_service,human_purchase,2035-10-16,25000,verified_consented_timing_and_payment,True,True,False,True,False,True,True,6500,25000,2036-02-01,2036-02-01,True
+payment_for_fully_automated_service,human_purchase,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,False,True,25000,25000,2036-02-01,2036-02-01,False
+purchase_from_related_provider,human_purchase,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,True,False,25000,25000,2036-02-01,2036-02-01,False
+purchase_after_original_window,human_purchase,2035-10-16,25000,scoped_purpose_link,True,True,False,True,False,True,True,25000,25000,2036-10-01,2036-02-01,False

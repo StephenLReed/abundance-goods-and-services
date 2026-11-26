@@ -1,0 +1,13 @@
+case,original_e064_prerequisite,no_expiry_or_special_clawback_and_ordinary_spending,successfully_paid_original_person_months,effective_face_value_route_share,lowest_month_route_share,comparable_distinct_frame_lower_assumption,representative_panel_assumed,modeled_panel_save_share,modeled_panel_gift_share,modeled_panel_human_purchase_share,individual_or_panel_lower_save,individual_or_panel_lower_gift,individual_or_panel_lower_human_purchase,independent_parent_seller_groups,distinct_service_categories,evidence_available,protected_income_and_three_installments,full_e067_pass,protected_e067_pass,qualifies_with_25_cash_floor,outcome
+base_no_universal,False,True,0,0,0,0,0,,,,,,,0,0,False,False,False,False,False,e064_absent_or_cash_incompatible
+central_open_cash_if_enacted,True,True,3913633440,0.9856167,0.98561645,326712300,6400,0.335,0.13,0.42,106301427,40264486,133915450,3,3,True,False,True,False,True,passes
+direct_only_thin_access,True,True,3913633440,0.94311795,0.94311681,326712300,6400,0.335,0.13,0.42,106301427,40264486,133915450,3,3,True,False,False,False,False,limited_or_below_quality_gates
+depicted_high,True,True,3958635906,0.99894534,0.99894533,329898276,6400,0.52,0.26,0.52,168156279,82832223,168156279,4,4,True,True,True,True,True,passes
+legally_expires_later,True,False,3958635906,0.99894534,0.99894533,329898276,6400,0.52,0.26,0.52,168156279,82832223,168156279,4,4,True,True,False,False,False,limited_or_below_quality_gates
+lawful_gift_clawback,True,False,3958635906,0.99894534,0.99894533,329898276,6400,0.52,0.26,0.52,168156279,82832223,168156279,4,4,True,True,False,False,False,limited_or_below_quality_gates
+closed_loop_credit,False,False,3913633440,0.0,0.0,326712300,6400,0.335,0.13,0.42,106301427,40264486,133915450,3,3,True,False,False,False,False,e064_absent_or_cash_incompatible
+one_consolidated_seller,True,True,3958635906,0.99894534,0.99894533,329898276,6400,0.52,0.26,0.52,168156279,82832223,168156279,1,3,True,True,False,False,False,limited_or_below_quality_gates
+failed_audit_linkage,True,True,3958635906,0.99894534,0.99894533,329898276,6400,0.52,0.26,0.52,,,,4,4,False,True,False,False,False,unresolved_use_evidence
+directly_counted_gifting_only,True,True,3913633440,0.9856167,0.98561645,326712300,0,,,,1260,1080,990,3,3,True,False,False,False,False,limited_or_below_quality_gates
+synthetic_25_cash_only,False,True,3913633440,0.9856167,0.98561645,326712300,6400,0.303125,0.1875,0.28125,95974991,58680004,88898305,3,3,True,False,False,False,True,e064_absent_or_cash_incompatible
+high_without_separate_protection,True,True,3958635906,0.99894534,0.99894533,329898276,6400,0.52,0.26,0.52,168156279,82832223,168156279,4,4,True,False,True,False,True,passes
