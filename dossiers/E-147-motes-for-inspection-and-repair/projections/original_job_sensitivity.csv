@@ -1,0 +1,4 @@
+case,per_order_independent_rate,chance_at_least_26_independent,both_independent_90_day_cohorts
+selected_central_stages,0.875693,0.685474,0.469875
+variable_scope,0.62928,0.003971,1.6e-05
+high_design_target,0.96,0.99368,0.9874

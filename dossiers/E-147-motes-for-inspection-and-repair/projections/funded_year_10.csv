@@ -1,0 +1,7 @@
+case,year,service_year,property_programmes_target,machinery_programmes_target,original_inspection_orders_target,minimum_core_opportunity_scope_if_accepted,strict_scope_target_if_motion_and_recovery_verified,routine_and_wall_repair_cohorts_target,separate_wall_fixture_cohorts,original_corrections_target,accepted_corrections_target,autonomous_navigation_programmes_target,prep_capex,direct_service_and_acquisition,total_cost,partner_funding_needed,uncovered,real_discounted_after_partner,peak_residual_funding
+base_staff_and_probe_receipts,2037,10,2,2,120,False,False,0,0,0,0,0,0,1114000,1809000,994950,814050,-5213334,8300250
+central_tethered_diagnostic_service,2038,10,2,2,144,True,False,1,0,10,9,0,0,1930290,3075290,1906680,1168610,-8448687,13935800
+depicted_two_domain_strict_and_low_risk_repair,2039,10,3,3,216,True,True,2,1,20,18,4,0,4726565,6596565,4353733,2242832,-16908904,29179614
+strict_power_or_recovery_shortfall,2039,10,3,3,216,True,False,2,1,20,18,2,0,4085910,5635910,3550623,2085287,-14001334,25011642
+strict_repair_scope_not_authorized,2039,10,3,3,216,True,True,0,0,0,0,4,0,3749580,5409580,3570323,1839257,-13869634,24013534
+manual_motion_and_commissioning_delayed,2039,10,2,2,136,True,False,1,0,10,9,0,0,3510600,5490600,3404172,2086428,-18316007,29870357

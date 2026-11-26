@@ -1,0 +1,4 @@
+case,two_domain_pct,both_autonomous_pct,strict_inspection_pct,retained_repair_pct,matched_repair_ordered_pct,wall_correction_pct,strict_both_pct,larger_probe_ordered_pct,accessible_or_human_ordered_pct,core_share_of_core_or_probe_pct
+constrained,10.356,2.9,0.932,1.139,80.077,0.137,0.365,68.13,15.275,13.194
+central,30.432,14.607,7.304,6.695,82.108,2.009,2.812,57.046,10.143,34.788
+fast,59.468,42.817,29.139,25.571,68.474,12.274,16.621,35.668,4.329,62.508
