@@ -1,0 +1,7 @@
+case,first_service,initial_integration,sites,operators,acres,declared_soil_depth_ft,river_sites,river_extent_km,annual_river_base_metric_t,target_river_reduction_lb,wet_waste_tons,baseline_terminal_waste_share,target_disposal_reduction_lb,miniature_pathway_operating_start,biological_gate_target_share,device_gain_target_share,open_approval_target,contained_approval_target,soil_site_cost,soil_per_yd,river_stations_cost,river_per_target_t,annual_waste_per_ingress_t,per_device_lane_test_cost,fixed_overhead,sponsor_share,robotics_year
+base_conventional_and_managed_single_lanes,2028,5200000,3,2,8,1,2,8,27.64,.23,11200,.25,.22,0,.12,0,0,0,320000,90,254000,80000,112,0,780000,.52,2044
+central_managed_three_media,2029,10700000,4,3,12,1,3,14,31.50,.32,15000,.25,.23,0,.13,0,0,0,430000,120,355000,110000,127,0,1390000,.62,2035
+depicted_conditional_open_three_media,2030,28800000,5,3,16,1,4,18,35.00,.34,20000,.25,.26,2033,.15,.12,3,0,565000,143,395000,136000,145,1450000,2270000,.68,2033
+isolated_devices_with_managed_backstop,2030,17900000,5,3,16,1,4,18,35.00,.34,20000,.25,.26,2033,.15,.13,0,2,542000,136,377000,129500,136,1050000,1830000,.66,2033
+high_release_and_robotics_delayed,2030,28900000,4,3,12,1,3,14,34.00,.31,16400,.25,.23,2037,.13,.12,3,0,555000,154,409000,151000,157,1670000,2090000,.64,2044
+watershed_storms_erode_gain,2030,17900000,5,3,16,1,4,18,35.00,.27,20000,.25,.26,2033,.15,.13,0,2,545000,139,410000,135000,142,1120000,1900000,.63,2033

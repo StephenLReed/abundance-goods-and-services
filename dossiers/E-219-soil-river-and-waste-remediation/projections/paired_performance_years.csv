@@ -1,0 +1,13 @@
+case,year,operating_year,soil_sites,independent_soil_buyers,acres_prepared_before_outcome_verification,new_earthworks_cubic_yards,independent_watershed_stations_target,reach_km,design_pollutant_mass_reduction_lb_metric_t,waste_ingress_wet_short_tons,expected_moisture_normalized_terminal_gain_at_lower_target,managed_numeric_targets_clear,authorized_open_test_lanes_target,isolated_test_lanes_target,conditional_open_portfolio_numeric_targets_clear,upfront_integration,soil_budget_before_shared_adjustments,river_budget_before_shared_adjustments,waste_budget_before_shared_adjustments,device_test_budget_before_shared_adjustments,programme_total_cost,model_partner_funding,unfunded,discounted_cash_after_partner,peak_residual_funding
+base_conventional_and_managed_single_lanes,2035,8,3,2,8,0,2,8,6.357,11200,616.0,False,0,0,False,0,960000,1016576,1254400,0,4010976,2085708,1925268,-9287250,14177509
+base_conventional_and_managed_single_lanes,2036,9,3,2,8,0,2,8,6.357,11200,616.0,False,0,0,False,0,960000,1016576,1254400,0,4010976,2085708,1925268,-9981521,16102777
+central_managed_three_media,2035,7,4,3,12,0,3,14,10.08,15000,862.5,True,0,0,False,0,1720000,2173800,1905000,0,6753890,4187412,2566478,-12602962,19385848
+central_managed_three_media,2036,8,4,3,12,0,3,14,10.08,15000,862.5,True,0,0,False,0,1720000,2173800,1905000,0,6753890,4187412,2566478,-13528460,21952326
+depicted_conditional_open_three_media,2035,6,5,3,16,0,4,18,11.9,20000,1300.0,True,3,0,True,0,2825000,3198400,2900000,4350000,14547895,9892569,4655326,-20461728,31586377
+depicted_conditional_open_three_media,2036,7,5,3,16,0,4,18,11.9,20000,1300.0,True,3,0,True,0,2825000,3198400,2900000,4350000,14547895,9892569,4655326,-22140485,36241703
+isolated_devices_with_managed_backstop,2035,6,5,3,16,0,4,18,11.9,20000,1300.0,True,0,2,False,0,2710000,3049050,2720000,2100000,11615621,7666310,3949311,-16237786,25752978
+isolated_devices_with_managed_backstop,2036,7,5,3,16,0,4,18,11.9,20000,1300.0,True,0,2,False,0,2710000,3049050,2720000,2100000,11615621,7666310,3949311,-17661947,29702289
+high_release_and_robotics_delayed,2035,6,4,3,12,0,3,14,10.54,16400,943.0,True,0,0,False,0,2220000,2818540,2574800,0,9703340,6210138,3493202,-19937395,29212128
+high_release_and_robotics_delayed,2036,7,4,3,12,0,3,14,10.54,16400,943.0,True,0,0,False,0,2220000,2818540,2574800,0,9703340,6210138,3493202,-21197079,32705330
+watershed_storms_erode_gain,2035,6,5,3,16,0,4,18,9.45,20000,1300.0,False,0,1,False,0,2725000,2915750,2840000,1120000,10780694,6791837,3988857,-17386163,27282546
+watershed_storms_erode_gain,2036,7,5,3,16,0,4,18,9.45,20000,1300.0,False,0,1,False,0,2725000,2915750,2840000,1120000,10780694,6791837,3988857,-18824585,31271403

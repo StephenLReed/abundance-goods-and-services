@@ -1,0 +1,13 @@
+# E-219 remediation dependencies
+
+| Dependency | Observable gate | Fallback |
+|---|---|---|
+| [E-053 provenance](../E-053-verifiable-origination-and-edit-history/README.md) and [E-144 inspection](../E-144-sensor-masts-and-inspection-crawlers/README.md) | Calibrate field samplers and tie measurements to location, independent lab, custody, season and authorized scope. | Use independent manual inspections and accredited analysis with documented limitations. |
+| Authorized responsible entity, receiving contractors and community participation | Verify permitted operations, residual ownership, worker and ecosystem protection, site accessible restrictions and funding through two complete performance years. | Restart only on a lawful basis. Select another site or use approved stationary or offsite service. |
+| Soil and civil work capability, such as [E-120 work machines](../E-120-cabless-work-machines/README.md) | Compare known soil geometry and matched source and disposal boundaries. Qualify actual equipment before using allocation or unattended exposure reduction. | Contract qualified staffed construction with no robotic assumption. |
+| Baseline hydrology and independent source control | Preserve actual annual integrated flow and target endpoint, affected miles/km, same downstream boundary and credible flow adjustment separate from seasonal user results. | Independently verify station data and adopt monitored infrastructure treatment. Report unresolved attributable effects. |
+| Recoverable waste and dry balance | Receive compatible feedstock only under approved terms. Preserve ingress, producer counterfactual, comparable moisture, terminal dry residues and materials shifted to other pathways. | Operate existing approved segregated collection and handling. Score the subset reaching verified recovery. |
+| Independent laboratory and test partners and [E-138 enforced physical safety](../E-138-robot-safety-kernel/README.md) | Verify compatible robot fixtures, ordinary custody, containment and audit. Any miniature device must add measured causal gain and independently satisfy fate requirements. | Keep managed or conventional pathways and run trials in an isolated service if approved. |
+| Stable public and private funding | Verify appropriated or signed provision, separate outcome verifier, remedy obligations and corrective reserve. | Stage work by authorization and measured take-up. Do not claim unfunded work as operating. |
+
+[E-220 habitat restoration](../E-220-reef-and-forest-restoration/README.md) can reuse custody and causal comparison but needs its own habitat quality, spatial and durability rules. [E-222 medical repair](../E-222-medical-motes-and-tissue-repair/README.md) has separate inside-body performance and approval.

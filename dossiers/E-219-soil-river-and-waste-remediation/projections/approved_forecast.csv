@@ -1,0 +1,4 @@
+case,enabling_weight,soil_managed_pct,river_managed_pct,waste_managed_pct,managed_any_pct,managed_all_pct,soil_open_pct,river_open_pct,waste_open_pct,open_any_pct,open_all_pct,open_cost_uptime_pct,contained_ordered_pct,no_mote_ordered_pct,open_all_dependence_high_pct,open_any_dependence_low_pct,open_any_dependence_high_pct
+limited,0.29,69.51,51.67,91.03,98.39052,33.91162,1.01611,1.79774,2.34736,5.02937,0.00139,1.13126,15.7926,43.0892,1.01611,2.34736,5.16121
+central,0.53,86.48,73.31,96.773,99.76528,62.74962,4.39638,8.03545,7.56672,18.22216,0.05937,6.92734,31.23,68.26201,4.39638,8.3543,19.99855
+strong,0.76,96.32,91.2,99.124,99.98582,87.43654,17.87296,29.8224,26.52264,54.74354,2.11282,32.97351,26.67127,86.75351,17.87296,29.97228,74.218

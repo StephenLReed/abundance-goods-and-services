@@ -1,0 +1,5 @@
+original_wet_us_short_tons,comparably_normalized_baseline_disposal,comparably_normalized_actual_disposal,net_disposal_point_reduction,declared_reference_dry_residue,baseline_matched_actual_dry_residue,passes_two_point_checks
+10000,2500,2000,0.2,1250.0,900,True
+10000,1500,1800,-0.2,750.0,850,False
+12500,2500,1850,0.26,1250.0,1450,False
+12500,2500,1850,0.26,1250.0,870,True
