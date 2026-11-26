@@ -1,0 +1,5 @@
+case,eligible_attempts,no_movement_attempts_separate,all_actual_movements,reverted_and_moved_within_original_envelope,individualized_human_clearance_steps_on_actual_movements,missing_proof_of_every_machine_clearance,fully_machine_origin_eligible,actual_fully_machine_fraction,meets_90_percent_share
+qualification_boundary,209,9,200,12,6,2,180,0.9,True
+qualification_misses_one,209,9,200,12,6,3,179,0.895,False
+high_ready_site,2520,120,2400,70,64,16,2250,0.9375,True
+high_with_common_communications_and_visibility_event,2520,120,2400,142,98,31,2129,0.887083,False

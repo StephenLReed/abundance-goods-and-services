@@ -1,0 +1,16 @@
+scenario,scope_comparable,actual_handover_or_manual_in_same_denominator,actual_movement_denominator,actual_ifr,independent_groups,unexecuted_requests_preserved,fully_machine_originated_movements,primary_onsite,machine_without_onsite,qualified_human_digital_or_staffed,lawful_nontowered_comparator
+90_percent_200_actual_and_50_ifr,True,20,200,50,2,0,180,True,False,False,False
+199_actual_and_one_unexecuted,False,20,199,49,2,1,179,False,False,False,False
+exactly_49_ifr,False,20,200,49,2,0,180,False,False,False,False
+controller_authored_digital_message,True,20,200,50,2,0,179,False,False,False,False
+individual_approval_is_human_even_if_model_drafts,True,20,200,50,2,0,179,False,False,False,False
+individual_controller_relay,True,20,200,50,2,0,179,False,False,False,False
+some_but_not_all_required_steps_issued,True,20,200,50,2,0,179,False,False,False,False
+public_airport_cannot_join_via_private_tower_contract,False,20,200,50,2,0,180,False,False,False,False
+original_scope_cannot_be_frozen_after_window_starts,False,20,200,50,2,0,180,False,False,False,False
+qualified_controller_not_continuously_available,True,20,200,50,2,0,180,False,False,False,False
+closed_or_outage_request_where_nothing_moved_preserved,True,20,200,50,2,1,180,True,False,False,False
+second_independent_owner_required,False,20,200,50,1,0,180,False,False,False,False
+no_local_attendant_as_separate_branch,True,20,200,50,2,0,180,False,True,False,False
+human_digital_comparator,True,0,200,50,2,0,0,False,False,True,False
+non_towered_equal_activity_without_tower_clearance,True,0,200,50,2,0,0,False,False,False,True

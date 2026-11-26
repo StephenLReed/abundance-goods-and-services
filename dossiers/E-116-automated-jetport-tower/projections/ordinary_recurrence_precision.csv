@@ -1,0 +1,5 @@
+independent_observed_movements,observed_failures,exact_one_sided_95_percent_upper_per_movement
+200,0,0.014867039
+2000,0,0.001496745
+20000,0,0.000149775
+200000,0,1.4979e-05

@@ -1,0 +1,3 @@
+site,actual_arrival_or_departure,recorded_cause,count
+jetport,False,weather,1
+jetport,True,controller_reversion,20

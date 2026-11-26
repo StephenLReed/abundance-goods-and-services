@@ -1,0 +1,115 @@
+{
+  "program_start": 2027, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.065,
+  "cases": {
+    "base": {"new_account_multiplier": 0.46, "churn": 0.085, "price_multiplier": 0.97, "cost_multiplier": 1.09, "robot_year": 2042, "movements": 1200},
+    "central": {"new_account_multiplier": 1, "churn": 0.05, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2035, "movements": 2400},
+    "series_high": {"new_account_multiplier": 1, "churn": 0.038, "price_multiplier": 0.93, "cost_multiplier": 0.91, "robot_year": 2031, "movements": 2800},
+    "weak_demand_and_authority_delayed": {"new_account_multiplier": 0.26, "churn": 0.126, "price_multiplier": 0.88, "cost_multiplier": 1.24, "robot_year": 2047, "movements": 900},
+    "physical_automation_delayed": {"new_account_multiplier": 1, "churn": 0.05, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2047, "movements": 2400},
+    "series_automation_delayed": {"new_account_multiplier": 1, "churn": 0.038, "price_multiplier": 0.93, "cost_multiplier": 0.91, "robot_year": 2047, "movements": 2800}
+  },
+  "suppliers": {
+    "site_decision_provenance_and_queue_assurance": {
+      "unit": "airport, inspection or remote-center support and independent decision records",
+      "annual_us_tam": 164, "us_sam": 630, "export_sam": 1140, "price": 315000, "annual_us_fee": 169000,
+      "initial_investment": 9100000, "materials": 47000, "manual_labor": 96000, "qualified_labor": 61000,
+      "manual_limit": 48, "qualified_limit": 110, "manual_field_hours": 34500, "qualified_field_hours": 81500,
+      "field_hours_for_new": 490, "qualified_hours_for_new": 350, "field_hours_retained": 41,
+      "annual_account_cost": 64000, "acquisition_and_onboarding_cost": 25000, "first_year_fixed_opex": 2980000,
+      "fixed_opex_annual_growth": 0.048, "ongoing_capex_per_active_account": 9300,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 205, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.41, "export_price_fraction": 0.92, "central_us_new": [4,8,14,21,29,36,46,53,60,68]
+    },
+    "non_towered_weather_and_ifr_coordination_package": {
+      "unit": "one airport site with lawful non-clearance tools and measured published services",
+      "annual_us_tam": 192, "us_sam": 900, "export_sam": 1620, "price": 488000, "annual_us_fee": 132000,
+      "initial_investment": 12900000, "materials": 155000, "manual_labor": 133000, "qualified_labor": 81000,
+      "manual_limit": 42, "qualified_limit": 126, "manual_field_hours": 42000, "qualified_field_hours": 127000,
+      "field_hours_for_new": 750, "qualified_hours_for_new": 540, "field_hours_retained": 45,
+      "annual_account_cost": 58200, "acquisition_and_onboarding_cost": 30800, "first_year_fixed_opex": 3480000,
+      "fixed_opex_annual_growth": 0.048, "ongoing_capex_per_active_account": 8700,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 195, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.43, "export_price_fraction": 0.94, "central_us_new": [4,7,13,19,27,34,44,53,61,69]
+    },
+    "human_controller_digital_visual_and_bench": {
+      "unit": "approved sensor and display stack on one airport with a human clearance controller",
+      "annual_us_tam": 85, "us_sam": 460, "export_sam": 825, "price": 2270000, "annual_us_fee": 229000,
+      "initial_investment": 39200000, "materials": 790000, "manual_labor": 610000, "qualified_labor": 410000,
+      "manual_limit": 25, "qualified_limit": 73, "manual_field_hours": 44500, "qualified_field_hours": 142000,
+      "field_hours_for_new": 1500, "qualified_hours_for_new": 1050, "field_hours_retained": 71,
+      "annual_account_cost": 106000, "acquisition_and_onboarding_cost": 65000, "first_year_fixed_opex": 5770000,
+      "fixed_opex_annual_growth": 0.053, "ongoing_capex_per_active_account": 13000,
+      "first": {"base": 2031, "central": 2029, "series_high": 2028, "weak_demand_and_authority_delayed": 2033, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 98, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.42, "export_price_fraction": 0.94, "central_us_new": [2,5,8,13,20,25,31,36,43,49]
+    },
+    "authorized_supervisory_machine_clearance_stack": {
+      "unit": "one approved machine-issuance site with onsite attendant and controller-reversion interfaces",
+      "annual_us_tam": 52, "us_sam": 210, "export_sam": 375, "price": 3050000, "annual_us_fee": 295000,
+      "initial_investment": 106500000, "materials": 1120000, "manual_labor": 770000, "qualified_labor": 490000,
+      "manual_limit": 10, "qualified_limit": 42, "manual_field_hours": 25000, "qualified_field_hours": 104000,
+      "field_hours_for_new": 2190, "qualified_hours_for_new": 1650, "field_hours_retained": 94,
+      "annual_account_cost": 135000, "acquisition_and_onboarding_cost": 78000, "first_year_fixed_opex": 9900000,
+      "fixed_opex_annual_growth": 0.054, "ongoing_capex_per_active_account": 16500,
+      "first": {"base": 2045, "central": 2040, "series_high": 2031, "weak_demand_and_authority_delayed": 2050, "physical_automation_delayed": 2040, "series_automation_delayed": 2031}, "series_target": 62, "export_open_year": 5,
+      "export_new_fraction_of_us": 0.37, "export_price_fraction": 0.95, "central_us_new": [1,2,4,7,11,15,21,27,32,38]
+    },
+    "separately_approved_machine_no_local_attendant_equipment": {
+      "unit": "one separately authorized airport without local attendant",
+      "annual_us_tam": 27, "us_sam": 115, "export_sam": 240, "price": 3920000, "annual_us_fee": 354000,
+      "initial_investment": 152000000, "materials": 1350000, "manual_labor": 990000, "qualified_labor": 645000,
+      "manual_limit": 6, "qualified_limit": 23, "manual_field_hours": 19000, "qualified_field_hours": 72500,
+      "field_hours_for_new": 2620, "qualified_hours_for_new": 1790, "field_hours_retained": 106,
+      "annual_account_cost": 163000, "acquisition_and_onboarding_cost": 99000, "first_year_fixed_opex": 11900000,
+      "fixed_opex_annual_growth": 0.053, "ongoing_capex_per_active_account": 22100,
+      "first": {"base": 2049, "central": 2044, "series_high": 2034, "weak_demand_and_authority_delayed": 2053, "physical_automation_delayed": 2044, "series_automation_delayed": 2034}, "series_target": 5, "export_open_year": 5,
+      "export_new_fraction_of_us": 0.34, "export_price_fraction": 0.93, "central_us_new": [1,1,2,3,5,8,12,15,19,23]
+    }
+  },
+  "operators": {
+    "staffed_conventional_concession": {
+      "unit": "airport annual traditional controller service and continuity",
+      "us": 190, "foreign": 310, "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2031, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 22,
+      "initial": 6300000, "annual_fee": 1150000, "movement_fee": 29, "setup": 465000,
+      "field_capital": 610000, "annual_field_manual": 230000, "annual_field_qualified": 194000,
+      "attendant_fraction": 0, "controller_fraction_dedicated": 1, "conditional_share": 1,
+      "first_opex": 2550000, "manual_sites": 12, "qualified_sites": 27,
+      "pace": [1,3,5,8,11,15,20,24,28,32]
+    },
+    "shared_human_digital_controller_service": {
+      "unit": "qualified human regular local clearances through released digital service",
+      "us": 270, "foreign": 510, "first": {"base": 2030, "central": 2029, "series_high": 2028, "weak_demand_and_authority_delayed": 2033, "physical_automation_delayed": 2029, "series_automation_delayed": 2028}, "series_target": 71,
+      "initial": 10300000, "annual_fee": 865000, "movement_fee": 32, "setup": 382000,
+      "field_capital": 498000, "annual_field_manual": 282000, "annual_field_qualified": 240000,
+      "attendant_fraction": 0, "controller_fraction_dedicated": 1, "conditional_share": 0.5,
+      "first_opex": 3160000, "manual_sites": 12, "qualified_sites": 37,
+      "pace": [2,4,7,10,14,19,23,29,34,39]
+    },
+    "non_towered_service_and_information_support": {
+      "unit": "site package for pilot coordination, administrative IFR handoff and weather",
+      "us": 460, "foreign": 850, "first": {"base": 2029, "central": 2028, "series_high": 2028, "weak_demand_and_authority_delayed": 2031, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 96,
+      "initial": 7500000, "annual_fee": 343000, "movement_fee": 15, "setup": 192000,
+      "field_capital": 210000, "annual_field_manual": 154000, "annual_field_qualified": 131000,
+      "attendant_fraction": 0.35, "controller_fraction_dedicated": 0, "conditional_share": 0,
+      "first_opex": 1670000, "manual_sites": 23, "qualified_sites": 55,
+      "pace": [3,6,10,13,19,24,30,37,44,50]
+    },
+    "supervised_machine_with_attendant": {
+      "unit": "separately authorized site with an onsite monitor and qualified reversion",
+      "us": 115, "foreign": 220, "first": {"base": 2045, "central": 2040, "series_high": 2031, "weak_demand_and_authority_delayed": 2050, "physical_automation_delayed": 2040, "series_automation_delayed": 2031}, "series_target": 48,
+      "initial": 22100000, "annual_fee": 1050000, "movement_fee": 53, "setup": 390000,
+      "field_capital": 790000, "annual_field_manual": 334000, "annual_field_qualified": 260000,
+      "attendant_fraction": 1, "controller_fraction_dedicated": 1, "conditional_share": 0.5,
+      "first_opex": 4230000, "manual_sites": 7, "qualified_sites": 25,
+      "pace": [1,2,3,6,8,11,14,18,22,27]
+    },
+    "machine_clearance_no_local_with_crewed_reversion": {
+      "unit": "separate site without stationed attendant and approved qualified central controller",
+      "us": 74, "foreign": 145, "first": {"base": 2049, "central": 2044, "series_high": 2034, "weak_demand_and_authority_delayed": 2053, "physical_automation_delayed": 2044, "series_automation_delayed": 2034}, "series_target": 5,
+      "initial": 33400000, "annual_fee": 1057000, "movement_fee": 54, "setup": 532000,
+      "field_capital": 1020000, "annual_field_manual": 476000, "annual_field_qualified": 411000,
+      "attendant_fraction": 0, "controller_fraction_dedicated": 1, "conditional_share": 0.5,
+      "first_opex": 4670000, "manual_sites": 4, "qualified_sites": 12,
+      "pace": [1,1,2,3,4,6,8,11,13,17]
+    }
+  }
+}

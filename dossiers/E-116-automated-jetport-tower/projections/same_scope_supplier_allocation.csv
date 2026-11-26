@@ -1,0 +1,13 @@
+case,offer,national_design_estimate,supported_contracts_across_all_owners,assumed_matched_private_site_fraction_with_actually_qualifying_work,lead_matching_site_count,other_operators_public_buyers_or_external_sites_remaining
+base,human_controller_digital_visual_and_bench,4,30,0.13,3,1
+base,non_towered_weather_and_ifr_coordination_package,29,78,0.35,27,2
+base,authorized_supervisory_machine_clearance_stack,0,0,0,0,0
+base,separately_approved_machine_no_local_attendant_equipment,0,0,0,0,0
+central,human_controller_digital_visual_and_bench,15,128,0.11,14,1
+central,non_towered_weather_and_ifr_coordination_package,60,232,0.24,55,5
+central,authorized_supervisory_machine_clearance_stack,0,0,0,0,0
+central,separately_approved_machine_no_local_attendant_equipment,0,0,0,0,0
+series_high,human_controller_digital_visual_and_bench,128,102,0.89,90,38
+series_high,non_towered_weather_and_ifr_coordination_package,104,200,0.51,102,2
+series_high,authorized_supervisory_machine_clearance_stack,96,65,0.9,58,38
+series_high,separately_approved_machine_no_local_attendant_equipment,6,7,0.86,6,0

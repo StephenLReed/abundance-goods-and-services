@@ -1,0 +1,6 @@
+offer,unit,annual_us_tam,us_sam,export_sam,price,annual_us_fee,initial_investment,annual_us_initial_fitout_tam,us_full_service_stock_fee_ceiling
+site_decision_provenance_and_queue_assurance,"airport, inspection or remote-center support and independent decision records",164,630,1140,315000,169000,9100000,51660000,106470000
+non_towered_weather_and_ifr_coordination_package,one airport site with lawful non-clearance tools and measured published services,192,900,1620,488000,132000,12900000,93696000,118800000
+human_controller_digital_visual_and_bench,approved sensor and display stack on one airport with a human clearance controller,85,460,825,2270000,229000,39200000,192950000,105340000
+authorized_supervisory_machine_clearance_stack,one approved machine-issuance site with onsite attendant and controller-reversion interfaces,52,210,375,3050000,295000,106500000,158600000,61950000
+separately_approved_machine_no_local_attendant_equipment,one separately authorized airport without local attendant,27,115,240,3920000,354000,152000000,105840000,40710000
