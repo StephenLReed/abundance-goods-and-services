@@ -1,0 +1,7 @@
+case,class,original_episode_denominator,broad_digital_rate,native_available_and_allowed_given_digital,qualifying_review_given_available,native_rate,native_episodes,verified_projection_given_native,verified_projected_native_episodes,minimum_native_episode_count_before_confidence_bound,minimum_projected_count_at_case_native_point_before_confidence_bound
+base,report,640500000,0.86,0.54,0.72,0.334368,214162704,0.035,7495695,320250000,21416271
+base,contract,371800000,0.89,0.46,0.64,0.262016,97417549,0.025,2435439,185900000,9741755
+central,report,640500000,0.95,0.71,0.82,0.55309,354254145,0.078,27631823,320250000,35425415
+central,contract,371800000,0.97,0.62,0.75,0.45105,167700390,0.057,9558922,185900000,16770039
+series_high,report,640500000,0.989,0.951,0.969,0.911382291,583740357,0.213,124336696,320250000,58374036
+series_high,contract,371800000,0.986,0.92,0.949,0.86085688,320066588,0.17,54411320,185900000,32006659

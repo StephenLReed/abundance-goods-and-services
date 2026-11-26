@@ -1,0 +1,7 @@
+fixture,preserved_content_manifest_matches,retained_fixed_export_digest_matches,independently_authenticated_approval_fixture,archival_access_verified,independent_operative_copy_verifies_in_fixture
+approved_exact_archive,True,True,True,True,True
+modified_operative_version,False,True,True,True,False
+unsigned_digest_replaced,True,True,False,True,False
+trusted_authorization_missing,True,True,False,True,False
+importer_has_no_permitted_archive_access,True,True,True,False,False
+disputed_or_changed_rendering,True,False,True,True,False

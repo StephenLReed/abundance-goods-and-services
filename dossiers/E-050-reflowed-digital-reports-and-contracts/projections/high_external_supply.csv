@@ -1,0 +1,13 @@
+class,path,modeled_overlap_with_dominant_offer,target_original_episodes,qualified_quarterly_episodes_from_modeled_offers,other_operator_episodes_required
+report,native,0,583740357,140990606,442749751
+report,native,0.2,583740357,135067493,448672864
+report,native,0.4,583740357,129144380,454595977
+report,projected,0,124336696,4971230,119365466
+report,projected,0.2,124336696,4971230,119365466
+report,projected,0.4,124336696,4971230,119365466
+contract,native,0,320066588,72767367,247299221
+contract,native,0.2,320066588,68804705,251261883
+contract,native,0.4,320066588,64842042,255224546
+contract,projected,0,54411320,2795645,51615675
+contract,projected,0.2,54411320,2795645,51615675
+contract,projected,0.4,54411320,2795645,51615675

@@ -1,0 +1,8 @@
+case,any_digital_in_both,section_native_in_both,section_native_with_verified_projection_in_both
+base,passes,below,below
+central,passes,below,below
+series_high,passes,passes,passes
+both_near_half,passes,unresolved,unresolved
+paper_first_then_projected,passes,passes,below
+counterparty_evidence_withheld,passes,passes,unresolved
+one_class_only,passes,below,below

@@ -1,0 +1,4 @@
+case,broad_digital_both_probability,report_conditional,contract_conditional,strict_both_probability,projected_conditional,joint_with_projection,fixed_conditional_if_strict_event_absent,ordered_fixed_path,exact_ratio_within_ordered_choices
+restricted,0.94,0.43,0.34,0.137428,0.35,0.0480998,0.95,0.8194434,0.14362223
+central,0.984,0.68,0.53,0.3546336,0.58,0.20568749,0.978,0.63116834,0.35974123
+rapid,0.997,0.89,0.79,0.7009907,0.81,0.56780247,0.995,0.29751425,0.70204028

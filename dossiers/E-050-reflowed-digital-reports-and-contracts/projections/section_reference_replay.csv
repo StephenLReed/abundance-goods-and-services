@@ -1,0 +1,10 @@
+fixture,original_version,original_section_id,candidate_version,lookup_result,original_reference_recoverable,exact_original_version_and_clause_verified
+original_delivery_reference,v1,clause-delivery,v1,original_version,True,True
+unchanged_content_renumbered,v1,clause-price,v2,unchanged_show_current_with_original,True,False
+changed_delivery_operative_text,v1,clause-delivery,v2,changed_show_comparison,True,False
+retired_remedy,v1,clause-remedy,v2,retired_with_original_available,True,False
+same_anchor_other_agreement,v1,clause-delivery,v1,wrong_document,False,False
+unavailable_original_contract,v1,clause-delivery,v2,missing_original,False,False
+altered_text_claims_original_version,v1,clause-delivery,v1,original_identity_conflict,False,False
+renderer_has_no_original_section,v1,clause-delivery,v2,unresolved,False,False
+duplicate_stable_id_in_candidate,v1,clause-delivery,v2,ambiguous_section,False,False

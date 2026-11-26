@@ -1,0 +1,13 @@
+sector,class,assumed_2036_potential_professional_reviewers,assumed_quarterly_original_episode_rate_including_zeros,modeled_original_episodes_in_quarter
+commercial_professional,report,12700000,14,177800000
+commercial_professional,contract,12700000,8,101600000
+financial_legal_and_regulated,report,7600000,15,114000000
+financial_legal_and_regulated,contract,7600000,11,83600000
+industrial_and_field,report,11100000,10,111000000
+industrial_and_field,contract,11100000,5,55500000
+public_and_civic,report,7100000,13,92300000
+public_and_civic,contract,7100000,8,56800000
+education_health_and_research,report,9700000,11,106700000
+education_health_and_research,contract,9700000,5,48500000
+independent_professional,report,4300000,9,38700000
+independent_professional,contract,4300000,6,25800000

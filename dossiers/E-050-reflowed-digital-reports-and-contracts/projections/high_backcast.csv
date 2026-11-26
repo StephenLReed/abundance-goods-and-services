@@ -1,0 +1,17 @@
+episode_type,year,target_original_q4_episodes,fraction_of_2036_high_goal
+report,2030,145935089,0.25
+report,2032,268520564,0.46
+report,2034,420293057,0.72
+report,2036,583740357,1.0
+report_projected,2030,11190303,0.09
+report_projected,2032,31084174,0.25
+report_projected,2034,68385183,0.55
+report_projected,2036,124336696,1.0
+contract,2030,64013318,0.2
+contract,2032,131227301,0.41
+contract,2034,208043282,0.65
+contract,2036,320066588,1.0
+contract_projected,2030,3264679,0.06
+contract_projected,2032,10338151,0.19
+contract_projected,2034,24485094,0.45
+contract_projected,2036,54411320,1.0
