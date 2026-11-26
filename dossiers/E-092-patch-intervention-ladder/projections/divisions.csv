@@ -1,0 +1,45 @@
+case,division,invitations,active_starts,completed_ordinary_users,physically_worn_days,observed_days
+base_alert,Middle Atlantic,360,316,251,8486,8195
+base_alert,West North Central,360,310,251,8257,7978
+base_alert,South Atlantic,360,324,242,8442,8152
+base_alert,Pacific,0,0,0,0,0
+central_alert,Middle Atlantic,2040,1825,1624,51664,49955
+central_alert,West North Central,2040,1865,1700,53403,51634
+central_alert,South Atlantic,2040,1838,1639,52071,50345
+central_alert,Pacific,2040,1839,1662,52338,50602
+hybrid,Middle Atlantic,713,625,534,17420,16845
+hybrid,West North Central,713,638,557,17800,17211
+hybrid,South Atlantic,712,623,542,17428,16849
+hybrid,Pacific,712,639,541,17605,17021
+depicted_high,Middle Atlantic,536,469,384,12718,12286
+depicted_high,West North Central,536,484,406,13162,12718
+depicted_high,South Atlantic,536,467,409,13087,12644
+depicted_high,Pacific,536,479,401,13099,12652
+qualified_hardware_delay,Middle Atlantic,413,361,280,9589,9260
+qualified_hardware_delay,West North Central,413,372,292,9797,9465
+qualified_hardware_delay,South Atlantic,413,363,298,9800,9467
+qualified_hardware_delay,Pacific,412,368,298,9941,9598
+payer_stress,Middle Atlantic,322,278,212,7296,7046
+payer_stress,West North Central,322,291,232,7718,7456
+payer_stress,South Atlantic,321,281,234,7683,7421
+payer_stress,Pacific,321,286,232,7722,7456
+two_divisions,Middle Atlantic,1072,936,793,25805,24930
+two_divisions,West North Central,1072,963,807,26261,25370
+two_divisions,South Atlantic,0,0,0,0,0
+two_divisions,Pacific,0,0,0,0,0
+substituted_trial_recruits,Middle Atlantic,536,469,0,6703,6420
+substituted_trial_recruits,West North Central,536,484,0,6796,6504
+substituted_trial_recruits,South Atlantic,536,467,0,6619,6353
+substituted_trial_recruits,Pacific,536,479,0,7129,6830
+starts_only,Middle Atlantic,536,469,0,6703,6420
+starts_only,West North Central,536,484,0,6796,6504
+starts_only,South Atlantic,536,467,0,6619,6353
+starts_only,Pacific,536,479,0,7129,6830
+limited_approval,Middle Atlantic,536,469,384,12718,12286
+limited_approval,West North Central,536,484,406,13162,12718
+limited_approval,South Atlantic,536,467,409,13087,12644
+limited_approval,Pacific,536,479,401,13099,12652
+remote_no_handoff,Middle Atlantic,2040,1786,1465,48605,46947
+remote_no_handoff,West North Central,2040,1827,1531,50223,48518
+remote_no_handoff,South Atlantic,2040,1796,1517,49509,47823
+remote_no_handoff,Pacific,2040,1791,1487,48897,47226

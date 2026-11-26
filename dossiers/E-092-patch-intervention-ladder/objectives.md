@@ -1,0 +1,12 @@
+# E-092 · Consullo Seed AI objectives
+
+| Stage | Objective and independent acceptance evidence |
+|---|---|
+| 1 · Select an indication and mature comparator | Secure independent clinical review of an exact high-risk population, severe endpoint, authorized sensor and available effective emergency or human-response pathway. Document the care in both comparison arms. |
+| 2 · Validate the authority record | Demonstrate separately classified advice, renewed voluntary approval and clinician authorization where required, stable emergency preauthorization, verified refusal and withdrawal. Use synthetic records to test offline behavior, missingness, independent clinical corroboration and duplicated events. |
+| 3 · Verify actual intervention and effect timing | Exercise end-to-end traceability from indication, consent and independent trigger through observed delivery and timely clinical effect. Include false alert, unclear state, care interruption, unobserved opportunity and independently approved local offline modes. |
+| 4 · Validate independent outcomes and safety | Require prospectively controlled or matched evidence on the intended clinical cohort. Score ≥25% estimated severe-event reduction and two-sided interval excluding no effect plus a false-action-day upper bound below 1 per 10,000 observed days, with adequate missingness and clustering analysis. Audit true signals, timing, access and attributable serious harms. |
+| 5 · Demonstrate ordinary scale and financial authority | Verify at least 1,000 patients with a completed ordinary month in three U.S. Census divisions in 2036. Match patients and workflow signoff across independently released systems, retaining partial starts and outage days. Validate funding, staffed response, product qualification and the high's own scale and cash assumptions. |
+| 6 · Publish alternatives and improve | By September 2038 publish separately the integrated result, specialized actuator, and alert with qualified human response. Use lawful independent evidence to evaluate privacy, handoff integrity and product improvements. Maintain staffed and approved clinical continuity. |
+
+The first seed package is a demonstration using synthetic permission and decision records plus an independent trial and delivery plan. Live releases require regulator and clinical authority, prospectively qualified assessments and independent patient protections.

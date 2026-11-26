@@ -1,0 +1,12 @@
+case,invitations,active_starts,ordinary_users_with_complete_month,incomplete_starts_in_audit,qualified_census_divisions,intended_days_from_all_starts,physically_worn_days,observed_days,network_or_monitoring_gap_days_during_wear,independently_audited_alert_handoffs,timely_completed_human_handoffs,timely_handoff_lower95,human_path_gate,lawful_scope,verified_scale_gate
+base_alert,1080,950,744,206,3,28500,25185,24325,860,145,106,0.6704641,False,True,False
+central_alert,8160,7367,6625,742,4,221010,209476,202536,6940,700,646,0.9062692,True,True,True
+hybrid,2850,2525,2174,351,4,75750,70253,67926,2327,320,289,0.8759273,True,True,True
+depicted_high,2144,1899,1600,299,4,56970,52066,50300,1766,320,289,0.8759273,True,True,True
+qualified_hardware_delay,1651,1464,1168,296,4,43920,39127,37790,1337,320,289,0.8759273,True,True,True
+payer_stress,1286,1136,910,226,4,34080,30419,29379,1040,320,289,0.8759273,True,True,False
+two_divisions,2144,1899,1600,299,2,56970,52066,50300,1766,320,289,0.8759273,True,True,False
+substituted_trial_recruits,2144,1899,0,1899,0,56970,27247,26107,1140,320,289,0.8759273,True,True,False
+starts_only,2144,1899,0,1899,0,56970,27247,26107,1140,320,289,0.8759273,True,True,False
+limited_approval,2144,1899,1600,299,4,56970,52066,50300,1766,320,289,0.8759273,True,False,False
+remote_no_handoff,8160,7200,6000,1200,4,216000,197234,190514,6720,320,289,0.8759273,False,True,True
