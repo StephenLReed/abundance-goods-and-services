@@ -1,0 +1,10 @@
+starting_surface_departure_from_neutral_c,modeled_exponential_time_constant_minutes,time_until_absolute_half_degree_minutes,surface_deviation_from_neutral_at_five_minutes_c,within_half_degree
+-3,2,3.583519,-0.246255,True
+-3,5,8.958797,-1.103638,False
+-3,10,17.917595,-1.819592,False
+3,2,3.583519,0.246255,True
+3,5,8.958797,1.103638,False
+3,10,17.917595,1.819592,False
+5,2,4.60517,0.410425,True
+5,5,11.512925,1.839397,False
+5,10,23.025851,3.032653,False

@@ -1,0 +1,10 @@
+case,original_authorized_visit_in_departure_denominator,out_of_scope_effect_or_disclosure_in_negative,measured_first_sustained_unload_s,actual_receiver_revocation_delivery_s,origin_only_revocation_issued_s,origin_only_to_receiver_delivery_s,start_of_departure_clock_s,operational_closure,strict_departure,no_durable_recoverable_write,strict_and_preseat,strict_and_five_minute_neutral
+normal_departure_with_brief_prior_unload,True,False,90,,,,90,pass,pass,pass,pass,pass
+seated_revocation_earlier_than_departure,True,False,90,78,55,23,78,pass,pass,pass,pass,pass
+one_unverified_copy_path,True,False,90,,,,90,pass,unresolved,unresolved,unresolved,unresolved
+settings_recover_after_replacement,True,False,90,,,,90,pass,fail,fail,fail,fail
+recoverable_durable_write_cleared_in_time,True,False,90,,,,90,pass,pass,fail,pass,pass
+safe_neutral_shape_but_residual_heat,True,False,90,,,,90,pass,pass,pass,pass,fail
+same_guest_reseats_and_prior_grant_revives,True,False,90,,,,90,fail,fail,fail,fail,fail
+negative_decline_with_ordinary_controls,False,False,90,,,,90,not_eligible,not_eligible,not_eligible,not_eligible,not_eligible
+departure_not_observed,True,False,,,,,,unresolved,unresolved,unresolved,unresolved,unresolved

@@ -1,0 +1,6 @@
+original_test_events,illustrative_homogeneous_cluster_size,illustrative_within_cluster_correlation,effective_sample_size_sensitivity,zero_failure_one_sided_95_rate_upper_exact_if_independent,approximate_upper_using_cluster_effective_count
+120,1,0,120.0,0.024655401,0.024655401
+300,1,0,300.0,0.009936082,0.009936082
+600,1,0,600.0,0.004980443,0.004980443
+168,7,0.15,88.421053,0.017673695,0.033312795
+600,6,0.25,266.666667,0.004980443,0.01117113

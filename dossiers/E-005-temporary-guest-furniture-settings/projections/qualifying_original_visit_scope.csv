@@ -1,0 +1,16 @@
+scenario,two_independent_maker_controls,matched_original_visitors_in_both_venues,original_nonhome_venues_independently_administered,preregistered_original_paid_homes,preregistered_authorized_departures,separately_tagged_authorized_then_withdrawn,original_denied_visits_outside_departure_numerator,smallest_original_maker_and_venue_cell,coverage_by_condition_and_maker_complete,verified_negative_visit_wrong_effects,original_departures_unobserved,ordinary_temporary_fit,qualified_operational_departure,strict_departure_study,strict_and_never_wrote,strict_and_preseat_fit_in_each_cell,prescheduled_original_empty_neutrality_checks,strict_and_five_minute_neutrality
+qualified_original_visits,True,True,True,24,168,24,144,36,True,0,0,True,True,pass,True,True,48,True
+same_maker_controls_both,False,True,True,24,168,24,144,36,True,0,0,False,False,fail,False,False,48,False
+fewer_than_five_same_units,True,True,True,24,168,24,144,36,True,0,0,False,False,fail,False,False,48,False
+stationary_owner_uses_own_seat,True,False,True,24,168,24,144,36,True,0,0,False,False,fail,False,False,48,False
+physical_fit_does_not_transfer,True,True,True,24,168,24,144,36,True,0,0,False,False,fail,False,False,48,False
+one_unknown_backup_path,True,True,True,24,168,24,144,36,True,0,0,True,True,unresolved,False,False,48,False
+one_reusable_derivative,True,True,True,24,168,24,144,36,True,0,0,True,True,fail,False,False,48,False
+missing_original_departure,True,True,True,24,168,24,144,36,True,0,1,True,False,unresolved,False,False,48,False
+recovery_class_unobserved,True,True,True,24,168,24,144,36,False,0,42,True,False,unresolved,False,False,78,False
+one_denied_guest_receives_scope,True,True,True,24,168,24,144,36,True,1,0,False,False,fail,False,False,48,False
+preseat_one_venue_misses,True,True,True,24,168,24,144,36,True,0,0,True,True,pass,True,False,48,True
+slow_thermal_neutralization,True,True,True,24,168,24,144,36,True,0,0,True,True,pass,True,True,48,False
+historical_durable_write_cleared,True,True,True,24,168,24,144,36,True,0,0,True,True,pass,False,True,48,True
+replacement_visit_does_not_count,True,True,True,24,168,24,144,36,True,0,1,True,False,unresolved,False,False,48,False
+venue_has_same_administrator,True,True,False,24,168,24,144,36,True,0,0,False,False,fail,False,False,48,False

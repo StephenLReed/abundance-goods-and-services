@@ -1,0 +1,10 @@
+sensitivity,unique_holders_with_strict_guest_access,strict_uses_per_eligible_holder_week,active_weeks_per_year,annual_nonhome_strict_guest_uses,tested_uses_per_seat_week,venues_with_strict_seats,active_strict_seats_per_venue,total_strict_venue_seats_required
+sparse_visits,147080324,0.36,40,2117956666,12,551552,8,4412410
+sparse_visits,147080324,0.36,40,2117956666,12,220621,20,4412410
+sparse_visits,147080324,0.36,40,2117956666,12,110311,40,4412410
+reference,147080324,0.7,46,4735986433,18,714974,8,5719791
+reference,147080324,0.7,46,4735986433,18,285990,20,5719791
+reference,147080324,0.7,46,4735986433,18,142995,40,5719791
+busy_venues,147080324,1.2,48,8471826663,25,882482,8,7059856
+busy_venues,147080324,1.2,48,8471826663,25,352993,20,7059856
+busy_venues,147080324,1.2,48,8471826663,25,176497,40,7059856
