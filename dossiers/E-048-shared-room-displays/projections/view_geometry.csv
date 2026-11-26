@@ -1,0 +1,10 @@
+viewer_distance_m,specified_nominal_horizontal_cone_deg,seat_spread_m,maximum_ideal_view_width_m,ideal_cone_for_prespecified_spread_deg,all_seats_in_ideal_horizontal_view,letter_height_mm_for_20_arcmin_stated_design_example
+0.6,53.0,1.5,0.598298,102.680383,False,3.4907
+0.6,53.0,1.8,0.598298,112.619865,False,3.4907
+0.6,53.0,2.4,0.598298,126.869898,False,3.4907
+1.5,53.0,1.5,1.495745,53.130102,False,8.7267
+1.5,53.0,1.8,1.495745,61.927513,False,8.7267
+1.5,53.0,2.4,1.495745,77.319617,False,8.7267
+3.0,53.0,1.5,2.99149,28.072487,True,17.4533
+3.0,53.0,1.8,2.99149,33.398488,True,17.4533
+3.0,53.0,2.4,2.99149,43.602819,True,17.4533

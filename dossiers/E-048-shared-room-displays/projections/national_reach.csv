@@ -1,0 +1,4 @@
+case,original_u_s_paid_bookable_rooms,broad_reach,literal_reach,broad_room_count,literal_room_count,one_in_ten_point_requirement
+base,195806,0.15214151,0.02542244,29790,4978,19581
+central,195806,0.36597667,0.09110423,71660,17839,19581
+high,195806,0.71456082,0.41636928,139915,81528,19581

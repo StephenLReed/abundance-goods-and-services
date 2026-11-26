@@ -1,0 +1,7 @@
+scope,national_high_original_bookable_room_goal,duplicate_rate_beyond_top_offer,potential_unique_room_supply_across_modeled_offers,required_distinct_rooms_from_alternative_suppliers
+broad,139915,0,76707,63208
+broad,139915,0.15,71519,68396
+broad,139915,0.35,64602,75313
+literal,81528,0,34585,46943
+literal,81528,0.15,33347,48181
+literal,81528,0.35,31696,49832

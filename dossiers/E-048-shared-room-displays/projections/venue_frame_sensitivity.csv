@@ -1,0 +1,10 @@
+case,relative_room_frame,adjusted_bookable_room_count,point_target_rooms_at_ten_percent,estimated_broad_verified_rooms_at_fixed_adoption_rates,estimated_literal_verified_rooms_at_fixed_adoption_rates
+base,0.8,156645,15665,23832,3982
+central,0.8,156645,15665,57328,14271
+high,0.8,156645,15665,111932,65222
+base,1.0,195806,19581,29790,4978
+central,1.0,195806,19581,71660,17839
+high,1.0,195806,19581,139915,81528
+base,1.2,234967,23497,35748,5973
+central,1.2,234967,23497,85992,21406
+high,1.2,234967,23497,167898,97833

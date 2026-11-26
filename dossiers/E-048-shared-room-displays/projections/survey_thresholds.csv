@@ -1,0 +1,13 @@
+case,scope,original_bookable_rooms,initial_literal_claim_share,verified_original_point,unresolved_share,one_sided_95_lower,one_sided_95_upper,ten_percent_prevalence
+base,broad_qualified_projection,18000,0.07089599,0.14852905,0.02829732,0.14270853,0.18261607,passes
+base,literal_aerial_chip,18000,0.07089599,0.02530373,0.02829732,0.02339058,0.0566172,below
+central,broad_qualified_projection,18000,0.12420343,0.35788338,0.03041535,0.35150693,0.39558792,passes
+central,literal_aerial_chip,18000,0.12420343,0.08773107,0.03041535,0.08376476,0.1227964,unresolved
+high,broad_qualified_projection,18000,0.38860401,0.69239613,0.02903164,0.68463185,0.72788852,passes
+high,literal_aerial_chip,18000,0.38860401,0.4077129,0.02903164,0.39910041,0.44409244,passes
+close_to_ten_percent,broad_qualified_projection,18000,0.13053097,0.32914087,0.0291301,0.3231726,0.36512995,passes
+close_to_ten_percent,literal_aerial_chip,18000,0.13053097,0.09814613,0.0291301,0.09402172,0.1320676,unresolved
+missing_permission_for_audit,broad_qualified_projection,18000,0.17005999,0.28255119,0.42856335,0.27700948,0.71823966,passes
+missing_permission_for_audit,literal_aerial_chip,18000,0.17005999,0.08355861,0.42856335,0.08000555,0.51897037,unresolved
+venue_listing_overclaims,broad_qualified_projection,18000,0.42397561,0.22961644,0.02932401,0.22293496,0.26562401,passes
+venue_listing_overclaims,literal_aerial_chip,18000,0.42397561,0.04105695,0.02932401,0.03864262,0.07368401,below

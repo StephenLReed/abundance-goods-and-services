@@ -1,0 +1,16 @@
+case,venue_type,original_eligible_rooms,has_deliverable_room_and_setup,operator_purchases_given_fit,verified_90_day_use_given_purchase,literal_chip_given_broad,broad_use_rate,literal_use_rate
+base,hotels_and_conference_properties,75700,0.49,0.44,0.72,0.16,0.155232,0.02483712
+base,serviced_meeting_and_cowork,47988,0.52,0.47,0.74,0.18,0.180856,0.03255408
+base,civic_and_private_hall_hire,27744,0.38,0.38,0.66,0.13,0.095304,0.01238952
+base,paid_education_and_training,24310,0.43,0.42,0.69,0.15,0.124614,0.0186921
+base,trade_exhibits_and_cultural_venues,20064,0.5,0.49,0.75,0.2,0.18375,0.03675
+central,hotels_and_conference_properties,75700,0.7,0.63,0.83,0.24,0.36603,0.0878472
+central,serviced_meeting_and_cowork,47988,0.76,0.68,0.86,0.27,0.444448,0.12000096
+central,civic_and_private_hall_hire,27744,0.58,0.53,0.76,0.18,0.233624,0.04205232
+central,paid_education_and_training,24310,0.65,0.58,0.79,0.22,0.29783,0.0655226
+central,trade_exhibits_and_cultural_venues,20064,0.77,0.67,0.86,0.3,0.443674,0.1331022
+high,hotels_and_conference_properties,75700,0.93,0.86,0.91,0.58,0.727818,0.42213444
+high,serviced_meeting_and_cowork,47988,0.95,0.9,0.92,0.62,0.7866,0.487692
+high,civic_and_private_hall_hire,27744,0.82,0.79,0.88,0.47,0.570064,0.26793008
+high,paid_education_and_training,24310,0.88,0.84,0.88,0.55,0.650496,0.3577728
+high,trade_exhibits_and_cultural_venues,20064,0.94,0.89,0.92,0.65,0.769672,0.5002868
