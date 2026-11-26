@@ -1,0 +1,4 @@
+case,original_u_s_adults,reachable_scope,recurring_use_given_access,two_distinct_recurring_roles_given_use,physically_verified_given_distinct_use,fleet_share,fleet_adults,single_assistant_matched_share,single_adults,independent_apps_matched_share,apps_adults,national_homes_with_qualifying_mobile_assumption,strict_adults_from_household_supply_ceiling,strict_adults_from_fleet_join_ceiling,strict_mobile_share,strict_mobile_adults
+base,274220238,0.84,0.61,0.58,0.6,0.1783152,48897637,0.365024,100096968,0.259594,71185928,1000000,507870,8679330,0.001852051,507870
+central,274220238,0.96,0.81,0.73,0.75,0.425736,116745427,0.6052904,165982878,0.4555005,124907456,6500000,5027750,39658422,0.018334715,5027750
+high,274220238,0.993,0.986,0.981,0.969,0.930719789,255222202,0.93913106,257528743,0.83792286,229775406,100320000,147855629,148845588,0.539185692,147855629

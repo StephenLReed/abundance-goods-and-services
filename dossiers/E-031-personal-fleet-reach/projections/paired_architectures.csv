@@ -1,0 +1,17 @@
+case,matched_form,paired_lower,paired_upper,judgment
+base,single,-0.1961725,-0.1325737,matched_form_leads
+base,apps,-0.1294549,-0.0610054,matched_form_leads
+central,single,-0.1777118,-0.1116862,matched_form_leads
+central,apps,-0.0665539,-0.0044008,unresolved
+series_high,single,-0.025946,0.0084183,within_five_points
+series_high,apps,0.0238833,0.0715307,unresolved
+near_90_before_uncertainty,single,-0.0691991,-0.0198688,unresolved
+near_90_before_uncertainty,apps,-0.029944,0.0238107,within_five_points
+missing_verification,single,-0.1508931,0.1327084,unresolved
+missing_verification,apps,-0.1110895,0.1770121,unresolved
+reported_accounts_overclaim,single,-0.1905327,-0.1226298,matched_form_leads
+reported_accounts_overclaim,apps,-0.0118793,0.0597594,unresolved
+uncovered_groups_retained,single,-0.1268686,0.1131663,unresolved
+uncovered_groups_retained,apps,-0.0833037,0.1656257,unresolved
+matched_forms_likely_tie,single,-0.0329107,0.023996,within_five_points
+matched_forms_likely_tie,apps,-0.0335593,0.0386337,within_five_points

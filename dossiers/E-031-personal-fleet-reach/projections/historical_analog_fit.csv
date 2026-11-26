@@ -1,0 +1,4 @@
+analog,training_start,training_start_share,training_end,training_end_share,assumed_saturation,holdout_year,holdout_reported,holdout_capped,holdout_exponential,annual_capped_log_odds_gain
+Pew adult smartphone,2011,0.35,2021,0.85,0.98,2026,0.91,0.9381752,1.3246293,0.2465489
+Edison smart speaker age 12+,2017,0.07,2021,0.33,0.6,2025,0.35,0.5512607,1.5557143,0.5562631
+Edison smart speaker age 12+,2017,0.07,2021,0.33,0.6,2026,0.39,0.5710522,2.2923652,0.5562631

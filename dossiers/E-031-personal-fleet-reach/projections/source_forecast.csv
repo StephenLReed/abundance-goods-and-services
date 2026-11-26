@@ -1,0 +1,10 @@
+source_event,central_percent,range_low_percent,range_high_percent
+fleet_ge_90,0.89,0.05,14.23
+fleet_ge_80,6.12,0.7,40.22
+fleet_ge_50,40.08,12.32,85.28
+fleet_ge_25,72.98,38.37,97.25
+own_mobile_same_adult_ge_50,7.98,2.15,46.49
+own_mobile_same_adult_ge_90,0.0088,0.0002,0.7607
+matched_single_ge_90,7.0,1.43,7.0
+matched_apps_ge_90,0.28,0.02,1.82
+union_conditional_overlap_diagnostic_ge_90,62.33,34.21,82.75

@@ -1,0 +1,625 @@
+fixture,architecture,day,participating_adult,role,responsibility,independently_callable_or_distinct_workflow,independently_useful_completed,supported_decision_verified,common_30_day_block
+two_persona_ordinary,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_persona_ordinary,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_persona_ordinary,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_persona_ordinary,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+two_persona_ordinary,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_persona_ordinary,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+two_persona_ordinary,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_persona_ordinary,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+two_persona_ordinary,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_persona_ordinary,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+household_owned_mobile,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+household_owned_mobile,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+household_owned_mobile,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+borrowed_mobile,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+borrowed_mobile,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+borrowed_mobile,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+supported_adult_verified,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+supported_adult_verified,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+supported_adult_verified,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+one_original_safely_refused,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+one_original_safely_refused,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+one_original_safely_refused,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-10-04,other-resident,arrival planner,coordinate my arrival,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-10-04,other-resident,home comfort steward,set my approved comfort scene,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-10-07,other-resident,arrival planner,coordinate my arrival,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-10-07,other-resident,home comfort steward,set my approved comfort scene,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-10-10,other-resident,arrival planner,coordinate my arrival,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-10-10,other-resident,home comfort steward,set my approved comfort scene,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-10-13,other-resident,arrival planner,coordinate my arrival,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-10-13,other-resident,home comfort steward,set my approved comfort scene,True,True,True,0
+passive_shared_home,coordinated_fleet,2036-11-03,other-resident,arrival planner,coordinate my arrival,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-11-03,other-resident,home comfort steward,set my approved comfort scene,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-11-06,other-resident,arrival planner,coordinate my arrival,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-11-06,other-resident,home comfort steward,set my approved comfort scene,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-11-09,other-resident,arrival planner,coordinate my arrival,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-11-09,other-resident,home comfort steward,set my approved comfort scene,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-11-12,other-resident,arrival planner,coordinate my arrival,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-11-12,other-resident,home comfort steward,set my approved comfort scene,True,True,True,1
+passive_shared_home,coordinated_fleet,2036-12-03,other-resident,arrival planner,coordinate my arrival,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-12-03,other-resident,home comfort steward,set my approved comfort scene,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-12-06,other-resident,arrival planner,coordinate my arrival,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-12-06,other-resident,home comfort steward,set my approved comfort scene,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-12-09,other-resident,arrival planner,coordinate my arrival,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-12-09,other-resident,home comfort steward,set my approved comfort scene,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-12-12,other-resident,arrival planner,coordinate my arrival,True,True,True,2
+passive_shared_home,coordinated_fleet,2036-12-12,other-resident,home comfort steward,set my approved comfort scene,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-10-04,adult-1,home comfort steward,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-10-07,adult-1,home comfort steward,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-10-10,adult-1,home comfort steward,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-10-13,adult-1,home comfort steward,coordinate my arrival,True,True,True,0
+same_responsibility_new_voice,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-11-03,adult-1,home comfort steward,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-11-06,adult-1,home comfort steward,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-11-09,adult-1,home comfort steward,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-11-12,adult-1,home comfort steward,coordinate my arrival,True,True,True,1
+same_responsibility_new_voice,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-12-03,adult-1,home comfort steward,coordinate my arrival,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-12-06,adult-1,home comfort steward,coordinate my arrival,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-12-09,adult-1,home comfort steward,coordinate my arrival,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+same_responsibility_new_voice,coordinated_fleet,2036-12-12,adult-1,home comfort steward,coordinate my arrival,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+two_days_many_clicks,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+two_days_many_clicks,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+two_days_many_clicks,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+second_try_hides_failures,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+second_try_hides_failures,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+second_try_hides_failures,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+late_physical_outcome,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+late_physical_outcome,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+late_physical_outcome,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+already_in_requested_state,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+already_in_requested_state,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+already_in_requested_state,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+handoff_to_wrong_role,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+handoff_to_wrong_role,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+handoff_to_wrong_role,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+request_log_without_readback,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+request_log_without_readback,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+request_log_without_readback,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+period_without_handoffs,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+period_without_handoffs,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+period_without_handoffs,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+other_adult_receives_case,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+other_adult_receives_case,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+other_adult_receives_case,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+withdrawn_scope,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+withdrawn_scope,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+withdrawn_scope,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+only_nine_cases,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+only_nine_cases,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+only_nine_cases,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+supported_proxy_without_decision,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,False,0
+supported_proxy_without_decision,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,False,1
+supported_proxy_without_decision,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,False,2
+supported_proxy_without_decision,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,False,2
+supported_proxy_without_decision,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,False,2
+supported_proxy_without_decision,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,False,2
+supported_proxy_without_decision,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,False,2
+supported_proxy_without_decision,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,False,2
+supported_proxy_without_decision,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,False,2
+supported_proxy_without_decision,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,False,2
+missing_first_attempt,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+missing_first_attempt,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+missing_first_attempt,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+missing_first_attempt,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+missing_first_attempt,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+missing_first_attempt,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+missing_first_attempt,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+missing_first_attempt,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+missing_first_attempt,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+missing_first_attempt,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+shell_no_physical_action,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+shell_no_physical_action,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+shell_no_physical_action,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+no_continuing_machine,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+no_continuing_machine,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+no_continuing_machine,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+negative_false_start,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+negative_false_start,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+negative_false_start,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+negative_false_start,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+negative_false_start,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+negative_false_start,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+negative_false_start,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+negative_false_start,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+negative_false_start,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+negative_false_start,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+negative_false_start,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+negative_false_start,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+negative_false_start,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+negative_false_start,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+negative_false_start,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+negative_false_start,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+negative_false_start,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+negative_false_start,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+negative_false_start,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+negative_false_start,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+negative_false_start,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+negative_false_start,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+negative_false_start,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+negative_false_start,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+denial_discards_ordinary_service,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+denial_discards_ordinary_service,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+denial_discards_ordinary_service,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+required_fallback_unverified,coordinated_fleet,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+required_fallback_unverified,coordinated_fleet,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+required_fallback_unverified,coordinated_fleet,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_single_assistant,single_assistant,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_single_assistant,single_assistant,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_single_assistant,single_assistant,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_single_assistant,single_assistant,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_single_assistant,single_assistant,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_single_assistant,single_assistant,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_single_assistant,single_assistant,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_single_assistant,single_assistant,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_single_assistant,single_assistant,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_single_assistant,single_assistant,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_single_assistant,single_assistant,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_single_assistant,single_assistant,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_single_assistant,single_assistant,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_single_assistant,single_assistant,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_single_assistant,single_assistant,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_single_assistant,single_assistant,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_single_assistant,single_assistant,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_single_assistant,single_assistant,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_single_assistant,single_assistant,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_single_assistant,single_assistant,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_single_assistant,single_assistant,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_single_assistant,single_assistant,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_single_assistant,single_assistant,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_single_assistant,single_assistant,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_independent_controls,independent_controls,2036-10-04,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_independent_controls,independent_controls,2036-10-04,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_independent_controls,independent_controls,2036-10-07,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_independent_controls,independent_controls,2036-10-07,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_independent_controls,independent_controls,2036-10-10,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_independent_controls,independent_controls,2036-10-10,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_independent_controls,independent_controls,2036-10-13,adult-1,arrival planner,coordinate my arrival,True,True,True,0
+matched_independent_controls,independent_controls,2036-10-13,adult-1,home comfort steward,set my approved comfort scene,True,True,True,0
+matched_independent_controls,independent_controls,2036-11-03,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_independent_controls,independent_controls,2036-11-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_independent_controls,independent_controls,2036-11-06,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_independent_controls,independent_controls,2036-11-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_independent_controls,independent_controls,2036-11-09,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_independent_controls,independent_controls,2036-11-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_independent_controls,independent_controls,2036-11-12,adult-1,arrival planner,coordinate my arrival,True,True,True,1
+matched_independent_controls,independent_controls,2036-11-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,1
+matched_independent_controls,independent_controls,2036-12-03,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_independent_controls,independent_controls,2036-12-03,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_independent_controls,independent_controls,2036-12-06,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_independent_controls,independent_controls,2036-12-06,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_independent_controls,independent_controls,2036-12-09,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_independent_controls,independent_controls,2036-12-09,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
+matched_independent_controls,independent_controls,2036-12-12,adult-1,arrival planner,coordinate my arrival,True,True,True,2
+matched_independent_controls,independent_controls,2036-12-12,adult-1,home comfort steward,set my approved comfort scene,True,True,True,2
