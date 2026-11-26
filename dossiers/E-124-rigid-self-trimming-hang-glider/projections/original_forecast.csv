@@ -1,0 +1,28 @@
+track,endpoint,probability_pct
+slow,near-geometry rigid wing at the use threshold,50.6
+slow,tailless passive stability at the use threshold,12.043
+slow,qualifying active trim prototype in the passive-path market,1.445
+slow,active setpoint at the use threshold,0.607
+slow,pure body-mass-shift roll and passive stability,0.482
+slow,"tailless passive-only, ordered",11.436
+slow,"near geometry with tail or different trim/control, ordered",38.557
+slow,"flex wing at the similar use threshold, ordered",45.942
+slow,active share of active and exact passive-only,5.04
+central,near-geometry rigid wing at the use threshold,75.66
+central,tailless passive stability at the use threshold,34.319
+central,qualifying active trim prototype in the passive-path market,8.58
+central,active setpoint at the use threshold,4.976
+central,pure body-mass-shift roll and passive stability,3.432
+central,"tailless passive-only, ordered",29.343
+central,"near geometry with tail or different trim/control, ordered",41.341
+central,"flex wing at the similar use threshold, ordered",22.393
+central,active share of active and exact passive-only,14.5
+expansion,near-geometry rigid wing at the use threshold,91.08
+expansion,tailless passive stability at the use threshold,60.987
+expansion,qualifying active trim prototype in the passive-path market,25.615
+expansion,active setpoint at the use threshold,19.467
+expansion,pure body-mass-shift roll and passive stability,11.588
+expansion,"tailless passive-only, ordered",41.52
+expansion,"near geometry with tail or different trim/control, ordered",30.093
+expansion,"flex wing at the similar use threshold, ordered",8.117
+expansion,active share of active and exact passive-only,31.92

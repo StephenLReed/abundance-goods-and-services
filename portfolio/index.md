@@ -175,7 +175,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-121](../dossiers/E-121-overnight-sleeper-pods/README.md) | regional overnight sleeper pods | B | Design complete |
 | [E-122](../dossiers/E-122-large-yacht-without-onboard-crew/README.md) | large yachts without onboard crew | A | Design complete |
 | [E-123](../dossiers/E-123-remote-yacht-bridge/README.md) | remote large-yacht bridge | B | Design complete |
-| [E-124](../dossiers/E-124-rigid-self-trimming-hang-glider/README.md) | rigid self-trimming hang gliders | B | Scaffolded |
+| [E-124](../dossiers/E-124-rigid-self-trimming-hang-glider/README.md) | rigid self-trimming hang gliders | B | Design complete |
 | [E-125](../dossiers/E-125-integrated-electric-mountain-bike/README.md) | integrated electric mountain bike | C | Scaffolded |
 | [E-126](../dossiers/E-126-autonomous-water-ski-tow-and-spotting/README.md) | autonomous water-ski tow and spotting | B | Scaffolded |
 | [E-127](../dossiers/E-127-drone-ski-lift-and-heritage-chairlifts/README.md) | passenger drone ski lift and heritage chairlift | B | Scaffolded |
