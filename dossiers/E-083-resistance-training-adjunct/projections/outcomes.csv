@@ -1,0 +1,15 @@
+case,upstream_systemic_proof,last_completed_12_month_exam,independent_eligible_trials,protocol_and_site_checks,strength_threshold,bone_threshold,lean_threshold,function_threshold,serious_or_falls_fail,harm_margin_unresolved,main_adjudication,lower_bone_sensitivity,higher_bone_sensitivity,additional_lean_mass_variant,independent_strength_synergy,first_trial_start,last_enrolled,combined_d246_mechanism_and_market
+base,below,2036-01,2,True,True,False,False,True,False,True,below,False,False,False,False,2034-06,2035-01,False
+central,below,2036-01,2,True,True,False,False,True,False,False,below,False,False,False,False,2034-06,2035-01,False
+depicted_high,passes,2036-06,2,True,True,True,True,True,False,False,passes,True,False,True,False,2034-09,2035-06,True
+no_synergy,passes,2036-06,2,True,True,True,True,True,False,False,passes,True,False,True,False,2034-09,2035-06,True
+restricted_e080_delivery,passes,2036-06,2,True,True,True,True,True,False,False,passes,True,False,True,False,2034-09,2035-06,False
+bone_shortfall,passes,2036-06,2,True,True,False,True,True,False,False,below,True,False,False,False,2034-09,2035-06,False
+unequal_rehabilitation,passes,2036-06,2,False,True,True,True,True,False,False,unresolved,False,False,False,False,2034-09,2035-06,False
+scanner_conflict,passes,2036-06,2,False,True,True,True,True,False,False,unresolved,False,False,False,False,2034-09,2035-06,False
+dropout_unresolved,passes,2036-06,2,False,True,True,True,True,False,False,unresolved,False,False,False,False,2034-09,2035-06,False
+observed_harm,passes,2036-06,2,True,True,True,True,True,True,False,below,False,False,False,False,2034-09,2035-06,False
+imprecise_harm,passes,2036-06,2,True,True,True,True,True,False,True,unresolved,False,False,False,False,2034-09,2035-06,False
+daily_activity_fails,passes,2036-06,2,True,True,True,True,False,False,False,below,False,False,False,False,2034-09,2035-06,False
+late_sequential,passes,2037-08,2,True,True,True,True,True,False,False,below,False,False,False,False,2036-03,2036-08,False
+no_independent_confirmation,passes,2036-06,1,True,True,True,True,True,False,False,below,False,False,False,False,2034-09,2035-06,False
