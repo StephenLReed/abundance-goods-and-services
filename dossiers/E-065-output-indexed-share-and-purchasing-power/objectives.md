@@ -1,0 +1,10 @@
+# E-065 · Consullo Seed AI objectives
+
+| Milestone | Independent acceptance | If unmet |
+|---|---|---|
+| **Reproduce** the synthetic and historical evidence | Recompute the 936 synthetic fiscal months, 13 rule and coverage scores, frozen 1990–2025 price streams and first funding decades. Confirm that the largest archival broad window is near 1.107× and that ordinary legal indexation and modeled broad doubling can differ. | Reconcile data vintages and annual denominators before using the output. |
+| **Implement** statutory release and cash interface | Twice independently calculate original pool, person amount, month liability, prior vintage and correction. Sample custodial payments for minors, returns and post-deadline adjustments. Published release and actual independently reported original gross cash match assigned rule within ±5% in FY2035 and 2036. | Report separately law, actual operation and any mismatched year. |
+| **Measure** comparable buying power | Verify uninterrupted eligible receipt from at least October 2031, annual and original window CPI-U real amounts and four-year ratio. Compare 1.8×, 2× and other horizons, reconcile one-time awards and track effective formula resets. | Withhold the affected comprehension claim while reporting actually observed monthly receipt. |
+| **Audit** the accessible basket | Freeze items and weights, verify practical availability in a representative recipient sample and publish quality, access and substitution sensitivities against independently counted cash. | Publish narrower prices and precise missingness. |
+| **Fund** the complete program | Reconcile ten-year initial capital, staff, allowance and approved revenue by release. Show resources for independent downturn and restatement stress and record authority through September 2037. | Retain the eligible evidence platform and reevaluate enactment design. |
+| **Prove** commercial reuse | Obtain at least ten paid buyer trials, eight renewals and more than 55% recurring gross contribution. Independently recover contract indices and corrections without using private government eligibility data. | Reprice and refine scope before full expansion. |

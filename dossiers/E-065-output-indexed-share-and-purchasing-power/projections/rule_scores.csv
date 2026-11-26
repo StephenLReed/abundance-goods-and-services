@@ -1,0 +1,14 @@
+scenario,final_universal_100,prior_fy2035_coverage,renewal_through_september_2037,reference_vintage_verified,fy2035_cash,fy2036_cash,fy2035_formula_deviation,fy2036_formula_deviation,cpi_relative_to_deflator_pa,fy2032_mean_real_2025,fy2036_mean_real_2025,fy2036_minimum_real_2025,real_ratio_three_years,real_ratio_four_years,real_ratio_five_years,reaches_1_8,broad_double,operating_gdp_rule,both
+base_no_program,False,False,True,False,0,0,,,0.003,0.0,0.0,0.0,,,,False,False,False,False
+central_cpi_only,True,False,True,False,0,395730581400,,,0.003,0.0,100.0049,100.0005,,,,False,False,False,False
+early_cpi_only,True,True,True,False,385269584246,395730581400,,,0.003,100.0049,100.0049,100.0005,0.999996,1.0,1.000007,False,False,False,False
+ordinary_gdp_if_enacted,True,True,True,True,373820091036,398858446800,-0.02900349,-0.02897192,0.002,86.4067,101.0041,100.4504,1.124263,1.168939,1.215534,False,False,True,False
+depicted_high,True,True,True,True,868395149556,1015204905000,-0.0015117,-0.0015,-0.04596109,121.9528,250.003,248.6325,1.713239,2.049999,2.452971,True,True,True,True
+late_gdp_start,True,True,True,True,868395149556,1015204905000,-0.0015117,-0.0015,-0.04596109,0.0,250.003,248.6325,,,,False,False,True,False
+wrong_vintage_outlay,True,True,True,True,798932998956,1015204905000,-0.08137989,-0.0015,-0.04596109,121.9528,250.003,248.6325,1.713239,2.049999,2.452971,True,True,False,False
+protected_nominal_floor,True,True,True,True,924847930308,1015204905000,0.0633982,-0.0015,-0.04596109,121.9528,250.003,248.6325,1.713239,2.049999,2.452971,True,True,False,False
+one_time_bonus,True,True,True,False,385269584246,395730581400,,,0.003,100.0049,100.0049,100.0005,0.999996,1.0,1.000007,False,False,False,False
+interrupted_early_delivery,True,True,True,True,868395149556,1015204905000,-0.0015117,-0.0015,-0.04596109,121.9528,250.003,248.6325,,,,False,False,True,False
+broader_funded_scope,True,True,True,True,868390369620,1015210896000,-0.0015172,-0.00149411,-0.04596109,118.3675,242.6514,241.3212,1.713259,2.049984,2.452973,True,True,True,True
+unverified_prior_release,True,True,True,False,868395149556,1015204905000,-0.0015117,-0.0015,-0.04596109,121.9528,250.003,248.6325,1.713239,2.049999,2.452971,True,True,False,False
+short_authority,False,True,False,True,868395149556,1015204905000,-0.0015117,-0.0015,-0.04596109,121.9528,250.003,248.6325,,,,False,False,False,False

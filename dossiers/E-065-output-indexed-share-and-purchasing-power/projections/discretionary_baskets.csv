@@ -1,0 +1,4 @@
+case,original_basket_relative_cost,updated_basket_relative_cost,aggregate_price_unchanged_weights,real_payment_using_gdp_deflator,buying_power_ratio_using_this_basket
+ordinary_gdp,100,79.38,0.7938,1.1783151,1.4843979
+depicted_high,100,62.36,0.6236,1.6983149,2.7234042
+depicted_with_access_adjustment,100,67.84,0.6784,1.6983149,2.5034123

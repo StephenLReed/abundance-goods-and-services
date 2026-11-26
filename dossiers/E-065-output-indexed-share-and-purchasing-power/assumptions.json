@@ -1,0 +1,56 @@
+{
+  "bridge_2026_per_2025": 1.027,
+  "people_2036": 330000000,
+  "eligible_growth": 0.003,
+  "coverage_required": 0.95,
+  "nominal_gdp_deflator_growth": 0.021,
+  "gdp_release_real_2036": 42000000000000,
+  "case_years": [2031, 2032, 2033, 2034, 2035, 2036],
+  "cases": {
+    "base_no_program": {"rule": "none", "real_growth": 0.022, "relative_cpi": 0.003, "coverage": 0.0, "final_monthly_2025": 0, "first_fy": 2037},
+    "central_cpi_only": {"rule": "cpi", "real_growth": 0.022, "relative_cpi": 0.003, "coverage": 0.973, "final_monthly_2025": 100, "first_fy": 2036},
+    "early_cpi_only": {"inherit": "central_cpi_only", "first_fy": 2031},
+    "ordinary_gdp_if_enacted": {"rule": "gdp", "real_growth": 0.045, "relative_cpi": 0.002, "coverage": 0.971, "final_monthly_2025": 101, "first_fy": 2031},
+    "depicted_high": {"rule": "gdp", "real_growth": 0.145, "target_ratio_four_years": 2.05, "coverage": 0.9985, "final_monthly_2025": 250, "first_fy": 2031},
+    "late_gdp_start": {"inherit": "depicted_high", "first_fy": 2035},
+    "wrong_vintage_outlay": {"inherit": "depicted_high", "formula_payment_multipliers": {"2035": 0.92}},
+    "protected_nominal_floor": {"inherit": "depicted_high", "formula_payment_multipliers": {"2035": 1.065}},
+    "one_time_bonus": {"inherit": "early_cpi_only", "final_temporary_bonus_2025": 1320},
+    "interrupted_early_delivery": {"inherit": "depicted_high", "missing_month": "2033-04"},
+    "broader_funded_scope": {"inherit": "depicted_high", "extra_people_2036": 10000000, "apply_original_citizen_share_to_pool": true},
+    "unverified_prior_release": {"inherit": "depicted_high", "missing_gdp_rule_vintage": true},
+    "short_authority": {"inherit": "depicted_high", "authority_through": "2036-09"}
+  },
+  "basket": {
+    "components": [
+      {"category": "portable goods", "base_dollars": 42, "ordinary_price_ratio": 0.62, "high_price_ratio": 0.32, "reliable_access_price_ratio": 0.36},
+      {"category": "digital subscriptions", "base_dollars": 18, "ordinary_price_ratio": 0.55, "high_price_ratio": 0.28, "reliable_access_price_ratio": 0.30},
+      {"category": "human-provided discretionary services", "base_dollars": 28, "ordinary_price_ratio": 1.11, "high_price_ratio": 1.22, "reliable_access_price_ratio": 1.27},
+      {"category": "paid local experiences", "base_dollars": 12, "ordinary_price_ratio": 1.03, "high_price_ratio": 0.81, "reliable_access_price_ratio": 0.98}
+    ]
+  },
+  "public": {
+    "first_year": 2031, "years": 10, "rate": 0.04,
+    "plans": {
+      "no_new_law": {"rule": "none", "startup": 48000000, "fixed": 17500000, "audit_unit": 0.0, "funded_new_revenue": 0, "field_audit_volume": 6500, "robot_year": 2038},
+      "cpi_uprating": {"rule": "cpi", "monthly_2025": 100, "startup": 640000000, "fixed": 410000000, "audit_unit": 0.34, "funded_new_revenue": 310000000000, "field_audit_volume": 184000, "robot_year": 2037},
+      "gdp_share_ordinary": {"rule": "gdp", "monthly_2025": 101, "startup": 950000000, "fixed": 480000000, "audit_unit": 0.39, "funded_new_revenue": 310000000000, "paid_growth_after_2036": 0.043, "field_audit_volume": 230000, "robot_year": 2037},
+      "stabilized_fund_draw": {"rule": "fund", "monthly_2025": 100, "startup": 680000000, "fixed": 440000000, "audit_unit": 0.37, "funded_new_revenue": 0, "fund_initial": 8100000000000, "fund_real_rate": 0.033, "fund_draw": 0.04, "field_audit_volume": 195000, "robot_year": 2037},
+      "depicted_high": {"rule": "high_gdp", "monthly_2025": 250, "startup": 1450000000, "fixed": 650000000, "audit_unit": 0.41, "funded_new_revenue": 865000000000, "residual_assessment": 5000000000, "paid_growth_after_2036": 0.07, "field_audit_volume": 310000, "robot_year": 2036},
+      "high_funding_downturn": {"inherit": "depicted_high", "funded_new_revenue": 645000000000, "residual_assessment": 0},
+      "high_delayed_robots": {"inherit": "depicted_high", "robot_year": 2042}
+    }
+  },
+  "vendor": {
+    "term": {"first_year": 2032, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+    "offer": {"us_tam": 2400, "us_sam": 780, "export_sam": 2950, "annual_us_fee": 195000, "export_price_fraction": 0.82, "annual_account_cost": 57000, "acquisition_and_onboarding_cost": 97000, "first_year_fixed_opex": 2650000, "fixed_opex_annual_growth": 0.08, "initial_investment": 5100000, "ongoing_capex_per_active_account": 5700, "central_us_new": [7, 15, 27, 45, 61, 75, 91, 103, 115, 128], "export_open_year": 4, "export_new_fraction_of_us": 0.40, "robot_dependent_new_account_fraction": 0.055},
+    "high_target": 310,
+    "cases": {
+      "base": {"churn": 0.14, "price_multiplier": 0.91, "cost_multiplier": 1.08, "new_account_multiplier": 0.61},
+      "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+      "depicted_high": {"churn": 0.075, "price_multiplier": 0.92, "cost_multiplier": 0.96, "new_account_multiplier": 1.0},
+      "downside": {"churn": 0.20, "price_multiplier": 0.79, "cost_multiplier": 1.23, "new_account_multiplier": 0.39},
+      "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.05, "new_account_multiplier": 1.0}
+    }
+  }
+}

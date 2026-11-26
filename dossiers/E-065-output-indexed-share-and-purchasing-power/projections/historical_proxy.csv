@@ -1,0 +1,4 @@
+index,first_calendar_year,last_calendar_year,endpoint_annual_growth,endpoint_growth_implied_doubling_years,largest_observed_four_year_ratio,largest_observed_four_year_endpoint,last_year_price_observations
+all_items_cpi_u,1990,2025,0.012351,56.46,1.10654,2024,11
+all_services_cpi_u,1990,2025,0.006651,104.56,1.104097,2024,11
+video_audio_cpi_u,2010,2025,0.119804,6.13,1.787555,2019,11
