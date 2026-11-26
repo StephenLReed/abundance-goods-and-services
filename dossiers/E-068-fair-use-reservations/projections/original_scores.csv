@@ -1,0 +1,16 @@
+case,same_enforced_charter,neither_paid_priority_nor_sale,user_fee_if_any,national_reach_lower,national_reach_upper,divisions_clearing_25_lower,divisions_clearing_25_upper,total_population_reach_two_categories_point,total_population_reach_non_outdoor_point,signed_public_slots_total,lower_verified_total_fulfilled,upper_verifiable_total_fulfilled,no_charge_variant,variant_100000,variant_500000,bounded_region_market_sites_fixture,verified_use_in_both_representative_markets,regional_comparator_verified,top_scored_branch
+base_fragmented,False,True,4.75,0.43721394,0.43721394,9,9,0.20549055,0.0,210000,152630,152630,False,False,False,0,False,False,fragmented
+central_fragmented_integration,False,True,4.0,0.43721394,0.43721394,9,9,0.29730548,0.25795622,327000,252000,252000,False,False,False,0,False,False,fragmented
+regional_common,True,True,3.0,0.09836697,0.09836697,1,1,0.06688954,0.05803651,53700,42795,42795,False,False,False,2,True,True,regional
+national_outdoor,True,True,2.5,0.55540363,0.55540364,9,9,0.26103971,0.0,359000,285960,285960,False,False,False,0,False,False,national_outdoor
+depicted_high,True,True,0,0.71419393,0.71419394,9,9,0.48565188,0.42137442,1428641,1200000,1200000,True,True,True,24,True,True,national_mixed
+uniform_fee,True,True,3.0,0.71419393,0.71419394,9,9,0.48565188,0.42137442,1428641,1200000,1200000,False,True,True,24,True,True,national_mixed
+paid_upgrade,True,False,0,0.71419393,0.71419394,9,9,0.48565188,0.42137442,1428641,1200000,1200000,False,False,False,24,True,False,fragmented
+price_priority_via_resale,True,False,0,0.71419393,0.71419394,9,9,0.48565188,0.42137442,1428641,1200000,1200000,False,False,False,24,True,False,fragmented
+six_division_gate_missed,True,True,0,0.62376303,0.62376303,5,5,0.42415886,0.36802019,1428641,1200000,1200000,False,False,False,24,True,True,regional
+nominal_inventory_only,True,True,0,0.71419393,0.71419394,9,9,0.48565188,0.42137442,1428641,216000,1200000,False,True,False,24,True,True,national_mixed_unresolved
+few_nonoutdoor_fulfillments,True,True,2.5,0.55540363,0.55540364,9,9,0.37767447,0.32768815,379000,294560,294560,False,False,False,0,False,False,national_outdoor
+duplicate_peak_applications,True,True,0,0.71419393,0.71419394,9,9,0.48565188,0.42137442,1428641,1200000,1200000,False,False,False,24,False,False,fragmented
+reach_uncertain,True,True,0,0.471368,0.72847782,9,9,0.48565188,0.42137442,1428641,1200000,1200000,False,False,False,24,True,True,national_mixed_unresolved
+one_regional_market_no_fulfillment,True,True,3.0,0.09836697,0.09836697,1,1,0.06688954,0.05803651,53700,42795,42795,False,False,False,2,False,False,fragmented
+single_operating_entity,True,True,0,0.71419393,0.71419394,9,9,0.48565188,0.42137442,1428641,1200000,1200000,False,False,False,24,True,False,fragmented

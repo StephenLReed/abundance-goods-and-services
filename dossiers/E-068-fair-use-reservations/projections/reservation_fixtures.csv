@@ -1,0 +1,12 @@
+case,original_slot_id,operator_receipt_id,transfer_path,consideration_dollars,observed_checkin,evidence_class,legitimate_process,new_unique_fulfilled_reservation
+ordinary_unchanged,R1,R1-original,ordinary_issued,0,True,none,True,True
+returned_and_reissued,R2,R2-cancelled,queue_return,0,False,none,True,False
+replacement_checks_in,R2,R2-reissue,queue_return,0,True,none,True,True
+amendment_same_reservation,R2,R2-reissue,queue_return,0,True,none,True,False
+allowed_gift,R3,R3-gift,designated_gift,0,True,verified_no_consideration,True,True
+allowed_equivalent_swap,R4,R4-swap,equivalent_swap,0,True,verified_equivalent,True,True
+unequal_swap,R5,R5-request,equivalent_swap,0,False,changed_slot_class,False,False
+declined_paid_advance,R6,R6-request,priority_update,45,False,payment_for_rank,False,False
+declined_paid_sale,R7,R7-request,designated_gift,37,False,payment_for_transfer,False,False
+evidence_pending_private_exchange,R8,R8-claim,outside_claim,0,False,unresolved,False,False
+reserve_never_released,R9,R9-not-released,privately_held,0,False,none,False,False

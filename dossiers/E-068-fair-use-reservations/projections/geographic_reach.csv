@@ -1,0 +1,211 @@
+case,division_or_territory,territory,original_resident_citizens,at_least_one_point_eligible_reachable_120min,at_least_one_lower,at_least_one_upper,point_two_categories,point_at_least_one_non_outdoor
+base_fragmented,New England,False,15000000,7050000,7050000,7050000,3313500,0
+base_fragmented,Middle Atlantic,False,43000000,22360000,22360000,22360000,10509200,0
+base_fragmented,East North Central,False,49000000,21070000,21070000,21070000,9902900,0
+base_fragmented,West North Central,False,22000000,8140000,8140000,8140000,3825800,0
+base_fragmented,South Atlantic,False,67000000,27470000,27470000,27470000,12910900,0
+base_fragmented,East South Central,False,20000000,6000000,6000000,6000000,2820000,0
+base_fragmented,West South Central,False,42000000,13860000,13860000,13860000,6514200,0
+base_fragmented,Mountain,False,24000000,11520000,11520000,11520000,5414400,0
+base_fragmented,Pacific,False,44800000,25984000,25984000,25984000,12212480,0
+base_fragmented,Puerto Rico,True,2870000,774900,774900,774900,364203,0
+base_fragmented,United States Virgin Islands,True,85000,17000,17000,17000,7990,0
+base_fragmented,Guam,True,155000,24800,24800,24800,11656,0
+base_fragmented,Northern Mariana Islands,True,45000,5400,5400,5400,2538,0
+base_fragmented,American Samoa,True,45000,4500,4500,4500,2115,0
+central_fragmented_integration,New England,False,15000000,7050000,7050000,7050000,4794000,4159500
+central_fragmented_integration,Middle Atlantic,False,43000000,22360000,22360000,22360000,15204800,13192400
+central_fragmented_integration,East North Central,False,49000000,21070000,21070000,21070000,14327600,12431300
+central_fragmented_integration,West North Central,False,22000000,8140000,8140000,8140000,5535200,4802600
+central_fragmented_integration,South Atlantic,False,67000000,27470000,27470000,27470000,18679600,16207300
+central_fragmented_integration,East South Central,False,20000000,6000000,6000000,6000000,4080000,3540000
+central_fragmented_integration,West South Central,False,42000000,13860000,13860000,13860000,9424800,8177400
+central_fragmented_integration,Mountain,False,24000000,11520000,11520000,11520000,7833600,6796800
+central_fragmented_integration,Pacific,False,44800000,25984000,25984000,25984000,17669120,15330560
+central_fragmented_integration,Puerto Rico,True,2870000,774900,774900,774900,526932,457191
+central_fragmented_integration,United States Virgin Islands,True,85000,17000,17000,17000,11560,10030
+central_fragmented_integration,Guam,True,155000,24800,24800,24800,16864,14632
+central_fragmented_integration,Northern Mariana Islands,True,45000,5400,5400,5400,3672,3186
+central_fragmented_integration,American Samoa,True,45000,4500,4500,4500,3060,2655
+regional_common,New England,False,15000000,3300000,3300000,3300000,2244000,1947000
+regional_common,Middle Atlantic,False,43000000,4730000,4730000,4730000,3216400,2790700
+regional_common,East North Central,False,49000000,1470000,1470000,1470000,999600,867300
+regional_common,West North Central,False,22000000,440000,440000,440000,299200,259600
+regional_common,South Atlantic,False,67000000,4690000,4690000,4690000,3189200,2767100
+regional_common,East South Central,False,20000000,1000000,1000000,1000000,680000,590000
+regional_common,West South Central,False,42000000,1680000,1680000,1680000,1142400,991200
+regional_common,Mountain,False,24000000,8400000,8400000,8400000,5712000,4956000
+regional_common,Pacific,False,44800000,6720000,6720000,6720000,4569600,3964800
+regional_common,Puerto Rico,True,2870000,28700,28700,28700,19516,16933
+regional_common,United States Virgin Islands,True,85000,850,850,850,578,502
+regional_common,Guam,True,155000,1550,1550,1550,1054,914
+regional_common,Northern Mariana Islands,True,45000,0,0,0,0,0
+regional_common,American Samoa,True,45000,0,0,0,0,0
+national_outdoor,New England,False,15000000,8550000,8550000,8550000,4018500,0
+national_outdoor,Middle Atlantic,False,43000000,26230000,26230000,26230000,12328100,0
+national_outdoor,East North Central,False,49000000,28420000,28419999,28420000,13357400,0
+national_outdoor,West North Central,False,22000000,10120000,10120000,10120000,4756400,0
+national_outdoor,South Atlantic,False,67000000,38190000,38190000,38190000,17949300,0
+national_outdoor,East South Central,False,20000000,8800000,8800000,8800000,4136000,0
+national_outdoor,West South Central,False,42000000,17640000,17640000,17640000,8290800,0
+national_outdoor,Mountain,False,24000000,14160000,14160000,14160000,6655200,0
+national_outdoor,Pacific,False,44800000,30464000,30464000,30464001,14318080,0
+national_outdoor,Puerto Rico,True,2870000,660100,660100,660100,310247,0
+national_outdoor,United States Virgin Islands,True,85000,15300,15300,15300,7191,0
+national_outdoor,Guam,True,155000,24800,24800,24800,11656,0
+national_outdoor,Northern Mariana Islands,True,45000,4500,4500,4500,2115,0
+national_outdoor,American Samoa,True,45000,4500,4500,4500,2115,0
+depicted_high,New England,False,15000000,11100000,11100000,11100000,7548000,6549000
+depicted_high,Middle Atlantic,False,43000000,33110000,33110000,33110000,22514800,19534900
+depicted_high,East North Central,False,49000000,35280000,35280000,35280000,23990400,20815200
+depicted_high,West North Central,False,22000000,15180000,15179999,15180000,10322400,8956200
+depicted_high,South Atlantic,False,67000000,50920000,50920000,50920000,34625600,30042800
+depicted_high,East South Central,False,20000000,11400000,11399999,11400000,7752000,6726000
+depicted_high,West South Central,False,42000000,26040000,26040000,26040000,17707200,15363600
+depicted_high,Mountain,False,24000000,15840000,15840000,15840000,10771200,9345600
+depicted_high,Pacific,False,44800000,35392000,35392000,35392000,24066560,20881280
+depicted_high,Puerto Rico,True,2870000,1320200,1320200,1320200,897736,778918
+depicted_high,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+depicted_high,Guam,True,155000,49600,49600,49600,33728,29264
+depicted_high,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+depicted_high,American Samoa,True,45000,9000,9000,9000,6120,5310
+uniform_fee,New England,False,15000000,11100000,11100000,11100000,7548000,6549000
+uniform_fee,Middle Atlantic,False,43000000,33110000,33110000,33110000,22514800,19534900
+uniform_fee,East North Central,False,49000000,35280000,35280000,35280000,23990400,20815200
+uniform_fee,West North Central,False,22000000,15180000,15179999,15180000,10322400,8956200
+uniform_fee,South Atlantic,False,67000000,50920000,50920000,50920000,34625600,30042800
+uniform_fee,East South Central,False,20000000,11400000,11399999,11400000,7752000,6726000
+uniform_fee,West South Central,False,42000000,26040000,26040000,26040000,17707200,15363600
+uniform_fee,Mountain,False,24000000,15840000,15840000,15840000,10771200,9345600
+uniform_fee,Pacific,False,44800000,35392000,35392000,35392000,24066560,20881280
+uniform_fee,Puerto Rico,True,2870000,1320200,1320200,1320200,897736,778918
+uniform_fee,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+uniform_fee,Guam,True,155000,49600,49600,49600,33728,29264
+uniform_fee,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+uniform_fee,American Samoa,True,45000,9000,9000,9000,6120,5310
+paid_upgrade,New England,False,15000000,11100000,11100000,11100000,7548000,6549000
+paid_upgrade,Middle Atlantic,False,43000000,33110000,33110000,33110000,22514800,19534900
+paid_upgrade,East North Central,False,49000000,35280000,35280000,35280000,23990400,20815200
+paid_upgrade,West North Central,False,22000000,15180000,15179999,15180000,10322400,8956200
+paid_upgrade,South Atlantic,False,67000000,50920000,50920000,50920000,34625600,30042800
+paid_upgrade,East South Central,False,20000000,11400000,11399999,11400000,7752000,6726000
+paid_upgrade,West South Central,False,42000000,26040000,26040000,26040000,17707200,15363600
+paid_upgrade,Mountain,False,24000000,15840000,15840000,15840000,10771200,9345600
+paid_upgrade,Pacific,False,44800000,35392000,35392000,35392000,24066560,20881280
+paid_upgrade,Puerto Rico,True,2870000,1320200,1320200,1320200,897736,778918
+paid_upgrade,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+paid_upgrade,Guam,True,155000,49600,49600,49600,33728,29264
+paid_upgrade,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+paid_upgrade,American Samoa,True,45000,9000,9000,9000,6120,5310
+price_priority_via_resale,New England,False,15000000,11100000,11100000,11100000,7548000,6549000
+price_priority_via_resale,Middle Atlantic,False,43000000,33110000,33110000,33110000,22514800,19534900
+price_priority_via_resale,East North Central,False,49000000,35280000,35280000,35280000,23990400,20815200
+price_priority_via_resale,West North Central,False,22000000,15180000,15179999,15180000,10322400,8956200
+price_priority_via_resale,South Atlantic,False,67000000,50920000,50920000,50920000,34625600,30042800
+price_priority_via_resale,East South Central,False,20000000,11400000,11399999,11400000,7752000,6726000
+price_priority_via_resale,West South Central,False,42000000,26040000,26040000,26040000,17707200,15363600
+price_priority_via_resale,Mountain,False,24000000,15840000,15840000,15840000,10771200,9345600
+price_priority_via_resale,Pacific,False,44800000,35392000,35392000,35392000,24066560,20881280
+price_priority_via_resale,Puerto Rico,True,2870000,1320200,1320200,1320200,897736,778918
+price_priority_via_resale,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+price_priority_via_resale,Guam,True,155000,49600,49600,49600,33728,29264
+price_priority_via_resale,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+price_priority_via_resale,American Samoa,True,45000,9000,9000,9000,6120,5310
+six_division_gate_missed,New England,False,15000000,13650000,13650000,13650000,9282000,8053500
+six_division_gate_missed,Middle Atlantic,False,43000000,40850000,40850000,40850000,27778000,24101500
+six_division_gate_missed,East North Central,False,49000000,10780000,10780000,10780000,7330400,6360200
+six_division_gate_missed,West North Central,False,22000000,4840000,4840000,4840000,3291200,2855600
+six_division_gate_missed,South Atlantic,False,67000000,62980000,62980000,62980000,42826400,37158200
+six_division_gate_missed,East South Central,False,20000000,4200000,4200000,4200000,2856000,2478000
+six_division_gate_missed,West South Central,False,42000000,9660000,9660000,9660000,6568800,5699400
+six_division_gate_missed,Mountain,False,24000000,17760000,17760000,17760000,12076800,10478400
+six_division_gate_missed,Pacific,False,44800000,39872000,39872000,39872000,27112960,23524480
+six_division_gate_missed,Puerto Rico,True,2870000,1148000,1148000,1148000,780640,677320
+six_division_gate_missed,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+six_division_gate_missed,Guam,True,155000,49600,49600,49600,33728,29264
+six_division_gate_missed,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+six_division_gate_missed,American Samoa,True,45000,9000,9000,9000,6120,5310
+nominal_inventory_only,New England,False,15000000,11100000,11100000,11100000,7548000,6549000
+nominal_inventory_only,Middle Atlantic,False,43000000,33110000,33110000,33110000,22514800,19534900
+nominal_inventory_only,East North Central,False,49000000,35280000,35280000,35280000,23990400,20815200
+nominal_inventory_only,West North Central,False,22000000,15180000,15179999,15180000,10322400,8956200
+nominal_inventory_only,South Atlantic,False,67000000,50920000,50920000,50920000,34625600,30042800
+nominal_inventory_only,East South Central,False,20000000,11400000,11399999,11400000,7752000,6726000
+nominal_inventory_only,West South Central,False,42000000,26040000,26040000,26040000,17707200,15363600
+nominal_inventory_only,Mountain,False,24000000,15840000,15840000,15840000,10771200,9345600
+nominal_inventory_only,Pacific,False,44800000,35392000,35392000,35392000,24066560,20881280
+nominal_inventory_only,Puerto Rico,True,2870000,1320200,1320200,1320200,897736,778918
+nominal_inventory_only,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+nominal_inventory_only,Guam,True,155000,49600,49600,49600,33728,29264
+nominal_inventory_only,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+nominal_inventory_only,American Samoa,True,45000,9000,9000,9000,6120,5310
+few_nonoutdoor_fulfillments,New England,False,15000000,8550000,8550000,8550000,5814000,5044500
+few_nonoutdoor_fulfillments,Middle Atlantic,False,43000000,26230000,26230000,26230000,17836400,15475700
+few_nonoutdoor_fulfillments,East North Central,False,49000000,28420000,28419999,28420000,19325600,16767800
+few_nonoutdoor_fulfillments,West North Central,False,22000000,10120000,10120000,10120000,6881600,5970800
+few_nonoutdoor_fulfillments,South Atlantic,False,67000000,38190000,38190000,38190000,25969200,22532100
+few_nonoutdoor_fulfillments,East South Central,False,20000000,8800000,8800000,8800000,5984000,5192000
+few_nonoutdoor_fulfillments,West South Central,False,42000000,17640000,17640000,17640000,11995200,10407600
+few_nonoutdoor_fulfillments,Mountain,False,24000000,14160000,14160000,14160000,9628800,8354400
+few_nonoutdoor_fulfillments,Pacific,False,44800000,30464000,30464000,30464001,20715520,17973760
+few_nonoutdoor_fulfillments,Puerto Rico,True,2870000,660100,660100,660100,448868,389459
+few_nonoutdoor_fulfillments,United States Virgin Islands,True,85000,15300,15300,15300,10404,9027
+few_nonoutdoor_fulfillments,Guam,True,155000,24800,24800,24800,16864,14632
+few_nonoutdoor_fulfillments,Northern Mariana Islands,True,45000,4500,4500,4500,3060,2655
+few_nonoutdoor_fulfillments,American Samoa,True,45000,4500,4500,4500,3060,2655
+duplicate_peak_applications,New England,False,15000000,11100000,11100000,11100000,7548000,6549000
+duplicate_peak_applications,Middle Atlantic,False,43000000,33110000,33110000,33110000,22514800,19534900
+duplicate_peak_applications,East North Central,False,49000000,35280000,35280000,35280000,23990400,20815200
+duplicate_peak_applications,West North Central,False,22000000,15180000,15179999,15180000,10322400,8956200
+duplicate_peak_applications,South Atlantic,False,67000000,50920000,50920000,50920000,34625600,30042800
+duplicate_peak_applications,East South Central,False,20000000,11400000,11399999,11400000,7752000,6726000
+duplicate_peak_applications,West South Central,False,42000000,26040000,26040000,26040000,17707200,15363600
+duplicate_peak_applications,Mountain,False,24000000,15840000,15840000,15840000,10771200,9345600
+duplicate_peak_applications,Pacific,False,44800000,35392000,35392000,35392000,24066560,20881280
+duplicate_peak_applications,Puerto Rico,True,2870000,1320200,1320200,1320200,897736,778918
+duplicate_peak_applications,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+duplicate_peak_applications,Guam,True,155000,49600,49600,49600,33728,29264
+duplicate_peak_applications,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+duplicate_peak_applications,American Samoa,True,45000,9000,9000,9000,6120,5310
+reach_uncertain,New England,False,15000000,11100000,7326000,11322000,7548000,6549000
+reach_uncertain,Middle Atlantic,False,43000000,33110000,21852600,33772200,22514800,19534900
+reach_uncertain,East North Central,False,49000000,35280000,23284800,35985600,23990400,20815200
+reach_uncertain,West North Central,False,22000000,15180000,10018800,15483600,10322400,8956200
+reach_uncertain,South Atlantic,False,67000000,50920000,33607200,51938400,34625600,30042800
+reach_uncertain,East South Central,False,20000000,11400000,7523999,11628000,7752000,6726000
+reach_uncertain,West South Central,False,42000000,26040000,17186400,26560800,17707200,15363600
+reach_uncertain,Mountain,False,24000000,15840000,10454400,16156800,10771200,9345600
+reach_uncertain,Pacific,False,44800000,35392000,23358720,36099840,24066560,20881280
+reach_uncertain,Puerto Rico,True,2870000,1320200,871332,1346604,897736,778918
+reach_uncertain,United States Virgin Islands,True,85000,30600,20196,31212,20808,18054
+reach_uncertain,Guam,True,155000,49600,32736,50592,33728,29264
+reach_uncertain,Northern Mariana Islands,True,45000,12600,8316,12853,8568,7434
+reach_uncertain,American Samoa,True,45000,9000,5940,9180,6120,5310
+one_regional_market_no_fulfillment,New England,False,15000000,3300000,3300000,3300000,2244000,1947000
+one_regional_market_no_fulfillment,Middle Atlantic,False,43000000,4730000,4730000,4730000,3216400,2790700
+one_regional_market_no_fulfillment,East North Central,False,49000000,1470000,1470000,1470000,999600,867300
+one_regional_market_no_fulfillment,West North Central,False,22000000,440000,440000,440000,299200,259600
+one_regional_market_no_fulfillment,South Atlantic,False,67000000,4690000,4690000,4690000,3189200,2767100
+one_regional_market_no_fulfillment,East South Central,False,20000000,1000000,1000000,1000000,680000,590000
+one_regional_market_no_fulfillment,West South Central,False,42000000,1680000,1680000,1680000,1142400,991200
+one_regional_market_no_fulfillment,Mountain,False,24000000,8400000,8400000,8400000,5712000,4956000
+one_regional_market_no_fulfillment,Pacific,False,44800000,6720000,6720000,6720000,4569600,3964800
+one_regional_market_no_fulfillment,Puerto Rico,True,2870000,28700,28700,28700,19516,16933
+one_regional_market_no_fulfillment,United States Virgin Islands,True,85000,850,850,850,578,502
+one_regional_market_no_fulfillment,Guam,True,155000,1550,1550,1550,1054,914
+one_regional_market_no_fulfillment,Northern Mariana Islands,True,45000,0,0,0,0,0
+one_regional_market_no_fulfillment,American Samoa,True,45000,0,0,0,0,0
+single_operating_entity,New England,False,15000000,11100000,11100000,11100000,7548000,6549000
+single_operating_entity,Middle Atlantic,False,43000000,33110000,33110000,33110000,22514800,19534900
+single_operating_entity,East North Central,False,49000000,35280000,35280000,35280000,23990400,20815200
+single_operating_entity,West North Central,False,22000000,15180000,15179999,15180000,10322400,8956200
+single_operating_entity,South Atlantic,False,67000000,50920000,50920000,50920000,34625600,30042800
+single_operating_entity,East South Central,False,20000000,11400000,11399999,11400000,7752000,6726000
+single_operating_entity,West South Central,False,42000000,26040000,26040000,26040000,17707200,15363600
+single_operating_entity,Mountain,False,24000000,15840000,15840000,15840000,10771200,9345600
+single_operating_entity,Pacific,False,44800000,35392000,35392000,35392000,24066560,20881280
+single_operating_entity,Puerto Rico,True,2870000,1320200,1320200,1320200,897736,778918
+single_operating_entity,United States Virgin Islands,True,85000,30600,30600,30600,20808,18054
+single_operating_entity,Guam,True,155000,49600,49600,49600,33728,29264
+single_operating_entity,Northern Mariana Islands,True,45000,12600,12600,12601,8568,7434
+single_operating_entity,American Samoa,True,45000,9000,9000,9000,6120,5310

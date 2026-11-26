@@ -1,0 +1,9 @@
+fixture,ordinary_door_to_door_ground_minutes,participating_venue_with_slots,claimed_booking_route,accessible_route,booking_route_works,effective_eligibility,counts_as_geographic_reach
+accessible_ground_link_day_route,116,True,phone,True,True,True,True
+too_far_in_ordinary_traffic,121,True,web,True,True,True,False
+ordinary_120_minute_boundary,120,True,web,True,True,True,True
+missing_rural_booking_route,90,True,none,True,False,True,False
+inaccessible_last_mile,55,True,assisted,False,True,True,False
+minor_with_authorized_guardian,101,True,assisted,True,True,True,True
+requires_guardian_not_available,101,True,assisted,True,True,False,False
+site_exists_without_committed_inventory,42,False,web,True,True,True,False

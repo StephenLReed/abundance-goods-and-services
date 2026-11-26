@@ -1,0 +1,5 @@
+policy,unique_initial_eligible,unique_supply_slots,award_events_including_reissues,fulfillments,qualifying_unique_households,first_use_by_end_share,median_round_to_first_use_among_successes,repeat_uses_above_first,initial_award_nonuse,early_releases_reoffered,reoffered_slots_fulfilled,needs_first_use_share,inflexible_first_use_share,ideal_lottery_at_least_one_award_no_no_shows,ideal_rotation_awarded_no_no_shows
+first_come,1000,1000,1070,909,516,0.516,4.0,393,143,70,52,0.544,0.0,0.651322,1000
+lottery,1000,1000,1079,886,621,0.621,5,265,179,79,65,0.628,0.59281,0.651322,1000
+rotation_then_lottery,1000,1000,1086,890,890,0.89,5.0,0,181,86,71,0.9,0.8503,0.651322,1000
+assisted_need_weighted,1000,1000,1082,887,887,0.887,6,0,178,82,65,0.968,0.85629,0.651322,1000
