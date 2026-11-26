@@ -1,0 +1,7 @@
+fixture,wdi_growth_increase,imf_growth_increase,documented_reconciliation,selected_source,disposition
+both_clear,0.017,0.018,False,WDI,pass
+threshold_conflict,0.016,0.01,False,WDI,unresolved
+documented_coverage_difference,0.016,0.009,True,WDI,pass
+wdi_incomplete,,0.016,False,IMF,pass
+both_unavailable,,,False,,unresolved
+both_miss,0.013,0.014,False,WDI,fail

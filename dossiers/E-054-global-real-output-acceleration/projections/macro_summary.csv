@@ -1,0 +1,6 @@
+case,baseline_growth,world_cagr_2033_to_2036,increment_pp,world_volume_2032,world_volume_2036,passes_frozen_1_5_pp,scale_on_conditional_process_potential
+base,0.035860503,0.024811217,-1.104929,100.0,110.299992,False,1
+central,0.035860503,0.037351264,0.149076,100.0,115.798614,False,1
+depicted_high,0.035860503,0.054,1.81395,100.0,123.413436,True,1.00255047
+late_robotics,0.035860503,0.032602124,-0.325838,100.0,113.692563,False,1
+deployment_stress,0.035860503,0.03841077,0.255027,100.0,116.272426,False,1

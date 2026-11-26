@@ -1,0 +1,12 @@
+# E-054 · Consullo Seed AI objectives
+
+| Stage | Independent acceptance and reporting |
+|---|---|
+| 1. Build vintage contracts | Independently regenerate the exact WDI geography, constant PPP units, timeframe and archive checks. Run single-vintage selection, absent year, rebasing and source discrepancy tests. Different release times must not enter one endpoint ratio. |
+| 2. Qualify pilots for output | Demonstrate original comparable paid physical or service output with independently accepted scope. Measure volume, quality, prior process, added capital, service labor, energy, useful demand and intermediate costs separately. A faster task without realized output is a separate result. |
+| 3. Track realized deployment and geographic spread | Publish actual qualified rollout by measured value-added and economic geography with uncertainty and time-to-integration. Verify operator and power/compute capacity. Show where fallback labor or installed capital cannot scale. Treat wages, household benefits and prices as related separate projects. |
+| 4. Score world acceleration | Use WDI WLD series NY.GDP.MKTP.PP.KD in the first complete September 2038 vintage or the latest complete within the September 30, 2038 deadline. Compare 2036/2032 fourth root and 2019/2009 tenth root, each minus one. Pass at +1.50 points, with +0.75 and +2.50 variants. Use comparable successor if rebased. |
+| 5. Cross-check and fallback | If comparable WDI unavailable, chain the latest complete available IMF WEO's PPP-weighted annual real growth over 2010–2019 and 2033–2036 and compare CAGRs. Independently cross-check changes. At a disagreement of at least 0.5 point that straddles the gate, report unresolved unless documented reconciliation settles it. Distinct BEA annual chained-dollar U.S. diagnostic uses own analogue. |
+| 6. Evaluate alternatives and service delivery | Score source branches in order of substantial, moderate, U.S.-specific, gradual, weak. Compare independently audited commercial contracts, public coverage, revisions and timed outputs. Budget for failed implementations and account for whether operating change rather than commercial or financial transfer contributes to real output. |
+
+The synthetic fixture exercises a complete same-source pass, a threshold-straddling difference left unresolved, a documented reconciliation, the IMF fallback and both sources missing. A weekly nowcast that correctly predicts the result cannot replace the completed release. [Decision fixtures](projections/synthetic_vintage_resolution.csv)

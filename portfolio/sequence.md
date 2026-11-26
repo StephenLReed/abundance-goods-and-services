@@ -39,4 +39,6 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 
 [E-073 industrial-site displacement](../dossiers/E-073-industrial-site-displacement/README.md) keeps original-campus labor and output separate from firm-wide totals and priced alternate facilities. Its private dated result depends on verified preparation and the fixed cutover dates.
 
-Next design [E-054 global real output acceleration](../dossiers/E-054-global-real-output-acceleration/README.md), building on E-037 capability, E-072/E-073 workforce and operating scope, and the terrestrial compute and power designs. Carry validated output, prices, sector coverage and independent revisions into [E-055 public economic dashboards](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md). The [portfolio index](index.md) retains the full scope and progress.
+[E-054 global real output acceleration](../dossiers/E-054-global-real-output-acceleration/README.md) used E-037, E-072/E-073 and terrestrial capacity. Its official endpoint score is separate from interim estimates, prices, production scope and model forecasts.
+
+Next design [E-055 public economic dashboards](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md) using E-054 vintage control, E-053 receipts and independent household comprehension. The [portfolio index](index.md) retains the full scope and progress.

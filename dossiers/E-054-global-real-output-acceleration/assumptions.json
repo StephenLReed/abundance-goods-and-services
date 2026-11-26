@@ -1,0 +1,59 @@
+{
+  "first_operating_year": 2031,
+  "years": 10,
+  "discount_rate": 0.12,
+  "public_reserve": 0.12,
+  "working_capital": 0.10,
+  "baseline_world_2009": 106900393523163,
+  "baseline_world_2019": 152051967520231,
+  "world_2025": 180028791385506,
+  "us_2025": 26293957026094.2,
+  "high_income_2025_including_us": 84791560358972.4,
+  "depicted_world_growth": 0.054,
+  "region_inputs": {
+    "us": {"baseline": 0.020, "weights": [0.38, 0.27, 0.35], "eligible": [0.72, 0.56, 0.40], "qualify": [0.87, 0.87, 0.77], "effective_demand": [0.85, 0.83, 0.72], "deployment_factor": 1.0},
+    "other_high_income": {"baseline": 0.017, "weights": [0.32, 0.31, 0.37], "eligible": [0.68, 0.52, 0.35], "qualify": [0.86, 0.85, 0.74], "effective_demand": [0.84, 0.82, 0.70], "deployment_factor": 0.92},
+    "remaining_world": {"baseline": 0.039, "weights": [0.23, 0.42, 0.35], "eligible": [0.55, 0.49, 0.39], "qualify": [0.81, 0.82, 0.75], "effective_demand": [0.77, 0.72, 0.64], "deployment_factor": 0.81}
+  },
+  "sector_names": ["digital_and_office", "physical_and_industrial", "local_and_regulated"],
+  "process_output_potential": [0.50, 0.65, 0.30],
+  "macro": {
+    "base": {"start": [0.08, 0.06, 0.03], "end": [0.18, 0.13, 0.09], "added_capital_log": 0.0008, "labor_log": -0.0020, "base_shift": -0.006, "ramp": [0, 0.15, 0.39, 0.68, 1]},
+    "central": {"start": [0.10, 0.08, 0.04], "end": [0.40, 0.27, 0.19], "added_capital_log": 0.0015, "labor_log": -0.0013, "base_shift": 0, "ramp": [0, 0.15, 0.39, 0.68, 1]},
+    "depicted_high": {"start": [0.13, 0.10, 0.06], "end": [0.81, 0.76, 0.55], "added_capital_log": 0.0042, "labor_log": -0.0015, "base_shift": 0, "ramp": [0, 0.22, 0.47, 0.72, 1]},
+    "late_robotics": {"start": [0.10, 0.08, 0.04], "end": [0.29, 0.16, 0.12], "added_capital_log": 0.0009, "labor_log": -0.0018, "base_shift": 0, "ramp": [0, 0.04, 0.15, 0.40, 1]},
+    "deployment_stress": {"start": [0.13, 0.10, 0.06], "end": [0.68, 0.34, 0.44], "added_capital_log": 0.0028, "labor_log": -0.0065, "base_shift": 0, "ramp": [0, 0.05, 0.19, 0.51, 1]}
+  },
+  "service_cases": {
+    "base": {"uptake": 0.62, "cost": 1.10, "price": 1, "churn": 0.20, "automation": 2039},
+    "central": {"uptake": 1, "cost": 1, "price": 1, "churn": 0.14, "automation": 2037},
+    "depicted_high": {"uptake": 1, "cost": 1, "price": 0.88, "churn": 0.09, "automation": 2033},
+    "depicted_high_funded": {"uptake": 1, "cost": 1, "price": 0.88, "churn": 0.09, "automation": 2033, "fund": true},
+    "late_robotics": {"uptake": 0.86, "cost": 1.13, "price": 1, "churn": 0.16, "automation": 2041},
+    "downside": {"uptake": 0.48, "cost": 1.24, "price": 0.86, "churn": 0.26, "automation": 2041}
+  },
+  "offer_ramp": [0.06, 0.15, 0.31, 0.51, 0.74, 1, 1.19, 1.38, 1.57, 1.75],
+  "offers": {
+    "public_accounts_consortium": {
+      "public": true, "unit": "national_or_regional_program", "us_sam": 1, "foreign_sam": 95, "central_active_2036": 16, "high_active_2036": 55,
+      "foreign_per_us": 55, "start_cash": 8700000, "yearly_fixed": 4900000, "growth": 0.07,
+      "annual_unit": 282000, "annual_unit_after": 205000, "onboard": 195000,
+      "setup_price": 0, "annual_price": 0, "setup_capex": 57000, "before_cap": 6, "after_first_cap": 10, "after_growth": 1.4,
+      "maximum_annual_capacity": 38, "extra_cost": 130000
+    },
+    "enterprise_productivity_assurance": {
+      "public": false, "unit": "enterprise_contract", "us_sam": 16000, "foreign_sam": 18000, "central_active_2036": 380, "high_active_2036": 2600,
+      "foreign_per_us": 0.70, "start_cash": 5300000, "yearly_fixed": 3100000, "growth": 0.105,
+      "annual_unit": 28000, "annual_unit_after": 20700, "onboard": 19000,
+      "setup_price": 29000, "annual_price": 74000, "setup_capex": 4000, "before_cap": 145, "after_first_cap": 255, "after_growth": 1.55,
+      "maximum_annual_capacity": 1400, "extra_cost": 7200
+    },
+    "regional_capacity_delivery": {
+      "public": false, "unit": "consortium_deployment_contract", "us_sam": 540, "foreign_sam": 840, "central_active_2036": 46, "high_active_2036": 220,
+      "foreign_per_us": 0.66, "start_cash": 8100000, "yearly_fixed": 3600000, "growth": 0.103,
+      "annual_unit": 192000, "annual_unit_after": 138000, "onboard": 227000,
+      "setup_price": 315000, "annual_price": 390000, "setup_capex": 37500, "before_cap": 13, "after_first_cap": 25, "after_growth": 1.48,
+      "maximum_annual_capacity": 155, "extra_cost": 65600
+    }
+  }
+}
