@@ -1,0 +1,9 @@
+case,comparison_speed_kph,first_rolling_contribution_at_7_5m_dba,powertrain_and_accessory_contribution_at_7_5m_dba,warning_contribution_at_7_5m_dba,background_at_7_5m_dba,computed_a_weighted_sum,headroom_to_55_combined_dba,max_remaining_at_55_for_warning_dba,max_remaining_at_53_for_warning_dba,mandatory_dedicated_federal_compliance_independent
+quiet_compact,10,45,41.0,43,37,48.4,6.6,54.27,51.77,True
+quiet_compact,20,49,42.0,45,37,51.2,3.8,53.34,49.97,True
+qualified_reference,10,47,43.0,45,40,50.48,4.52,53.73,50.77,True
+qualified_reference,20,51,44.0,47,40,53.25,1.75,51.91,45.86,True
+coarse_pavement_or_winter_tire,10,50,45.0,45,40,52.39,2.61,52.42,47.63,True
+coarse_pavement_or_winter_tire,20,54,46.0,47,40,55.45,-0.45,41.83,,True
+late_model_wide_tire,10,52,42.0,45,40,53.34,1.66,51.2,41.82,True
+late_model_wide_tire,20,56,43.0,47,40,56.8,-1.8,,,True

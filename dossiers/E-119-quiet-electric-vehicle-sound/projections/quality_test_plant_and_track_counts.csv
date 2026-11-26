@@ -1,0 +1,13 @@
+case,released_and_mapped_annual_vehicle_volume,sample_interval_per_production_vehicles,whole_vehicle_track_sample_cars,productive_hours_per_station_year,acoustic_track_hours,distinct_track_equivalents,endline_check_equivalents_2min_every_vehicle,illustrative_endline_and_track_capital
+base,1239000,1000,1239,2800.0,2602,1,15,4800000
+base,1239000,500,2478,2800.0,5699,3,15,7500000
+base,1239000,250,4956,2800.0,12390,5,15,10200000
+central,3844000,1000,3844,2800.0,8072,3,46,14630000
+central,3844000,500,7688,2800.0,17682,7,46,20030000
+central,3844000,250,15376,2800.0,38440,14,46,29480000
+series_high,24252000,1000,24252,2800.0,50929,19,289,92120000
+series_high,24252000,500,48504,2800.0,111559,40,289,120470000
+series_high,24252000,250,97008,2800.0,242520,87,289,183920000
+series_current_sound_rules_continued,24252000,1000,24252,2800.0,50929,19,289,92120000
+series_current_sound_rules_continued,24252000,500,48504,2800.0,111559,40,289,120470000
+series_current_sound_rules_continued,24252000,250,97008,2800.0,242520,87,289,183920000

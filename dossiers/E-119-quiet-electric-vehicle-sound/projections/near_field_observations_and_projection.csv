@@ -1,0 +1,11 @@
+nhtsa_model,nhtsa_condition,distinct_positions,actual_nhtsa_mic_distance_m,minimum_observed_dba,maximum_observed_dba,loudest_mic_median,projected_not_observed_7_5m_median_plus_40dba_background,projected_not_observed_7_5m_maximum_plus_40dba_background
+2022 Tesla Model 3,stationary,3,2,51.7,54.2,53.35,,
+2022 Tesla Model 3,reverse,2,2,53.1,55.5,55.3,,
+2022 Tesla Model 3,11 km/h,2,2,57.6,60.2,60.1,49.18,49.27
+2022 Tesla Model 3,21 km/h,2,2,63.3,66.3,66.15,54.82,54.96
+2022 Tesla Model 3,31 km/h,2,2,69.1,72.1,71.7,,
+2021 Volkswagen ID.4,stationary,3,2,51.0,56.0,56.0,,
+2021 Volkswagen ID.4,reverse,2,2,63.0,64.3,63.45,,
+2021 Volkswagen ID.4,11 km/h,2,2,56.5,65.4,64.25,52.99,54.09
+2021 Volkswagen ID.4,21 km/h,2,2,61.9,68.3,67.75,56.37,56.91
+2021 Volkswagen ID.4,31 km/h,2,2,69.5,77.0,76.8,,

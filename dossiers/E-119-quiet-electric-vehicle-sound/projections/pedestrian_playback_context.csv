@@ -1,0 +1,5 @@
+test_context,selected_mean_detection_m,illustrative_vehicle_speed_kph,simple_distance_over_speed_seconds,no_intersection_safety_inference_from_playback
+Volpe_selected_conventional_playback,12.5,10,4.5,True
+Volpe_selected_conventional_playback,12.5,20,2.25,True
+Volpe_selected_shaped_signal_playback,21.95,10,7.9,True
+Volpe_selected_shaped_signal_playback,21.95,20,3.95,True

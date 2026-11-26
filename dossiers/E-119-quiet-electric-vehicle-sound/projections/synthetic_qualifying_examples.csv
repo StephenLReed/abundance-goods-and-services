@@ -1,0 +1,16 @@
+fixture,quiet_model_lines,quiet_documented_deliveries,quiet_paired_market_event,strict_every_valid_run_model_lines,strict_every_valid_run_documented_deliveries,strict_every_valid_run_paired_market_event,natural_model_lines,natural_documented_deliveries,natural_paired_market_event,literal_tire_only_model_lines,literal_tire_only_documented_deliveries,literal_tire_only_paired_market_event,market_denominator_verified,more_than_half_of_all_verified_us_bev_deliveries,unresolved_dossier_passby_configuration_count
+quiet_and_hypothetical_lawful_tire_only,2,1000,True,2,1000,True,2,1000,True,2,1000,True,True,True,0
+over_55_in_one_run_preserves_median_only,2,1000,True,1,500,False,2,1000,True,2,1000,True,True,True,0
+no_default_exterior_entertainment_is_required,1,500,False,1,500,False,1,500,False,1,500,False,True,False,0
+third_repeat_with_excess_background_is_invalid,1,500,False,1,500,False,1,500,False,1,500,False,True,False,1
+geometry_must_be_independently_matched,1,500,False,1,500,False,1,500,False,1,500,False,True,False,1
+missing_pre_and_post_background_blocks_exact_comparison,1,500,False,1,500,False,1,500,False,1,500,False,True,False,1
+two_configurations_within_one_model_line_fail,1,1000,False,1,1000,False,1,1000,False,1,1000,False,True,False,0
+no_proof_trim_and_tire_match,1,500,False,1,500,False,1,500,False,1,500,False,True,False,0
+quiet_passes_when_total_market_share_is_unresolved,2,1000,True,2,1000,True,2,1000,True,2,1000,True,False,False,0
+999_units_fails,2,999,False,2,999,False,2,999,False,2,999,False,True,False,0
+50_percent_exactly_is_not_majority,2,1000,True,2,1000,True,2,1000,True,2,1000,True,True,False,0
+lacking_tire_only_permission_fails_but_natural_passes,2,1000,True,2,1000,True,2,1000,True,0,0,False,True,True,0
+inadequate_directional_standstill_detection,2,1000,True,2,1000,True,2,1000,True,1,500,False,True,True,0
+unresolved_moving_source_separation,2,1000,True,2,1000,True,2,1000,True,1,500,False,True,True,0
+quiet_with_mandatory_alert_and_without_music,2,1000,True,2,1000,True,0,0,False,0,0,False,True,True,0

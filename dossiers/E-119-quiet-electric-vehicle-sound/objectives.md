@@ -1,0 +1,14 @@
+# E-119 objectives for Consullo Seed AI
+
+Assign licensed or legally responsible OEM parties, independent acoustic reviewers and accessibility participants with suitable consent and oversight.
+
+| Stage | Objective | Independent acceptance |
+|---|---|---|
+| O1 · Freeze a model and legal cohort | Identify at least two distinct U.S. commercial passenger BEV lines, with exact normal trim, stock tires, default exterior state and actual source authority. | Trace disposition, applicable pedestrian-sound obligations, ordinary authorizations and distinction between entertainment, intrinsic operation, warning and exceptional alerts. |
+| O2 · Verify multiple independent test series | Measure factory-default exterior sound on dry declared pavement at 10 and 20 km/h, ±1 tolerance, 7.5 m and 1.2 m high both sides. Retain calibrated A-weighted Fast maxima and before/after 30-second background. | At least three valid runs per side and speed, background ≤40 dBA, and higher side median ≤55 dBA at both speeds. Publish stricter all-valid-runs, trim and season uncertainty. |
+| O3 · Validate warning safety and manufacturing conformity | Validate full governing FMVSS or equivalent local tests for the actual models. Preregister independent recruitment and evaluate listener outcomes on safe matched contexts. | Confirm vehicle scope, frequency and level obligations, measured fallback, independent access and factory lot stability. Independently qualify robotic tasks before adopting them in inspections or assembly. |
+| O4 · Adjudicate natural and literal branches | Demonstrate intrinsic-only sound compliance where proposed. For literal, independently prove the separate effective legal basis and absent active source, no resolved non-tire component at 30 dBA, and 2 m source-resolved proofs in the applicable stationary, reverse and moving states. | Stationary background ≤25 dBA everywhere required, measured control and detection sensitivity, matched ordinary production. Return unresolved when legal or physical proof is incomplete. |
+| O5 · Count actual eligible U.S. deliveries | Verify 1,000 combined deliveries on the independently qualified models, supported by original production configurations. Score >50% of all national new passenger BEV sales under the same 2036 coverage where available. | Sales match installed tire, acoustic and default criteria. Independent denominator for a majority claim and separate model-line identity. |
+| O6 · Renew and adjust release | Review false qualification, incomplete testing, warranty findings, changing pavement and tires, and repeated safety evidence. | Maintain approved legal and safety conditions for normal vehicles during any fallback, update case economics based on independent results and retain original records through September 2038. |
+
+Use legally verified active alerts alongside quiet hardware until an independently enforceable new configuration is safely permitted and accepted.

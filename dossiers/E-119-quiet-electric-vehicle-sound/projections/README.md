@@ -1,0 +1,10 @@
+# Reproduce E-119
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` from [E-119](../README.md). It uses only the standard library, [assumptions.json](../assumptions.json), [the shared portfolio contract model](../../../portfolio/contract_model.py), the [E-118 stock rollout](../../E-118-driverless-ground-transport-and-driving-instruction/projections/national_year_by_year_stock_and_utilization.csv) and the archived [NHTSA data transcription](/home/reed/docs/designs/technical-reports/empire-of-abundance/sources/quiet-electric-vehicle-sound/QE00-us-test-runs.csv).
+
+- [Approved forecast](source_forecast_probabilities.csv), [annual sales cohorts](annual_bev_and_qualifying_configs.csv), [series legal and factory scale](series_approval_and_hardware_ramp.csv) and [lead scope](matched_annual_installation_subset.csv) are different layers. Some technical sale cohorts overlap and count independently.
+- [Near-field observed measurements and point-source projections](near_field_observations_and_projection.csv), [physical sound budget](configuration_headroom.csv), [propagation sensitivity](propagation_sensitivity.csv), [repeat variability](production_repeat_uncertainty.csv) and [listener playback examples](pedestrian_playback_context.csv) compare source, laboratory and theoretical behavior separately.
+- [Capacity gates for field testing](quality_test_plant_and_track_counts.csv) show a practical illustrative sample plan and endline sizing.
+- [Synthetic configuration tests](synthetic_qualifying_examples.csv) verify the exact observational and legal conditions, including a missing national sales denominator.
+- [Market terms](offer_market.csv), [summaries](offer_summary.csv), [ten paid years](ten_paid_years.csv), and [preapproval financing](preapproval_cash.csv) contain six vendor scenarios for each offer.
+- [Ten-year independent testing programs](ten_year_sponsored_lab_program.csv) show hypothetical manufacturer and pooled funding by legally permitted scope with explicit gaps. [Pilot and evidence cost](validation_and_authority_cost.csv) describes a separately scoped initial validation program.

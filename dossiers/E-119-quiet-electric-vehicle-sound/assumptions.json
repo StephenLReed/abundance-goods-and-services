@@ -1,0 +1,85 @@
+{
+  "epoch": 2027, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.07,
+  "cases": {
+    "base": {"new_account_multiplier": 0.58, "churn": 0.078, "price_multiplier": 0.98, "cost_multiplier": 1.10, "robot_year": 2041, "yield": 0.94},
+    "central": {"new_account_multiplier": 1, "churn": 0.052, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2035, "yield": 0.963},
+    "series_high": {"new_account_multiplier": 1, "churn": 0.042, "price_multiplier": 0.93, "cost_multiplier": 0.90, "robot_year": 2030, "yield": 0.983},
+    "weaker_bev_demand_and_approval_delayed": {"new_account_multiplier": 0.30, "churn": 0.105, "price_multiplier": 0.88, "cost_multiplier": 1.24, "robot_year": 2047, "yield": 0.91},
+    "physical_automation_delayed": {"new_account_multiplier": 1, "churn": 0.052, "price_multiplier": 1, "cost_multiplier": 1, "robot_year": 2047, "yield": 0.963},
+    "series_automation_delayed": {"new_account_multiplier": 1, "churn": 0.042, "price_multiplier": 0.93, "cost_multiplier": 0.90, "robot_year": 2047, "yield": 0.954}
+  },
+  "offers": {
+    "independent_acoustics_and_accessibility_measurement": {
+      "unit": "one annual model-line or interface cohort with validated production and listening evidence",
+      "annual_us_tam": 270, "us_sam": 910, "export_sam": 1850, "price": 214000, "annual_us_fee": 175000,
+      "initial_investment": 9700000, "materials": 23800, "manual_labor": 85500, "qualified_labor": 59700,
+      "gross_manual": 57, "gross_qualified": 142, "manual_field_hours": 43000, "qualified_field_hours": 117000,
+      "install_initial_hours": 540, "install_after_hours": 370, "field_retained_hours": 34,
+      "annual_account_cost": 58800, "acquisition_and_onboarding_cost": 26500, "first_year_fixed_opex": 2680000,
+      "fixed_opex_annual_growth": 0.043, "ongoing_capex_per_active_account": 8100, "tool_setup_each": 26500,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weaker_bev_demand_and_approval_delayed": 2030, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 239, "export_open_year": 3,
+      "export_new_fraction_of_us": 0.45, "export_price_fraction": 0.91,
+      "central_us_new": [5,10,16,22,30,42,54,66,74,84]
+    },
+    "low_exterior_noise_verified_compliant_alert_package": {
+      "unit": "one vehicle platform module with independent federal evidence and vehicle calibration",
+      "annual_us_tam": 6900000, "us_sam": 29400000, "export_sam": 48900000, "price": 176, "annual_us_fee": 9.8,
+      "initial_investment": 38800000, "materials": 67, "manual_labor": 39, "qualified_labor": 23,
+      "gross_manual": 413000, "gross_qualified": 2800000, "manual_field_hours": 146000, "qualified_field_hours": 870000,
+      "install_initial_hours": 0.19, "install_after_hours": 0.11, "field_retained_hours": 0.016,
+      "annual_account_cost": 4.2, "acquisition_and_onboarding_cost": 7.1, "first_year_fixed_opex": 8450000,
+      "fixed_opex_annual_growth": 0.056, "ongoing_capex_per_active_account": 1.4, "tool_setup_each": 25,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weaker_bev_demand_and_approval_delayed": 2031, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 4600000, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.52, "export_price_fraction": 0.88,
+      "central_us_new": [23000,61000,111000,182000,274000,386000,540000,716000,880000,1050000]
+    },
+    "quiet_rolling_and_powertrain_isolation": {
+      "unit": "one production vehicle sound package using matched tires and controlled noise transmission",
+      "annual_us_tam": 4200000, "us_sam": 23400000, "export_sam": 40400000, "price": 603, "annual_us_fee": 18.8,
+      "initial_investment": 91400000, "materials": 244, "manual_labor": 101, "qualified_labor": 56,
+      "gross_manual": 243000, "gross_qualified": 1870000, "manual_field_hours": 196000, "qualified_field_hours": 1460000,
+      "install_initial_hours": 0.47, "install_after_hours": 0.32, "field_retained_hours": 0.022,
+      "annual_account_cost": 7.7, "acquisition_and_onboarding_cost": 22, "first_year_fixed_opex": 14000000,
+      "fixed_opex_annual_growth": 0.056, "ongoing_capex_per_active_account": 2.6, "tool_setup_each": 56,
+      "first": {"base": 2030, "central": 2028, "series_high": 2028, "weaker_bev_demand_and_approval_delayed": 2032, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 3720000, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.47, "export_price_fraction": 0.89,
+      "central_us_new": [18000,51000,100000,167000,253000,370000,510000,661000,804000,940000]
+    },
+    "cabin_only_sound_and_isolated_exterior_settings": {
+      "unit": "one cabin personalization module and isolated mandatory alert configuration",
+      "annual_us_tam": 3100000, "us_sam": 16100000, "export_sam": 28500000, "price": 202, "annual_us_fee": 12.7,
+      "initial_investment": 34900000, "materials": 73, "manual_labor": 54, "qualified_labor": 31,
+      "gross_manual": 216000, "gross_qualified": 1590000, "manual_field_hours": 196000, "qualified_field_hours": 1050000,
+      "install_initial_hours": 0.53, "install_after_hours": 0.34, "field_retained_hours": 0.02,
+      "annual_account_cost": 5.4, "acquisition_and_onboarding_cost": 10, "first_year_fixed_opex": 7800000,
+      "fixed_opex_annual_growth": 0.059, "ongoing_capex_per_active_account": 1.5, "tool_setup_each": 37,
+      "first": {"base": 2029, "central": 2028, "series_high": 2028, "weaker_bev_demand_and_approval_delayed": 2031, "physical_automation_delayed": 2028, "series_automation_delayed": 2028}, "series_target": 1820000, "export_open_year": 4,
+      "export_new_fraction_of_us": 0.47, "export_price_fraction": 0.9,
+      "central_us_new": [11000,31000,61000,102000,159000,228000,307000,411000,521000,610000]
+    },
+    "intrinsic_source_qualified_vehicle_architecture": {
+      "unit": "one approved OEM line-level subassembly vehicle set where intrinsic sound alone conforms",
+      "annual_us_tam": 1600000, "us_sam": 7100000, "export_sam": 15100000, "price": 758, "annual_us_fee": 24,
+      "initial_investment": 124000000, "materials": 275, "manual_labor": 168, "qualified_labor": 83,
+      "gross_manual": 103000, "gross_qualified": 995000, "manual_field_hours": 141000, "qualified_field_hours": 955000,
+      "install_initial_hours": 1.06, "install_after_hours": 0.68, "field_retained_hours": 0.034,
+      "annual_account_cost": 10.3, "acquisition_and_onboarding_cost": 23, "first_year_fixed_opex": 14800000,
+      "fixed_opex_annual_growth": 0.058, "ongoing_capex_per_active_account": 3.9, "tool_setup_each": 86,
+      "first": {"base": 2045, "central": 2038, "series_high": 2030, "weaker_bev_demand_and_approval_delayed": 2049, "physical_automation_delayed": 2038, "series_automation_delayed": 2030}, "series_target": 640000, "export_open_year": 5,
+      "export_new_fraction_of_us": 0.38, "export_price_fraction": 0.92,
+      "central_us_new": [3200,8800,19000,33000,61000,103000,158000,222000,289000,360000]
+    },
+    "separately_authorized_tire_only_vehicle_interface": {
+      "unit": "one factory and site enabled control package with physical tire-only proof under an issued lawful basis",
+      "annual_us_tam": 5100000, "us_sam": 20800000, "export_sam": 42700000, "price": 1130, "annual_us_fee": 56,
+      "initial_investment": 286000000, "materials": 416, "manual_labor": 260, "qualified_labor": 139,
+      "gross_manual": 71500, "gross_qualified": 1410000, "manual_field_hours": 116000, "qualified_field_hours": 1650000,
+      "install_initial_hours": 1.38, "install_after_hours": 0.80, "field_retained_hours": 0.051,
+      "annual_account_cost": 25.6, "acquisition_and_onboarding_cost": 43, "first_year_fixed_opex": 24700000,
+      "fixed_opex_annual_growth": 0.061, "ongoing_capex_per_active_account": 5.9, "tool_setup_each": 165,
+      "first": {"base": 2050, "central": 2044, "series_high": 2032, "weaker_bev_demand_and_approval_delayed": 2054, "physical_automation_delayed": 2044, "series_automation_delayed": 2032}, "series_target": 2530000, "export_open_year": 5,
+      "export_new_fraction_of_us": 0.42, "export_price_fraction": 0.93,
+      "central_us_new": [4300,10600,21800,45200,80600,139000,223000,307000,385000,480000]
+    }
+  }
+}
