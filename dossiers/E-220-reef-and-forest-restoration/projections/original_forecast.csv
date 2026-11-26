@@ -1,0 +1,4 @@
+case,enabling_weight,reef_pct,forest_pct,any_assisted_pct,joint_pct,paid_joint_pct,joint_ten_year_disturbance_pct,matched_stewardship_ordered_pct,joint_dependence_low_pct,joint_dependence_high_pct
+limited,0.25,20.5,43.5,53.62,10.38,6.23752,1.914,33.91885,1.5,20.5
+central,0.54,46.68,69.74,80.6312,35.7888,28.95086,12.67718,35.23237,27,46.68
+strong,0.75,71,88.75,94.4875,65.2625,60.3055,36.23862,23.73588,59.75,71

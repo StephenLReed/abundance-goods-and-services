@@ -1,0 +1,8 @@
+case,pathway,year,service_year,new_cohort_elapsed_years,reef_hectares_registered,forest_acres_registered,qualifying_historical_reef_hectares_needed,qualifying_historical_forest_acres_needed,reef_year_four_min_cover_points_target,reef_year_five_min_cover_points_target,programme_numeric_joint_five_year_target_clear,historical_ten_year_evidence_target_met_if_documented,followup_funding_years_target,direct_intervention_and_observation,predeployment_capex,total_budget,partner_awards_needed,unfunded,running_discounted_cash_after_partner,peak_residual_funding
+base_stewardship,stewardship,2037,10,7,0.8,650,0,0,4.4,4.8,False,False,3,882250,0,1517250,819315,697935,-6021132,9168260
+central_assisted_cohort,assisted,2038,10,7,1.25,1250,0,0,5.3,5.5,True,False,4,1644188,0,2814188,1716655,1097533,-9572771,15586057
+depicted_joint_found_and_current,assisted,2038,10,8,2.2,2300,1.2,1250,6.2,6.8,True,True,6,3650605,0,5430605,3638505,1792100,-16304683,26273688
+depicted_no_admissible_2026_cohort,assisted,2038,10,8,2.2,2300,0,0,6.2,6.8,True,False,6,2951490,0,4611490,2951354,1660136,-15378540,24717360
+depicted_heat_shock,assisted,2038,10,8,2.2,2300,1.2,1250,6.0,3.9,False,False,6,3887405,0,5857405,3690165,2167240,-19049439,31000832
+depicted_manual_field_delivery,assisted,2038,10,7,1.7,1900,1.2,1250,5.5,5.8,True,True,5,4097800,0,5927800,3793792,2134008,-17332446,28766520
+matched_stewardship_where_viable,stewardship,2038,10,7,1.65,1800,0,0,5.1,5.5,True,False,4,1791725,0,2851725,1796587,1055138,-8244903,13887172

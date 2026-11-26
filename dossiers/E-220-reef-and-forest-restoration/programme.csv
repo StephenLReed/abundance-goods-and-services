@@ -1,0 +1,8 @@
+case,first_service,new_project_start_year,capital_before_start,reef_sites,reef_hectares,forest_sites,forest_acres,reef_y4_lb,reef_y5_lb,reef_y4_func_lb,reef_y5_func_lb,forest_y4_lb,forest_y5_lb,forest_y4_rate_ratio_lb,forest_y5_rate_ratio_lb,forest_y4_function_lb,forest_y5_function_lb,verified_2026_historical_reef_hectare_target,verified_2026_historical_forest_acres_target,disturbance_record_gate,years_of_funded_followup,reef_initial_per_hectare,forest_initial_per_acre,reef_site_annual,forest_acre_annual,annual_fixed,sponsor_share,robot_start,pathway
+base_stewardship,2028,2030,4100000,3,.8,3,650,4.4,4.8,.08,.09,4.8,5.4,0,0,.18,.20,0,0,0,3,1390000,1040,228000,305,635000,.54,2044,stewardship
+central_assisted_cohort,2029,2031,8200000,4,1.25,4,1250,5.3,5.5,.105,.115,5.5,6.8,.21,.22,.22,.24,0,0,0,4,1920000,1310,320000,398,1170000,.61,2035,assisted
+depicted_joint_found_and_current,2029,2030,14800000,6,2.2,5,2300,6.2,6.8,.125,.14,6.7,8.2,.23,.26,.23,.27,1.2,1250,1,6,2420000,1580,357000,456,1780000,.67,2033,assisted
+depicted_no_admissible_2026_cohort,2029,2030,12500000,6,2.2,5,2300,6.2,6.8,.125,.14,6.7,8.2,.23,.26,.23,.27,0,0,0,6,2420000,1580,357000,456,1660000,.64,2033,assisted
+depicted_heat_shock,2029,2030,14500000,6,2.2,5,2300,6.0,3.9,.115,.07,6.7,8.2,.23,.26,.23,.27,1.2,1250,0,6,2420000,1580,392000,476,1970000,.63,2033,assisted
+depicted_manual_field_delivery,2029,2031,15400000,5,1.7,4,1900,5.5,5.8,.11,.12,5.7,7.1,.21,.23,.215,.24,1.2,1250,1,5,2720000,1910,448000,580,1830000,.64,2044,assisted
+matched_stewardship_where_viable,2029,2031,6400000,5,1.65,5,1800,5.1,5.5,0.1,0.11,5.1,5.7,0,0,0.2,0.22,0,0,0,4,1160000,880,265000,340,1060000,0.63,2035,stewardship
