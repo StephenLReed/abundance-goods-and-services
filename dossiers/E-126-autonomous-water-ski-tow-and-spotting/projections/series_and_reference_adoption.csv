@@ -1,0 +1,13 @@
+case,market_scope,sensitivity,sites_or_households,paid_sessions_per_site,distinct_per_site,private_sessions_per_household,paid_national_sessions_if_site_delivery_matches,private_total_sessions,usable_aerial_observations_per_site,binding_audits_per_site,could_score_tow_demand_floor,could_score_full_if_all_authorizations_and_recovery_and_fit_quality_hold
+base,us_commercial,planned,0,0,0,0,0,0,0,0,False,False
+base,us_commercial,demand_or_weather_halved,0,0,0,0,0,0,0,0,False,False
+base,us_commercial,aerial_capacity_lost_half,0,0,0,0,0,0,0,0,False,False
+central,us_commercial,planned,1,165,46,0,165,0,115,50,False,False
+central,us_commercial,demand_or_weather_halved,1,82,23,0,82,0,57,25,False,False
+central,us_commercial,aerial_capacity_lost_half,1,165,46,0,165,0,57,50,False,False
+series_high,private_family,planned,5,0,15,80,0,400,80,25,False,False
+series_high,private_family,demand_or_weather_halved,5,0,7,40,0,200,40,12,False,False
+series_high,private_family,aerial_capacity_lost_half,5,0,15,80,0,400,40,25,False,False
+series_high,us_commercial,planned,10,320,90,0,3200,0,295,65,True,True
+series_high,us_commercial,demand_or_weather_halved,10,160,45,0,1600,0,147,32,True,False
+series_high,us_commercial,aerial_capacity_lost_half,10,320,90,0,3200,0,147,65,True,True

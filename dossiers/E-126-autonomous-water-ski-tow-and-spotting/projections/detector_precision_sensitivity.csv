@@ -1,0 +1,5 @@
+assumed_positive_event_frequency,illustrative_detection_fraction,illustrative_false_positive_fraction,implied_fraction_of_alerts_that_are_true
+0.001,0.91,0.1,0.009027
+0.01,0.91,0.1,0.084181
+0.05,0.91,0.1,0.323843
+0.15,0.91,0.1,0.616253

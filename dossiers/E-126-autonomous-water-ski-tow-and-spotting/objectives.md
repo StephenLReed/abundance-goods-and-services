@@ -1,0 +1,12 @@
+# E-126 Consullo Seed objectives
+
+| Stage | Commissionable deliverable | Pass evidence |
+|---|---|---|
+| Benchmark an ordinary venue | Assemble actual signed route, control, detection, response, recovery and cost records with conventional crew or cable. Establish responsible, qualified staff and approval. | Dated permitted contracts, valid comparison, actual used features and incomplete-attempt disclosure. |
+| Prove supervised tow | Operate at two physically separate approved U.S. sites. Qualify actual simultaneous speed and steering under authorised oversight. | Each site has 100 paid completed sessions in 2036 with at least 30 unique riders and three months, and automated control for at least 90% of the start-to-finish ordinary clock for every counted session. Log full handoff and recovery clocks and all aborted attempts. |
+| Verify retrieval | Audit all known falls against authorized recognition, response and physical recovery standards for the location. | Corroborated actual evidence, or at least 20 representative controlled validations per site if actual events lack coverage. The independent assessor reports failures and adjudicates whether the evidence satisfies the criteria. |
+| Prove same-site physical fit and drone | Combine functions on the same paid service at two qualified sites. | At least 45 of the first 50 audited machine-assisted physical binding fits per site with no manual correction needed before confirmation. At least 100 qualifying paid sessions with verified aerial coverage through the tow and any response across three operating months per site. |
+| Audit human duty variants | Track authorized no-onboard-helm-or-safety-worker tow and explicit separate observer replacement. | Written site- and equipment-specific approval, actual staffing and no replacement exposure outside its authorisation. Retain external physical recovery under its own independently qualified criteria. |
+| Release the series service | Five separately supported private towboats and a proposed paid extension to ten unrelated or otherwise physically separate sites. | At maturity 400 private sessions and 3,200 paid sessions yearly under respective permissions. Record actual protected support, aircraft and fitting availability and paid cohort proof through September 2038. |
+
+Preserve one canonical venue per physical location and one canonical attempt per booked and started session. Confidential guest identity can be hashed for distinct counts. Treat trial events, support tests, and private events as separate from paid completions.

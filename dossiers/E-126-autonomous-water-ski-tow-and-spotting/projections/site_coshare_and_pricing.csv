@@ -1,0 +1,7 @@
+case,local_cost_share_allocated_to_ski_program,expected_paid_sessions_per_mature_venue,net_receipt_each,receipts,direct_site_and_staff_cost,unit_net_fare_required_cover_direct_operating_expense,direct_operating_gap_before_network_or_capital,spare_staff_and_emergency_demand_must_be_separately_reserved
+dedicated_site_and_staff,1.0,320,165,52800,154921,484.13,102121,True
+dedicated_site_and_staff,1.0,320,190,60800,154921,484.13,94121,True
+attached_venue_with_some_shared_coverage,0.65,320,165,52800,103860,324.56,51060,True
+attached_venue_with_some_shared_coverage,0.65,320,190,60800,103860,324.56,43060,True
+attached_venue_with_majority_of_cost_allocated_to_other_activities,0.35,320,165,52800,60094,187.79,7294,True
+attached_venue_with_majority_of_cost_allocated_to_other_activities,0.35,320,190,60800,60094,187.79,0,True

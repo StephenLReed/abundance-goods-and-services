@@ -1,0 +1,4 @@
+offer,paid_unit,us_installed_ceiling,foreign_installed_ceiling,install_fee,annual_fee,install_cost,recurring_cost,initial_development,core_annual_opex,launch_base,launch_central,launch_high,base_us,central_us,series_us,base_foreign,central_foreign,series_foreign,manual_new_annual_capacity,robot_extra_install_capacity,robot_eligible_delivery_fraction
+towboat_navigation_safety_and_event_evidence,paid_operator_or_boat_integration,195,430,68000,16200,40900,9200,2250000,510000,2030,2028,2028,11,36,103,14,58,170,31,28,0.22
+dock_binding_fit_and_verified_support,paid_fitting_station_or_watersports_club,125,290,49800,10400,32200,5700,1790000,440000,2032,2030,2029,6,19,68,11,30,114,29,33,0.25
+aerial_observation_assurance_and_training,annual_venue_or_local_authority_contract,165,400,24600,25300,11900,13500,1060000,470000,2029,2028,2028,15,38,113,12,54,159,40,14,0.14

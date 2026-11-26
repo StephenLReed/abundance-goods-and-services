@@ -1,0 +1,37 @@
+source_case,endpoint,probability_pct
+constrained,Two-site-supported technical and authority path,12.32
+constrained,Repeat autonomous steering and speed tow only,7.146
+constrained,Plus documented machine-assisted physical binding fitting,1.358
+constrained,"Full same-site tow, physical fitting and audited aerial spotting",0.665
+constrained,"Broader tow, automated sizing or fitting and drone",1.751
+constrained,"No onboard operator or safety staff, tow only",0.929
+constrained,Full package with actual lawful separate observer replacement,0.053
+constrained,"Autonomous tow with another service configuration, ordered",6.48
+constrained,"Conventional helm with automated speed control, ordered",77.998
+constrained,"Cable if no qualifying boat options, ordered",11.143
+constrained,None of the ordered alternatives,3.714
+constrained,Full share in full vs conventional helm ordered pair,0.846
+central,Two-site-supported technical and authority path,27.0
+central,Repeat autonomous steering and speed tow only,19.44
+central,Plus documented machine-assisted physical binding fitting,7.838
+central,"Full same-site tow, physical fitting and audited aerial spotting",4.625
+central,"Broader tow, automated sizing or fitting and drone",8.504
+central,"No onboard operator or safety staff, tow only",4.666
+central,Full package with actual lawful separate observer replacement,0.694
+central,"Autonomous tow with another service configuration, ordered",14.815
+central,"Conventional helm with automated speed control, ordered",70.893
+central,"Cable if no qualifying boat options, ordered",7.734
+central,None of the ordered alternatives,1.933
+central,Full share in full vs conventional helm ordered pair,6.124
+fast,Two-site-supported technical and authority path,54.6
+fast,Repeat autonomous steering and speed tow only,46.41
+fast,Plus documented machine-assisted physical binding fitting,29.071
+fast,"Full same-site tow, physical fitting and audited aerial spotting",22.966
+fast,"Broader tow, automated sizing or fitting and drone",31.898
+fast,"No onboard operator or safety staff, tow only",21.349
+fast,Full package with actual lawful separate observer replacement,6.89
+fast,"Autonomous tow with another service configuration, ordered",23.444
+fast,"Conventional helm with automated speed control, ordered",48.231
+fast,"Cable if no qualifying boat options, ordered",4.448
+fast,None of the ordered alternatives,0.911
+fast,Full share in full vs conventional helm ordered pair,32.257

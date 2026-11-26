@@ -1,0 +1,5 @@
+case,market_scope,participating_site_or_household,paid_sessions_per_site,private_sessions_per_household,distinct_riders_per_license,qualifying_use_months,site_supported_drone_sessions,site_physical_binding_audits,scope_description
+base,us_commercial,0,0,0,0,0,0,0,conventional_speed_control_or_fixed_cable
+central,us_commercial,1,165,0,46,4,115,50,controlled_venue_with_authorized_onboard_operator
+series_high,private_family,5,0,80,15,5,80,25,unpaid_family_use_around_authorized_yacht_anchorages
+series_high,us_commercial,10,320,0,90,5,295,65,supervised_authorized_recurring_public_unrelated_venues

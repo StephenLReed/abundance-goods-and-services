@@ -1,0 +1,9 @@
+available_observation_minutes_per_aircraft,turnaround_and_service_minutes,one_aircraft_ideal_coverage_fraction,ideal_minimum_to_rotate,physical_reserve_added,simultaneous_role_and_authority_review_required
+18,25,0.4186,3,0,True
+18,25,0.4186,3,1,True
+25,8,0.75758,2,0,True
+25,8,0.75758,2,1,True
+20,14,0.58824,2,0,True
+20,14,0.58824,2,1,True
+15,18,0.45455,3,0,True
+15,18,0.45455,3,1,True

@@ -1,0 +1,6 @@
+offer,paid_unit,us_candidate_sites,other_country_candidate_sites,days_active_per_year,session_capacity_per_day,central_utilization,modeled_price,net_admission_per_completed_unit,variable_unit_cost,incremental_retained_staff_per_active_site,venue_annual_fixed_cost,site_capex,design_and_qualification,initial_annual_network_overhead,launch_base,launch_central,launch_high,base_sites,central_sites,series_sites,robot_eligible_variable_fraction
+staffed_boat_speed_control,one_paid_boat_tow,155,250,155,10,0.67,139,129,28,57900,29800,212000,385000,123000,2028,2028,2028,5,10,14,0.10
+fixed_cable_with_staff,one_paid_course_admission,65,170,174,28,0.68,47,45,11,149000,71800,1040000,860000,155000,2028,2028,2028,3,5,8,0.10
+authorized_supervised_autonomous_tow,one_paid_authorized_autonomous_session,42,102,145,9,0.51,159,149,33,74800,37100,306000,1500000,206000,2035,2032,2029,0,2,12,0.15
+same_site_full_bundle_with_human_observer,one_paid_tow_with_dock_fitting_and_drone_support,25,75,145,8,0.62,175,165,39,107100,48100,440000,2670000,265000,2038,2034,2030,0,1,10,0.23
+explicitly_authorized_person_observer_replacement,one_paid_tow_with_approved_observer_substitution,14,37,135,8,0.60,185,175,41,88500,51000,515000,4250000,292000,2040,2037,2031,0,0,4,0.19

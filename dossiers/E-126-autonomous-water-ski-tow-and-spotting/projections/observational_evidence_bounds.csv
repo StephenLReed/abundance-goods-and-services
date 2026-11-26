@@ -1,0 +1,5 @@
+hypothetical_independent_trials,zero_misses,one_sided_95_percent_miss_rate_upper
+20,True,0.139108
+100,True,0.029513
+200,True,0.014867
+3000,True,0.000998
