@@ -1,0 +1,6 @@
+case,year,service_year,documented_original_birth_records,original_at_cutoff_ceiling_assumption,active_clinic_sites,prospective_comparator_sites,ordinary_older_dogs_assessed_target,possible_tail_followups_target,independently_verified_age30_records_target,verified_age34_function_target,verified_age40_target,verified_survivors_30_target,four_domain_survivors_target,conditional_shared_benefit_work,development,site_opportunity_and_overhead,total_cost,sponsor_allocation_needed,uncovered,recurring_cash_after_sponsor,discounted_cash_after_sponsor,peak_remaining_cash
+base,2036,8,1200,,3,3,1100,1,0,0,0,0,0,648760,0,625000,1273760,585930,687830,-4083609,-2294441,4083609
+central,2036,7,4600,,12,9,3200,3,0,0,0,0,0,2137555,0,2323000,4460555,2542516,1918039,-9686686,-5215538,9686686
+depicted_high_subject_to_stock,2036,7,10000,0.57,40,25,10500,7,5,1,1,5100,4080,14819921,0,8695000,23514921,15049549,8465372,-29931534,-15043500,29931534
+high_stock_inadequate,2036,7,10000,0.08,30,20,7700,4,0,0,0,0,0,5590100,0,6025000,11615100,6852909,4762191,-22749796,-11942328,22749796
+high_delayed_physical_automation,2036,7,10000,0.57,30,21,8700,6,5,1,1,5100,4080,16799928,0,6715000,23514928,14579255,8935673,-29812521,-15078947,29812521

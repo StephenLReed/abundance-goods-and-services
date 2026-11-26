@@ -1,0 +1,4 @@
+scenario,favorable_transfer_weight,one_at_30_pct,five_at_30_pct,survival_pct,joint_survival_function_pct,one_at_34_pct,one_at_40_pct,one_at_34_function_pct,moderate_ordered_pct,moderate_and_paid_ordered_pct
+limited,0.26,5.674,0.8716,0.0004,2e-05,0.3822,0.01082,0.01371,29.71999,13.86319
+central,0.53,18.707,5.82646,0.03433,0.00279,2.62605,0.16564,0.29877,50.48816,29.90999
+strong_healthspan,0.76,49.72,30.0132,0.99424,0.22845,19.77696,3.71176,7.41312,76.68355,62.18583

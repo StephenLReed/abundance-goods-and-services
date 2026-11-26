@@ -1,0 +1,9 @@
+alive_at_20_share,assumed_annual_survival_at_20_to_30,upper_modeled_share_at_30,minimum_nominal_10pct_possible,depicted_planning_half_share_possible
+0.03,0.8,0.003221,False,False
+0.06,0.9,0.020921,False,False
+0.105,0.99,0.09496,False,False
+0.13,0.99,0.11757,True,False
+0.3,0.99,0.271315,True,False
+0.57,0.99,0.515498,True,True
+0.7,0.99,0.633067,True,True
+0.57,0.95,0.34128,True,False

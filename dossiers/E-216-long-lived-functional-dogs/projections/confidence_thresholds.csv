@@ -1,0 +1,6 @@
+original_births,confirmed_alive_at_30,functional,survival_lower95,function_lower95,pass_birth_cohort
+10000,1000,250,0.095102,0.227543,False
+10000,1050,295,0.099993,0.258136,False
+10000,1200,350,0.114687,0.270063,True
+10000,5100,4080,0.501726,0.790563,True
+10000,95,25,0.007961,0.19003,False
