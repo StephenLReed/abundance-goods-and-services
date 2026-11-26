@@ -70,7 +70,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-036](../dossiers/E-036-local-home-health-and-care/README.md) | care with local home medical data | B | Scaffolded |
 | [E-037](../dossiers/E-037-broad-superintelligence/README.md) | broad superintelligence | A | Design complete |
 | [E-038](../dossiers/E-038-federal-superintelligence-allocation/README.md) | national operating permission | A | Design complete |
-| [E-039](../dossiers/E-039-national-compute-board/README.md) | national compute board | A | Scaffolded |
+| [E-039](../dossiers/E-039-national-compute-board/README.md) | national compute board | A | Design complete |
 | [E-040](../dossiers/E-040-coordinated-specialist-persona/README.md) | persistent specialist organization | A | Design complete |
 | [E-041](../dossiers/E-041-protected-ethical-governance/README.md) | protected policy and dissent | B | Design complete |
 | [E-042](../dossiers/E-042-compiled-reasoning-method/README.md) | offline procedure | B | Design complete |

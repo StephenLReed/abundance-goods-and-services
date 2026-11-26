@@ -1,0 +1,78 @@
+{
+  "term": {"first_year": 2030, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.08},
+  "target_year": 2036,
+  "depicted": {
+    "national_schedulable_accelerator_equivalents": 140000, "availability": 0.80,
+    "legal_reach": 0.55, "compulsory_term_share_of_reached": 0.12,
+    "independent_affected_private_operators": 4, "year_hours": 8760
+  },
+  "priority_replay": {
+    "calibration_nodes": 1000, "accelerators_per_node": 8, "availability": 0.80, "committed_fraction": 0.75,
+    "priority_reserve_fraction": 0.30,
+    "requests_hours": {"disease_A": 18000000, "disease_B": 12000000, "shared_tools": 10000000, "other_research": 20000000},
+    "shares_of_reserve": {"disease_A": 0.60, "disease_B": 0.40}
+  },
+  "program": {
+    "assessment_cost_per_project": 65000, "base_grant_per_project": 240000,
+    "modeled_cost_per_reserved_hour": 1.85, "accepted_used_fraction": 0.86, "fixed_growth": 0.045,
+    "cases": {
+      "base_grants": {
+        "initial_setup": 6200000, "annual_fixed_start": 6500000, "external_capacity_funding_share": 0,
+        "annual_active_projects": [70, 88, 106, 128, 150, 174, 195, 220, 240, 260],
+        "hour_factors_from_reference": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "central_partner": {
+        "initial_setup": 15000000, "annual_fixed_start": 12500000, "external_capacity_funding_share": 0.22,
+        "annual_active_projects": [20, 35, 48, 60, 80, 106, 135, 165, 195, 225],
+        "hour_factors_from_reference": [0.08, 0.13, 0.23, 0.37, 0.60, 0.78, 1.0, 1.10, 1.25, 1.40]
+      },
+      "depicted_compulsory": {
+        "initial_setup": 27000000, "annual_fixed_start": 22000000, "external_capacity_funding_share": 0.30,
+        "annual_active_projects": [30, 55, 90, 129, 188, 250, 320, 380, 430, 480],
+        "hour_factors_from_reference": [0.08, 0.16, 0.28, 0.44, 0.67, 0.84, 1.0, 1.10, 1.22, 1.34]
+      }
+    }
+  },
+  "enterprise_cases": {
+    "base": {"churn": 0.16, "price_multiplier": 0.89, "cost_multiplier": 1.15, "new_account_multiplier": 0.55},
+    "central": {"churn": 0.10, "price_multiplier": 1.00, "cost_multiplier": 1.00, "new_account_multiplier": 1.00},
+    "depicted_high": {"churn": 0.08, "price_multiplier": 0.91, "cost_multiplier": 0.94, "new_account_multiplier": 1.00},
+    "downside": {"churn": 0.24, "price_multiplier": 0.76, "cost_multiplier": 1.29, "new_account_multiplier": 0.28},
+    "robotics_delay": {"churn": 0.10, "price_multiplier": 1.00, "cost_multiplier": 1.04, "new_account_multiplier": 1.00}
+  },
+  "offers": {
+    "pool_workflow": {
+      "us_tam": 190, "us_sam": 66, "export_tam": 265, "export_sam": 92,
+      "annual_us_fee": 1100000, "export_price_fraction": 0.85,
+      "annual_account_cost": 510000, "acquisition_and_onboarding_cost": 450000,
+      "first_year_fixed_opex": 4400000, "fixed_opex_annual_growth": 0.10,
+      "initial_investment": 6800000, "ongoing_capex_per_active_account": 18000,
+      "central_us_new": [1, 2, 3, 4, 6, 8, 9, 10, 12, 14],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.42,
+      "robot_dependent_new_account_fraction": 0.09, "high_footprint_share": 0.22,
+      "high_hours_per_account": 1500000, "other_high_accounts": 27
+    },
+    "operator_meter": {
+      "us_tam": 380, "us_sam": 136, "export_tam": 630, "export_sam": 215,
+      "annual_us_fee": 300000, "export_price_fraction": 0.84,
+      "annual_account_cost": 133000, "acquisition_and_onboarding_cost": 99000,
+      "first_year_fixed_opex": 3250000, "fixed_opex_annual_growth": 0.10,
+      "initial_investment": 4800000, "ongoing_capex_per_active_account": 9500,
+      "central_us_new": [3, 5, 8, 11, 15, 20, 25, 31, 37, 45],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.52,
+      "robot_dependent_new_account_fraction": 0.13, "high_footprint_share": 0.33,
+      "high_hours_per_account": 400000, "other_high_accounts": 38
+    },
+    "independent_review": {
+      "us_tam": 290, "us_sam": 95, "export_tam": 410, "export_sam": 132,
+      "annual_us_fee": 255000, "export_price_fraction": 0.84,
+      "annual_account_cost": 157000, "acquisition_and_onboarding_cost": 58500,
+      "first_year_fixed_opex": 2550000, "fixed_opex_annual_growth": 0.09,
+      "initial_investment": 3450000, "ongoing_capex_per_active_account": 4500,
+      "central_us_new": [2, 4, 6, 9, 11, 15, 19, 23, 27, 33],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.38,
+      "robot_dependent_new_account_fraction": 0.06, "high_footprint_share": 0.30,
+      "high_hours_per_account": 750000, "other_high_accounts": 30
+    }
+  }
+}

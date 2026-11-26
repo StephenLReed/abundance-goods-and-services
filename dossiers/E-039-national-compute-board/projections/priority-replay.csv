@@ -1,0 +1,9 @@
+case,portfolio,requested_hours,proportional_hours,reserved_hours,priority_total_hours,difference_hours
+central_partner,disease_A,18000000,12614400,7568640,14048087,1433687
+central_partner,disease_B,12000000,8409600,5045760,9365391,955791
+central_partner,shared_tools,10000000,7008000,0,6211507,-796493
+central_partner,other_research,20000000,14016000,0,12423015,-1592985
+depicted_compulsory,disease_A,27720000,19426176,11655706,21634054,2207878
+depicted_compulsory,disease_B,18480000,12950784,7770470,14422703,1471919
+depicted_compulsory,shared_tools,15400000,10792320,0,9565721,-1226599
+depicted_compulsory,other_research,30800000,21584640,0,19131442,-2453198
