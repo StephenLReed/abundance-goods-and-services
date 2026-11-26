@@ -1,0 +1,33 @@
+# Business plan
+
+Sell paid freight handoffs, scheduled availability, dense institutional service and installed route access to building operators, municipalities and logistics buyers. Start with a contracted surface and building pilot. Use paid site density to bid an independent tube. Pursue a corridor only after multi-operator commitments, independently approved station and route designs, and financial capacity. Adjacent uses include building delivery from conventional trucks and traceable intra-facility logistics.
+
+## Addressable scope
+
+| Offer | U.S. volume or location proxy | Gross addressable / initially serviceable proxy |
+|---|---|---:|
+| Cart and locker with surface trunk | 2.5% fit on 6.454bn annual USPS Shipping and Packages pieces, with 10% initially reachable. | $701.9m / $70.2m annually at $4.35 per eligible delivery. |
+| Institutional tube | 0.8% fit on about 137,000 EIA health-care buildings, with 18% reachable. | $745.3m / $134.2m of one-time equipment investment at $680,000 equivalent. |
+| Joined corridor | 0.3% fit on the postal volume proxy, with 8% reachable. | $158.8m / $12.7m annually at $8.20 per eligible delivery. |
+| Locker or staffed route | 3.6% fit on the postal proxy, with 12% initially reachable. | $952.6m / $114.3m annually at $4.10 per eligible delivery. |
+
+The proxies omit competing carrier volume and availability charges. They measure hypothetical fit, not current addressable contracts. Corridor routes cover relatively small overlapping catchments and need commitments from multiple cargo anchors. Tube investment stock is a different denominator from parcel volume. New corridors, intercarrier access and qualified end-station delivery are independent gating constraints. The high cash case assumes reach beyond the initial sales territory. [Postal volumes](https://about.usps.com/newsroom/national-releases/2026/1110-usps-reports-fiscal-year-2026-results.htm), [commercial building samples](https://www.eia.gov/consumption/commercial/data/2018/bc/html/b8.php).
+
+| Case | Modeled paid 2036 result | Adoption basis |
+|---|---|---|
+| Base | 76 local programs, 36 commissioned institutional tube sites and no trunk. | Partial deployment supported by individual proven technologies with lower use and delayed capital. No requirement that common parent ownership counts twice. |
+| Central | 157 local programs, 75 tube sites and one modeled partially operating corridor in 2036. | Build local and tube channels from published deployment patterns. A hypothetical late funded corridor lacks an earlier full window and has an 84.89% joint modeled rate, below 90%. |
+| Depicted high | 554 local programs, 186 tube sites and one 1.35 km established corridor. | Work backward from two independent paid local cohorts, separate measured trunk and tube programs, and one district with joined cargo and a public-street locker. The commercial rollout beyond that minimum is an explicit scale scenario. |
+| Physical delay and downside | The corridor can miss commissioning in central when automation is delayed. Lower volume and working performance can prevent funded capacity. | Qualify staffed operations, cofinancing and actual support before reserving a tunnel. |
+
+The high plan needs at least 200 original local orders per qualifying site, two tube programs of at least 100 assignments where claimed, 500 trunk consignments and a separately scoped 100-order joined cohort. Record actual institutional or household endpoints as applicable to each sensitivity. Two separately operated household grocery tube endpoints need scoped paid fit and acceptance. A separate local paid program can qualify away from the corridor. The high joined case reserves 328,500 of its modeled 2.74 million annual original orders for genuinely linked end-to-end cargo. Volume is conditional on the 12% small-goods share, actual eligible tote fit and customer demand.
+
+## Unit economics and funding
+
+At the source's simplified 5% annual recovery and $0.8m fixed operations, $150m in physical corridor capital implies $66.40 of fixed cost per consignment at 500 per operating day, $16.60 at 2,000 and $3.32 at 10,000. The registered test's 500 consignments over 90 days is a much smaller demand requirement. The business replay instead uses a 30-year 8% real capital recovery basis for equivalent cost, separate tube and building life, handling and availability contracts. A high $135m discounted acquisition basis screens about $5.03 in fixed annualized line and program site cost per expected high accepted shipment. Add handling, operator overhead, funding and contractual provisions before comparing the $8.12 modeled high fee.
+
+Central surface and locker reaches $64.83m in 2036 revenue and $26.05m ten-year NPV. A three-year physical readiness delay lowers NPV to $4.06m, as early handling throughput falls and costs rise. Central tube, at this deployment capital and standalone parcel fee, reaches $29.18m revenue and -$24.81m NPV. A health system can use a funded cost-reduction contract if the same safely accepted work saves staffed transport, waiting or rehandling sufficient to close the gap. The locker or staff fallback similarly requires repricing, buyer funds or efficient paid batching under the modeled labor charge. All offerings price ordinary supervision or actual field work rather than assuming fully replaced labor.
+
+The high joined case reaches $24.42m in 2036 gross receipts including availability payments. Ten-year NPV is -$71.44m at 8% real and peak sponsor funding is $142.36m. Its late commissioning leaves fewer operating years to repay infrastructure. The high delayed case remains a planning candidate but has -$87.40m ten-year NPV. Workplace and city authority, committed carrier minimums, affordable risk-bearing source capital and station fit need confirmation before sanctioning that large cost. Use surface alternatives until the corridor provides bounded and payable improvement in traffic, condition, travel or reliability. Count payment and every original order across a whole route once.
+
+The real 2026-dollar cash periods run from 2027 through 2036, including pre-work. Sponsor operations include attempted handling and 10% working capital, with multi-year work-in-progress on major lines and no residual sale, debt or grants. Actual cost requires permitting and engineering estimates, period pricing, insurance and priced site construction. The loaded onsite hourly assumption is $55. Local route field and support duty falls from 1.65 to 0.95 minutes per scheduled order with qualified tools, a modeled $0.64 reduction per original at the stated rate. Maintain ordinary paid staff on fit, sanitation, exception and operator-assurance responsibilities.

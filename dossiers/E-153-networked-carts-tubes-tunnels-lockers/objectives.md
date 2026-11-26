@@ -1,0 +1,10 @@
+# Consullo Seed AI objectives
+
+| Objective | Independent acceptance |
+|---|---|
+| Verify cart and locker | Two independently operated paid U.S. programs at distinct locations. At each, ≥200 scheduled requests in 90 consecutive days during 2036 with work in all three blocks and ≥90% timely accepted specified destination. Prove a secure programmable locker and powered final material cart transfer for each credited shipment. |
+| Measure pickup and household endpoint | Keep a fixed curbside locker and consumer pickup separate from named delivery. Prove original indoor destination where claimed and record actual remaining carried distance, manual work and restrictions. |
+| Verify paid tubes | Two independent U.S. programs with installed enclosed measurable transport, ≥100 original scheduled orders in the same cadence and ≥90% accepted per site. Verify two separately qualifying household grocery tube destinations and the local core for the grocery extension. |
+| Verify district trunk | Dedicated separate freight route ≥1 km below grade between distinct district stations. At least 500 scheduled paid consignments, 90% accepted timely over the registered 90-day period and recurring work in all three blocks. Distinguish a pneumatic envelope from the counted trunk. |
+| Verify joined transport | Within one paid permitted district program verify a separate local tube, dedicated accepted trunk, street-accessible locker and powered cart on the same scheduled consignment. Qualifying program requires the local core plus trunk. In ≥100 original shipments needing all four, require ≥90% actual accepted custody with all required legs. Do not let co-located modes or separately completed inventories substitute for a linked consignment. |
+| Audit conditions, costs and alternatives | Preserve original assignments, permissions, trades, failed and off-network reroutes and acceptance, independent operator evidence and cash through September 2038. Compare conventional trucks, building conveyors, lockers and staffed delivery at matched authorized endpoints and custody. |

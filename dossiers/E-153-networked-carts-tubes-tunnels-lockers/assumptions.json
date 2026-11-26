@@ -1,0 +1,307 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "real_discount": 0.08,
+    "workdays": 250,
+    "working_capital_share": 0.1
+  },
+  "source": {
+    "year": 2036,
+    "observation_days": 90,
+    "lowest_acceptance": 0.9,
+    "local_orders": 200,
+    "min_independent_local": 2,
+    "tube_orders": 100,
+    "min_independent_tubes": 2,
+    "trunk_km": 1,
+    "trunk_orders": 500,
+    "joined_orders": 100
+  },
+  "engineering": {
+    "locker_slots": 60,
+    "mean_occupancy": 0.8,
+    "dwell_cases_days": [
+      0.5,
+      1.5,
+      3.0
+    ],
+    "tube_internal_diameter_m": 0.12,
+    "tube_usable_length_m": 0.3,
+    "large_carton_m": [
+      0.4,
+      0.3,
+      0.25
+    ],
+    "daily_shared_grocery_route_max_fraction": 0.12,
+    "support_readiness_year": 2032,
+    "robotics_delay_years": 3,
+    "affected_throughput_fraction": 0.7,
+    "loaded_staff_hour": 55,
+    "simple_trunk_capital_usd": [
+      40000000,
+      150000000,
+      400000000
+    ],
+    "simple_trunk_daily_demand": [
+      500,
+      2000,
+      10000
+    ],
+    "simple_trunk_fixed_opex": 800000,
+    "simple_trunk_capital_recovery": 0.05
+  },
+  "cases": {
+    "base": {
+      "scale": 0.55,
+      "requests_scale": 0.63,
+      "price": 0.96,
+      "cost": 1.07,
+      "leg_add": -0.008,
+      "paid_retention": 0.86,
+      "dwell": 1.05
+    },
+    "central": {
+      "scale": 1.0,
+      "requests_scale": 1.0,
+      "price": 1.0,
+      "cost": 1.0,
+      "leg_add": 0,
+      "paid_retention": 0.92,
+      "dwell": 0.75
+    },
+    "depicted_high": {
+      "scale": 1.0,
+      "requests_scale": 1.5,
+      "price": 0.99,
+      "cost": 0.9,
+      "leg_add": 0.018,
+      "paid_retention": 0.96,
+      "dwell": 0.5,
+      "route_handoff_qualified": true
+    },
+    "downside": {
+      "scale": 0.33,
+      "requests_scale": 0.41,
+      "price": 0.85,
+      "cost": 1.24,
+      "leg_add": -0.036,
+      "paid_retention": 0.73,
+      "dwell": 1.5
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "cost": 1.1
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "cost": 1.03
+    }
+  },
+  "offers": {
+    "cart_locker_surface_trunk": {
+      "operating_class": "local",
+      "locker_banks": 8,
+      "eligible_cart_calls_day": 435,
+      "conditional_legs": [
+        0.976,
+        0.967
+      ],
+      "supervised_site_minutes_per_scheduled": 1.65,
+      "qualified_site_minutes": 0.95,
+      "asset_unit_cost": 255000,
+      "annual_fixed_site_cost": 64500,
+      "variable_nonlabor_per_order": 0.68,
+      "price_per_accepted_order": 4.35,
+      "availability_contract_annual": 32000,
+      "site_setup": 560000,
+      "annual_provider_overhead": 245000,
+      "central_build": [
+        2,
+        3,
+        5,
+        9,
+        14,
+        19,
+        24,
+        31,
+        38,
+        43
+      ],
+      "high_build": [
+        3,
+        7,
+        13,
+        22,
+        36,
+        55,
+        76,
+        100,
+        131,
+        158
+      ],
+      "commission_lag_years": 0,
+      "market_package_fit": 0.025,
+      "market_can_serve_share": 0.1,
+      "asset_life_years": 8
+    },
+    "installed_institutional_tube": {
+      "operating_class": "tube",
+      "locker_banks": 0,
+      "eligible_cart_calls_day": 585,
+      "conditional_legs": [
+        0.987,
+        0.977
+      ],
+      "supervised_site_minutes_per_scheduled": 1.35,
+      "qualified_site_minutes": 0.88,
+      "asset_unit_cost": 680000,
+      "annual_fixed_site_cost": 97000,
+      "variable_nonlabor_per_order": 0.44,
+      "price_per_accepted_order": 2.95,
+      "availability_contract_annual": 43500,
+      "site_setup": 920000,
+      "annual_provider_overhead": 365000,
+      "central_build": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27
+      ],
+      "high_build": [
+        2,
+        4,
+        8,
+        13,
+        18,
+        26,
+        34,
+        43,
+        54,
+        68
+      ],
+      "commission_lag_years": 1,
+      "institutional_inventory_proxy": 137000,
+      "institutional_fit": 0.008,
+      "institutional_initial_reach": 0.18,
+      "asset_life_years": 12
+    },
+    "joined_four_leg_corridor": {
+      "operating_class": "joined",
+      "locker_banks": 118,
+      "eligible_cart_calls_day": 7300,
+      "trunk_length_km": 1.35,
+      "share_four_leg_orders": 0.12,
+      "conditional_legs": [
+        0.98,
+        0.94,
+        0.95,
+        0.97
+      ],
+      "qualified_four_leg_chain": [
+        0.98,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "supervised_site_minutes_per_scheduled": 1.72,
+      "qualified_site_minutes": 1.08,
+      "asset_unit_cost": 150000000,
+      "annual_fixed_site_cost": 1650000,
+      "variable_nonlabor_per_order": 1.17,
+      "price_per_accepted_order": 8.2,
+      "availability_contract_annual": 2700000,
+      "site_setup": 2700000,
+      "annual_provider_overhead": 1700000,
+      "central_build": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "high_build": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "commission_lag_years": 2,
+      "market_package_fit": 0.003,
+      "market_can_serve_share": 0.08,
+      "asset_life_years": 30
+    },
+    "locker_or_staff_last_leg": {
+      "operating_class": "surface_alternative",
+      "locker_banks": 6,
+      "eligible_cart_calls_day": 415,
+      "conditional_legs": [
+        0.974,
+        0.973
+      ],
+      "supervised_site_minutes_per_scheduled": 3.6,
+      "qualified_site_minutes": 3.25,
+      "asset_unit_cost": 78000,
+      "annual_fixed_site_cost": 32500,
+      "variable_nonlabor_per_order": 0.72,
+      "price_per_accepted_order": 4.1,
+      "availability_contract_annual": 28000,
+      "site_setup": 470000,
+      "annual_provider_overhead": 185000,
+      "central_build": [
+        4,
+        6,
+        9,
+        16,
+        24,
+        33,
+        43,
+        54,
+        68,
+        82
+      ],
+      "high_build": [
+        6,
+        12,
+        22,
+        36,
+        52,
+        74,
+        104,
+        140,
+        183,
+        220
+      ],
+      "commission_lag_years": 0,
+      "market_package_fit": 0.036,
+      "market_can_serve_share": 0.12,
+      "asset_life_years": 6
+    }
+  },
+  "market": {
+    "usps_fy2026_shipping_and_packages": 6454000000
+  },
+  "audit_fixture": {
+    "joint_expected_passes": 92,
+    "assignment_rows": 100
+  }
+}
