@@ -1,0 +1,96 @@
+scenario,division,planning_qualified_households
+base_machine,New England,176939
+base_machine,Middle Atlantic,453071
+base_machine,East North Central,568349
+central_machine,New England,557152
+central_machine,Middle Atlantic,1426646
+central_machine,East North Central,1789638
+central_machine,South Atlantic,2464974
+central_machine,Pacific,2203281
+central_clinician,New England,1147213
+central_clinician,Middle Atlantic,2937561
+central_clinician,East North Central,3684987
+central_clinician,South Atlantic,5075548
+central_clinician,Pacific,4536706
+clinician_same_cost,New England,1147213
+clinician_same_cost,Middle Atlantic,2937561
+clinician_same_cost,East North Central,3684987
+clinician_same_cost,South Atlantic,5075548
+clinician_same_cost,Pacific,4536706
+depicted_high,New England,1029600
+depicted_high,Middle Atlantic,2636400
+depicted_high,East North Central,3307200
+depicted_high,South Atlantic,4555200
+depicted_high,Pacific,4071600
+high_staffing_pressure,New England,1029600
+high_staffing_pressure,Middle Atlantic,2636400
+high_staffing_pressure,East North Central,3307200
+high_staffing_pressure,South Atlantic,4555200
+high_staffing_pressure,Pacific,4071600
+high_cost_excludes_failures,New England,1029600
+high_cost_excludes_failures,Middle Atlantic,2636400
+high_cost_excludes_failures,East North Central,3307200
+high_cost_excludes_failures,South Atlantic,4555200
+high_cost_excludes_failures,Pacific,4071600
+high_late_handoffs,New England,924844
+high_late_handoffs,Middle Atlantic,2368162
+high_late_handoffs,East North Central,2970712
+high_late_handoffs,South Atlantic,4091736
+high_late_handoffs,Pacific,3657339
+high_unavailable_peripheral,New England,902758
+high_unavailable_peripheral,Middle Atlantic,2311609
+high_unavailable_peripheral,East North Central,2899770
+high_unavailable_peripheral,South Atlantic,3994022
+high_unavailable_peripheral,Pacific,3570000
+high_late_clinical_referrals,New England,850325
+high_late_clinical_referrals,Middle Atlantic,2177347
+high_late_clinical_referrals,East North Central,2731347
+high_late_clinical_referrals,South Atlantic,3762044
+high_late_clinical_referrals,Pacific,3362648
+high_weak_recovery_evidence,New England,894163
+high_weak_recovery_evidence,Middle Atlantic,2289600
+high_weak_recovery_evidence,East North Central,2872161
+high_weak_recovery_evidence,South Atlantic,3955995
+high_weak_recovery_evidence,Pacific,3536009
+high_imprecise_clinical,New England,850325
+high_imprecise_clinical,Middle Atlantic,2177347
+high_imprecise_clinical,East North Central,2731347
+high_imprecise_clinical,South Atlantic,3762044
+high_imprecise_clinical,Pacific,3362648
+high_replication_absent,New England,850325
+high_replication_absent,Middle Atlantic,2177347
+high_replication_absent,East North Central,2731347
+high_replication_absent,South Atlantic,3762044
+high_replication_absent,Pacific,3362648
+high_two_divisions,New England,4381277
+high_two_divisions,Middle Atlantic,11218723
+high_unauthorized_scope,New England,0
+high_unauthorized_scope,Middle Atlantic,0
+high_unauthorized_scope,East North Central,0
+high_unauthorized_scope,South Atlantic,0
+high_unauthorized_scope,Pacific,0
+high_caregiver_needed,New England,1029600
+high_caregiver_needed,Middle Atlantic,2636400
+high_caregiver_needed,East North Central,3307200
+high_caregiver_needed,South Atlantic,4555200
+high_caregiver_needed,Pacific,4071600
+high_poor_mix,New England,894163
+high_poor_mix,Middle Atlantic,2289600
+high_poor_mix,East North Central,2872161
+high_poor_mix,South Atlantic,3955995
+high_poor_mix,Pacific,3536009
+high_bigger_household_denominator,New England,1029600
+high_bigger_household_denominator,Middle Atlantic,2636400
+high_bigger_household_denominator,East North Central,3307200
+high_bigger_household_denominator,South Atlantic,4555200
+high_bigger_household_denominator,Pacific,4071600
+high_video_only,New England,0
+high_video_only,Middle Atlantic,0
+high_video_only,East North Central,0
+high_video_only,South Atlantic,0
+high_video_only,Pacific,0
+high_manual_first_live,New England,1029600
+high_manual_first_live,Middle Atlantic,2636400
+high_manual_first_live,East North Central,3307200
+high_manual_first_live,South Atlantic,4555200
+high_manual_first_live,Pacific,4071600

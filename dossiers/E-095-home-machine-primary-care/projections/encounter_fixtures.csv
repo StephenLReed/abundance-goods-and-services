@@ -1,0 +1,17 @@
+episode,at_home,authorized,validated,essential_machine_component,resolved_action,needs_handoff,timely_handoff,handoff_accepted,live_for_step,onsite_for_step,pathway,without_caregiver,self_position,active_care,started_in_resource_ledger,eligible_completed,independent_machine_step
+verified_home_initial_disposition,True,True,True,True,True,False,True,True,False,False,exam,True,False,False,True,True,True
+self_positions_validated_peripheral,True,True,True,True,True,False,True,True,False,False,exam,True,True,False,True,True,True
+caregiver_present_all_otherwise_valid,True,True,True,True,True,False,True,True,False,False,exam,False,False,False,True,True,True
+live_clinician_initial_substitute,True,True,True,True,True,False,True,True,True,False,exam,True,False,False,True,True,False
+onsite_professional_initial_substitute,True,True,True,True,True,False,True,True,False,True,exam,True,False,False,True,True,False
+completed_timely_escalation,True,True,True,True,True,True,True,True,False,False,exam,True,False,False,True,True,True
+late_handoff,True,True,True,True,True,True,False,True,False,False,exam,True,False,False,True,False,False
+clinical_handoff_missing,True,True,True,True,True,True,True,False,False,False,exam,True,False,False,True,False,False
+unavailable_device,True,True,True,True,False,False,True,True,False,False,exam,True,False,False,True,False,False
+observation_only,True,True,True,True,False,False,True,True,False,False,exam,True,False,False,True,False,False
+video_only,True,True,True,False,True,False,True,True,False,False,exam,True,False,False,True,False,False
+after_scope_denied,True,False,True,True,True,False,True,True,False,False,exam,True,False,False,True,False,False
+procedure_outside_home,False,True,True,True,True,False,True,True,False,False,exam,True,False,False,True,False,False
+new_unresolved_algorithm,True,True,False,True,True,False,True,True,False,False,exam,True,False,False,True,False,False
+abandoned_start,True,True,True,True,False,False,True,True,False,False,exam,True,False,False,True,False,False
+recovery_active,True,True,True,True,True,False,True,True,False,False,recovery,True,False,True,True,True,True
