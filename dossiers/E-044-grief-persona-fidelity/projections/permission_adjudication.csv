@@ -1,0 +1,12 @@
+scenario,currently_authorized,qualifies_as_express_lifetime_permission,manifest_epoch,current_epoch
+narrow_authorization_without_express_lifetime_grant,True,False,2,2
+lifetime_donor_and_authorized_family,True,True,2,2
+known_donor_refusal,False,False,2,2
+disagreement_freezes_claimed_executor_authority,False,False,2,2
+private_correspondent_missing_grant,False,False,2,2
+another_audience,False,False,2,2
+family_member_opts_out,False,False,2,2
+scope_expired_or_voice_unapproved,False,False,2,2
+withdrawn_during_index_commit,False,False,2,3
+unauthenticated_executor,False,False,2,2
+death_verification_missing,False,False,2,2

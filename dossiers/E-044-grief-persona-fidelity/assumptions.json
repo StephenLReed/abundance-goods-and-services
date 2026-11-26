@@ -1,0 +1,94 @@
+{
+  "first_calendar_year": 2028,
+  "target_year": 2036,
+  "qualifying_operating_years": 10,
+  "u_s_adults_2036": 274220238,
+  "bereaved_contacts_per_death_before_deduplication": 4.6,
+  "national": {
+    "base": {"usable_permitted_archive":0.26, "family_user_elects":0.028, "fixed_period_cadence":0.38, "corroborated":0.78},
+    "central": {"usable_permitted_archive":0.40, "family_user_elects":0.055, "fixed_period_cadence":0.48, "corroborated":0.83},
+    "high": {"usable_permitted_archive":0.58, "family_user_elects":0.092, "fixed_period_cadence":0.60, "corroborated":0.88}
+  },
+  "operating_terms": {"discount_rate":0.12,"working_capital_fraction_of_revenue":0.065,"pre_launch_fixed_fraction":0.25},
+  "cases": {
+    "base": {"new_account_multiplier":0.60,"churn":0.29,"cost_multiplier":1.10,"price_multiplier":0.96,"robotic_ready":2036,"launch_delay":0,"hours_multiplier":1.13},
+    "central": {"new_account_multiplier":1.0,"churn":0.22,"cost_multiplier":1.0,"price_multiplier":1.0,"robotic_ready":2033,"launch_delay":0,"hours_multiplier":1.0},
+    "high": {"new_account_multiplier":1.0,"churn":0.17,"cost_multiplier":1.04,"price_multiplier":0.95,"robotic_ready":2031,"launch_delay":0,"hours_multiplier":0.90},
+    "authorization_and_price_downside": {"new_account_multiplier":0.53,"churn":0.35,"cost_multiplier":1.23,"price_multiplier":0.84,"robotic_ready":2037,"launch_delay":2,"hours_multiplier":1.34},
+    "robotics_delayed_to_2041": {"new_account_multiplier":1.0,"churn":0.22,"cost_multiplier":1.0,"price_multiplier":1.0,"robotic_ready":2041,"launch_delay":0,"hours_multiplier":1.0}
+  },
+  "offers": {
+    "grounded_family_text": {
+      "unit":"posthumous paid family archive","first_open":2029,
+      "us_tam":4100000,"us_sam":1850000,"export_sam":3700000,
+      "annual_us_fee":168,"u_s_intake_fee":189,"export_price_fraction":0.77,
+      "annual_account_cost":48,"acquisition_and_onboarding_cost":145,
+      "initial_investment":14400000,"first_year_fixed_opex":6200000,"ongoing_capex_per_active_account":3.80,
+      "central_us_new":[0,2500,7000,18000,34000,58000,82000,104000,128000,150000,164000,177000,189000,199000],
+      "fixed_opex_annual_growth":0.055,"export_open_year":4,"export_new_fraction_of_us":0.24,
+      "high_seller_target":530000,"minimum_human_review_hours":0.72,"physical_intake_hours":0.68,"physical_savings_fraction":0.62,
+      "human_hours_per_active_case_year":0.21,"central_paid_fte_2036":190,"high_paid_fte_2036":360,
+      "reserve_cost_per_unspent_hour":42,"verified_adults_per_paid_account":[0.26,0.45,0.56]
+    },
+    "express_donor_vault": {
+      "unit":"paid donor archive, before or after death","first_open":2030,
+      "us_tam":9400000,"us_sam":3200000,"export_sam":2900000,
+      "annual_us_fee":109,"u_s_intake_fee":149,"export_price_fraction":0.82,
+      "annual_account_cost":31,"acquisition_and_onboarding_cost":103,
+      "initial_investment":11000000,"first_year_fixed_opex":5200000,"ongoing_capex_per_active_account":2.45,
+      "central_us_new":[0,0,3100,9600,17000,31000,44000,59000,78000,92000,112000,121000,130000,139000],
+      "fixed_opex_annual_growth":0.052,"export_open_year":4,"export_new_fraction_of_us":0.20,
+      "high_seller_target":490000,"minimum_human_review_hours":0.57,"physical_intake_hours":0.60,"physical_savings_fraction":0.68,
+      "human_hours_per_active_case_year":0.12,"central_paid_fte_2036":110,"high_paid_fte_2036":230,
+      "reserve_cost_per_unspent_hour":41,"verified_adults_per_paid_account":[0.04,0.08,0.13]
+    },
+    "local_custodian_text": {
+      "unit":"posthumous paid local archive","first_open":2030,
+      "us_tam":1900000,"us_sam":730000,"export_sam":1050000,
+      "annual_us_fee":219,"u_s_intake_fee":289,"export_price_fraction":0.88,
+      "annual_account_cost":67,"acquisition_and_onboarding_cost":223,
+      "initial_investment":12500000,"first_year_fixed_opex":5100000,"ongoing_capex_per_active_account":6.35,
+      "central_us_new":[0,0,1500,4700,9000,18000,28500,36500,46500,55000,62000,68000,73700,77800],
+      "fixed_opex_annual_growth":0.05,"export_open_year":5,"export_new_fraction_of_us":0.18,
+      "high_seller_target":235000,"minimum_human_review_hours":1.02,"physical_intake_hours":1.09,"physical_savings_fraction":0.59,
+      "human_hours_per_active_case_year":0.34,"central_paid_fte_2036":110,"high_paid_fte_2036":225,
+      "reserve_cost_per_unspent_hour":50,"verified_adults_per_paid_account":[0.28,0.42,0.53]
+    },
+    "interactive_recorded_archive": {
+      "unit":"paid family or living storyteller archive","first_open":2029,
+      "us_tam":14000000,"us_sam":5500000,"export_sam":9000000,
+      "annual_us_fee":82,"u_s_intake_fee":92,"export_price_fraction":0.81,
+      "annual_account_cost":24,"acquisition_and_onboarding_cost":65,
+      "initial_investment":8400000,"first_year_fixed_opex":4300000,"ongoing_capex_per_active_account":2.40,
+      "central_us_new":[0,8500,19000,38500,65000,97000,128000,160000,195000,223000,245000,262000,280000,297000],
+      "fixed_opex_annual_growth":0.051,"export_open_year":4,"export_new_fraction_of_us":0.26,
+      "high_seller_target":810000,"minimum_human_review_hours":0.26,"physical_intake_hours":0.36,"physical_savings_fraction":0.72,
+      "human_hours_per_active_case_year":0.09,"central_paid_fte_2036":135,"high_paid_fte_2036":280,
+      "reserve_cost_per_unspent_hour":35,"verified_adults_per_paid_account":null
+    },
+    "sponsor_family_memory_access": {
+      "unit":"sponsored active family archive","first_open":2029,
+      "us_tam":10400000,"us_sam":4200000,"export_sam":5400000,
+      "annual_us_fee":52,"u_s_intake_fee":54,"export_price_fraction":0.88,
+      "annual_account_cost":21,"acquisition_and_onboarding_cost":49,
+      "initial_investment":6700000,"first_year_fixed_opex":3960000,"ongoing_capex_per_active_account":1.88,
+      "central_us_new":[0,3800,12600,24200,44000,70000,106000,147000,194000,229000,252000,278000,300000,320000],
+      "fixed_opex_annual_growth":0.052,"export_open_year":5,"export_new_fraction_of_us":0.16,
+      "high_seller_target":700000,"minimum_human_review_hours":0.23,"physical_intake_hours":0.39,"physical_savings_fraction":0.69,
+      "human_hours_per_active_case_year":0.10,"central_paid_fte_2036":140,"high_paid_fte_2036":270,
+      "reserve_cost_per_unspent_hour":36,"verified_adults_per_paid_account":null
+    },
+    "oral_history_assurance": {
+      "unit":"institutional collection agreement","first_open":2029,
+      "us_tam":28000,"us_sam":11300,"export_sam":19000,
+      "annual_us_fee":11200,"u_s_intake_fee":4200,"export_price_fraction":0.80,
+      "annual_account_cost":3330,"acquisition_and_onboarding_cost":3730,
+      "initial_investment":8200000,"first_year_fixed_opex":4300000,"ongoing_capex_per_active_account":198,
+      "central_us_new":[0,84,160,270,390,555,690,790,890,950,1000,1070,1130,1190],
+      "fixed_opex_annual_growth":0.052,"export_open_year":4,"export_new_fraction_of_us":0.34,
+      "high_seller_target":5700,"minimum_human_review_hours":11.5,"physical_intake_hours":4.5,"physical_savings_fraction":0.65,
+      "human_hours_per_active_case_year":4.2,"central_paid_fte_2036":45,"high_paid_fte_2036":81,
+      "reserve_cost_per_unspent_hour":59,"verified_adults_per_paid_account":null
+    }
+  }
+}

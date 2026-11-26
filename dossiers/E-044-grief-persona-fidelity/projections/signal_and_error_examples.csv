@@ -1,0 +1,4 @@
+independent_trials_assumption,chance_30_of_40_or_more_if_independent_fair_pairs,upper_one_sided_95_if_zero_observed,chance_of_one_or_more_errors_in_20_independent_replies_at_97_percent_per_reply
+40,0.0011107168866146822,0.0721575245055146,0.456205657073253
+72,,0.04075368623063991,0.456205657073253
+800,,0.003737662826100663,0.456205657073253
