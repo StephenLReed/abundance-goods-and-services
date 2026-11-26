@@ -1,0 +1,85 @@
+{
+  "population": {"18_to_39":95000000,"40_to_49":48000000,"50_to_64":70000000,"65_to_79":40000000,"80_plus":17000000},
+  "term": {"first_year":2028,"years":10,"discount_rate":0.12,"working_capital":0.08,"export_price_factor":0.83},
+  "participation": {
+    "base": {
+      "patterns":[["et","et",3500000],["et","et",1500000],["e","et",26000000],["e","em",22000000],
+        ["","tm",14000000],["e","ec",7000000],["","tc",4000000],["","mc",3000000],
+        ["e","e",31000000],["","m",31000000],["","t",22500000],["","",104500000]],
+      "deployment":[0.025,0.065,0.13,0.22,0.34,0.48,0.64,0.81,1,1.12],
+      "cost_factor":1.08,"robot_year":2035,"export_share":0.19,"compact_target":0,"weeks_per_compact_user":0,"matching_contract_capture":0.18
+    },
+    "central":{
+      "patterns":[["et","et",8150000],["et","etm",350000],["et","et",3500000],["e","et",33000000],["e","em",31000000],
+        ["","tm",27600000],["","tm",400000],["e","ec",7500000],["","tc",6000000],["","mc",4000000],
+        ["e","e",25000000],["","m",33500000],["t","t",3000000],["","t",22000000],["","",65000000]],
+      "deployment":[0.016,0.044,0.10,0.17,0.295,0.46,0.63,0.83,1,1.16],
+      "cost_factor":1,"robot_year":2034,"export_share":0.25,"compact_target":750000,
+      "weeks_per_compact_user":39,"matching_contract_capture":0.32,"relaxed_compatible_patterns":[1,6]
+    },
+    "high":{
+      "patterns":[["etmc","etm",39500000],["etc","et",49000000],["emc","em",30000000],["tmc","tm",21000000],
+        ["tc","t",3000000],["ec","e",2500000],["c","",2000000],["etm","etm",6500000],
+        ["et","et",5500000],["e","et",14000000],["e","em",7000000],["","tc",6500000],
+        ["e","e",15000000],["","m",12000000],["","t",17000000],["","",39500000]],
+      "deployment":[0.007,0.022,0.058,0.115,0.22,0.38,0.60,0.82,1,1.15],
+      "cost_factor":0.98,"robot_year":2032,"export_share":0.20,"compact_target":97000000,
+      "weeks_per_compact_user":42,"matching_contract_capture":0.64
+    }
+  },
+  "therapy": {
+    "eligible":[30000000,34000000,70000000,40000000,10000000],
+    "started":[22000000,30000000,63000000,39000000,8000000],
+    "completed":[20000000,27000000,58000000,35000000,7000000],
+    "high_start_year":2035,"contacts_per_start":3,"contact_minutes":20,"annual_site_contacts":10200,
+    "fixed_cohort_labels":["50_to_64","65_to_79"],
+    "high_procurement_per_start":1090,"clinical_encounter":155,"high_field_staffed":88,"high_field_automated":56,
+    "site_capex_per_peak_site":139000,"public_per_start":1160,"private_per_start":270,"discount_rate":0.04,
+    "follow_on_starts":[159000000,160000000,163000000,166000000,169000000,172000000,175000000,178000000,180000000]
+  },
+  "fit":{
+    "recommended_pair": {"us_tam":139000000,"us_sam":101000000,"export_sam":155000000,"receipts":[13,12,9],
+      "unit_costs":[6.3,5.3,4.4],"robot_reduction":0.32,"acquisition":0.65,"initial":17200000,"fixed":6500000},
+    "tailoring": {"us_tam":331000000,"us_sam":295000000,"export_sam":305000000,"price":[142,112,78],
+      "material":26.0,"other_variable":17.4,"staff_wage":31,"staffed_minutes":[40,29,24],"robot_minutes":[28,15,7],
+      "clean_yield":[0.80,0.865,0.925],"recoverable_fraction":0.80,"hours_per_cell":2400,"productive_fraction":0.75,
+      "plant_per_cell":[28000,42000,76000],"site_cost_per_cell":2700,"initial":[24000000,52000000,260000000],
+      "fixed":[11700000,23700000,81000000],"national_cell_limit":[9000,35000,450000]}
+  },
+  "compact": {
+    "us_tam_devices":84000000,"us_sam_devices":74000000,"export_sam_devices":88000000,
+    "target_users_per_device":[1.08,1.18,1.45],"price":[660,530,285],
+    "recurring_price":[2.15,1.56,0.97],"refill_unit_cost":[0.98,0.68,0.45],"added_physical_robot_saving":0.07,
+    "annual_retirement":0.081,"midyear_install_share":0.58,"midyear_exit_share":0.5,
+    "factory_floor":108,"factory_learning":173,"learning_reference":90000,"learning_ratio":0.86,
+    "factory_robot_saving":19,"direct_fulfillment_and_warranty":31,"international_fulfillment":33,
+    "commissioning":[24000000,53000000,310000000],"fixed":[12000000,27000000,98000000],
+    "block_capacity":450000,"block_capex":28500000,"annual_limit":[400000,2400000,24000000]
+  },
+  "single_region": {
+    "us_tam_devices":28000000,"us_sam_devices":15000000,"export_sam_devices":26500000,
+    "target_users_per_device":[1.04,1.06,1.12],"price":[149,119,99],
+    "recurring_price":[0.82,0.67,0.56],"refill_unit_cost":[0.32,0.29,0.25],"added_physical_robot_saving":0.03,
+    "annual_retirement":0.12,"midyear_install_share":0.58,"midyear_exit_share":0.50,
+    "factory_floor":29,"factory_learning":36,"learning_reference":65000,"learning_ratio":0.88,
+    "factory_robot_saving":5,"direct_fulfillment_and_warranty":13,"international_fulfillment":8,
+    "commissioning":[11500000,27000000,48000000],"fixed":[3400000,8500000,21000000],
+    "block_capacity":450000,"block_capex":11000000,"annual_limit":[550000,2100000,5300000],
+    "target_users":[1000000,3400000,11000000],"annual_paid_uses":[29,33,38]
+  },
+  "adjacent":{
+    "term":{"first_year":2028,"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.08},
+    "offer":{"us_tam":44000,"us_sam":16500,"export_sam":47000,"annual_us_fee":11800,
+      "export_price_fraction":0.85,"annual_account_cost":3180,"acquisition_and_onboarding_cost":6950,
+      "first_year_fixed_opex":4400000,"fixed_opex_annual_growth":0.10,"initial_investment":11200000,
+      "ongoing_capex_per_active_account":530,"central_us_new":[65,145,320,550,840,1240,1720,2130,2550,3020],
+      "export_open_year":4,"export_new_fraction_of_us":0.32,"robot_dependent_new_account_fraction":0.028},
+    "cases":{
+      "base":{"churn":0.16,"price_multiplier":0.92,"cost_multiplier":1.12,"new_account_multiplier":0.57},
+      "central":{"churn":0.106,"price_multiplier":1,"cost_multiplier":1,"new_account_multiplier":1},
+      "high":{"churn":0.083,"price_multiplier":0.95,"cost_multiplier":0.94,"new_account_multiplier":1.86},
+      "downside":{"churn":0.22,"price_multiplier":0.79,"cost_multiplier":1.21,"new_account_multiplier":0.44},
+      "robotics_delay":{"churn":0.109,"price_multiplier":1,"cost_multiplier":1.026,"new_account_multiplier":1}
+    }
+  }
+}

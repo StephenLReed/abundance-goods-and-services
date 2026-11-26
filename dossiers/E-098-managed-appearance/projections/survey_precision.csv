@@ -1,0 +1,4 @@
+case,estimated_share,adult_responses,assumed_design_effect,possible_net_upward_classification_bias,illustrative_lower_95_before_bias,conservative_lower_with_bias,majority_clears_precision_and_bias
+depicted_high,0.5166667,16000,2,0,0.505716,0.505716,True
+includes_possible_false_matches,0.5166667,16000,2,0.007,0.505716,0.498716,False
+exact_half,0.5,16000,2,0,0.4890433,0.4890433,False
