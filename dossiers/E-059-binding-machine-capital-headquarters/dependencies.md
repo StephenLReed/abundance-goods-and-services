@@ -1,0 +1,12 @@
+# E-059 · Dependencies and reusable capabilities
+
+| Dependency | Evidence it is ready | Interim path and downstream reuse |
+|---|---|---|
+| [E-060 governance and execution](../E-060-human-governance-machine-execution/README.md) and [E-053 provenance](../E-053-verifiable-origination-and-edit-history/README.md) | Named authority, authenticated policy history, reproducible permissions, verified revocation and effective override in a full flow. | Authorized manual controller and execution route. Reuse choice attribution and reversal records in procurement and entitlement reviews. |
+| [E-058 capital performance](../E-058-ai-capital-allocation-and-risk/README.md) | Similar choice set with independently reproduced out-of-sample outcomes, losses and risk consistent with the mandate. | Advisory comparison or tightly capped tests. Measure performance and authority separately. |
+| [E-034 privacy](../E-034-fleet-privacy-and-sealed-boundaries/README.md) and independent reconciler | Verifiable purpose-limited fields from each covered source and independently retained records. | Read-only extracts and reconciliation against counterparties. Freeze disputed mandates until verification. Reuse evidence and appeal receipts. |
+| [E-037 reasoning](../E-037-broad-superintelligence/README.md) and [E-040 orchestration](../E-040-coordinated-specialist-persona/README.md) | Versioned decision system passes mandate-specific limits and identifies material divergence among forecast, treasury and accounting records. | Deterministic workflow or specialist advice. Qualify binding delivery on measured capacity. |
+| Corporate finance, registrants, statisticians and professional auditors | Authentic commitments and settlements, verified common-control frame, preregistered sample and independently observed paths from final choice to outcomes. | Bilateral pilots with named controllers. Add industries through independently observed closes. |
+| Qualified field robotics and [E-138 safety kernel](../E-138-robot-safety-kernel/README.md) | Independently verifies asset identity and inspection quality with safe site behavior, access boundaries and reproducible exceptions. | Use qualified field inspection crews and calibrated instrumentation. Robot timing changes physical data acquisition costs and customer reach. |
+
+Public assessment and payment authorities can reuse signed receipts, dispute evidence and reversal interfaces with their own legal scope and data rights.

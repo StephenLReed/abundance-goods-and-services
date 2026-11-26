@@ -1,0 +1,4 @@
+case,frame_assumption,planning_users_by_start,verified_data_by_start,mandates_by_start,conditional_durability,modeled_prevalence,qualified_groups,qualified_machine_capital
+base,1200,696,362,94,0.58,0.045481,55,2673000000
+central,1200,864,484,160,0.66,0.087817,105,5670000000
+depicted_high,1200,1176,1129,1050,0.914344,0.8,960,64800000000

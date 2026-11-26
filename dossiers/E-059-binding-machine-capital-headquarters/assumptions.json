@@ -1,0 +1,46 @@
+{
+  "term": {"first_year": 2031, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.12},
+  "target_year": 2036,
+  "national": {
+    "original_us_groups": 1200,
+    "original_commitments_per_group": 150000000,
+    "eligible_discretionary_fraction": 0.60,
+    "base": {"planning_use": 0.58, "verified_data": 0.52, "binding_mandate": 0.26, "full_year_attribution": 0.58, "qualified_value_share": 0.54},
+    "central": {"planning_use": 0.72, "verified_data": 0.56, "binding_mandate": 0.33, "full_year_attribution": 0.66, "qualified_value_share": 0.60},
+    "depicted_high": {"planning_use": 0.98, "verified_data": 0.96, "binding_mandate": 0.93, "target_prevalence": 0.80, "qualified_value_share": 0.75}
+  },
+  "enterprise_cases": {
+    "base": {"churn": 0.14, "price_multiplier": 0.91, "cost_multiplier": 1.10, "new_account_multiplier": 0.60},
+    "central": {"churn": 0.10, "price_multiplier": 1.00, "cost_multiplier": 1.00, "new_account_multiplier": 1.00},
+    "depicted_high": {"churn": 0.08, "price_multiplier": 0.90, "cost_multiplier": 0.96, "new_account_multiplier": 1.00},
+    "downside": {"churn": 0.20, "price_multiplier": 0.78, "cost_multiplier": 1.25, "new_account_multiplier": 0.38},
+    "robotics_delay": {"churn": 0.10, "price_multiplier": 1.00, "cost_multiplier": 1.05, "new_account_multiplier": 1.00},
+    "capability_delay": {"churn": 0.13, "price_multiplier": 0.82, "cost_multiplier": 1.16, "new_account_multiplier": 0.75}
+  },
+  "offers": {
+    "binding_hq": {
+      "us_tam": 2600, "us_sam": 1200, "export_sam": 2500, "annual_us_fee": 450000,
+      "export_price_fraction": 0.80, "annual_account_cost": 137000, "acquisition_and_onboarding_cost": 190000,
+      "first_year_fixed_opex": 6200000, "fixed_opex_annual_growth": 0.105, "initial_investment": 10500000,
+      "ongoing_capex_per_active_account": 11000, "central_us_new": [4, 9, 15, 23, 31, 43, 59, 73, 83, 95],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.42, "robot_dependent_new_account_fraction": 0.12,
+      "depicted_high_seller_share": 0.18, "high_prepared_adjacent_us": 36
+    },
+    "advisory_suite": {
+      "us_tam": 6300, "us_sam": 2700, "export_sam": 6100, "annual_us_fee": 165000,
+      "export_price_fraction": 0.80, "annual_account_cost": 44000, "acquisition_and_onboarding_cost": 64000,
+      "first_year_fixed_opex": 4100000, "fixed_opex_annual_growth": 0.085, "initial_investment": 5400000,
+      "ongoing_capex_per_active_account": 4500, "central_us_new": [12, 24, 44, 66, 90, 118, 146, 175, 198, 220],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.40, "robot_dependent_new_account_fraction": 0.08,
+      "depicted_high_seller_share": 0.00, "high_prepared_adjacent_us": 525
+    },
+    "rules_workflow": {
+      "us_tam": 8100, "us_sam": 3400, "export_sam": 5800, "annual_us_fee": 105000,
+      "export_price_fraction": 0.82, "annual_account_cost": 32500, "acquisition_and_onboarding_cost": 39000,
+      "first_year_fixed_opex": 2650000, "fixed_opex_annual_growth": 0.08, "initial_investment": 3500000,
+      "ongoing_capex_per_active_account": 3000, "central_us_new": [14, 26, 42, 65, 85, 113, 139, 162, 183, 202],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.33, "robot_dependent_new_account_fraction": 0.05,
+      "depicted_high_seller_share": 0.00, "high_prepared_adjacent_us": 340
+    }
+  }
+}

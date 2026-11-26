@@ -1,0 +1,6 @@
+original_equal_weight_sample,confirmed,unknown_in_original_sample,observed_conservative_rate,all_unknown_positive_rate,confirmed_wilson_lower,clears_tenth,clears_quarter
+200,19,16,0.095,0.175,0.066102,False,False
+200,27,16,0.135,0.215,0.100093,True,False
+200,52,18,0.26,0.35,0.212427,True,False
+200,61,18,0.305,0.395,0.254348,True,True
+400,40,35,0.1,0.1875,0.077951,False,False
