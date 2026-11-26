@@ -1,0 +1,35 @@
+{
+  "fixture_consumer_units": 4800,
+  "planning_consumer_units": 141000000,
+  "sets": {
+    "supplemental_provider_time": {"reference_human": 126, "reference_scalable": 64, "basket_weight": 1.0, "baseline_human": 0.38, "baseline_scalable": 1.43, "baseline_free": 0.35, "business_ticket": 111, "business_take": 0.10, "tam_eligible_cu_fraction": 0.125, "sam_tam_fraction": 0.51, "tam_annual_paid_units": 1.2, "direct_support": 2.45, "physical_fraction": 0.19},
+    "maker_attributed_craft": {"reference_human": 88, "reference_scalable": 55, "basket_weight": 1.0, "baseline_human": 0.56, "baseline_scalable": 1.72, "baseline_free": 0.16, "business_ticket": 104, "business_take": 0.12, "tam_eligible_cu_fraction": 0.155, "sam_tam_fraction": 0.53, "tam_annual_paid_units": 1.6, "direct_support": 3.0, "physical_fraction": 0.66},
+    "scarce_seat_live_events": {"reference_human": 76, "reference_scalable": 42, "basket_weight": 1.0, "baseline_human": 0.82, "baseline_scalable": 2.59, "baseline_free": 0.81, "business_ticket": 93, "business_take": 0.105, "tam_eligible_cu_fraction": 0.205, "sam_tam_fraction": 0.51, "tam_annual_paid_units": 2.1, "direct_support": 1.55, "physical_fraction": 0.25}
+  },
+  "scenarios": {
+    "base": {"higher_human_prices": [0.12,0.15,0.17], "added_human": [0.025,0.046,0.035], "added_scalable": [0.041,0.065,0.07], "substitution_rate": [0.012,0.021,0.013], "status_choice_effect": 0.022,
+             "business_orders": [90000,155000,208000], "org_target": 18, "cost_scale": 1.10, "robot_year": 2039, "export_fraction": 0.06},
+    "central": {"higher_human_prices": [0.25,0.33,0.28], "added_human": [0.12,0.15,0.17], "added_scalable": [0.14,0.21,0.26], "substitution_rate": [0.034,0.071,0.070], "status_choice_effect": 0.048,
+                "business_orders": [210000,370000,655000], "org_target": 53, "cost_scale": 1.0, "robot_year": 2037, "export_fraction": 0.11},
+    "depicted_high": {"higher_human_prices": [0.34,0.46,0.38], "added_human": [0.11,0.16,0.16], "added_scalable": [0.065,0.12,0.15], "substitution_rate": [0.43,0.82,1.00],
+                      "substitution_target_pp": 8.0, "status_choice_effect": 0.125,
+                      "business_orders": [490000,1020000,1520000], "org_target": 136, "cost_scale": 0.96, "robot_year": 2035, "export_fraction": 0.18},
+    "price_premium_only": {"inherit": "base", "higher_human_prices": [0.43,0.51,0.49], "added_human": [0,0,0], "added_scalable": [0,0,0], "substitution_rate": [0,0,0], "status_choice_effect": 0.09},
+    "high_without_status": {"inherit": "depicted_high", "status_choice_effect": 0.008},
+    "high_missing_status": {"inherit": "depicted_high", "status_evidence": false},
+    "high_unlinked_panel": {"inherit": "depicted_high", "linked_fraction": 0},
+    "high_unverified_provenance": {"inherit": "depicted_high", "new_unknown_provenance": 0.38},
+    "high_substitution_fails": {"inherit": "depicted_high", "substitution_target_pp": null, "substitution_rate": [0,0,0], "added_human": [0.29,0.49,0.64], "added_scalable": [0.03,0.15,0.13]},
+    "high_free_alternatives_rise": {"inherit": "depicted_high", "extra_free": [0.32,0.37,0.60]},
+    "high_robotics_delay": {"inherit": "depicted_high", "robot_year": 2043, "cost_scale": 1.03},
+    "downside": {"inherit": "base", "business_orders": [48000,80000,120000], "org_target": 11, "cost_scale": 1.28, "robot_year": 2043, "export_fraction": 0.025}
+  },
+  "business": {
+    "first_year": 2032, "discount": 0.12, "initial_capital": 7100000, "fixed_opex": 3720000, "fixed_growth": 0.07,
+    "scale": [0.04,0.13,0.30,0.61,1,1.40,1.83,2.30,2.81,3.37],
+    "org_ramp": [0.04,0.09,0.17,0.31,0.48,0.62,0.73,0.83,0.93,1.02],
+    "working_capital_share": 0.09, "payments_pct": 0.027, "capital_pct": 0.027, "manual_field_unit": 1.26,
+    "robot_field_unit": 0.52, "org_churn": 0.12, "org_fee": 57000, "org_service": 17300, "org_onboard": 30800,
+    "org_tam": 1600, "org_sam": 560
+  }
+}
