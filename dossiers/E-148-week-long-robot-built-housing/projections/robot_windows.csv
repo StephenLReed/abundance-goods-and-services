@@ -1,0 +1,13 @@
+case,relative_day,max_planned_devices_in_separate_zones,start_elapsed_hour,end_elapsed_hour
+base,1,26,18.662,19.662
+base,3,28,59.141,60.141
+central,1,26,17.28,18.28
+central,3,28,54.76,55.76
+depicted_high,1,26,15.206,16.206
+depicted_high,3,28,48.189,49.189
+downside,1,26,21.6,22.6
+downside,3,28,68.45,69.45
+robotics_delay,1,26,17.28,18.28
+robotics_delay,3,28,54.76,55.76
+depicted_robotics_delay,1,26,15.206,16.206
+depicted_robotics_delay,3,28,48.189,49.189

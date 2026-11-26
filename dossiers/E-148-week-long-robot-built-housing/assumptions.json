@@ -1,0 +1,356 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "real_discount": 0.08,
+    "working_capital_share": 0.08,
+    "fleet_calendar_weeks": 52,
+    "weeks_ready_for_site": 0.75
+  },
+  "source": {
+    "score_year": 2036,
+    "prepared_clock_hours": 168,
+    "initial_consecutive_lots": 5,
+    "min_passing_by_builder": 4,
+    "minimum_independent_builders": 2,
+    "reference_sqft": 1500,
+    "min_sqft": 1000,
+    "max_sqft": 2000,
+    "effective_robot_floor": 80,
+    "effective_robot_ceiling": 120,
+    "simultaneous": 25,
+    "simultaneous_days": 2,
+    "broad_robot_floor": 12
+  },
+  "readiness": {
+    "robot_support_year": 2032,
+    "dedicated_hand_release_year": 2033,
+    "delay_years": 3,
+    "late_fleet_addition_fraction": 0.67,
+    "factory_lead_days": 18,
+    "site_preparation_lead_days": 39,
+    "crane_booking_share_of_upstream_cohorts": 0.55,
+    "loaded_site_professional_rate": 62
+  },
+  "workstation_plan": {
+    "distinct_devices": {
+      "setup": 8,
+      "frame": 27,
+      "shell": 29,
+      "connections": 17,
+      "finishes": 19
+    },
+    "concurrent_windows": [
+      {
+        "phase": "frame",
+        "offset_fraction": 0.22,
+        "zone_limits": [
+          7,
+          6,
+          5,
+          4,
+          4
+        ]
+      },
+      {
+        "phase": "shell",
+        "offset_fraction": 0.67,
+        "zone_limits": [
+          6,
+          6,
+          6,
+          5,
+          5
+        ]
+      }
+    ],
+    "observed_overlap_session_minutes": 60
+  },
+  "events": [
+    {
+      "name": "routine",
+      "probability": 0.7,
+      "shell_add": 0,
+      "connections_add": 0,
+      "accept_add": 0,
+      "occupancy_wait": 24,
+      "rework": 0
+    },
+    {
+      "name": "local_supply_or_weather",
+      "probability": 0.17,
+      "shell_add": 16,
+      "connections_add": 12,
+      "accept_add": 0,
+      "occupancy_wait": 36,
+      "rework": 3600
+    },
+    {
+      "name": "shared_utility_or_site_delay",
+      "probability": 0.09,
+      "shell_add": 24,
+      "connections_add": 18,
+      "accept_add": 27,
+      "occupancy_wait": 72,
+      "rework": 10800
+    },
+    {
+      "name": "canceled_original_start",
+      "probability": 0.04,
+      "canceled": true,
+      "rework": 24200
+    }
+  ],
+  "common_delay_sensitivity": {
+    "region_shock_probability": 0.16,
+    "additional_hours": 28
+  },
+  "offers": {
+    "exact_hands_and_d220": {
+      "mode": "exact",
+      "robots": 100,
+      "hours": [
+        12,
+        24,
+        28,
+        40,
+        48,
+        24
+      ],
+      "price": 298000,
+      "kit_cost": 120000,
+      "site_prework": 43500,
+      "transport": 11500,
+      "crane_contract": 16879,
+      "paid_site_hours_staffed": 610,
+      "paid_site_hours_qualified": 302,
+      "warranty_and_docs": 7200,
+      "depot_per_fleet": 190000,
+      "annual_maintenance_per_fleet": 104000,
+      "fleet_equipment": 1190000,
+      "program_setup": 8600000,
+      "annual_coordination": 2850000,
+      "central_additions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "high_additions": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        6,
+        15
+      ]
+    },
+    "broad_robots_and_supervised_crane": {
+      "mode": "broad",
+      "robots": 18,
+      "hours": [
+        12,
+        22,
+        25,
+        37,
+        45,
+        23
+      ],
+      "price": 279000,
+      "kit_cost": 119000,
+      "site_prework": 42200,
+      "transport": 10300,
+      "crane_contract": 8500,
+      "paid_site_hours_staffed": 565,
+      "paid_site_hours_qualified": 365,
+      "warranty_and_docs": 6100,
+      "depot_per_fleet": 116000,
+      "annual_maintenance_per_fleet": 45500,
+      "fleet_equipment": 314000,
+      "program_setup": 4250000,
+      "annual_coordination": 1740000,
+      "central_additions": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "high_additions": [
+        2,
+        4,
+        6,
+        10,
+        14,
+        22,
+        32,
+        45,
+        60,
+        82
+      ]
+    },
+    "staffed_volumetric": {
+      "mode": "staffed",
+      "robots": 0,
+      "hours": [
+        12,
+        20,
+        23,
+        35,
+        42,
+        23
+      ],
+      "price": 275000,
+      "kit_cost": 128000,
+      "site_prework": 42700,
+      "transport": 14200,
+      "crane_contract": 7700,
+      "paid_site_hours_staffed": 510,
+      "paid_site_hours_qualified": 472,
+      "warranty_and_docs": 5700,
+      "depot_per_fleet": 92000,
+      "annual_maintenance_per_fleet": 31800,
+      "fleet_equipment": 162000,
+      "program_setup": 3100000,
+      "annual_coordination": 1500000,
+      "central_additions": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        11,
+        14,
+        18,
+        22,
+        27
+      ],
+      "high_additions": [
+        4,
+        8,
+        12,
+        18,
+        27,
+        39,
+        54,
+        68,
+        89,
+        116
+      ]
+    },
+    "additive_walls_with_trades": {
+      "mode": "additive",
+      "robots": 3,
+      "hours": [
+        14,
+        31,
+        36,
+        45,
+        52,
+        24
+      ],
+      "price": 282000,
+      "kit_cost": 108000,
+      "site_prework": 45100,
+      "transport": 12500,
+      "crane_contract": 7700,
+      "paid_site_hours_staffed": 725,
+      "paid_site_hours_qualified": 615,
+      "warranty_and_docs": 7900,
+      "depot_per_fleet": 175000,
+      "annual_maintenance_per_fleet": 66000,
+      "fleet_equipment": 478000,
+      "program_setup": 5700000,
+      "annual_coordination": 1950000,
+      "central_additions": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11
+      ],
+      "high_additions": [
+        1,
+        2,
+        4,
+        7,
+        11,
+        17,
+        25,
+        34,
+        42,
+        60
+      ]
+    }
+  },
+  "cases": {
+    "base": {
+      "scale": 0.55,
+      "schedule_multiplier": 1.08,
+      "factory_slots_per_fleet_year": 29,
+      "price": 0.97,
+      "cost": 1.06,
+      "cancel_multiplier": 1.15
+    },
+    "central": {
+      "scale": 1,
+      "schedule_multiplier": 1,
+      "factory_slots_per_fleet_year": 37,
+      "price": 1,
+      "cost": 1,
+      "cancel_multiplier": 1
+    },
+    "depicted_high": {
+      "scale": 1,
+      "schedule_multiplier": 0.88,
+      "factory_slots_per_fleet_year": 45,
+      "price": 0.98,
+      "cost": 0.9,
+      "cancel_multiplier": 1
+    },
+    "downside": {
+      "scale": 0.33,
+      "schedule_multiplier": 1.25,
+      "factory_slots_per_fleet_year": 21,
+      "price": 0.89,
+      "cost": 1.18,
+      "cancel_multiplier": 2.0
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "cost": 1.05
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "cost": 0.98
+    }
+  },
+  "market": {
+    "us_2025_single_family_starts": 940000,
+    "eligible_small_detached_site_share": 0.036,
+    "first_regional_reach_share": 0.14,
+    "value_per_contract": 279000
+  }
+}
