@@ -1,0 +1,5 @@
+feed_count,mbit_per_second_each,daily_capture_minutes,retention_days,simultaneous_payload_mbit_per_second,decimal_gb_before_overhead
+6,8,60,1,48,21.6
+6,8,90,7,48,226.8
+2,4,90,7,8,37.8
+4,5,120,3,20,54.0

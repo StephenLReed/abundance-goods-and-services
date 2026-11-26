@@ -1,0 +1,15 @@
+# Reproduce E-026
+
+From this dossier run `PYTHONDONTWRITEBYTECODE=1 python model.py`. The standard library consumes the checked-in E-025 cohort measures, scope records, originals and commercially modeled active specialist lease series. [Runner](../model.py), [Arm replay](../benchmark.py), [Inputs](../assumptions.json), [Shared contract ledger](../../../portfolio/contract_model.py), [E-025 evidence](../../E-025-humanoid-jump-shot/projections/README.md)
+
+| Output | Scope |
+|---|---|
+| [Arm scope](arm_scope.csv), [Originals](originals.csv), [Qualification](qualification.csv) | Parents, serial, explicit model or data scopes, original matched positions, release and fall, and outcomes for synthetic trial controls |
+| [Frames](frame_examples.csv), [Timing](timing.csv) | Sampled clock records for representative panels. Full panel stats include rights, assignment drops, received samples, local availability and true timing with losses. |
+| [Feed contrasts](feed_contrasts.csv), [Human contrasts](human_contrasts.csv) | Same-court block bootstrap, separate final window and held-out effects, independent matched parent human cohort and national status |
+| [Timing sensitivity](timing_sensitivity.csv), [Sampling sensitivity](sampling_sensitivity.csv), [Transport](transport_budget.csv), [Source worlds](worlds.csv) | Measurement scales, predicted uncertainty bound examples, nominal statistical sizing and original forecasts |
+| [Annual](annual.csv), [Admissions](admissions.csv), [Summary](summary.csv), [Market](market.csv), [Full audit budget](independent_trial_budget.csv) | Scenario cohorts, physical plan, ordinary attach capacity, ten operating years and preparation, and independent measurement consortium |
+
+The synthetic replay uses fixed independently scheduled blocks and illustrative camera ages. Report actual measurements and their uncertainty before drawing conclusions about an installed system. Prior results within each arm include only previously completed originals. The retained E-025 qualified cohort is imported with equal weights and its independent day and person repeats are resampled separately from E-026 camera days. The individual better-than-human result and adequate national coverage are separate tests. The national coverage controls represent hypothetical evidence worlds. No prior case's synthetic results are field data.
+
+The commercial cash model uses constant 2026 dollars with no terminal value. The standalone ordinary robot-attach offer caps adoption against its matched E-025 site leases and assumed eligible venue and rights shares. Later years hold the last available parent stock as a planning ceiling when the parent schedule ends. Rights, approval and public outcomes are validated independently of these estimates. Qualified automation lowers installation and service costs and changes allowed throughput. Delayed launches retain limited preparation costs before their ten full operating years. The base deferred exact attach uses zero dedicated expenses. Costs exclude the E-025 biped's own sale and research figures that belong to a separate organization.

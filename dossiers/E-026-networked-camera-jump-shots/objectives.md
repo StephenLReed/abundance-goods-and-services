@@ -1,0 +1,13 @@
+# Objectives for Consullo Seed
+
+| Order | Bounded deliverable | Acceptance, evidence and release |
+|---|---|---|
+| 1 | Scope and timestamps | Publish consented rounds, camera ownership, original setup, venue days, detector age limits and separate independent scorer records. Verify blocked data, stale source and revoked-grant transitions against a real local stop and usable onboard-only operation. |
+| 2 | Static and replay product | Demonstrate ordinary installed footage, independently measured map residual, separate trial-held baseline and held-out court timing. Export only approved replay results from completed prior trials. Acquire recurring funded court pilots and validate actual useful after-shot feedback. |
+| 3 | Parent, ordinary and purpose-built comparison | Reconfirm E-025 test validity and serial. Use independently assigned audit and same practice, data and time budgets for all arms. Retain first 960 or more assigned attempts per main arm, both courts and at least six sessions. Publish point improvements and simultaneous lower bounds, exact original and failure records, paid costs and operating field availability. |
+| 4 | Live-time ablation | Schedule final 200 ms keep/drop independent of actual release. Verify which scheduled captures were available early enough, including p50, p95, p99, visibility and dropout. Require ordinary gain and an incremental five-point effect with positive bound. Retain early, late and failed attempts and separately compare the held-out court. |
+| 5 | Human transfer assessment | Score the independent same-device and human cohort tests. Publish onboard and assisted differences and both interval directions. Treat the national claim as a separate evidence project that can remain unresolved. |
+| 6 | Design release and site economics | Plan and monitor paid court coverage, funded rights, observed gain, actual setup and support and lease counts. Evaluate expansion only when repeat rights, fit, outcomes and margins justify it. Substitute audited replay where live purchases remain impractical. |
+| 7 | General vision assurance | Deploy timestamp, capture loss and geometric assurance on at least two independently approved sports or low-risk industrial settings. Measure actual use, physical cycle support, contractual rights and retraining costs before broadening the receiver scope. |
+
+Keep E-027 distinct. Open shooting metrics, time alignment and no-contact safety limits can carry forward. Original game assignments, league rules, defenders and game-service authorization require new measurements. [Independent source review](/home/reed/docs/designs/technical-reports/empire-of-abundance/reviews/internal-codex-networked-camera-jump-shots-review.md), [Reproduction](projections/README.md)

@@ -1,0 +1,11 @@
+kind,selected_value,time_ms,travel_at_2_m_s_cm,travel_at_9_m_s_cm,illustrative_prediction_error_bound_cm,prediction_assumption
+frame_rate_hz,25,40.0,8.0,36.0,,
+frame_rate_hz,30,33.333,6.667,30.0,,
+frame_rate_hz,60,16.667,3.333,15.0,,
+frame_rate_hz,100,10.0,2.0,9.0,,
+frame_rate_hz,200,5.0,1.0,4.5,,
+measured_estimator_age_ms,15,15,3.0,13.5,1.02,"0.25 m/s speed uncertainty, 4 m/s^2 residual acceleration, and 3 ms clock uncertainty"
+measured_estimator_age_ms,35,35,7.0,31.5,1.72,"0.25 m/s speed uncertainty, 4 m/s^2 residual acceleration, and 3 ms clock uncertainty"
+measured_estimator_age_ms,75,75,15.0,67.5,3.6,"0.25 m/s speed uncertainty, 4 m/s^2 residual acceleration, and 3 ms clock uncertainty"
+measured_estimator_age_ms,120,120,24.0,108.0,6.48,"0.25 m/s speed uncertainty, 4 m/s^2 residual acceleration, and 3 ms clock uncertainty"
+measured_estimator_age_ms,250,250,50.0,225.0,19.35,"0.25 m/s speed uncertainty, 4 m/s^2 residual acceleration, and 3 ms clock uncertainty"

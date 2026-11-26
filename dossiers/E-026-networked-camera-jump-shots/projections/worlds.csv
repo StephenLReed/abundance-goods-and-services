@@ -1,0 +1,13 @@
+source_event,central_percent,scenario_low_percent,scenario_high_percent
+e025_audited,78.3,45.67,89.47
+ordinary_material,23.86,6.82,39.88
+ordinary_lower_five,12.16,2.57,27.07
+ordinary_late_conjunction,8.11,1.67,18.52
+ordinary_holdout_conjunction,15.83,4.36,27.61
+dedicated_material,40.33,15.99,59.89
+map_replay_material,27.72,10.9,41.7
+ordinary_improves_already_trained_winner,14.49,2.61,30.93
+added_national_trained_rescue,2.5,1.0,2.5
+national_trained_onboard_or_rescue,56.04,20.28,82.31
+ordered_dedicated,27.84,13.57,32.86
+ordered_map_replay,19.11,9.25,22.82
