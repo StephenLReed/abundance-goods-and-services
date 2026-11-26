@@ -1,0 +1,7 @@
+case,proposed_couches,spare_wrist_units,periods_with_approved_provision,proposed_assisted_attempts_each_period,proposed_distinct_participants,proposed_unaided_attempts_each_period,sensitivity,estimated_couch_devices_including_spares,durably_run_occupied_periods,meets_overall_count_for_unaided_sample_if_authority_and_results_verified
+base,0,0,0,0,0,0,planned,0,0,False
+base,0,0,0,0,0,0,lost_one_repeat_window,0,0,False
+central,4,1,1,5,3,0,planned,5,1,False
+central,4,1,1,5,3,0,lost_one_repeat_window,5,0,False
+series_high,20,4,2,5,5,5,planned,24,2,True
+series_high,20,4,2,5,5,5,lost_one_repeat_window,24,1,False

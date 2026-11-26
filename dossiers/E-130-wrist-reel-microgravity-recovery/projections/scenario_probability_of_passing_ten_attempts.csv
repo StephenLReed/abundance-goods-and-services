@@ -1,0 +1,16 @@
+illustrative_independent_success_ordinary,hypothetical_shared_degraded_programme_fraction,probability_of_meeting_sample_floor_independent_ordinary,probability_with_hypothetical_shared_degradation
+0.55,0,0.09956,0.09956
+0.55,0.1,0.09956,0.089645
+0.55,0.3,0.09956,0.069816
+0.7,0,0.382783,0.382783
+0.7,0.1,0.382783,0.345734
+0.7,0.3,0.382783,0.271636
+0.8,0,0.6778,0.6778
+0.8,0.1,0.6778,0.615488
+0.8,0.3,0.6778,0.490866
+0.9,0,0.929809,0.929809
+0.9,0.1,0.929809,0.853557
+0.9,0.3,0.929809,0.701053
+0.98,0,0.999136,0.999136
+0.98,0.1,0.999136,0.93235
+0.98,0.3,0.999136,0.798779

@@ -1,0 +1,25 @@
+source_track,original_event,origin_probability_pct
+constrained,Cabin with approved relevant reel procedure,14.0
+constrained,Matched unanchored start tests allow assisted recovery,5.88
+constrained,Recurring tested recovery allows assisted attachment,2.822
+constrained,Recurring plus storage at all participant couches,1.27
+constrained,All couch recurring route plus independent unassisted attachment,0.191
+constrained,"Approved reachable aids or partner-assisted line, ordered",32.937
+constrained,"Ordinary handholds and push-off, ordered",64.197
+constrained,Exact share of paired repeat vs reachable aids or assisted line,0.575
+central,Cabin with approved relevant reel procedure,33.54
+central,Matched unanchored start tests allow assisted recovery,20.459
+central,Recurring tested recovery allows assisted attachment,13.094
+central,Recurring plus storage at all participant couches,8.249
+central,All couch recurring route plus independent unassisted attachment,2.557
+central,"Approved reachable aids or partner-assisted line, ordered",53.594
+central,"Ordinary handholds and push-off, ordered",42.972
+central,Exact share of paired repeat vs reachable aids or assisted line,4.554
+fast,Cabin with approved relevant reel procedure,61.44
+fast,Matched unanchored start tests allow assisted recovery,50.381
+fast,Recurring tested recovery allows assisted attachment,40.808
+fast,Recurring plus storage at all participant couches,32.239
+fast,All couch recurring route plus independent unassisted attachment,18.376
+fast,"Approved reachable aids or partner-assisted line, ordered",60.402
+fast,"Ordinary handholds and push-off, ordered",21.01
+fast,Exact share of paired repeat vs reachable aids or assisted line,23.326

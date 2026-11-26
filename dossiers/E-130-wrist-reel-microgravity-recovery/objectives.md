@@ -1,0 +1,12 @@
+# E-130 Consullo Seed objectives
+
+| Stage | Commissionable deliverable | Pass evidence |
+|---|---|---|
+| Baseline reachable or preattached aids | Secure operating partner, physical cabin geometry, documented accessible ranges, approved lines and a safely supported alternative. | Qualified structure and ordinary staff roles, witnessed safe use and accessibility, signed scope and incident records. |
+| Prove a load path and recovery after attachment | Demonstrate approved line connection, actual extraction and reach or stable support with recorded controlled trajectory and release. | Independent tension, physical location, grip-to-anchor gap, anchor and start checks, and relevant body and safety evidence. Keep force and terminal handling separate. |
+| Score recurring operation with assistance allowed | Complete two U.S.-operated occupied flights or prospectively scheduled periods on the same cabin and platform at least 30 days apart by December 2036. In each period take the first five independent assigned attempts. | At least eight successes overall, at least three in each period and at least three distinct occupants. Occupants start wearing the device, unattached and out of reach, anchor at least 1 m from center of mass. A backstop supplies no useful tension on successful trials. |
+| Score the unaided every-couch version | Independently verify the reel at each participating couch and repeat the two five-attempt prospective protocol for unaided users. | Same success thresholds and actual stored-tip deployment, with no partner attachment, prepositioned end or helpful contact. All assistants and automatic aids are independently identified. |
+| Score ring interoperability and jams | Prove separate scope for all declared passenger load-rated ring variants and for any claimed recovery after a jam. | Installed interface, used load path, independent outcomes and custody records. Leave unobserved jam behavior unresolved. |
+| Deliver the series access | Fit every couch across the 20-seat cabin, with four planned spares and two qualified periods and samples of both modes. | Confirm actual occupied flights, authorization, complete attempt IDs and original order. Audit use, stop or injury outcomes and support through September 2038. |
+
+Keep all originally registered trials, including failed attempts and unknown outcomes. Keep assisted and unaided prospective cohorts separate. A ten-attempt threshold establishes the performance scope of the dossier without supplying a population safety limit.
