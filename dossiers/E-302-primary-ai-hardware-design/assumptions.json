@@ -1,0 +1,63 @@
+{
+  "term": {"first_year": 2030, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.13},
+  "target_year": 2036,
+  "us_manufacturer_frame": 3000,
+  "market_cases": {
+    "base": {"retained_subsystem_practice": 0.18, "illustrative_qualified_ai_led_manufacturers": 0},
+    "central": {"retained_subsystem_practice": 0.39, "illustrative_qualified_ai_led_manufacturers": 0},
+    "depicted_high": {"retained_subsystem_practice": 0.72, "illustrative_qualified_ai_led_manufacturers": 1}
+  },
+  "reference_company": {
+    "minimum_us_placements": 1800, "units_per_buyer_year": 2, "service_revenue_per_buyer_year": 1280,
+    "service_cost_per_buyer_year": 955, "prototype_months": 12, "tooling_months": 6, "qualification_months": 12,
+    "ai_design_time_factor": 0.50, "additional_verification_months": 3,
+    "annual_avoided_hours_per_family": 2000, "loaded_engineering_hour": 150,
+    "annual_added_verification_per_family": 150000,
+    "families": {
+      "fluid_controller": {"share": 0.40, "price": 9200, "yield_adjusted_variable_cost": 4000, "illustrative_weighted_AI_share": 0.90, "illustrative_architecture_AI_share": 0.62},
+      "stockroom_appliance": {"share": 0.35, "price": 6800, "yield_adjusted_variable_cost": 3100, "illustrative_weighted_AI_share": 0.92, "illustrative_architecture_AI_share": 0.63},
+      "inspection_workstation": {"share": 0.25, "price": 5200, "yield_adjusted_variable_cost": 2550, "illustrative_weighted_AI_share": 0.89, "illustrative_architecture_AI_share": 0.58}
+    }
+  },
+  "enterprise_cases": {
+    "base": {"churn": 0.18, "price_multiplier": 0.92, "cost_multiplier": 1.13, "new_account_multiplier": 0.55},
+    "central": {"churn": 0.10, "price_multiplier": 1.00, "cost_multiplier": 1.00, "new_account_multiplier": 1.00},
+    "depicted_high": {"churn": 0.08, "price_multiplier": 0.95, "cost_multiplier": 0.93, "new_account_multiplier": 1.00},
+    "downside": {"churn": 0.25, "price_multiplier": 0.78, "cost_multiplier": 1.29, "new_account_multiplier": 0.31},
+    "robotics_delay": {"churn": 0.10, "price_multiplier": 1.00, "cost_multiplier": 1.06, "new_account_multiplier": 1.00}
+  },
+  "offers": {
+    "product_company": {
+      "us_tam": 24000, "us_sam": 6200, "export_tam": 40000, "export_sam": 8900,
+      "annual_us_fee": 16000, "export_price_fraction": 0.87,
+      "annual_account_cost": 7600, "acquisition_and_onboarding_cost": 2850,
+      "first_year_fixed_opex": 4900000, "fixed_opex_annual_growth": 0.10,
+      "initial_investment": 10200000, "ongoing_capex_per_active_account": 350,
+      "central_us_new": [15, 32, 69, 115, 169, 242, 335, 425, 510, 585],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.43,
+      "robot_dependent_new_account_fraction": 0.23
+    },
+    "managed_design_workflow": {
+      "us_tam": 3000, "us_sam": 920, "export_tam": 5800, "export_sam": 1450,
+      "annual_us_fee": 270000, "export_price_fraction": 0.84,
+      "annual_account_cost": 123000, "acquisition_and_onboarding_cost": 93000,
+      "first_year_fixed_opex": 4400000, "fixed_opex_annual_growth": 0.11,
+      "initial_investment": 6700000, "ongoing_capex_per_active_account": 6500,
+      "central_us_new": [4, 10, 19, 31, 49, 68, 85, 104, 128, 145],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.42,
+      "robot_dependent_new_account_fraction": 0.13,
+      "high_subsystem_practice_share": 0.17
+    },
+    "qualification_service": {
+      "us_tam": 2100, "us_sam": 700, "export_tam": 3800, "export_sam": 1160,
+      "annual_us_fee": 158000, "export_price_fraction": 0.87,
+      "annual_account_cost": 93500, "acquisition_and_onboarding_cost": 52000,
+      "first_year_fixed_opex": 2900000, "fixed_opex_annual_growth": 0.09,
+      "initial_investment": 3600000, "ongoing_capex_per_active_account": 3000,
+      "central_us_new": [4, 9, 16, 24, 37, 52, 66, 82, 98, 118],
+      "export_open_year": 5, "export_new_fraction_of_us": 0.38,
+      "robot_dependent_new_account_fraction": 0.10,
+      "high_subsystem_practice_share": 0.105
+    }
+  }
+}
