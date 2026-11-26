@@ -1,0 +1,10 @@
+loaded_wage_per_hour,staff_minutes_per_request,cart_staff_minutes_per_request,dollars_saved_per_request,first_cart_lower_cost_annual_requests
+20,2.5,0.35,0.7167,16912
+20,3.5,0.35,1.05,11543
+20,5,0.35,1.55,7820
+24.5,2.5,0.35,0.8779,13806
+24.5,3.5,0.35,1.2862,9423
+24.5,5,0.35,1.8988,6384
+32,2.5,0.35,1.1467,10570
+32,3.5,0.35,1.68,7215
+32,5,0.35,2.48,4888

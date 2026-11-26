@@ -1,0 +1,9 @@
+source_event,central_percent,scenario_low_percent,scenario_high_percent
+cart,86.7,58.05,97.29
+guarded_air,23.44,7.62,61.16
+both,21.89,5.42,60.49
+either,88.25,60.25,97.96
+all_four,32.74,8.78,72.43
+rapid,41.44,15.38,71.87
+same_exact_device,1.74,0.02,23.75
+ordered_comparator,10.81,1.95,31.69

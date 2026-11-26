@@ -1,0 +1,5 @@
+mode,annual_original_requests,assumed_success,drive_or_airborne_wh_per_round_trip,onsite_worker_active_min_per_original,onsite_loaded_hourly_cost,annual_service_fee,buyer_delivery_cost_per_assumed_success,annual_buyer_site_cash
+cart,18000,0.92,0.83333,0.35,24.5,16800,1.17,19372.5
+air,7200,0.9,1.25,0.8,24.5,44500,7.23,46852.0
+stocked_dock,4200,0.95,0.0,0.63,24.5,4680,1.44,5760.45
+attendant,8400,0.94,0.0,3.5,24.5,4680,2.11,16685.0

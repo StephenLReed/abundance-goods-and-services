@@ -1,0 +1,7 @@
+case,route_enabled,intentional_request,recognizer_proposes,movement_authorized,authority_gate
+explicit_local_button,True,True,True,True,True
+separately_enabled_intentional_reach,True,True,True,True,True
+ordinary_reach_not_request,True,False,False,False,True
+gesture_permission_disabled,False,True,True,False,True
+ambiguous_reach_confirm_instead,True,False,False,False,True
+control_wrong_forces_on_ordinary_reach,True,False,True,True,False

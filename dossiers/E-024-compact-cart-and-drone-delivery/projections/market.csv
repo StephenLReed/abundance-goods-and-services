@@ -1,0 +1,7 @@
+offer,buying_unit,us_tam_unit_estimate,us_sam_unit_estimate,export_sam_unit_estimate,central_annual_fee,mechanical_us_sam_at_fee,pre_learning_asset_component_cost,base_cost_floor,central_pre_robot_service,installation_cost_per_new_account
+venue_cart,contracted venue,83000,24800,63000,16800,416640000,3500,1480,4370,2950
+household_cart,leased household,28000000,9600000,17800000,364,3494400000,305,126,69,56
+guarded_air,commissioned facility,14800,2830,7800,44500,125935000,6200,3100,14400,16800
+reachable_dock,contracted accessible venue,118000,34300,94000,4680,160524000,408,175,1160,580
+exact_compact_attach,eligible attached household,21600000,7800000,15000000,88,686400000,28,12,21,14
+secure_small_item_custody,covered campus or clinic network,21700,7100,18100,23200,164720000,3900,1750,6080,5300

@@ -1,0 +1,7 @@
+case,qualified_cart,qualified_air,both_mobile,either_mobile,qualified_access_alternative,ordered_access_fallback
+cart_air_and_dock,True,True,True,True,True,False
+only_cart,True,False,False,True,False,False
+only_guarded_air,False,True,False,True,False,False
+failed_mobile_with_dock,False,False,False,False,True,True
+failed_mobile_with_attendant,False,False,False,False,True,True
+neither_mobile_nor_comparator,False,False,False,False,False,False

@@ -1,0 +1,16 @@
+plan,route_m,average_motion_m_s,fixed_readiness_s,additional_wait_s,elapsed_s,length_at_15_seconds_m,within_15_s,within_90_s
+ordinary_clear_cart,5,0.6,10,0,18.333,3.0,False,True
+ordinary_clear_cart,15,0.6,10,0,35.0,3.0,False,True
+ordinary_clear_cart,35,0.6,10,0,68.333,3.0,False,True
+staged_fast_cart,5,0.75,5,0,11.667,7.5,True,True
+staged_fast_cart,15,0.75,5,0,25.0,7.5,False,True
+staged_fast_cart,35,0.75,5,0,51.667,7.5,False,True
+staged_restricted_flight,5,0.95,7,0,12.263,7.6,True,True
+staged_restricted_flight,15,0.95,7,0,22.789,7.6,False,True
+staged_restricted_flight,35,0.95,7,0,43.842,7.6,False,True
+ordinary_cart_elevator_wait,5,0.6,10,24,42.333,0.0,False,True
+ordinary_cart_elevator_wait,15,0.6,10,24,59.0,0.0,False,True
+ordinary_cart_elevator_wait,35,0.6,10,24,92.333,0.0,False,False
+slow_occupied_cart,5,0.4,12,0,24.5,1.2,False,True
+slow_occupied_cart,15,0.4,12,0,49.5,1.2,False,True
+slow_occupied_cart,35,0.4,12,0,99.5,1.2,False,False

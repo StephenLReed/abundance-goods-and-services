@@ -1,0 +1,65 @@
+{
+  "target_year":2036,
+  "years":10,
+  "discount":0.12,
+  "working_capital":0.068,
+  "cases":{
+    "base":{"demand":0.52,"churn":0.17,"price":0.94,"cost":1.11,"robot_year":2038,"parent":"base"},
+    "central":{"demand":1,"churn":0.10,"price":1,"cost":1,"robot_year":2034,"parent":"central"},
+    "high":{"demand":1,"churn":0.074,"price":0.94,"cost":0.95,"robot_year":2032,"parent":"high"},
+    "downside":{"demand":0.41,"churn":0.21,"price":0.84,"cost":1.22,"robot_year":2039,"parent":"high"},
+    "robotics_delay":{"demand":1,"churn":0.11,"price":1,"cost":1.05,"robot_year":2038,"parent":"high_primary_launch_after_2036"},
+    "late_exact":{"demand":1,"churn":0.10,"price":1,"cost":1,"robot_year":2034,"parent":"high_primary_launch_after_2036"}
+  },
+  "offers":{
+    "venue_cart":{
+      "unit":"contracted venue","first":2028,"us_tam":83000,"us_sam":24800,"export_sam":63000,"annual_us_fee":16800,"export_price_fraction":0.82,
+      "central_us_new":[110,210,355,515,720,905,1100,1290,1510,1760],"export_open_year":3,"export_new_fraction_of_us":0.39,"robot_dependent_new_account_fraction":0.13,"high_target":13800,
+      "startup":8700000,"fixed_opex_y1":5460000,"fixed_opex_growth":0.085,"clearance_capex_per_account_year":245,
+      "assets_per_account":1.35,"initial_hardware":3500,"first_learning_volume":4000,"learning_ratio":0.88,"hardware_floor":1480,
+      "robotics_hardware_saving":0.10,"field_onboarding":2950,"annual_service":4370,"robotics_service_saving":0.11,"asset_replacement_fraction":0.12,
+      "pre_robot_build":7800,"robot_build":29000,"site_install_limit":16400
+    },
+    "household_cart":{
+      "unit":"leased household","first":2028,"us_tam":28000000,"us_sam":9600000,"export_sam":17800000,"annual_us_fee":364,"export_price_fraction":0.83,
+      "central_us_new":[16000,26000,41000,57000,74000,89000,108000,134000,157000,183000],"export_open_year":4,"export_new_fraction_of_us":0.27,"robot_dependent_new_account_fraction":0.21,"high_target":3900000,
+      "startup":9250000,"fixed_opex_y1":5250000,"fixed_opex_growth":0.14,"clearance_capex_per_account_year":7,
+      "assets_per_account":1,"initial_hardware":305,"first_learning_volume":50000,"learning_ratio":0.86,"hardware_floor":126,
+      "robotics_hardware_saving":0.12,"field_onboarding":56,"annual_service":69,"robotics_service_saving":0.11,"asset_replacement_fraction":0.095,
+      "pre_robot_build":550000,"robot_build":2400000,"site_install_limit":1910000
+    },
+    "guarded_air":{
+      "unit":"commissioned facility","first":2030,"us_tam":14800,"us_sam":2830,"export_sam":7800,"annual_us_fee":44500,"export_price_fraction":0.83,
+      "central_us_new":[12,20,30,43,54,67,82,97,119,146],"export_open_year":4,"export_new_fraction_of_us":0.33,"robot_dependent_new_account_fraction":0.24,"high_target":1120,
+      "startup":8290000,"fixed_opex_y1":3650000,"fixed_opex_growth":0.10,"clearance_capex_per_account_year":1720,
+      "assets_per_account":1.8,"initial_hardware":6200,"first_learning_volume":450,"learning_ratio":0.91,"hardware_floor":3100,
+      "robotics_hardware_saving":0.06,"field_onboarding":16800,"annual_service":14400,"robotics_service_saving":0.13,"asset_replacement_fraction":0.24,
+      "pre_robot_build":1150,"robot_build":6200,"site_install_limit":860
+    },
+    "reachable_dock":{
+      "unit":"contracted accessible venue","first":2028,"us_tam":118000,"us_sam":34300,"export_sam":94000,"annual_us_fee":4680,"export_price_fraction":0.83,
+      "central_us_new":[140,230,400,640,900,1210,1490,1800,2130,2550],"export_open_year":3,"export_new_fraction_of_us":0.45,"robot_dependent_new_account_fraction":0.07,"high_target":15400,
+      "startup":2650000,"fixed_opex_y1":1960000,"fixed_opex_growth":0.103,"clearance_capex_per_account_year":87,
+      "assets_per_account":2.8,"initial_hardware":408,"first_learning_volume":2100,"learning_ratio":0.91,"hardware_floor":175,
+      "robotics_hardware_saving":0.09,"field_onboarding":580,"annual_service":1160,"robotics_service_saving":0.08,"asset_replacement_fraction":0.11,
+      "pre_robot_build":28500,"robot_build":115000,"site_install_limit":22600
+    },
+    "exact_compact_attach":{
+      "unit":"eligible attached household","first":2033,"us_tam":21600000,"us_sam":7800000,"export_sam":15000000,"annual_us_fee":88,"export_price_fraction":0.88,
+      "central_us_new":[82000,185000,305000,430000,517000,617000,701000,773000,835000,889000],"export_open_year":3,"export_new_fraction_of_us":0.26,"robot_dependent_new_account_fraction":0.25,"high_target":1150000,
+      "startup":5420000,"fixed_opex_y1":3990000,"fixed_opex_growth":0.108,"clearance_capex_per_account_year":2.8,
+      "assets_per_account":1,"initial_hardware":28,"first_learning_volume":22000,"learning_ratio":0.90,"hardware_floor":12,
+      "robotics_hardware_saving":0.08,"field_onboarding":14,"annual_service":21,"robotics_service_saving":0.10,"asset_replacement_fraction":0.12,
+      "pre_robot_build":640000,"robot_build":2650000,"site_install_limit":1970000,
+      "us_parent_repeat_fraction":0.54,"export_parent_installed_fraction":0.45,"cart_household_fit_fraction":0.50
+    },
+    "secure_small_item_custody":{
+      "unit":"covered campus or clinic network","first":2028,"us_tam":21700,"us_sam":7100,"export_sam":18100,"annual_us_fee":23200,"export_price_fraction":0.83,
+      "central_us_new":[32,62,96,145,206,275,351,438,522,610],"export_open_year":4,"export_new_fraction_of_us":0.35,"robot_dependent_new_account_fraction":0.12,"high_target":3320,
+      "startup":4930000,"fixed_opex_y1":3350000,"fixed_opex_growth":0.09,"clearance_capex_per_account_year":520,
+      "assets_per_account":1.65,"initial_hardware":3900,"first_learning_volume":1900,"learning_ratio":0.89,"hardware_floor":1750,
+      "robotics_hardware_saving":0.11,"field_onboarding":5300,"annual_service":6080,"robotics_service_saving":0.12,"asset_replacement_fraction":0.14,
+      "pre_robot_build":4200,"robot_build":17700,"site_install_limit":8000
+    }
+  }
+}
