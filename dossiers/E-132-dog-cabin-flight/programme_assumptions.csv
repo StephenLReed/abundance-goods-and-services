@@ -1,0 +1,6 @@
+case,fit_year,vet_research_started_year,routes_booked_2036,dogs_manifested_2036,companion_missions_2036,earth_care_itineraries_2036,patched_missions_target_2036,patch_gate_cleared,ground_sessions_target_2036,host_share,sponsor_share_of_uncovered
+base,2031,0,0,0,0,0,0,0,3,0.2,0.32
+central,2034,0,0,0,0,1,0,0,6,0.30,0.50
+series_high_subject_to_all_approvals,2035,2031,2,1,2,0,2,1,9,0.35,0.65
+series_high_no_qualified_patch,2035,2031,2,1,2,0,2,0,9,0.35,0.57
+series_high_operator_denies_flight,2035,2031,0,0,0,2,2,0,9,0.27,0.44
