@@ -1,0 +1,8 @@
+scenario,embodiment,first_year,fit_year,fit_capex,annual_hold,offered_2036,requested_2036,referrals_2036,approved_slots_2036,transported_2036,welfare_pass_2036,dogs_2036,accounts_2036,earth_2036,earth_dogs_2036,earth_accounts_2036,annual_after_2036,completed_fraction,pass_fraction,eligible_fast_fraction,customer_charge,slot_cost,mission_cost,earth_cost,development,annual_partner_support,robot_ready,automation_share,priced_robot_cost_reduction
+base,earth_care,2029,2028,280000,125000,0,0,7,0,0,0,0,0,2,1,1,0,0,0,.20,0,0,0,3500,410000,100000,2045,.15,.22
+central,earth_care_and_qualified_readiness,2031,2033,690000,415000,0,0,14,0,0,0,0,0,3,2,2,0,0,0,.30,0,0,0,4600,1250000,252000,2036,.20,.20
+high,shared_supported,2036,2034,1750000,1150000,6,9,18,5,4,4,3,3,0,0,0,7,.80,.90,.55,640000,290000,220000,4300,3750000,650000,2033,.22,.26
+high_separated_refuge,dedicated_ventilated,2036,2034,2290000,1080000,6,9,18,5,4,4,3,3,0,0,0,7,.84,.92,.58,675000,302000,212000,4300,4200000,700000,2033,.22,.26
+high_venue_delayed,shared_supported_shifted_two_years,2037,2036,1750000,790000,0,0,18,0,0,0,0,0,3,2,2,5,.78,.87,.55,640000,298000,233000,4600,3750000,535000,2038,.22,.26
+high_delayed_robotics,shared_supported_manual,2036,2034,1810000,1250000,5,9,18,4,3,3,2,2,0,0,0,5,.76,.86,.55,640000,300000,249000,4300,3910000,670000,2047,.22,.26
+high_same_venue_disruption,shared_supported_window_loss,2036,2034,1750000,1150000,6,9,18,5,2,2,2,2,2,2,2,5,.75,.90,.55,640000,290000,220000,4300,3750000,650000,2033,.22,.26

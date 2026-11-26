@@ -1,0 +1,8 @@
+case,embodiment,year,programme_year,offered_increments,candidate_pet_requests,general_referrals,booked,transported,independently_qualifying_target,distinct_companion_dog_target,distinct_companion_account_target,earth_care_trips,earth_care_distinct_dogs_target,earth_care_distinct_accounts_target,fixed_readiness,development,fit_and_equipment,allocated_direct,qualified_automation_savings,total_budget,premium_receipts,assumed_partner_funding,unallocated,cumulative_cash_after_expected_partner,discounted_cash_after_expected_partner,peak_residual_cash_need,gross_cost_per_transported,full_cash_recovery_premium_after_partner
+base,earth_care,2038,10,0,0,11,0,0,0,0,0,2,2,2,152044,0,0,7000,0,159044,0,100000,59044,-991797,-719327,991797,,
+central,earth_care_and_qualified_readiness,2040,10,0,0,22,0,0,0,0,0,4,4,4,504785,0,0,17664,736,522449,0,252000,270449,-3616978,-1818237,3616978,,
+high,shared_supported,2045,10,8,20,36,7,6,5,4,4,0,0,0,1398801,0,0,3158380,191620,4557181,3840000,650000,67181,-3006437,-1523598,3006437,759530,651197
+high_separated_refuge,dedicated_ventilated,2045,10,8,21,36,7,6,6,5,5,0,0,0,1313656,0,0,3192321,193679,4505977,4050000,455977,0,-3106003,-1576948,3106003,750996,675000
+high_venue_delayed,shared_supported_shifted_two_years,2046,10,6,21,38,5,4,3,2,2,4,4,4,960915,0,0,2300809,139591,3261725,2560000,535000,166725,-3897255,-1402996,3897255,815431,681681
+high_delayed_robotics,shared_supported_manual,2045,10,6,20,36,5,4,3,2,2,0,0,0,1520436,0,0,2496000,0,4016436,2560000,670000,786436,-9628967,-3098377,9628967,1004109,836609
+high_same_venue_disruption,shared_supported_window_loss,2045,10,6,20,36,5,4,4,3,3,3,3,3,1398801,0,0,2208886,134014,3607687,2560000,650000,397687,-6304803,-2323977,6304803,901922,739422

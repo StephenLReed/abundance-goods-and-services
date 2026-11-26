@@ -338,7 +338,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-259](../dossiers/E-259-automated-routine-dental-hygiene/README.md) | automated dental hygiene | B | Scaffolded |
 | [E-260](../dossiers/E-260-physical-in-home-repair/README.md) | physical repair at home | B | Scaffolded |
 | [E-261](../dossiers/E-261-rare-fatal-disease-functional-treatment/README.md) | rare disease functional treatment | B | Scaffolded |
-| [E-262](../dossiers/E-262-routine-orbital-companion-animal-travel/README.md) | routine orbital dog carriage | B | Scaffolded |
+| [E-262](../dossiers/E-262-routine-orbital-companion-animal-travel/README.md) | routine orbital dog carriage | B | Design complete |
 | [E-263](../dossiers/E-263-public-robot-and-emergency-signals/README.md) | public robot and emergency cues | B | Scaffolded |
 | [E-264](../dossiers/E-264-regional-mosquito-suppression/README.md) | repeated regional mosquito suppression | B | Scaffolded |
 | [E-265](../dossiers/E-265-regional-housefly-suppression/README.md) | repeated regional housefly suppression | B | Scaffolded |

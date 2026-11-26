@@ -1,0 +1,4 @@
+scenario,first_pct,at_least_two_pct,three_in_window_pct,diverse_pct,ordinary_pct,ten_flights_pct,two_operators_pct,dedicated_pct,shared_pct,at_least_one_patch_pct,earth_care_once_pct,matched_earth_care_pct,ordinary_share_of_ordered_pair_pct
+constrained,0.396288,0.039629,0.008718,0.003836,0.001458,0.000117,0.000103,0.001035,0.000146,6.6e-05,40.958208,15.973701,0.009125
+central,4.000752,1.000188,0.450085,0.292555,0.160905,0.030572,0.022527,0.106197,0.028963,0.019309,61.710624,40.111906,0.399538
+fast,20.8936,10.237864,7.166505,5.948199,4.342185,1.563187,1.128968,2.648733,1.259234,1.128968,64.2096,53.936064,7.450782
