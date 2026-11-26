@@ -1,0 +1,97 @@
+{
+  "first_year": 2031,
+  "target_year": 2036,
+  "years": 10,
+  "discount_rate": 0.12,
+  "working_capital_rate": 0.10,
+  "home_tam_2036": 143310000,
+  "building_reference_2018": 5918000,
+  "file_e133": "../E-133-household-robot-form/projections/depicted-high.csv",
+  "channel_ramp": [0.015, 0.055, 0.14, 0.33, 0.62, 1, 1.38, 1.76, 2.14, 2.52],
+  "high_activation_ramp": [0.10, 0.25, 0.43, 0.61, 0.80, 1, 1, 1, 1, 1],
+  "cases": {
+    "base": {"churn": 0.24, "cost": 1.12, "price": 1, "automation_start": 2039},
+    "central": {"churn": 0.16, "cost": 1, "price": 1, "automation_start": 2037},
+    "depicted_high": {"churn": 0.09, "cost": 1, "price": 0.90, "automation_start": 2033},
+    "depicted_high_funded": {"churn": 0.09, "cost": 1, "price": 0.90, "automation_start": 2033, "buy_capacity": true},
+    "late_robotics": {"churn": 0.19, "cost": 1.12, "price": 1, "automation_start": 2041},
+    "downside": {"churn": 0.29, "cost": 1.24, "price": 0.85, "automation_start": 2041}
+  },
+  "offers": {
+    "domestic_multisurface": {
+      "unit": "home", "base_channel": 195593, "central_channel": 687800,
+      "base_attach": 0.24, "central_attach": 0.46, "depicted_attach": 0.90,
+      "seller_share": 0.06, "export_share": 0.55, "export_price": 0.85,
+      "setup_fee": 59, "annual_fee": 132, "annual_active_cost": 30,
+      "activation_cost_before": 73, "activation_cost_after": 28, "capex_for_new": 6,
+      "initial_capex": 5200000, "year_one_overhead": 1400000, "overhead_growth": 0.12,
+      "annual_pre_gate_cap": 22000, "first_post_gate_cap": 150000,
+      "post_gate_growth": 2.0, "max_post_gate_cap": 2350000, "extra_capacity_rate": 11
+    },
+    "specialist_dry_floor": {
+      "unit": "home", "base_channel": 3500000, "central_channel": 8500000,
+      "base_attach": 0.055, "central_attach": 0.082, "depicted_attach": 0.25,
+      "seller_share": 0.07, "export_share": 0.65, "export_price": 0.85,
+      "setup_fee": 329, "annual_fee": 30, "annual_active_cost": 13,
+      "activation_cost_before": 235, "activation_cost_after": 189, "capex_for_new": 8,
+      "initial_capex": 3200000, "year_one_overhead": 1050000, "overhead_growth": 0.09,
+      "annual_pre_gate_cap": 45000, "first_post_gate_cap": 140000,
+      "post_gate_growth": 1.7, "max_post_gate_cap": 950000, "extra_capacity_rate": 32
+    },
+    "staffed_mixed_tools": {
+      "unit": "home", "base_channel": 320000, "central_channel": 1050000,
+      "base_attach": 0.038, "central_attach": 0.065, "depicted_attach": 0.02,
+      "seller_share": 0.12, "export_share": 0, "export_price": 1,
+      "setup_fee": 39, "annual_fee": 1680, "annual_active_cost": 1300, "annual_active_cost_after": 1060,
+      "activation_cost_before": 85, "activation_cost_after": 72, "capex_for_new": 12,
+      "initial_capex": 1700000, "year_one_overhead": 840000, "overhead_growth": 0.11,
+      "annual_pre_gate_cap": 6500, "first_post_gate_cap": 14000,
+      "post_gate_growth": 1.7, "max_post_gate_cap": 160000, "extra_capacity_rate": 65
+    },
+    "shared_building_multisurface": {
+      "unit": "site", "base_channel": 52000, "central_channel": 156000,
+      "base_attach": 0.017, "central_attach": 0.032, "depicted_sites": 25000,
+      "seller_share": 0.15, "export_share": 0.35, "export_price": 0.90,
+      "setup_fee": 2400, "annual_fee": 4560, "annual_active_cost": 2100, "annual_active_cost_after": 1600,
+      "activation_cost_before": 2100, "activation_cost_after": 1450, "capex_for_new": 280,
+      "initial_capex": 2650000, "year_one_overhead": 900000, "overhead_growth": 0.10,
+      "annual_pre_gate_cap": 340, "first_post_gate_cap": 800,
+      "post_gate_growth": 1.8, "max_post_gate_cap": 14000, "extra_capacity_rate": 245
+    }
+  },
+  "task_families": ["dry_floor", "hard_surface", "safe_spill", "near_protection", "object_return"],
+  "stage_labels": ["detect", "access", "execute", "verify"],
+  "conditional_rates": {
+    "base": [
+      [0.99, 0.97, 0.96, 0.96],
+      [0.96, 0.90, 0.93, 0.94],
+      [0.96, 0.90, 0.91, 0.93],
+      [0.97, 0.88, 0.93, 0.95],
+      [0.94, 0.91, 0.91, 0.95]
+    ],
+    "central": [
+      [0.99, 0.985, 0.98, 0.98],
+      [0.985, 0.95, 0.965, 0.965],
+      [0.98, 0.94, 0.95, 0.965],
+      [0.99, 0.94, 0.965, 0.98],
+      [0.98, 0.94, 0.95, 0.97]
+    ],
+    "depicted_high": [
+      [0.995, 0.99, 0.99, 0.99],
+      [0.99, 0.98, 0.985, 0.985],
+      [0.99, 0.98, 0.98, 0.985],
+      [0.995, 0.975, 0.99, 0.99],
+      [0.99, 0.98, 0.98, 0.99]
+    ]
+  },
+  "burden": {
+    "floor": {"control_events_week": 2, "accessible_fraction": 0.92, "is_debris": true},
+    "worktop": {"control_events_week": 3, "accessible_fraction": 0.67, "is_debris": true},
+    "eligible_items": {"control_events_week": 4, "accessible_fraction": 0.70, "is_debris": false}
+  },
+  "passes_by_case": {
+    "base": {"floor": [6, 0.85], "worktop": [3, 0.68], "eligible_items": [3, 0.65]},
+    "central": {"floor": [7, 0.92], "worktop": [7, 0.84], "eligible_items": [7, 0.82]},
+    "depicted_high": {"floor": [14, 0.97], "worktop": [14, 0.94], "eligible_items": [14, 0.95]}
+  }
+}

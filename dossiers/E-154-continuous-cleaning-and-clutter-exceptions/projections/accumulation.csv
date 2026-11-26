@@ -1,0 +1,10 @@
+case,surface,baseline_periodic_clears_week,assumed_robot_passes_week,fraction_of_passes_effective,eligible_fraction_of_original_burden,systemwide_reduction_fraction
+base,floor,2,6,0.85,0.92,0.660845
+base,worktop,3,3,0.68,0.67,0.27119
+base,eligible_items,4,3,0.65,0.7,0.229412
+central,floor,2,7,0.92,0.92,0.701991
+central,worktop,3,7,0.84,0.67,0.443649
+central,eligible_items,4,7,0.82,0.7,0.412526
+depicted_high,floor,2,14,0.97,0.92,0.8019
+depicted_high,worktop,3,14,0.94,0.67,0.545619
+depicted_high,eligible_items,4,14,0.95,0.7,0.53815

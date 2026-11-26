@@ -210,7 +210,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-151](../dossiers/E-151-concealed-ceiling-rail-kitchens/README.md) | concealed rail-arm kitchen | B | Design complete |
 | [E-152](../dossiers/E-152-on-demand-room-reconfiguration/README.md) | on-demand room reconfiguration | B | Scaffolded |
 | [E-153](../dossiers/E-153-networked-carts-tubes-tunnels-lockers/README.md) | networked local freight | B | Design complete |
-| [E-154](../dossiers/E-154-continuous-cleaning-and-clutter-exceptions/README.md) | cleaning and protected clutter | B | Scaffolded |
+| [E-154](../dossiers/E-154-continuous-cleaning-and-clutter-exceptions/README.md) | cleaning and protected clutter | B | Design complete |
 
 ## Household services, daily convenience and culture
 

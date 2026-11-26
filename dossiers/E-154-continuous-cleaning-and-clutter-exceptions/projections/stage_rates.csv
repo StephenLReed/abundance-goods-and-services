@@ -1,0 +1,16 @@
+case,family,detect,access,execute,verify,accepted_probability
+base,dry_floor,0.99,0.97,0.96,0.96,0.885012
+base,hard_surface,0.96,0.9,0.93,0.94,0.755309
+base,safe_spill,0.96,0.9,0.91,0.93,0.731203
+base,near_protection,0.97,0.88,0.93,0.95,0.754156
+base,object_return,0.94,0.91,0.91,0.95,0.739493
+central,dry_floor,0.99,0.985,0.98,0.98,0.936534
+central,hard_surface,0.985,0.95,0.965,0.965,0.871394
+central,safe_spill,0.98,0.94,0.95,0.965,0.84451
+central,near_protection,0.99,0.94,0.965,0.98,0.880068
+central,object_return,0.98,0.94,0.95,0.97,0.848886
+depicted_high,dry_floor,0.995,0.99,0.99,0.99,0.965448
+depicted_high,hard_surface,0.99,0.98,0.985,0.985,0.941312
+depicted_high,safe_spill,0.99,0.98,0.98,0.985,0.936534
+depicted_high,near_protection,0.995,0.975,0.99,0.99,0.95082
+depicted_high,object_return,0.99,0.98,0.98,0.99,0.941288
