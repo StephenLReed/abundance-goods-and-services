@@ -1,0 +1,9 @@
+# Dependencies and readiness
+
+| Dependency | Starting path | Evidence for release |
+|---|---|---|
+| [E-141 rails](../E-141-ceiling-rail-manipulators/README.md) and [E-150 fixed building interfaces](../E-150-machine-ready-building-infrastructure/README.md) | Use a purpose-designed layout and compatible commercially supplied guarded rail. | Independently certify loading, actual ceiling and wall fits, stow, reachable zones and safe authority in the actual installed kitchen. |
+| [E-138 actuation](../E-138-robot-safety-kernel/README.md), [E-139 safe states](../E-139-machine-state-and-manual-stop-conventions/README.md) | Qualified local appliance limits, supervised startup and clear rejection paths. | Verify material/tool acceptance, unsafe substitutions, containment, protected access and recovery under disrupted heating, water, sensing and schedules. |
+| [E-224 teaching](../E-224-robot-job-training-by-demonstration/README.md), [E-155 skills](../E-155-validated-household-robot-skills/README.md), [E-233 gated release](../E-233-centrally-distributed-robot-skill-safety/README.md) | Use a small frozen recipe library and known fixtures. | On the actual hardware verify multiple held-out recipes, lots and tools, with safe rollback and versioned food family release. |
+| [E-034 privacy](../E-034-fleet-privacy-and-sealed-boundaries/README.md) and [E-053 histories](../E-053-verifiable-origination-and-edit-history/README.md) | Store accurate authorized recipe, order, portion and exception evidence. | Separate relevant dietary or ingredient traceability and ordinary account data. Independent observer verifies requests, food use, source, operations and all failed schedules. |
+| Food safety and support | Use appropriate qualified food and installation expertise, commercial fixtures and manual food preparation and cleanup. | Actual food handling and sanitation evidence, independent records, support supplies, trained maintainers and accepted audit thresholds. |

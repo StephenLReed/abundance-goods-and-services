@@ -1,0 +1,10 @@
+# Consullo Seed AI objectives
+
+| Objective | Independent acceptance |
+|---|---|
+| Verify built configuration | Two separately occupied independent paid U.S. homes with one exposed principal prep surface, fitted concealed storage, operating powered overhead translated arm and a documented receiver. Verify independent permitted use. |
+| Qualify whole meals | On authorized orders observe storage retrieval and at least two materially distinct preparation/cooking operations with automatic accepted presentation and documented food safety. Track eligible staged inputs, interventions, incompatible items and unserved requested demand. |
+| Prove menu and calendar performance | Pre-register six meal types from at least three operation families, record at least two accepted meals per type, at least one accepted in each 30-day block, and ≥85% accepted across at least 40 original scheduled orders per household within 90 consecutive days during 2036. Require 34 if exactly 40. Include all eligible failures and cancellations. |
+| Test ordinary groceries and restoration | Independently freeze a varied supplier, shape and pack set without recipe-specific initial prep. Test the same paid, scheduled calendar and safety rule. Require ≥85% joint accepted meals and restoration for the strict joint variant, with all original failed meals in the denominator. Observe principal surface, food-contact tools and verified return to storage. |
+| Test blinded preference | Predeclare safe comparable held-out meals and a trained home cook, blinded order and independent choices. At least 60 decisive pairs and the equivalent one-sided 95% threshold, including 37 of 60 in the independent sign-test illustration. Track ties, missed service, clusters and professional-chef sensitivity separately. |
+| Verify actual operating economics | Rebuild payments, launch-versus-install and paid human time, energy, cleaning, device evidence, verified menus and outcome and quality through September 2038. Report alternative scope, consent and limits before authorizing additional deployments. |
