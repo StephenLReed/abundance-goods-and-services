@@ -27,4 +27,6 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 
 [E-154 continuous cleaning and protected clutter](../dossiers/E-154-continuous-cleaning-and-clutter-exceptions/README.md) used E-134 placement and protection and E-151 restoration. Its home and shared-site service gates, paired visibility comparison and independent unpaired recognition inform separately measured outcomes.
 
-Next design [E-300 three-digit household dexterity](../dossiers/E-300-three-digit-household-robot-dexterity/README.md) using qualified item and surface cases, comparable palm use, held-out fixture geometry and a matched human baseline. The [portfolio index](index.md) retains the full scope and progress.
+[E-300 three-digit household dexterity](../dossiers/E-300-three-digit-household-robot-dexterity/README.md) used separate geometry, wrist, mounted sensing, human comparison and volume tests. Carry forward tested shapes, task limits, approved loads, support and measured contact conditions before offering a physical skill.
+
+Next design [E-156 tiered household skill catalog](../dossiers/E-156-tiered-household-skill-catalog/README.md) using E-155's approved release and E-233's field distribution controls, plus E-134, E-154 and E-300's measured deployment and physical compatibility. Carry per-skill identity, genuine paid access and rollback records into [E-157 skill royalties](../dossiers/E-157-install-royalties-for-recorded-physical-skills/README.md). The [portfolio index](index.md) retains the full scope and progress.

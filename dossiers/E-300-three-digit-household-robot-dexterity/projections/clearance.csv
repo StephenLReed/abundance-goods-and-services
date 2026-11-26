@@ -1,0 +1,13 @@
+candidate_finger_width_mm,fixture_opening_mm,required_side_uncertainty_and_clearance_mm,minimum_opening_mm,straight_single_finger_feasible_in_proxy
+12,15,2.5,17.0,False
+12,23,2.5,17.0,True
+12,32,2.5,17.0,True
+12,44,2.5,17.0,True
+20,15,2.5,25.0,False
+20,23,2.5,25.0,False
+20,32,2.5,25.0,True
+20,44,2.5,25.0,True
+28,15,2.5,33.0,False
+28,23,2.5,33.0,False
+28,32,2.5,33.0,False
+28,44,2.5,33.0,True
