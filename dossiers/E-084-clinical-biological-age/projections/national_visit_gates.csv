@@ -1,0 +1,16 @@
+case,profile,national_visit_denominator,activation_factor,clinical_validation,workflow_confirmed_fraction_if_validated,workflow_possible_fraction_if_validated,confirmed_clinically_qualified_visits,unaudited_raw_claim_rows,provider_ownership_groups,divisions_with_use,all_paired_age_charts,system_installed_visits,clinical_decisions_confirmed_if_qualified,people_served_if_qualified_proxy,incumbent_validated_risk_use,five_percent_gate,main_fifteen_percent_gate,thirty_percent_gate
+base,dashboards,82000000,0.18,below,0.03392712,0.07145016,0,3366249,47,9,7523052,14722215,2782024,2309079,30340000,below,below,below
+central,central_incremental,82000000,0.19,below,0.0945151,0.12762912,0,9377787,136,9,11737449,15540115,7750238,6432697,40180000,below,below,below
+depicted_high,general_ehr,82000000,0.463,passes,0.32058404,0.35921146,26287891,31808349,315,9,32820893,37868806,26287891,21818949,50840000,passes,passes,passes
+validated_limited_use,general_ehr,82000000,0.19,passes,0.0945151,0.12762912,7750238,9377787,136,9,11737449,15540115,7750238,6432697,40180000,passes,below,below
+lab_assay_capacity,assay,82000000,0.23,passes,0.10311877,0.13385883,8455739,10231444,315,9,10557138,18811719,8455739,7018264,50840000,passes,below,below
+incumbent_risk_age,current_risk_age,82000000,0.463,below,0.32058404,0.35921146,0,31808349,315,9,32820893,37868806,26287891,21818949,50840000,below,below,below
+pace_only,pace_only,82000000,0.463,below,0.32058404,0.35921146,0,31808349,315,9,32820893,37868806,26287891,21818949,50840000,below,below,below
+organ_only,organ_only,82000000,0.463,below,0.32058404,0.35921146,0,31808349,315,9,32820893,37868806,26287891,21818949,50840000,below,below,below
+high_poor_calibration,calibration_failure,82000000,0.463,below,0.32058404,0.35921146,0,31808349,315,9,32820893,37868806,26287891,21818949,50840000,below,below,below
+high_repeat_error,high_unstable_measurement,82000000,0.463,below,0.32058404,0.35921146,0,31808349,315,9,32820893,37868806,26287891,21818949,50840000,below,below,below
+high_no_external_replication,unreplicated,82000000,0.463,unresolved,0.32058404,0.35921146,0,31808349,315,9,32820893,37868806,26287891,21818949,50840000,unresolved,unresolved,unresolved
+high_missing_practice,general_ehr,82000000,0.463,passes,0.12956249,0.48221146,10624124,12855189,315,9,32820893,37868806,10624124,8818023,50840000,passes,unresolved,unresolved
+high_auto_populated_no_decision,general_ehr,82000000,0.463,passes,0.10830896,0.15908409,8881335,10746416,315,9,32820893,37868806,8881335,7371507,50840000,passes,unresolved,below
+high_ownership_overlap,general_ehr,82000000,0.463,passes,0.32058404,0.35921146,26287891,31808349,2,9,32820893,37868806,26287891,21818949,50840000,below,below,below
+high_billing_duplicates,general_ehr,82000000,0.463,passes,0.32058404,0.35921146,26287891,49158357,315,9,32820893,37868806,26287891,21818949,50840000,passes,passes,passes

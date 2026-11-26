@@ -125,7 +125,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-081](../dossiers/E-081-life-to-130/README.md) | life-to-130 expectation | A | Design complete |
 | [E-082](../dossiers/E-082-longevity-escape-velocity/README.md) | longevity escape velocity | A | Design complete |
 | [E-083](../dossiers/E-083-resistance-training-adjunct/README.md) | resistance adjunct | B | Design complete |
-| [E-084](../dossiers/E-084-clinical-biological-age/README.md) | clinical biological age | B | Scaffolded |
+| [E-084](../dossiers/E-084-clinical-biological-age/README.md) | clinical biological age | B | Design complete |
 | [E-085](../dossiers/E-085-inherited-disease-gene-therapy/README.md) | inherited disease gene therapy | A | Scaffolded |
 | [E-086](../dossiers/E-086-illness-mortality-recovery/README.md) | illness, mortality and injury recovery | A | Scaffolded |
 | [E-087](../dossiers/E-087-term-vows/README.md) | term vows | B | Scaffolded |
