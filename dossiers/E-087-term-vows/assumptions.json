@@ -1,0 +1,51 @@
+{
+  "first_year": 2031,
+  "central_provider_years": [8, 12, 19, 28, 39, 55, 67, 79, 90, 100],
+  "designation_years": [2034, 2035, 2036],
+  "source_count": 1000,
+  "depicted_target": 2500,
+  "minimum_states": 3,
+  "minimum_motive": 0.25,
+  "base_pilot": {
+    "provider_productivity": 32, "provider_multiple": 1.0,
+    "term_share": 0.36, "term_valid_share": 0.88, "term_first_unique_share": 0.94,
+    "reaffirm_valid_share": 0.93, "reaffirm_first_unique_share": 0.82,
+    "states": 8, "motive_sample": 420, "term_audit_coverage": 0.84,
+    "paired_response": 0.83, "term_paired_yes": 0.31,
+    "reaffirm_audit_coverage": 0.92, "reaffirm_paired_yes": 0.35, "audit_design_effect": 1.28,
+    "civil_law": false, "civil_register": 0
+  },
+  "cases": {
+    "base": {"provider_multiple": 0.60, "provider_productivity": 27, "term_share": 0.28, "states": 3, "term_paired_yes": 0.20, "reaffirm_paired_yes": 0.25},
+    "central": {},
+    "depicted_high": {"provider_productivity": 43, "provider_multiple": null, "term_share": 0.48, "term_valid_share": 0.93, "term_first_unique_share": 0.94,
+      "states": 14, "motive_sample": 680, "term_audit_coverage": 0.94, "paired_response": 0.91, "term_paired_yes": 0.39,
+      "reaffirm_audit_coverage": 0.96, "reaffirm_paired_yes": 0.38, "audit_design_effect": 1.18},
+    "high_biased_audit": {"inherit": "depicted_high", "term_audit_coverage": 0.58, "paired_response": 0.69},
+    "high_discordant_partners": {"inherit": "depicted_high", "term_audit_coverage": 0.98, "paired_response": 0.97, "term_paired_yes": 0.15},
+    "high_duplicate_couples": {"inherit": "depicted_high", "term_first_unique_share": 0.32},
+    "high_concentrated_geography": {"inherit": "depicted_high", "states": 2},
+    "central_civil_few_registrations": {"civil_law": true, "civil_register": 63},
+    "high_civil_enacted": {"inherit": "depicted_high", "civil_law": true, "civil_register": 128},
+    "high_licence_expirations": {"inherit": "depicted_high", "civil_register": 1300}
+  },
+  "commercial": {
+    "discount": 0.12, "initial_investment": 130000, "working_capital_share": 0.05,
+    "terms_retail": 275, "reaffirm_retail": 189, "membership_fee": 780,
+    "terms_payment_to_provider": 161, "reaffirm_payment_to_provider": 112,
+    "terms_other_variable_cost": 17, "reaffirm_other_variable_cost": 12,
+    "annual_provider_support": 170, "sixth_year_fixed_cash": 163000,
+    "upper_export_share": 0.22, "export_price_fraction": 0.82,
+    "shared_network_initial_investment": 75000, "shared_network_sixth_year_fixed_cash": 103000
+  },
+  "audit": {
+    "first_setup_cost": 54000, "per_quarter_fixed": 18500, "per_invited_pair": 104,
+    "extra_field_followup": 196, "discount": 0.04,
+    "budget": {"base": 62000, "central": 101000, "depicted_high": 162000}
+  },
+  "civil_administration": {
+    "legal_and_design_cost": 900000, "implementation_cost": 1350000, "annual_operation": 285000,
+    "cost_per_registration": 456, "proposed_filing_fee": 110,
+    "enacted_registrations": [0, 0, 0, 0, 27, 101, 153, 172, 195, 203]
+  }
+}

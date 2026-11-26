@@ -128,7 +128,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-084](../dossiers/E-084-clinical-biological-age/README.md) | clinical biological age | B | Design complete |
 | [E-085](../dossiers/E-085-inherited-disease-gene-therapy/README.md) | inherited disease gene therapy | A | Design complete |
 | [E-086](../dossiers/E-086-illness-mortality-recovery/README.md) | illness, mortality and injury recovery | A | Design complete |
-| [E-087](../dossiers/E-087-term-vows/README.md) | term vows | B | Scaffolded |
+| [E-087](../dossiers/E-087-term-vows/README.md) | term vows | B | Design complete |
 | [E-088](../dossiers/E-088-natural-aging-identity/README.md) | choosing to age | B | Scaffolded |
 | [E-089](../dossiers/E-089-pro-amateur-age-treatment/README.md) | sports eligibility | B | Scaffolded |
 | [E-090](../dossiers/E-090-clinical-wearable-sensing/README.md) | lower-leg clinical sensing | A | Scaffolded |
