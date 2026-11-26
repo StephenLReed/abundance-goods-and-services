@@ -99,7 +99,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-060](../dossiers/E-060-human-governance-machine-execution/README.md) | human governance and machine execution | B | Design complete |
 | [E-061](../dossiers/E-061-recurring-unrealized-gains-assessment/README.md) | recurring unrealized gains assessment | A | Design complete |
 | [E-062](../dossiers/E-062-owner-level-machine-valuation/README.md) | owner-level machine valuation and appeal | B | Design complete |
-| [E-063](../dossiers/E-063-inheritance-transfer-decline/README.md) | inheritance transfer decline | B | Scaffolded |
+| [E-063](../dossiers/E-063-inheritance-transfer-decline/README.md) | inheritance transfer decline | B | Design complete |
 | [E-064](../dossiers/E-064-universal-federal-monthly-stipend/README.md) | universal federal monthly stipend | A | Scaffolded |
 | [E-065](../dossiers/E-065-output-indexed-share-and-purchasing-power/README.md) | output-indexed Share and real buying power | A | Scaffolded |
 | [E-066](../dossiers/E-066-free-in-kind-baseline/README.md) | free in-kind baseline | A | Scaffolded |

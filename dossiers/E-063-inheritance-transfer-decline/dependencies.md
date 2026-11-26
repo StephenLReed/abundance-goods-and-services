@@ -1,0 +1,12 @@
+# E-063 · Dependencies and reusable evidence
+
+| Supplier or source | Readiness test | Interim path and reuse |
+|---|---|---|
+| NCHS or authorized death registry, statistical custodian and representative household partners | Dated mortality, exposure and original cohort attribution, stable wealth cutoff and audited linkage selection. | Run a permitted protected sample, validate weighted missingness and retain source coverage. |
+| [E-062 owner, trust and asset rights](../E-062-owner-level-machine-valuation/README.md) and custodian archives | Substantiate effective dates, value, ultimate recipients and original ownership of previously co-owned rights. | Qualified probate, custodian data and independent appraisal. Keep unresolved scope in bounds. |
+| [E-061 fiscal incidence](../E-061-recurring-unrealized-gains-assessment/README.md) and dated December 2026 comparator | Real tax, cash and estate linkage separately from aging and growth, with independently estimated effects on same asset base. | Test conventional fiscal changes using original rules. The E-061-dependent outcome requires actual operation and distinct contribution. |
+| [E-081 life to 130](../E-081-life-to-130/README.md) and original survival evidence | Measured age-specific wealthy donor hazards and age distribution under independent evidence. | Use actual contemporary cohort exposure. Oldest-person outcomes or eventual projections supply sensitivity evidence and do not establish observed donor effects. |
+| [E-053 provenance](../E-053-verifiable-origination-and-edit-history/README.md) and [E-034 privacy](../E-034-fleet-privacy-and-sealed-boundaries/README.md) | Valid join rights, purpose-scoped identifiers, evidence versions, audit of corrections and disclosure-controlled release. | Use manually adjudicated links and anonymized official records. Reuse family receipt adjudication in other benefit and rights workflows. |
+| Qualified physical robotics and [E-138 safety kernel](../E-138-robot-safety-kernel/README.md) | Signed partner site access and accuracy in paired archive and property verification. | Contract existing field operators at modeled manual costs. Automated work affects selected field units only. |
+
+Fiscal modeling applies [E-054](../E-054-global-real-output-acceleration/README.md) and national data vintages when measuring wealth and receipts. Preserve the underlying original price and financial measure vintage rather than substituting a later index without reconciliation.

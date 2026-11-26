@@ -1,0 +1,51 @@
+{
+  "age_profile": [
+    [70, 0.024828, 0.016025, 320000, 1550000],
+    [74, 0.033861, 0.023452, 280000, 1800000],
+    [78, 0.049793, 0.035888, 250000, 1900000],
+    [82, 0.073999, 0.054635, 200000, 1950000],
+    [86, 0.111793, 0.086205, 145000, 2000000],
+    [90, 0.169704, 0.135805, 85000, 2050000],
+    [94, 0.253914, 0.206432, 41000, 2100000],
+    [98, 0.347332, 0.296984, 14000, 2200000],
+    [102, 0.437722, 0.390844, 3400, 2350000]
+  ],
+  "baseline": {"ages_sex_mix_male": 0.5, "hazard_relative_to_ssa": 0.76, "policy_rate": 0.09, "other_family_bequests": 170000000000, "lifetime_gifts": 125000000000, "national_household_wealth": 165000000000000, "recipient_median_age": 49, "missing_weighted_value_band": 0.025},
+  "scenario": {
+    "base": {"stock": [0.98, 1.02, 1.05, 1.09, 1.12, 1.16, 1.20, 1.22, 1.24], "hazards": [0.99, 0.99, 0.98, 0.98, 0.97, 0.97, 0.97, 0.97, 0.97], "assets": 1.17, "policy_rate": 0.09, "e061_fraction_of_incremental_burden": 0, "e061_live": false, "other_family_bequests": 185000000000, "lifetime_gifts": 148000000000, "national_household_wealth": 199000000000000, "recipient_median_age": 50, "missing_weighted_value_band": 0.045},
+    "central": {"stock": [0.96, 1.00, 1.04, 1.08, 1.13, 1.19, 1.24, 1.30, 1.30], "hazards": [0.89, 0.90, 0.91, 0.93, 0.94, 0.96, 0.96, 0.97, 0.98], "assets": 1.11, "policy_rate": 0.115, "e061_fraction_of_incremental_burden": 0, "e061_live": false, "other_family_bequests": 172000000000, "lifetime_gifts": 140000000000, "national_household_wealth": 205000000000000, "recipient_median_age": 52, "missing_weighted_value_band": 0.04},
+    "depicted_high": {"stock": [0.95, 1.00, 1.06, 1.12, 1.23, 1.75, 1.90, 1.80, 1.80], "hazards": [0.48, 0.52, 0.55, 0.58, 0.66, 0.95, 0.98, 0.99, 1.00], "assets": 0.88, "policy_rate": 0.25, "e061_fraction_of_incremental_burden": 0.62, "e061_live": true, "other_family_bequests": 100000000000, "lifetime_gifts": 104000000000, "national_household_wealth": 218000000000000, "recipient_median_age": 56, "missing_weighted_value_band": 0.045, "target_national_bequest_decline": 0.35, "target_combined_decline": 0.25},
+    "gift_substitution": {"inherit": "depicted_high", "lifetime_gifts": 215000000000},
+    "unlinked_trusts": {"inherit": "depicted_high", "missing_weighted_value_band": 0.25},
+    "longer_lives_wealth_growth": {"inherit": "central", "assets": 1.45, "hazards": [0.80, 0.80, 0.80, 0.80, 0.80, 0.80, 0.80, 0.80, 0.80]}
+  },
+  "sensitivity": {"hazard_and_coverage_margin": 0.04, "policy_attribution_haircut": 0.20},
+  "dynastic_example": {"target_bequest_decline": 0.70, "asset_factor": 0.78, "new_tax_retention": 0.75, "chosen_hazard_factor": 0.40},
+  "public": {
+    "start": 2032, "years": 10, "discount_rate": 0.04, "operating_contingency": 0.14,
+    "offers": {
+      "linked_probability_panel": {"households_2036": 26000, "death_records_2036": 43000, "startup": 28000000, "yearly_fixed": 5200000, "household_unit": 170, "death_unit": 92, "manual_unit": 40, "robotic_unit": 25, "field_fraction": 0.20, "annual_capital": 1100000},
+      "restricted_administrative_link": {"households_2036": 47000, "death_records_2036": 130000, "startup": 51000000, "yearly_fixed": 7400000, "household_unit": 92, "death_unit": 53, "manual_unit": 44, "robotic_unit": 26, "field_fraction": 0.13, "annual_capital": 2300000},
+      "recipient_and_donor_survey": {"households_2036": 38000, "death_records_2036": 24000, "startup": 17000000, "yearly_fixed": 3500000, "household_unit": 250, "death_unit": 82, "manual_unit": 60, "robotic_unit": 44, "field_fraction": 0.28, "annual_capital": 740000}
+    },
+    "scenarios": {
+      "base": {"volumes": 0.56, "unit_cost_multiplier": 1.08, "field_robot_year": 2040},
+      "central": {"volumes": 1.0, "unit_cost_multiplier": 1.0, "field_robot_year": 2037},
+      "depicted_high": {"volumes": 1.28, "unit_cost_multiplier": 0.97, "field_robot_year": 2036},
+      "robotics_delay": {"volumes": 1.0, "unit_cost_multiplier": 1.0, "field_robot_year": 2042},
+      "downside": {"volumes": 0.72, "unit_cost_multiplier": 1.24, "field_robot_year": 2041}
+    }
+  },
+  "vendor": {
+    "term": {"first_year": 2032, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+    "offer": {"us_tam": 2100, "us_sam": 620, "export_sam": 1800, "annual_us_fee": 155000, "export_price_fraction": 0.82, "annual_account_cost": 46000, "acquisition_and_onboarding_cost": 68000, "first_year_fixed_opex": 2500000, "fixed_opex_annual_growth": 0.08, "initial_investment": 4400000, "ongoing_capex_per_active_account": 4200, "central_us_new": [7, 15, 26, 44, 61, 73, 86, 103, 114, 127], "export_open_year": 4, "export_new_fraction_of_us": 0.38, "robot_dependent_new_account_fraction": 0.05},
+    "high_target": 275,
+    "cases": {
+      "base": {"churn": 0.13, "price_multiplier": 0.92, "cost_multiplier": 1.10, "new_account_multiplier": 0.59},
+      "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+      "depicted_high": {"churn": 0.08, "price_multiplier": 0.91, "cost_multiplier": 0.96, "new_account_multiplier": 1.0},
+      "downside": {"churn": 0.19, "price_multiplier": 0.78, "cost_multiplier": 1.25, "new_account_multiplier": 0.38},
+      "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.05, "new_account_multiplier": 1.0}
+    }
+  }
+}

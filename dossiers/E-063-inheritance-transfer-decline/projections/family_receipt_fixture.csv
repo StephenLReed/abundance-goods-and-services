@@ -1,0 +1,16 @@
+event,donor,death,receipt,relation,age_gap,kind,economic_right,gross_amount,incremental_transfer_tax,administrative_deduction,status,original_value,education_and_housing_variant,unresolved_original_value
+B4,D1,2024-02-29,2025-03-01,charity,0,settlement,T4,250000,0,0,excluded,0,0,0
+B3,D1,2024-02-29,2026-03-01,spouse,20,settlement,T3,600000,0,0,excluded,0,0,0
+B1,D1,2024-02-29,2027-02-28,descendant,30,right,T1,850000,26000,15000,bequest,809000,809000,0
+B2,D1,2024-02-29,2027-03-01,descendant,30,settlement,T2,100000,0,0,excluded,0,0,0
+G3,D3,,2034-08-01,other_family,22,education,T11,75000,0,0,lifetime,0,75000,0
+G2,D3,,2035-06-30,descendant,21,unfunded,T10,420000,0,0,excluded,0,0,0
+G4,D3,,2035-08-01,descendant,28,housing_increment,T12,130000,0,0,lifetime,0,130000,0
+G1,D2,2036-12-31,2036-05-01,descendant,34,lifetime,T9,700000,0,0,lifetime,700000,700000,0
+B7,D2,2036-12-31,2037-01-01,other_family,14,settlement,T7,200000,0,0,excluded,0,0,0
+B10,D4,2037-01-01,2037-01-02,descendant,44,settlement,T13,135000,0,0,excluded,0,0,0
+B11,D2,2036-12-31,2037-01-02,unknown,0,settlement,T14,300000,0,0,unresolved_recipient,0,0,300000
+B8,D2,2036-12-31,2039-04-15,descendant,34,right,T8,800000,40000,30000,bequest,730000,730000,0
+B9,D2,2036-12-31,2039-06-15,descendant,34,same_right_distribution,T8,250000,0,0,already_counted_right,0,0,0
+B5,D2,2036-12-31,2039-12-31,other_family,15,right,T5,475000,5000,10000,bequest,460000,460000,0
+B6,D2,2036-12-31,2040-01-01,descendant,40,settlement,T6,235000,0,0,excluded,0,0,0
