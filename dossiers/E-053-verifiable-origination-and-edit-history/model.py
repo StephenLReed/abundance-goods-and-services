@@ -11,7 +11,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE.parents[1] / "portfolio"))
-from contract_model import simulate, write_rows
+from contract_model import plan_account_sales, simulate, write_rows
 
 
 def independent_sample_bound(rate, sample_size=1000, classes=3):
@@ -48,23 +48,11 @@ def high_payer_target(config, offer):
 
 def case_sales(config, offer, label):
     case = config["enterprise_cases"][label]
-    plan = offer["central_us_new"]
     years_to_target = config["resolution_year"] - config["term"]["first_year"] + 1
-    if label == "depicted_high":
-        survivors = sum(n * (1 - case["churn"]) ** (years_to_target - yr)
-                        for yr, n in enumerate(plan[:years_to_target], 1))
-        multiplier = high_payer_target(config, offer) / survivors
-        us_new = [ceil(n * multiplier) for n in plan]
-    else:
-        us_new = [round(n * case["new_account_multiplier"]) for n in plan]
-    if label == "robotics_delay":
-        for yr in range(years_to_target, min(years_to_target + 3, len(us_new) + 1)):
-            us_new[yr - 1] = round(us_new[yr - 1] * (1 - offer["robot_dependent_new_account_fraction"]))
-    export_new = [
-        round(n * offer["export_new_fraction_of_us"]) if yr >= offer["export_open_year"] else 0
-        for yr, n in enumerate(us_new, 1)
-    ]
-    return us_new, export_new
+    target = high_payer_target(config, offer) if label == "depicted_high" else None
+    return plan_account_sales(
+        offer, case, years_to_target, active_target=target, robotics_delay=label == "robotics_delay",
+    )
 
 
 def report(config, groups):

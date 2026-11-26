@@ -96,7 +96,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-057](../dossiers/E-057-land-compute-and-energy-bottlenecks/README.md) | land and compute bottlenecks | A | Scaffolded |
 | [E-058](../dossiers/E-058-ai-capital-allocation-and-risk/README.md) | capital allocation and risk | A | Scaffolded |
 | [E-059](../dossiers/E-059-binding-machine-capital-headquarters/README.md) | binding AI headquarters | A | Scaffolded |
-| [E-060](../dossiers/E-060-human-governance-machine-execution/README.md) | human governance and machine execution | B | Scaffolded |
+| [E-060](../dossiers/E-060-human-governance-machine-execution/README.md) | human governance and machine execution | B | Design complete |
 | [E-061](../dossiers/E-061-recurring-unrealized-gains-assessment/README.md) | recurring unrealized gains assessment | A | Scaffolded |
 | [E-062](../dossiers/E-062-owner-level-machine-valuation/README.md) | owner-level machine valuation and appeal | B | Scaffolded |
 | [E-063](../dossiers/E-063-inheritance-transfer-decline/README.md) | inheritance transfer decline | B | Scaffolded |

@@ -1,6 +1,7 @@
 """Replay annual paid customer cohorts for digital services and funded delivery."""
 
 import csv
+from math import ceil
 from pathlib import Path
 
 
@@ -11,6 +12,29 @@ def write_rows(path, rows):
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+
+
+def plan_account_sales(offer, case, target_year, *, active_target=None, robotics_delay=False):
+    """Translate a central ramp or a target-date active account requirement into sales."""
+    plan = offer["central_us_new"]
+    if active_target is None:
+        us_new = [round(n * case["new_account_multiplier"]) for n in plan]
+    else:
+        survivors = sum(
+            n * (1 - case["churn"]) ** (target_year - year)
+            for year, n in enumerate(plan[:target_year], 1)
+        )
+        multiplier = active_target / survivors
+        us_new = [ceil(n * multiplier) for n in plan]
+    if robotics_delay:
+        for year in range(target_year, min(target_year + 3, len(us_new) + 1)):
+            retained_demand = 1 - offer["robot_dependent_new_account_fraction"]
+            us_new[year - 1] = round(us_new[year - 1] * retained_demand)
+    export_new = [
+        round(n * offer["export_new_fraction_of_us"]) if year >= offer["export_open_year"] else 0
+        for year, n in enumerate(us_new, 1)
+    ]
+    return us_new, export_new
 
 
 def simulate(term, offer, case, us_new, export_new):

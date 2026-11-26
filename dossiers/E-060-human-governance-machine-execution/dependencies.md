@@ -1,0 +1,12 @@
+# E-060 dependencies
+
+| Dependency and source | Observable readiness | Interim route |
+|---|---|---|
+| Actual and replayable evidence · [E-053](../E-053-verifiable-origination-and-edit-history/README.md) | Two independent roles can reconcile the entire sequence from policy to downstream action, including gaps, revisions and purchaser or recipient acceptance. | Signed scoped reports and original ERP extracts retained independently. Compare one month with an external reviewer. |
+| Enforced purpose, policy and review · E-041 later | Authorized policy change can take effect before commitment. Every reservation has usable evidence, a real decision-maker and a tested request/response path. | Recorded board or executive charter, existing legal terms and manual exception handling covered by service cost. E-041 can later deepen dissent and dispute rules. |
+| Reliable divided access · E-034, E-032 and E-052 | Separate the permissions to propose, authorize, execute, audit and see evidence. Revocation works and produces versioned policy and downstream state, including during reconciliation. | Use existing least-privilege corporate roles and synthetic or consented cases. Disable new commitments when authority cannot be independently resolved. |
+| Stable enterprise visibility · E-059 | Original ledgers and independent transaction data support a real commitment and follow-through. Distinct count/value denominator and deliberate reserved decisions. | Start with two workflows where accepted current systems are usable. Use E-060 to establish the execution/evidence boundary before adding discretionary capital decisions. |
+| Agent and offline operation · E-042 and E-040 | Independent quality test for known tasks, graceful fallback and issue ownership. An approved stack agrees with original authority and evidence. | Approved fixed rules with a human in uncertain or historically underdefined paths. |
+| Physical safety and specialist capacity · E-138, E-139 and E-155 | Site authority, local stop and qualified equipment activity; measure actual completion, failures, labor and risk across service boundaries. | Ordinary staffed fulfillment. Model readiness and delivery scope as explicit costs. |
+
+Standard connectors, ordinary audit, accountable humans and existing authorizations can support the first commercial service. The broader portfolio gains an auditable definition of delegation that later work can reuse for agent orchestration, robotics, public service and research approvals.
