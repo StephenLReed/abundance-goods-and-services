@@ -1,0 +1,16 @@
+case,target_share,needed_admission_or_refusal_fraction_each_quarter,can_ever_reach_at_current_other_gates,minimum_distinct_guest_days_in_modeled_quarter,minimum_independent_admissions_or_refusals_in_modeled_quarter
+base,0.1,0.62612703,True,9467744,2366936
+base,0.15,0.93919054,True,9467744,2366936
+base,0.2,1.25225406,False,9467744,2366936
+base,0.25,1.56531757,False,9467744,2366936
+base,0.5,3.13063514,False,9467744,2366936
+central,0.1,0.29090232,True,26951568,6737892
+central,0.15,0.43635348,True,26951568,6737892
+central,0.2,0.58180464,True,26951568,6737892
+central,0.25,0.7272558,True,26951568,6737892
+central,0.5,1.4545116,False,26951568,6737892
+high,0.1,0.15318627,True,84886064,21221516
+high,0.15,0.22977941,True,84886064,21221516
+high,0.2,0.30637255,True,84886064,21221516
+high,0.25,0.38296569,True,84886064,21221516
+high,0.5,0.76593137,True,84886064,21221516

@@ -1,0 +1,369 @@
+{
+  "target_year": 2036,
+  "earliest_cash_year": 2028,
+  "projected_all_homes": 143310000,
+  "term": {
+    "operating_years": 10,
+    "discount_rate": 0.12,
+    "working_capital_fraction_of_revenue": 0.073,
+    "pre_open_opex_fraction": 0.24
+  },
+  "gate_national": {
+    "base": [
+      0.31,
+      0.155,
+      0.56,
+      0.92
+    ],
+    "central": [
+      0.53,
+      0.205,
+      0.69,
+      0.94
+    ],
+    "high": [
+      0.8,
+      0.34,
+      0.85,
+      0.96
+    ]
+  },
+  "alternate_national": {
+    "base": [
+      0.36,
+      0.205,
+      0.62,
+      0.92
+    ],
+    "central": [
+      0.59,
+      0.27,
+      0.73,
+      0.94
+    ],
+    "high": [
+      0.84,
+      0.4,
+      0.87,
+      0.96
+    ]
+  },
+  "funded_assistance": {
+    "eligible_cap": 8200000,
+    "setup": 24000000,
+    "annual_fixed": 13500000,
+    "per_active_annual": 73,
+    "enrolment_cost": 128,
+    "first_year_open": 2030,
+    "annual_invitations": [
+      31000,
+      98000,
+      194000,
+      280000,
+      430000,
+      570000,
+      695000,
+      760000,
+      840000,
+      890000
+    ],
+    "scenario": {
+      "base": [
+        2031,
+        0.55,
+        0.19,
+        0.61,
+        1.09,
+        0.52
+      ],
+      "central": [
+        2030,
+        1,
+        0.145,
+        0.75,
+        1,
+        0.42
+      ],
+      "high": [
+        2029,
+        2.1,
+        0.1,
+        0.86,
+        1.02,
+        0.35
+      ],
+      "distribution_and_trust_downside": [
+        2032,
+        0.62,
+        0.25,
+        0.54,
+        1.24,
+        0.58
+      ],
+      "robotics_delay": [
+        2030,
+        0.88,
+        0.17,
+        0.71,
+        1.11,
+        0.44
+      ]
+    },
+    "human_annual_enrolment_cap": 950000,
+    "automated_annual_enrolment_cap": 2900000
+  },
+  "cases": {
+    "base": {
+      "new_account_multiplier": 0.53,
+      "churn": 0.165,
+      "cost_multiplier": 1.1,
+      "price_multiplier": 1.0,
+      "verified_robotics": 2036
+    },
+    "central": {
+      "new_account_multiplier": 1.0,
+      "churn": 0.11,
+      "cost_multiplier": 1.0,
+      "price_multiplier": 1.0,
+      "verified_robotics": 2033
+    },
+    "high": {
+      "new_account_multiplier": 1.0,
+      "churn": 0.072,
+      "cost_multiplier": 1.02,
+      "price_multiplier": 0.91,
+      "verified_robotics": 2031
+    },
+    "distribution_and_trust_downside": {
+      "new_account_multiplier": 0.59,
+      "churn": 0.215,
+      "cost_multiplier": 1.24,
+      "price_multiplier": 0.83,
+      "verified_robotics": 2036
+    },
+    "robotics_delay": {
+      "new_account_multiplier": 0.93,
+      "churn": 0.125,
+      "cost_multiplier": 1.08,
+      "price_multiplier": 1.0,
+      "verified_robotics": 2041
+    }
+  },
+  "offers": {
+    "unanimous_home_circle": {
+      "unit": "maintained household installation",
+      "us_tam": "eligible_households",
+      "us_sam": 57000000,
+      "export_sam": 57000000,
+      "annual_us_fee": 64,
+      "export_price_fraction": 0.74,
+      "annual_account_cost": 22,
+      "acquisition_and_onboarding_cost": 28,
+      "initial_investment": 25000000,
+      "first_year_fixed_opex": 15000000,
+      "ongoing_capex_per_active_account": 2.8,
+      "fixed_opex_annual_growth": 0.067,
+      "central_us_new": [
+        25000,
+        86000,
+        220000,
+        450000,
+        790000,
+        1200000,
+        1650000,
+        2040000,
+        2320000,
+        2690000
+      ],
+      "launch": {
+        "base": 2030,
+        "central": 2029,
+        "high": 2029,
+        "distribution_and_trust_downside": 2031,
+        "robotics_delay": 2029
+      },
+      "high_contract_target": 11400000,
+      "human_annual_commissioning_cap": 2550000,
+      "qualified_automation_commissioning_cap": 6100000,
+      "affected_physical_cost_shares": [
+        0.22,
+        0.24
+      ],
+      "no_robotics_new_client_reduction": 0.2,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.23
+    },
+    "interoperable_oem_circle": {
+      "unit": "partner-funded scope household",
+      "us_tam": "eligible_households",
+      "us_sam": 71000000,
+      "export_sam": 84000000,
+      "annual_us_fee": 19,
+      "export_price_fraction": 0.77,
+      "annual_account_cost": 7.2,
+      "acquisition_and_onboarding_cost": 8.1,
+      "initial_investment": 35000000,
+      "first_year_fixed_opex": 19000000,
+      "ongoing_capex_per_active_account": 1.0,
+      "fixed_opex_annual_growth": 0.067,
+      "central_us_new": [
+        45000,
+        155000,
+        380000,
+        790000,
+        1450000,
+        2280000,
+        3300000,
+        4230000,
+        5010000,
+        5480000
+      ],
+      "launch": {
+        "base": 2032,
+        "central": 2031,
+        "high": 2030,
+        "distribution_and_trust_downside": 2033,
+        "robotics_delay": 2031
+      },
+      "high_contract_target": 26900000,
+      "human_annual_commissioning_cap": 6200000,
+      "qualified_automation_commissioning_cap": 15700000,
+      "affected_physical_cost_shares": [
+        0.11,
+        0.18
+      ],
+      "no_robotics_new_client_reduction": 0.1,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.23
+    },
+    "temporary_guests_only": {
+      "unit": "household with paid temporary-scope service",
+      "us_tam": 143310000,
+      "us_sam": 66000000,
+      "export_sam": 90000000,
+      "annual_us_fee": 38,
+      "export_price_fraction": 0.73,
+      "annual_account_cost": 12,
+      "acquisition_and_onboarding_cost": 15,
+      "initial_investment": 19000000,
+      "first_year_fixed_opex": 11500000,
+      "ongoing_capex_per_active_account": 1.3,
+      "fixed_opex_annual_growth": 0.067,
+      "central_us_new": [
+        38000,
+        120000,
+        310000,
+        670000,
+        1020000,
+        1570000,
+        2150000,
+        2480000,
+        2880000,
+        3100000
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "distribution_and_trust_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_contract_target": 16600000,
+      "human_annual_commissioning_cap": 4200000,
+      "qualified_automation_commissioning_cap": 9900000,
+      "affected_physical_cost_shares": [
+        0.16,
+        0.21
+      ],
+      "no_robotics_new_client_reduction": 0.09,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.23
+    },
+    "majority_or_delegated_household": {
+      "unit": "household under explicit alternate policy",
+      "us_tam": "eligible_households",
+      "us_sam": 61000000,
+      "export_sam": 71000000,
+      "annual_us_fee": 54,
+      "export_price_fraction": 0.76,
+      "annual_account_cost": 20,
+      "acquisition_and_onboarding_cost": 25,
+      "initial_investment": 22000000,
+      "first_year_fixed_opex": 12800000,
+      "ongoing_capex_per_active_account": 2.2,
+      "fixed_opex_annual_growth": 0.067,
+      "central_us_new": [
+        22000,
+        61000,
+        150000,
+        350000,
+        620000,
+        970000,
+        1330000,
+        1760000,
+        1990000,
+        2230000
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "distribution_and_trust_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_contract_target": 11400000,
+      "human_annual_commissioning_cap": 2300000,
+      "qualified_automation_commissioning_cap": 7100000,
+      "affected_physical_cost_shares": [
+        0.18,
+        0.18
+      ],
+      "no_robotics_new_client_reduction": 0.15,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.23
+    },
+    "independent_visitor_credential_service": {
+      "unit": "operator-site or installer network contract",
+      "us_tam": 275000,
+      "us_sam": 145000,
+      "export_sam": 109000,
+      "annual_us_fee": 12500,
+      "export_price_fraction": 0.78,
+      "annual_account_cost": 4350,
+      "acquisition_and_onboarding_cost": 7700,
+      "initial_investment": 18500000,
+      "first_year_fixed_opex": 9800000,
+      "ongoing_capex_per_active_account": 430,
+      "fixed_opex_annual_growth": 0.067,
+      "central_us_new": [
+        150,
+        490,
+        1130,
+        2200,
+        3350,
+        4740,
+        5400,
+        6150,
+        7040,
+        8000
+      ],
+      "launch": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "distribution_and_trust_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_contract_target": 31000,
+      "human_annual_commissioning_cap": 13400,
+      "qualified_automation_commissioning_cap": 33500,
+      "affected_physical_cost_shares": [
+        0.14,
+        0.19
+      ],
+      "no_robotics_new_client_reduction": 0.12,
+      "export_open_year": 5,
+      "export_new_fraction_of_us": 0.23
+    }
+  }
+}

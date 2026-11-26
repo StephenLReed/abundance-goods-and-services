@@ -1,0 +1,9 @@
+prior_violation_remains_in_log,independent_correction,new_original_calendar_days,eligible_to_requalify_if_complete_new_period_passes
+True,False,59,False
+True,True,59,False
+True,False,89,False
+True,True,89,False
+True,False,90,False
+True,True,90,True
+True,False,100,False
+True,True,100,True

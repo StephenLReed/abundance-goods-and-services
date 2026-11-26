@@ -1,0 +1,7 @@
+source_event,central_percent,range_low_percent,range_high_percent
+exact_unanimous_paid_recurring,61.4,28.73,84.94
+exact_unanimous_interoperable,23.95,5.17,56.06
+exact_unanimous_and_ten_percent_household_reach,28.86,7.47,62.01
+guest_only,97.7,90.0,99.7
+ordered_alternative_when_exact_absent,35.9,,
+unanimous_share_of_ordered_union,63.11,32.96,85.33

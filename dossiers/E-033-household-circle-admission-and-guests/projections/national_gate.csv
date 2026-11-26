@@ -1,0 +1,8 @@
+scenario,group,original_occupied_sample_size,independent_audits,lower_point,upper_point,known_eligible_original_mass,eligibility_unresolved_mass,outcomes_unresolved_given_eligibility_mass,raw_self_report_among_eligible_respondents,conservative_95_lower,conservative_95_upper,national_tenth_reach_status
+base_conservative,all,4000,1477,0.02669682,0.0446709,0.67970601,0.00517634,0.00713379,0.07496081,0.02029534,0.05234298,below
+central_planning,all,4000,1525,0.06583999,0.08362908,0.67667899,0.0054357,0.0066985,0.10857959,0.05508609,0.09245754,below
+depicted_high_complete,all,4000,1574,0.21110649,0.22587244,0.67696662,0.00486204,0.00520581,0.251719,0.19673137,0.23850187,qualified
+nominal_10_near_threshold,all,4000,1520,0.09231859,0.11384759,0.6753939,0.00544635,0.00921145,0.13352956,0.08049479,0.12556333,unresolved
+same_high_with_missing_readback,all,4000,577,0.07284827,0.70461382,0.67696662,0.00486204,0.42589382,0.251719,0.06289041,0.72437426,unresolved
+self_report_claims_both_but_link_missing,all,4000,1583,0.06066421,0.08012224,0.67365981,0.00501549,0.0081902,0.37608724,0.05176411,0.09243487,below
+undercovered_renters,all,4000,910,0.13443793,0.53032413,0.59127573,0.1644951,0.13470415,0.26312687,0.12199019,0.54643176,qualified

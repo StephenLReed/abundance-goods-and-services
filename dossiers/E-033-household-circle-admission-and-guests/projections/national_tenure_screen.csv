@@ -1,0 +1,7 @@
+scenario,group,original_occupied_sample_size,independent_audits,lower_point,upper_point,known_eligible_original_mass,eligibility_unresolved_mass,outcomes_unresolved_given_eligibility_mass,raw_self_report_among_eligible_respondents,conservative_95_lower,conservative_95_upper,national_tenth_reach_status
+central_planning,owner,2000,815,0.06360288,0.07556259,0.48500365,0.00304336,0.00279353,0.10449872,0.04860901,0.08819777,below
+central_planning,renter,2000,710,0.07146594,0.10391493,0.19167534,0.00239234,0.00390496,0.11892339,0.06128072,0.11682489,unresolved
+depicted_high_complete,owner,2000,846,0.20616804,0.21633284,0.48445737,0.00311556,0.00184052,0.24751006,0.19026827,0.2322977,qualified
+depicted_high_complete,renter,2000,728,0.22350175,0.24981637,0.19250925,0.00174648,0.00336529,0.26234513,0.20579018,0.2715639,qualified
+undercovered_renters,owner,2000,656,0.17227225,0.39704546,0.49956014,0.00159899,0.11104816,0.26671091,0.15531813,0.42050254,qualified
+undercovered_renters,renter,2000,254,0.05996759,0.79266016,0.09171559,0.16289611,0.02365599,0.2435423,0.04758591,0.81268547,unresolved
