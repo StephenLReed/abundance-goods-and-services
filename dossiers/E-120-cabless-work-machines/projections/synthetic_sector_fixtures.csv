@@ -1,0 +1,13 @@
+fixture,new_accepted_deliveries,separate_oems,production_models,independent_operating_sites,independent_customer_groups,single_program,routine_sector,separate_market_denominator_verified,ten_percent_of_matched_role_deliveries
+routine_with_one_machine_per_site_using_three_nonconsecutive_months,100,2,2,10,2,True,True,True,True
+only_99_accepted_new_units,99,2,2,10,2,True,False,True,False
+model_names_different_but_same_parent_oem,100,1,2,10,2,True,False,True,False
+ten_sites_but_one_parent_operator,100,2,2,10,1,True,False,True,False
+months_do_not_pool_across_multiple_machines_at_site,100,2,2,9,2,True,False,True,False
+above_five_percent_actual_tactical_disqualifies_scored_shift,100,2,2,9,2,True,False,True,False
+five_percent_routine_can_fail_zero_tactical_sensitivity,100,2,2,0,0,False,False,True,False
+prior_year_machine_can_supply_site_hours_for_a_currently_delivered_line,100,2,2,10,2,True,True,True,True
+trial_hours_before_the_unit_customer_acceptance_are_excluded,100,2,2,9,2,True,False,True,False
+100_of_1001_still_routine_but_fails_diffusion,100,2,2,10,2,True,True,True,False
+unverified_market_keeps_diffusion_unresolved,100,2,2,10,2,True,True,False,False
+retained_cab_separate_comparator,100,2,2,10,2,True,True,True,True

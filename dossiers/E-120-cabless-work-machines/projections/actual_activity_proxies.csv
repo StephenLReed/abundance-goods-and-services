@@ -1,0 +1,13 @@
+series,date,x,count,notes
+serve-active,2025-Q2,0,160,Average daily active fleet in quarter
+serve-active,2025-Q3,0.25,312,Average daily active fleet in quarter
+serve-active,2025-Q4,0.5,547,Average daily active fleet in quarter
+serve-active,2026-Q1,0.75,812,Filing specifies indoor and outdoor
+serve-active,2026-Q2,1,792,Filing specifies indoor and outdoor
+serve-active,2026-Q3,1.25,917,Filing specifies indoor and outdoor
+serve-hours,2025-Q2,0,1723,Average daily supply hours in quarter
+serve-hours,2025-Q3,0.25,3781,Average daily supply hours in quarter
+serve-hours,2025-Q4,0.5,6676,Average daily supply hours in quarter
+serve-hours,2026-Q1,0.75,10295,Includes availability for both delivery settings
+serve-hours,2026-Q2,1,9809,Includes availability for both delivery settings
+serve-hours,2026-Q3,1.25,11214,Includes availability for both delivery settings

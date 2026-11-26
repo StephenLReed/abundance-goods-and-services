@@ -1,0 +1,4 @@
+track,all_five,at_least_three,one_or_two,three_or_four,zero,unconditional_marginal_product,lower_casewise_bound,upper_casewise_bound,all_five_share_ten_pct,public_road_freight,heavy_construction,all_five_public_road_and_heavy,cab_retained_or_retrofitted_widespread,all_five_given_ai_by_2030,all_five_without_early_ai
+slow,3.5,27.852,60.329,24.352,11.819,0.413,1.049,20.144,0.062,7.36,11.54,0.693,59.81,27.39,1.44
+central,11.434,52.09,43.629,40.656,4.281,3.258,5.331,35.567,0.203,17.33,25.18,3.787,63.47,42.32,5.33
+rapid,29.223,77.889,21.128,48.666,0.983,16.571,20.568,56.83,0.52,37.46,46.04,15.196,69.06,57.23,14.81

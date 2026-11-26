@@ -1,0 +1,17 @@
+example,comparison,productive_hours_equal_work_proxy,simultaneous_machines_per_supervisor,matched_manual_cost_avoided_for_equivalent_hours,actual_staff_cash_supervision,maintenance_recovery_and_other_cash,max_incremental_capital_at_equal_cost,incremental_acquisition_capital,annual_incremental_surplus
+orchard,source_reference,920.0,4,31280,10200,9000,62893,45000,3437
+orchard,dedicated_one_machine_per_supervisor,920.0,1,31280,40800,9000,0,45000,-27163
+orchard,strong_site_integration,945.0,8,32130,5100,8100,98557,45000,10287
+orchard,more_lost_time_and_recovery,860.0,4,29240,10200,11250,40558,45000,-853
+earthmover,source_reference,1056.0,2,49632,33840,14000,9330,90000,-15495
+earthmover,dedicated_one_machine_per_supervisor,1056.0,1,49632,67680,14000,0,90000,-49335
+earthmover,strong_site_integration,1086.0,8,51042,8460,12600,156097,90000,12695
+earthmover,more_lost_time_and_recovery,984.0,2,46248,33840,17500,0,90000,-22379
+terminal,source_reference,2444.0,4,102648,32760,23000,244116,125000,22879
+terminal,dedicated_one_machine_per_supervisor,2444.0,1,102648,131040,23000,0,125000,-75401
+terminal,strong_site_integration,2509.0,8,105378,16380,20700,355585,125000,44289
+terminal,more_lost_time_and_recovery,2288.0,4,96096,32760,28750,180068,125000,10577
+mine,source_reference,4750.0,6,285000,60000,65000,833019,320000,98537
+mine,dedicated_one_machine_per_supervisor,4750.0,1,285000,360000,65000,0,320000,-201463
+mine,strong_site_integration,4875.0,8,292500,45000,58500,984004,320000,127537
+mine,more_lost_time_and_recovery,4450.0,6,267000,60000,81250,654701,320000,64287

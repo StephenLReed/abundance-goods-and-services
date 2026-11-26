@@ -1,0 +1,16 @@
+track,sector,one_program,routine,at_least_ten_percent_matched
+slow,farming,94.91,53.69,21.76
+slow,construction,77.87,20.98,6.28
+slow,freight,84.09,20.43,5.03
+slow,delivery,96.66,66.6,41.6
+slow,mining,84.66,26.96,8.93
+central,farming,96.69,69.95,30.52
+central,construction,82.22,36.49,11.92
+central,freight,87.22,36.09,9.59
+central,delivery,98.02,80.17,51.7
+central,mining,88.26,44.12,15.59
+rapid,farming,98.3,84.53,39.68
+rapid,construction,88.11,57.55,20.12
+rapid,freight,91.53,57.63,16.23
+rapid,delivery,99.07,90.67,60.54
+rapid,mining,92.69,65.18,24.32

@@ -1,0 +1,6 @@
+sector,qualified_delivered_machines,first_role_nominal_asset_capital,second_role_nominal_asset_capital,target_distinct_released_sites,site_coverage_if_each_customer_site_procures_staged_fit,annual_hours_for_one_scored_machine_per_site
+farming,25200,3180000000,1468800000,2200,316800000,2420000
+construction,33060,3618000000,6709080000,850,246500000,1088000
+freight,44080,3550000000,13105700000,480,204000000,1252800
+delivery,49800,538880000,396550000,1400,45080000,2072000
+mining,5610,1918620000,6300800000,280,206080000,1103200

@@ -1,0 +1,17 @@
+sector,offer,architecture,annual_us_tam,us_sam,export_sam,price,annual_us_fee,initial_investment,new_us_list_price_ceiling,us_active_stock_support_fees_ceiling
+farming,orchard_application_sprayer,cabless,11200,73800,109000,212000,15900,32500000,2374400000,1173420000
+farming,field_material_carrier,cabless,9200,63800,129000,144000,9300,24000000,1324800000,593340000
+farming,retained_cab_sprayer_or_field_traction_kit,retained,14800,146000,226000,72000,7800,20300000,1065600000,1138800000
+construction,heavy_ground_preparation_compactor,cabless,15600,117000,185000,268000,23800,74800000,4180800000,2784600000
+construction,site_material_loader_and_mover,cabless,17700,128000,232000,343000,28400,101000000,6071100000,3635200000
+construction,retained_cab_excavator_compaction_retrofit,retained,23300,173000,272000,132000,17200,58000000,3075600000,2975600000
+freight,terminal_and_yard_tractor,cabless,11400,92500,165000,284000,27500,63900000,3237600000,2543750000
+freight,authorized_public_road_line_haul_tractor,cabless,35500,258000,429000,415000,38600,240000000,14732500000,9958800000
+freight,retained_cab_freight_oem_package,retained,40100,311000,532000,165000,19800,102000000,6616500000,6157800000
+delivery,sidewalk_cargo_robot_at_least_10kg,cabless,39000,224000,406000,12800,1600,12300000,499200000,358400000
+delivery,local_road_dedicated_parcel_vehicle,cabless,12800,92500,185000,51500,5300,30400000,659200000,490250000
+delivery,retained_cab_local_van_automation_kit,retained,16500,137000,248000,29400,3800,17400000,485100000,520600000
+mining,mine_loading_and_feed_vehicle,cabless,2500,17100,34600,918000,75800,167000000,2295000000,1296180000
+mining,mine_site_haulage_cabless_truck,cabless,3650,25600,41800,1790000,161000,242000000,6533500000,4121600000
+mining,retained_cab_mine_braking_and_automation_kit,retained,4800,34100,70600,298000,44600,84000000,1430400000,1520860000
+shared,qualified_site_and_work_output_evidence,shared,2200,8200,16500,238000,114000,12100000,523600000,934800000

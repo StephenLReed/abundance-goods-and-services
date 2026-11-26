@@ -1,0 +1,6 @@
+sector,service,output_unit,us_site_ceiling,later_global_ex_site_ceiling,setup_fee,annual_capacity_fee,unit_price,productive_outputs_per_site_at_normal_use,annual_us_gross_contract_ceiling
+farming,orchard_and_field_contract,productive_machine_hour,4200,8400,68000,25000,132,2419,1446093600
+construction,defined_heavy_site_work_contract,productive_machine_hour,3900,7250,137000,51000,179,2702,2085166200
+freight,terminal_container_move_contract,verified_load_move,1800,3730,194000,91000,37,81972,5623135200
+delivery,public_address_delivery_contract,completed_paid_delivery,5800,9300,10900,5900,6.8,30799,1248932560
+mining,mine_loading_and_haulage_contract,verified_aggregate_material_tonne,430,1060,440000,254000,1.97,1284792,1197567303

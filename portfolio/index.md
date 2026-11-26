@@ -171,7 +171,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-117](../dossiers/E-117-event-air-taxi-and-cargo-transfer/README.md) | event air taxi and separate cargo | B | Design complete |
 | [E-118](../dossiers/E-118-driverless-ground-transport-and-driving-instruction/README.md) | driverless ground travel and novice instruction | A | Design complete |
 | [E-119](../dossiers/E-119-quiet-electric-vehicle-sound/README.md) | quiet EVs and exterior safety sound | B | Design complete |
-| [E-120](../dossiers/E-120-cabless-work-machines/README.md) | cab-free work machines | A | Scaffolded |
+| [E-120](../dossiers/E-120-cabless-work-machines/README.md) | cab-free work machines | A | Design complete |
 | [E-121](../dossiers/E-121-overnight-sleeper-pods/README.md) | regional overnight sleeper pods | B | Scaffolded |
 | [E-122](../dossiers/E-122-large-yacht-without-onboard-crew/README.md) | large yachts without onboard crew | A | Scaffolded |
 | [E-123](../dossiers/E-123-remote-yacht-bridge/README.md) | remote large-yacht bridge | B | Scaffolded |
