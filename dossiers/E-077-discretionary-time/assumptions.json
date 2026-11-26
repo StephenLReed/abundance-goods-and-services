@@ -1,0 +1,64 @@
+{
+  "age_weights": {"25_to_54": 0.75924, "55_to_64": 0.24076},
+  "later_age_weights": {"25_to_54": 0.749, "55_to_64": 0.251},
+  "planning_adults": 175000000,
+  "shadow_labor_value_per_hour": 40,
+  "fixture_adults": 4000,
+  "reference": {"broad_leisure": 266.39, "broad_leisure_2024": 264.82, "work": 250.5, "household": 118, "work_travel": 18.9, "tv": 133.4},
+  "scenarios": {
+    "base": {
+      "work_access": 0.14, "protected_work_hours": 2.0, "pay_protected": 0.76,
+      "home_access": 0.11, "gross_home_hours": 2.6, "oversight_hours": 0.65,
+      "interest_access": 0.15, "passive_to_selected": 2.0,
+      "work_uses": [0.18,0.30,0.034,0.05], "home_uses": [0.19,0.31,0.14,0.06],
+      "wanted_timing": 0.70, "linked_availability": 0.96, "earnings_mix": 0.018
+    },
+    "central": {
+      "work_access": 0.37, "protected_work_hours": 3.4, "pay_protected": 0.81,
+      "home_access": 0.32, "gross_home_hours": 4.05, "oversight_hours": 0.85,
+      "interest_access": 0.33, "passive_to_selected": 5.0,
+      "work_uses": [0.24,0.37,0.047,0.06], "home_uses": [0.25,0.33,0.14,0.08],
+      "wanted_timing": 0.79, "linked_availability": 0.96, "earnings_mix": 0.036
+    },
+    "depicted_high": {
+      "work_access": 0.68, "goal_broad_leisure_gain": 35, "pay_protected": 0.94,
+      "home_access": 0.70, "gross_home_hours": 5.55, "oversight_hours": 0.95,
+      "interest_access": 0.58, "passive_to_selected": 8.0,
+      "work_uses": [0.28,0.41,0.069,0.08], "home_uses": [0.31,0.31,0.16,0.08],
+      "wanted_timing": 0.90, "linked_availability": 0.96, "earnings_mix": 0.062
+    },
+    "high_passive_conversion": {"inherit": "depicted_high", "work_uses": [0.035,0.655,0.01,0.02], "home_uses": [0.03,0.59,0.03,0.025], "interest_access": 0.13, "passive_to_selected": 1.0},
+    "high_missing_context": {"inherit": "depicted_high", "unresolved_context_minutes": 16},
+    "high_missing_linkage": {"inherit": "depicted_high", "linked_availability": 0.55},
+    "high_robotics_delay": {"inherit": "depicted_high", "home_access": 0.27, "gross_home_hours": 3.4, "oversight_hours": 1.05},
+    "high_home_rebound": {"inherit": "depicted_high", "oversight_hours": 2.65},
+    "labor_displacement": {"inherit": "depicted_high", "work_access": 0.44, "protected_work_hours": 12.0, "pay_protected": 0.26, "home_access": 0.30, "work_uses": [0.06,0.32,0.027,0.014], "wanted_timing": 0.38, "earnings_mix": -0.09, "job_search_fraction": 0.24},
+    "high_income_guard_loss": {"inherit": "depicted_high", "earnings_mix": -0.14, "pay_protected": 0.30}
+  },
+  "public": {
+    "first_year": 2032, "years": 10, "discount": 0.04, "reserve": 0.10,
+    "plans": {
+      "base_regional": {"scenario": "base", "public_work_share": 0.08, "public_home_share": 0.19, "interest_share": 0.13, "monitoring": 92000000, "startup": 390000000, "robot_year": 2039, "funding_2036": 3200000000},
+      "central_coordination": {"scenario": "central", "public_work_share": 0.14, "public_home_share": 0.24, "interest_share": 0.18, "monitoring": 160000000, "startup": 860000000, "robot_year": 2037, "funding_2036": 14500000000},
+      "depicted_high_network": {"scenario": "depicted_high", "public_work_share": 0.20, "public_home_share": 0.25, "interest_share": 0.19, "monitoring": 285000000, "startup": 2800000000, "robot_year": 2035, "funding_2036": 38000000000},
+      "high_delayed_robotics": {"inherit": "depicted_high_network", "scenario": "high_robotics_delay", "robot_year": 2043},
+      "high_staffed_equivalent": {"inherit": "depicted_high_network", "robot_year": 2043},
+      "high_funding_stress": {"inherit": "depicted_high_network", "funding_2036": 27000000000},
+      "measurement_only": {"inherit": "base_regional", "scenario": null, "monitoring": 47000000, "startup": 88000000, "robot_year": 2043, "funding_2036": 50000000}
+    },
+    "annual_employer_credit": 1390, "annual_interest_seat_support": 244,
+    "robot_home_support_annual": 360, "staff_home_support_annual": 760
+  },
+  "vendor": {
+    "term": {"first_year": 2032, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+    "offer": {"us_tam": 10300, "us_sam": 3400, "export_sam": 5100, "annual_us_fee": 108000, "export_price_fraction": 0.80, "annual_account_cost": 32500,"acquisition_and_onboarding_cost": 42000,"first_year_fixed_opex": 3650000,"fixed_opex_annual_growth": 0.085,"initial_investment": 7300000,"ongoing_capex_per_active_account": 4200,"central_us_new": [10,22,40,69,104,138,170,208,245,282],"export_open_year": 4,"export_new_fraction_of_us": 0.30,"robot_dependent_new_account_fraction": 0.13},
+    "high_target": 410,
+    "cases": {
+      "base": {"churn": 0.15, "price_multiplier": 0.93, "cost_multiplier": 1.09, "new_account_multiplier": 0.60},
+      "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+      "depicted_high": {"churn": 0.07, "price_multiplier": 0.94, "cost_multiplier": 0.95, "new_account_multiplier": 1.0},
+      "downside": {"churn": 0.19, "price_multiplier": 0.81, "cost_multiplier": 1.21, "new_account_multiplier": 0.39},
+      "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.07, "new_account_multiplier": 1.0}
+    }
+  }
+}
