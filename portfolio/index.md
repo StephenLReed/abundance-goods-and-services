@@ -102,7 +102,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-063](../dossiers/E-063-inheritance-transfer-decline/README.md) | inheritance transfer decline | B | Design complete |
 | [E-064](../dossiers/E-064-universal-federal-monthly-stipend/README.md) | universal federal monthly stipend | A | Design complete |
 | [E-065](../dossiers/E-065-output-indexed-share-and-purchasing-power/README.md) | output-indexed Share and real buying power | A | Design complete |
-| [E-066](../dossiers/E-066-free-in-kind-baseline/README.md) | free in-kind baseline | A | Scaffolded |
+| [E-066](../dossiers/E-066-free-in-kind-baseline/README.md) | free in-kind baseline | A | Design complete |
 | [E-067](../dossiers/E-067-spendable-share/README.md) | spendable Share | B | Scaffolded |
 | [E-068](../dossiers/E-068-fair-use-reservations/README.md) | public fair-use reservations | A | Scaffolded |
 | [E-069](../dossiers/E-069-contribution-dividend/README.md) | contribution dividend | B | Scaffolded |

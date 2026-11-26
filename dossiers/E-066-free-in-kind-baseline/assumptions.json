@@ -1,0 +1,64 @@
+{
+  "regions": {
+    "New England": 15000000, "Middle Atlantic": 43000000, "East North Central": 49000000,
+    "West North Central": 22000000, "South Atlantic": 67000000, "East South Central": 20000000,
+    "West South Central": 42000000, "Mountain": 24000000, "Pacific": 44800000,
+    "Puerto Rico": 2870000, "United States Virgin Islands": 85000,
+    "Guam": 155000, "Northern Mariana Islands": 45000, "American Samoa": 45000
+  },
+  "territories": ["Puerto Rico", "United States Virgin Islands", "Guam", "Northern Mariana Islands", "American Samoa"],
+  "modules": ["food", "housing", "mobility", "primary_care"],
+  "original_households": 135000000,
+  "rollout_cases": [
+    "targeted_base", "targeted_central", "bounded_exact", "substitution_two_core", "substitution_all_four",
+    "depicted_high", "high_marginals_only", "uneven_divisions", "rotating_access",
+    "lapsed_funding", "excluded_territory", "territorial_access_gap"
+  ],
+  "costing": {
+    "first_year": 2032, "years": 10, "discount": 0.04, "operating_reserve_fraction": 0.12,
+    "reserve_applies_to_cash_opex_fraction": 0.44,
+    "aircraft_lifecycle_annual_replacement": 0.055,
+    "housing_owned_annual_replacement": 0.008,
+    "units": {
+      "food_monthly_existing_delivery": 237, "food_monthly_robot_delivery": 214,
+      "housing_monthly_leased_and_utilities": 1250, "owned_housing_monthly_operations": 480,
+      "housing_unit_development": 190000, "housing_unit_development_labor_fraction": 0.25,
+      "aircraft_capital": 2400000, "aircraft_seats_per_leg_mean": 3.0,
+      "air_turns_per_day": 10, "air_operating_days": 300, "air_ready_fraction": 0.85,
+      "air_leg_cost_per_passenger": 48, "aircraft_per_station_equivalent": 13,
+      "station_capital_per_equivalent": 6400000, "station_annual_opex": 580000,
+      "ground_leg_cost_per_passenger": 7.5,
+      "machine_assessment_unit": 99, "clinician_assessment_unit": 176, "machine_care_escalation_fraction": 0.12,
+      "escalated_human_hours": 0.5, "escalation_cost_hourly": 118, "care_fixed_access_per_covered_year": 31
+    },
+    "plans": {
+      "targeted_base": {"access_case": "targeted_base", "food_utilization": 0.70, "housing_request": 0.041, "air_utilization": 0, "ground": false, "visits": 0.91, "machine": false, "new_housing_share": 0.10, "setup_cash": 3900000000, "funding_2036": 64000000000, "robot_year": 2039, "cost_multiplier": 1.08},
+      "targeted_central": {"access_case": "targeted_central", "food_utilization": 0.70, "housing_request": 0.055, "air_utilization": 0, "ground": false, "visits": 0.98, "machine": false, "new_housing_share": 0.15, "setup_cash": 11000000000, "funding_2036": 103000000000, "robot_year": 2038, "cost_multiplier": 1.00},
+      "bounded_four_services": {"access_case": "bounded_exact", "food_utilization": 0.71, "housing_request": 0.08, "air_utilization": 0.075, "ground": false, "visits": 1.05, "machine": true, "new_housing_share": 0.21, "setup_cash": 16400000000, "funding_2036": 132000000000, "robot_year": 2037, "cost_multiplier": 1.0},
+      "two_core_zero_price": {"access_case": "substitution_two_core", "food_utilization": 0.71, "housing_request": 0.070, "air_utilization": 0, "ground": false, "visits": 0, "machine": false, "new_housing_share": 0.20, "setup_cash": 18000000000, "funding_2036": 335000000000, "robot_year": 2037, "cost_multiplier": 1.0},
+      "ground_and_clinician_substitution": {"access_case": "substitution_all_four", "food_utilization": 0.71, "housing_request": 0.075, "air_utilization": 0.18, "ground": true, "visits": 1.0, "machine": false, "new_housing_share": 0.22, "setup_cash": 25800000000, "funding_2036": 551000000000, "robot_year": 2037, "cost_multiplier": 1.0},
+      "depicted_high": {"access_case": "depicted_high", "food_utilization": 0.72, "housing_request": 0.10, "air_utilization": 0.10, "ground": false, "visits": 1.10, "machine": true, "new_housing_share": 0.30, "setup_cash": 36600000000, "funding_2036": 695000000000, "dedicated_health_maximum": 6800000000, "robot_year": 2035, "cost_multiplier": 1.0, "installed_before_october_2035": true},
+      "high_robotics_delay": {"inherit": "depicted_high", "robot_year": 2042},
+      "high_air_slots_surge": {"inherit": "depicted_high", "air_utilization": 0.50},
+      "high_construction_and_input_stress": {"inherit": "depicted_high", "cost_multiplier": 1.19, "funding_2036": 625000000000, "dedicated_health_maximum": 0}
+    }
+  },
+  "commissioning": {
+    "years": [2032, 2033, 2034, 2035],
+    "hypothesized_fleet_delivery_per_year": [2500, 11500, 27000, 46500],
+    "hypothesized_housing_new_supply_per_year": [160000, 420000, 830000, 1300000],
+    "fleet_required_before_opening_fraction": 1.0, "housing_reserve_fraction": 0.08
+  },
+  "vendor": {
+    "term": {"first_year": 2032, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+    "offer": {"us_tam": 4100, "us_sam": 1100, "export_sam": 3900, "annual_us_fee": 335000, "export_price_fraction": 0.81, "annual_account_cost": 108000, "acquisition_and_onboarding_cost": 174000, "first_year_fixed_opex": 4800000, "fixed_opex_annual_growth": 0.085, "initial_investment": 9800000, "ongoing_capex_per_active_account": 9200, "central_us_new": [8, 17, 31, 50, 72, 101, 120, 140, 161, 180], "export_open_year": 4, "export_new_fraction_of_us": 0.42, "robot_dependent_new_account_fraction": 0.095},
+    "high_target": 315,
+    "cases": {
+      "base": {"churn": 0.14, "price_multiplier": 0.92, "cost_multiplier": 1.10, "new_account_multiplier": 0.56},
+      "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+      "depicted_high": {"churn": 0.075, "price_multiplier": 0.91, "cost_multiplier": 0.96, "new_account_multiplier": 1.0},
+      "downside": {"churn": 0.19, "price_multiplier": 0.8, "cost_multiplier": 1.23, "new_account_multiplier": 0.39},
+      "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.06, "new_account_multiplier": 1.0}
+    }
+  }
+}

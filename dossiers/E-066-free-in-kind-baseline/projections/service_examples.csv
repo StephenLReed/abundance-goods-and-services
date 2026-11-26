@@ -1,0 +1,16 @@
+module,fixture,mandatory_charge_dollars,real_actionable_offer,correct_service_function,observed_quantity_distance_or_days,illustrative_compare_threshold,qualifies
+food,basket_available,0,True,True,100,100,True
+food,mandatory_handling_charge,7,True,True,100,100,False
+food,stockout_restricts_quantity,0,True,True,74,100,False
+housing,suitable_move_offer_day_90,0,True,True,90,90,True
+housing,suitable_move_offer_day_91,0,True,True,91,90,False
+housing,voucher_with_no_available_dwelling,0,False,True,84,90,False
+housing,existing_home_paid_privately,640,True,True,0,90,False
+mobility,useful_round_trip_with_connection,0,True,True,49,50,True
+mobility,round_trip_exceeds_distance_limit,0,True,True,51,50,False
+mobility,expired_weather_cancellation_no_recovery,0,False,True,36,50,False
+mobility,aircraft_capacity_privately_reserved,0,False,True,42,50,False
+primary_care,machine_assesses_and_licensed_escalation,0,True,True,4,7,True
+primary_care,software_books_only,0,True,False,2,7,False
+primary_care,required_point_of_care_fee,20,True,True,1,7,False
+primary_care,no_timely_routine_followup,0,True,True,15,7,False

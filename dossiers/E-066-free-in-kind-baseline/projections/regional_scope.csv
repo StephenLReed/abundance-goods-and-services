@@ -1,0 +1,169 @@
+case,region,territory,original_population,food,housing,mobility,primary_care,lowest_month_joint,continuous_same_person_joint,marginal_lower,marginal_upper,two_exact_core_functions_linked
+targeted_base,New England,False,15000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,Middle Atlantic,False,43000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,East North Central,False,49000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,West North Central,False,22000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,South Atlantic,False,67000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,East South Central,False,20000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,West South Central,False,42000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,Mountain,False,24000000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,Pacific,False,44800000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,Puerto Rico,True,2870000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,United States Virgin Islands,True,85000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,Guam,True,155000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,Northern Mariana Islands,True,45000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_base,American Samoa,True,45000,0.125,0.072,0.0,0.115,0.0,0.0,0,0.0,0.072
+targeted_central,New England,False,15000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,Middle Atlantic,False,43000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,East North Central,False,49000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,West North Central,False,22000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,South Atlantic,False,67000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,East South Central,False,20000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,West South Central,False,42000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,Mountain,False,24000000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,Pacific,False,44800000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,Puerto Rico,True,2870000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,United States Virgin Islands,True,85000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,Guam,True,155000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,Northern Mariana Islands,True,45000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+targeted_central,American Samoa,True,45000,0.18,0.11,0.0,0.165,0.0,0.0,0,0.0,0.11
+bounded_exact,New England,False,15000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,Middle Atlantic,False,43000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,East North Central,False,49000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,West North Central,False,22000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,South Atlantic,False,67000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,East South Central,False,20000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,West South Central,False,42000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,Mountain,False,24000000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,Pacific,False,44800000,0.205,0.14,0.14,0.205,0.14,0.14,0,0.14,0.14
+bounded_exact,Puerto Rico,True,2870000,0.205,0.018,0.018,0.205,0.018,0.018,0,0.018,0.018
+bounded_exact,United States Virgin Islands,True,85000,0.205,0.018,0.018,0.205,0.018,0.018,0,0.018,0.018
+bounded_exact,Guam,True,155000,0.205,0.018,0.018,0.205,0.018,0.018,0,0.018,0.018
+bounded_exact,Northern Mariana Islands,True,45000,0.205,0.018,0.018,0.205,0.018,0.018,0,0.018,0.018
+bounded_exact,American Samoa,True,45000,0.205,0.018,0.018,0.205,0.018,0.018,0,0.018,0.018
+substitution_two_core,New England,False,15000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,Middle Atlantic,False,43000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,East North Central,False,49000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,West North Central,False,22000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,South Atlantic,False,67000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,East South Central,False,20000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,West South Central,False,42000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,Mountain,False,24000000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,Pacific,False,44800000,0.55,0.55,0.0,0.0,0.0,0.0,0,0.0,0.55
+substitution_two_core,Puerto Rico,True,2870000,0.4,0.4,0.0,0.0,0.0,0.0,0,0.0,0.4
+substitution_two_core,United States Virgin Islands,True,85000,0.4,0.4,0.0,0.0,0.0,0.0,0,0.0,0.4
+substitution_two_core,Guam,True,155000,0.4,0.4,0.0,0.0,0.0,0.0,0,0.0,0.4
+substitution_two_core,Northern Mariana Islands,True,45000,0.4,0.4,0.0,0.0,0.0,0.0,0,0.0,0.4
+substitution_two_core,American Samoa,True,45000,0.4,0.4,0.0,0.0,0.0,0.0,0,0.0,0.4
+substitution_all_four,New England,False,15000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,Middle Atlantic,False,43000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,East North Central,False,49000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,West North Central,False,22000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,South Atlantic,False,67000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,East South Central,False,20000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,West South Central,False,42000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,Mountain,False,24000000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,Pacific,False,44800000,0.934,0.935,0.935,0.936,0.87,0.87,0.74,0.934,0.891
+substitution_all_four,Puerto Rico,True,2870000,0.814,0.815,0.815,0.816,0.63,0.63,0.26,0.814,0.691
+substitution_all_four,United States Virgin Islands,True,85000,0.814,0.815,0.815,0.816,0.63,0.63,0.26,0.814,0.691
+substitution_all_four,Guam,True,155000,0.814,0.815,0.815,0.816,0.63,0.63,0.26,0.814,0.691
+substitution_all_four,Northern Mariana Islands,True,45000,0.814,0.815,0.815,0.816,0.63,0.63,0.26,0.814,0.691
+substitution_all_four,American Samoa,True,45000,0.814,0.815,0.815,0.816,0.63,0.63,0.26,0.814,0.691
+depicted_high,New England,False,15000000,0.947,0.948,0.947,0.948,0.895,0.895,0.79,0.947,0.912
+depicted_high,Middle Atlantic,False,43000000,0.946,0.946,0.946,0.946,0.892,0.892,0.784,0.946,0.91
+depicted_high,East North Central,False,49000000,0.936,0.936,0.936,0.936,0.872,0.872,0.744,0.936,0.893
+depicted_high,West North Central,False,22000000,0.946,0.947,0.947,0.948,0.894,0.894,0.788,0.946,0.911
+depicted_high,South Atlantic,False,67000000,0.94,0.94,0.94,0.94,0.88,0.88,0.76,0.94,0.9
+depicted_high,East South Central,False,20000000,0.934,0.934,0.934,0.934,0.868,0.868,0.736,0.934,0.89
+depicted_high,West South Central,False,42000000,0.94,0.941,0.94,0.941,0.881,0.881,0.762,0.94,0.901
+depicted_high,Mountain,False,24000000,0.949,0.95,0.95,0.951,0.9,0.9,0.8,0.949,0.916
+depicted_high,Pacific,False,44800000,0.943,0.944,0.944,0.945,0.888,0.888,0.776,0.943,0.906
+depicted_high,Puerto Rico,True,2870000,0.91,0.91,0.91,0.91,0.82,0.82,0.64,0.91,0.85
+depicted_high,United States Virgin Islands,True,85000,0.87,0.87,0.87,0.87,0.74,0.74,0.48,0.87,0.783
+depicted_high,Guam,True,155000,0.85,0.85,0.85,0.85,0.7,0.7,0.4,0.85,0.75
+depicted_high,Northern Mariana Islands,True,45000,0.82,0.82,0.82,0.82,0.64,0.64,0.28,0.82,0.7
+depicted_high,American Samoa,True,45000,0.78,0.78,0.78,0.78,0.56,0.56,0.12,0.78,0.633
+high_marginals_only,New England,False,15000000,0.947,0.948,0.947,0.948,,,0.79,0.947,
+high_marginals_only,Middle Atlantic,False,43000000,0.946,0.946,0.946,0.946,,,0.784,0.946,
+high_marginals_only,East North Central,False,49000000,0.936,0.936,0.936,0.936,,,0.744,0.936,
+high_marginals_only,West North Central,False,22000000,0.946,0.947,0.947,0.948,,,0.788,0.946,
+high_marginals_only,South Atlantic,False,67000000,0.94,0.94,0.94,0.94,,,0.76,0.94,
+high_marginals_only,East South Central,False,20000000,0.934,0.934,0.934,0.934,,,0.736,0.934,
+high_marginals_only,West South Central,False,42000000,0.94,0.941,0.94,0.941,,,0.762,0.94,
+high_marginals_only,Mountain,False,24000000,0.949,0.95,0.95,0.951,,,0.8,0.949,
+high_marginals_only,Pacific,False,44800000,0.943,0.944,0.944,0.945,,,0.776,0.943,
+high_marginals_only,Puerto Rico,True,2870000,0.91,0.91,0.91,0.91,,,0.64,0.91,
+high_marginals_only,United States Virgin Islands,True,85000,0.87,0.87,0.87,0.87,,,0.48,0.87,
+high_marginals_only,Guam,True,155000,0.85,0.85,0.85,0.85,,,0.4,0.85,
+high_marginals_only,Northern Mariana Islands,True,45000,0.82,0.82,0.82,0.82,,,0.28,0.82,
+high_marginals_only,American Samoa,True,45000,0.78,0.78,0.78,0.78,,,0.12,0.78,
+uneven_divisions,New England,False,15000000,0.947,0.948,0.947,0.948,0.895,0.895,0.79,0.947,0.912
+uneven_divisions,Middle Atlantic,False,43000000,0.946,0.946,0.946,0.946,0.892,0.892,0.784,0.946,0.91
+uneven_divisions,East North Central,False,49000000,0.936,0.936,0.936,0.936,0.872,0.872,0.744,0.936,0.893
+uneven_divisions,West North Central,False,22000000,0.946,0.947,0.947,0.948,0.894,0.894,0.788,0.946,0.911
+uneven_divisions,South Atlantic,False,67000000,0.94,0.94,0.94,0.94,0.88,0.88,0.76,0.94,0.9
+uneven_divisions,East South Central,False,20000000,0.934,0.934,0.934,0.934,0.868,0.868,0.736,0.934,0.89
+uneven_divisions,West South Central,False,42000000,0.94,0.941,0.94,0.941,0.881,0.881,0.762,0.94,0.901
+uneven_divisions,Mountain,False,24000000,0.709,0.71,0.71,0.711,0.42,0.42,0,0.709,0.516
+uneven_divisions,Pacific,False,44800000,0.943,0.944,0.944,0.945,0.888,0.888,0.776,0.943,0.906
+uneven_divisions,Puerto Rico,True,2870000,0.91,0.91,0.91,0.91,0.82,0.82,0.64,0.91,0.85
+uneven_divisions,United States Virgin Islands,True,85000,0.87,0.87,0.87,0.87,0.74,0.74,0.48,0.87,0.783
+uneven_divisions,Guam,True,155000,0.85,0.85,0.85,0.85,0.7,0.7,0.4,0.85,0.75
+uneven_divisions,Northern Mariana Islands,True,45000,0.82,0.82,0.82,0.82,0.64,0.64,0.28,0.82,0.7
+uneven_divisions,American Samoa,True,45000,0.78,0.78,0.78,0.78,0.56,0.56,0.12,0.78,0.633
+rotating_access,New England,False,15000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,Middle Atlantic,False,43000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,East North Central,False,49000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,West North Central,False,22000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,South Atlantic,False,67000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,East South Central,False,20000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,West South Central,False,42000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,Mountain,False,24000000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,Pacific,False,44800000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,Puerto Rico,True,2870000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,United States Virgin Islands,True,85000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,Guam,True,155000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,Northern Mariana Islands,True,45000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+rotating_access,American Samoa,True,45000,1.0,1.0,0.04,1.0,0.92,0.04,0.04,0.04,1.0
+lapsed_funding,New England,False,15000000,0.947,0.948,0.947,0.948,0.895,0.895,0.79,0.947,0.912
+lapsed_funding,Middle Atlantic,False,43000000,0.946,0.946,0.946,0.946,0.892,0.892,0.784,0.946,0.91
+lapsed_funding,East North Central,False,49000000,0.936,0.936,0.936,0.936,0.872,0.872,0.744,0.936,0.893
+lapsed_funding,West North Central,False,22000000,0.946,0.947,0.947,0.948,0.894,0.894,0.788,0.946,0.911
+lapsed_funding,South Atlantic,False,67000000,0.94,0.94,0.94,0.94,0.88,0.88,0.76,0.94,0.9
+lapsed_funding,East South Central,False,20000000,0.934,0.934,0.934,0.934,0.868,0.868,0.736,0.934,0.89
+lapsed_funding,West South Central,False,42000000,0.94,0.941,0.94,0.941,0.881,0.881,0.762,0.94,0.901
+lapsed_funding,Mountain,False,24000000,0.949,0.95,0.95,0.951,0.9,0.9,0.8,0.949,0.916
+lapsed_funding,Pacific,False,44800000,0.943,0.944,0.944,0.945,0.888,0.888,0.776,0.943,0.906
+lapsed_funding,Puerto Rico,True,2870000,0.91,0.91,0.91,0.91,0.82,0.82,0.64,0.91,0.85
+lapsed_funding,United States Virgin Islands,True,85000,0.87,0.87,0.87,0.87,0.74,0.74,0.48,0.87,0.783
+lapsed_funding,Guam,True,155000,0.85,0.85,0.85,0.85,0.7,0.7,0.4,0.85,0.75
+lapsed_funding,Northern Mariana Islands,True,45000,0.82,0.82,0.82,0.82,0.64,0.64,0.28,0.82,0.7
+lapsed_funding,American Samoa,True,45000,0.78,0.78,0.78,0.78,0.56,0.56,0.12,0.78,0.633
+excluded_territory,New England,False,15000000,0.947,0.948,0.947,0.948,0.895,0.895,0.79,0.947,0.912
+excluded_territory,Middle Atlantic,False,43000000,0.946,0.946,0.946,0.946,0.892,0.892,0.784,0.946,0.91
+excluded_territory,East North Central,False,49000000,0.936,0.936,0.936,0.936,0.872,0.872,0.744,0.936,0.893
+excluded_territory,West North Central,False,22000000,0.946,0.947,0.947,0.948,0.894,0.894,0.788,0.946,0.911
+excluded_territory,South Atlantic,False,67000000,0.94,0.94,0.94,0.94,0.88,0.88,0.76,0.94,0.9
+excluded_territory,East South Central,False,20000000,0.934,0.934,0.934,0.934,0.868,0.868,0.736,0.934,0.89
+excluded_territory,West South Central,False,42000000,0.94,0.941,0.94,0.941,0.881,0.881,0.762,0.94,0.901
+excluded_territory,Mountain,False,24000000,0.949,0.95,0.95,0.951,0.9,0.9,0.8,0.949,0.916
+excluded_territory,Pacific,False,44800000,0.943,0.944,0.944,0.945,0.888,0.888,0.776,0.943,0.906
+excluded_territory,Puerto Rico,True,2870000,0.91,0.91,0.91,0.91,0.82,0.82,0.64,0.91,0.85
+excluded_territory,United States Virgin Islands,True,85000,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0
+excluded_territory,Guam,True,155000,0.85,0.85,0.85,0.85,0.7,0.7,0.4,0.85,0.75
+excluded_territory,Northern Mariana Islands,True,45000,0.82,0.82,0.82,0.82,0.64,0.64,0.28,0.82,0.7
+excluded_territory,American Samoa,True,45000,0.78,0.78,0.78,0.78,0.56,0.56,0.12,0.78,0.633
+territorial_access_gap,New England,False,15000000,0.947,0.948,0.947,0.948,0.895,0.895,0.79,0.947,0.912
+territorial_access_gap,Middle Atlantic,False,43000000,0.946,0.946,0.946,0.946,0.892,0.892,0.784,0.946,0.91
+territorial_access_gap,East North Central,False,49000000,0.936,0.936,0.936,0.936,0.872,0.872,0.744,0.936,0.893
+territorial_access_gap,West North Central,False,22000000,0.946,0.947,0.947,0.948,0.894,0.894,0.788,0.946,0.911
+territorial_access_gap,South Atlantic,False,67000000,0.94,0.94,0.94,0.94,0.88,0.88,0.76,0.94,0.9
+territorial_access_gap,East South Central,False,20000000,0.934,0.934,0.934,0.934,0.868,0.868,0.736,0.934,0.89
+territorial_access_gap,West South Central,False,42000000,0.94,0.941,0.94,0.941,0.881,0.881,0.762,0.94,0.901
+territorial_access_gap,Mountain,False,24000000,0.949,0.95,0.95,0.951,0.9,0.9,0.8,0.949,0.916
+territorial_access_gap,Pacific,False,44800000,0.943,0.944,0.944,0.945,0.888,0.888,0.776,0.943,0.906
+territorial_access_gap,Puerto Rico,True,2870000,0.91,0.91,0.91,0.91,0.82,0.82,0.64,0.91,0.85
+territorial_access_gap,United States Virgin Islands,True,85000,0.87,0.87,0.87,0.87,0.74,0.74,0.48,0.87,0.783
+territorial_access_gap,Guam,True,155000,0.85,0.85,0.85,0.85,0.7,0.7,0.4,0.85,0.75
+territorial_access_gap,Northern Mariana Islands,True,45000,0.82,0.82,0.82,0.82,0.64,0.64,0.28,0.82,0.7
+territorial_access_gap,American Samoa,True,45000,0.67,0.67,0.67,0.67,0.34,0.34,0,0.67,0.45
