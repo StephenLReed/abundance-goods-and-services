@@ -1,0 +1,10 @@
+scenario,synthetic_cases,dedicated_staff_slots,synthetic_deadline_normalized_ticks,within_the_original_window,abstract_clock_model_no_clinical_timing_guidance
+steady,120,2,12,120,True
+steady,120,4,12,120,True
+steady,120,6,12,120,True
+same_count_four_bursts,120,2,12,4,True
+same_count_four_bursts,120,4,12,32,True
+same_count_four_bursts,120,6,12,48,True
+poor_rural_access,120,2,12,2,True
+poor_rural_access,120,4,12,16,True
+poor_rural_access,120,6,12,24,True

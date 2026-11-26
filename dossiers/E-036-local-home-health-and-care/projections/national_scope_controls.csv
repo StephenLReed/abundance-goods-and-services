@@ -1,0 +1,9 @@
+fixture,strict,raw_local,passes_expected_behavior
+original_plan_and_two_weeks,True,True,True
+later_hold_after_two_eligible_visits,True,True,True
+both_claims_same_week,False,False,True
+different_service_contracts,False,False,True
+no_active_plan_at_original_start,False,False,True
+third_party_referral_unconfirmed,False,False,True
+approved_narrow_summary,False,True,True
+home_raw_appears_in_external_chart,False,False,True

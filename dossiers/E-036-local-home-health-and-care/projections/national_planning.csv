@@ -1,0 +1,4 @@
+case,adult_projection,treatment_proxy_adults,all_eligible_active_original_plan_adults,qualified_clinical_channel,covered_and_accepting_given_channel,timely_required_episodes_given_covered,raw_local_with_approved_exceptions_given_success,same_strict_qualifies_given_raw_local,raw_local_and_summary_share_including_strict,raw_local_verified_patients,strict_share,strict_verified_patients
+base,274220238,66971163,12054809,0.28,0.32,0.38,0.82,0.25,0.02791936,336563,0.00697984,84141
+central,274220238,66971163,12054809,0.43,0.46,0.48,0.89,0.4,0.08450016,1018633,0.03380006,407453
+high,274220238,66971163,12054809,0.96,0.94,0.93,0.99,0.9,0.83083968,10015614,0.74775571,9014052

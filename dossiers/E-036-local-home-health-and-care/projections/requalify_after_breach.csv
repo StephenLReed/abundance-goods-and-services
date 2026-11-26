@@ -1,0 +1,9 @@
+prior_interval_retained_as_failed,independent_correction,new_full_days,all_original_families_reinvolved,may_requalify_if_all_criteria_pass
+True,False,89,False,False
+True,False,89,True,False
+True,True,89,False,False
+True,True,89,True,False
+True,False,90,False,False
+True,False,90,True,False
+True,True,90,False,False
+True,True,90,True,True

@@ -1,0 +1,6 @@
+offer,unit,u_s_tam,u_s_sam,export_sam,projected_fee_for_a_qualified_quarter,modeled_direct_service_per_quarter,one_time_setup,contracted_rn_hours_per_quarter,contracted_prescriber_hours_per_quarter,contracted_specialist_hours_per_quarter
+strict_physically_local_care,covered active patient course,12054809,5700000,5400000,1720,1227.7,245,5.4,0.9,0.5
+local_raw_with_bounded_summary,covered active patient course,12054809,8000000,6500000,980,618.4,184,2.4,0.58,0.23
+managed_remote_monitoring,covered active patient course,12054809,9700000,9150000,548,364.8,118,1.5,0.38,0.15
+clinician_visits_external_chart,covered active patient course,12054809,7400000,5850000,1320,937.15,190,4.0,0.85,0.38
+adjacent_clinical_custody_verification,provider agreement per quarter,165000,74000,69000,9200,3820,16100,0,0,0

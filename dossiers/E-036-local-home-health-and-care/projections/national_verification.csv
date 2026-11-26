@@ -1,0 +1,13 @@
+scenario,measured_path,original_active_plan_adults,usable_audits,self_reports_yes_when_reached,weighted_proven_share,weighted_unresolved,lower_95_one_sided,upper_95_one_sided,national_10_percent
+base,raw_local_authorized_summary,4096,2488,0.06324793,0.03174911,0.02857076,0.02576057,0.06778083,below
+base,strict_local,4096,2488,0.06324793,0.01040222,0.02857076,0.00714249,0.04497489,below
+central,raw_local_authorized_summary,4096,2523,0.11958312,0.08591961,0.0260181,0.07856046,0.12093426,unresolved
+central,strict_local,4096,2523,0.11958312,0.03519412,0.0260181,0.02971646,0.06875502,below
+canon_high,raw_local_authorized_summary,4096,2799,0.8001326,0.81266369,0.0185095,0.80278404,0.84026821,passed
+canon_high,strict_local,4096,2799,0.8001326,0.73691435,0.0185095,0.72511183,0.76522201,passed
+near_margin,raw_local_authorized_summary,4096,2539,0.24859385,0.21690011,0.04512253,0.20578854,0.27270196,passed
+near_margin,strict_local,4096,2539,0.24859385,0.10737749,0.04512253,0.09953052,0.16208028,unresolved
+custody_access_missing,raw_local_authorized_summary,4096,1479,0.3253573,0.16769064,0.44696251,0.15504178,0.62975388,passed
+custody_access_missing,strict_local,4096,1479,0.3253573,0.09397582,0.44696251,0.08294317,0.55389574,unresolved
+accounts_overstate_linked_care,raw_local_authorized_summary,4096,2715,0.51908213,0.08307425,0.02716091,0.07564793,0.11792028,unresolved
+accounts_overstate_linked_care,strict_local,4096,2715,0.51908213,0.02960378,0.02716091,0.02532895,0.06255835,below

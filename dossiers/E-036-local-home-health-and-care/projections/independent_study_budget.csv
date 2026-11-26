@@ -1,0 +1,10 @@
+phase,work,units,cost_per,cash_cost
+clinical,"trial registration, reference standard, monitoring board",1,370000,370000
+clinical,independent original enrollment and follow-up support,5632,410,2309120
+clinical,blinded source outcome and rescue review,5100,210,1071000
+clinical,"independent on-premises privacy, throughput and recovery audits",16,46500,744000
+clinical,"statistics, appropriate consent and publication custody",1,615000,615000
+national,eligible patient frame draw and privacy protection,18000,85,1530000
+national,independent original in-home or supervised audits,6900,280,1932000
+national,"rural sampling, accessibility, translations and recontact",1,530000,530000
+national,external review and settlement through September 2038,1,730000,730000

@@ -1,0 +1,13 @@
+offer,case,incremental_unassigned_staff_reserve_fee_fraction,incremental_2036_standby_cash,ten_year_npv_after_incremental_standby
+strict_physically_local_care,central,0.1,13405950,595958621
+strict_physically_local_care,central,0.3,40217850,486985679
+strict_physically_local_care,central,1.0,134059500,105580381
+strict_physically_local_care,high,0.1,325278498,2709097183
+strict_physically_local_care,high,0.3,975835495,123645396
+strict_physically_local_care,high,1.0,3252784985,-8925435860
+local_raw_with_bounded_summary,central,0.1,1265880,489908183
+local_raw_with_bounded_summary,central,0.3,3797640,462763099
+local_raw_with_bounded_summary,central,1.0,12658800,367755303
+local_raw_with_bounded_summary,high,0.1,237752238,2428209875
+local_raw_with_bounded_summary,high,0.3,713256714,877132043
+local_raw_with_bounded_summary,high,1.0,2377522380,-4551640368

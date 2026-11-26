@@ -1,0 +1,413 @@
+{
+  "start_year": 2028,
+  "settles_on": 2036,
+  "adult_anchor": 274220238,
+  "hypertension_prevalence_anchor": 0.477,
+  "treated_fraction_within_hypertension": 0.512,
+  "active_outpatient_titration_plan_assumption": 0.18,
+  "eligible_plan_sensitivity": [
+    0.12,
+    0.18,
+    0.24
+  ],
+  "national": {
+    "base": [
+      0.28,
+      0.32,
+      0.38,
+      0.82,
+      0.25
+    ],
+    "central": [
+      0.43,
+      0.46,
+      0.48,
+      0.89,
+      0.4
+    ],
+    "high": [
+      0.96,
+      0.94,
+      0.93,
+      0.99,
+      0.9
+    ]
+  },
+  "staff_hourly_loaded_cost": {
+    "rn": 78,
+    "prescriber": 135,
+    "specialist": 230
+  },
+  "annual_productive_hours_per_fte": 1500,
+  "term": {
+    "years_after_launch": 10,
+    "annual_discount": 0.12,
+    "quarters_per_year": 4,
+    "working_cash_fraction_of_annualized_coverage_receipts": 0.075,
+    "annual_growth_fixed": 0.053
+  },
+  "offers": {
+    "strict_physically_local_care": {
+      "paid_unit": "covered active patient course",
+      "us_tam": "active_plan",
+      "us_sam": 5700000,
+      "launchable_export_sam": 5400000,
+      "cash_fee_per_covered_quarter": 1720,
+      "nonstaff_direct_cost_per_quarter": 570,
+      "first_install_cost": 245,
+      "upfront_investment": 48000000,
+      "full_first_year_fixed_opex": 24700000,
+      "contracted_staff_hours_per_quarter": {
+        "rn": 5.4,
+        "prescriber": 0.9,
+        "specialist": 0.5
+      },
+      "annual_new_us_requests_central": [
+        1800,
+        8400,
+        23000,
+        56000,
+        105000,
+        181000,
+        267000,
+        420000,
+        535000,
+        660000
+      ],
+      "launch_year": {
+        "base": 2032,
+        "central": 2031,
+        "high": 2030,
+        "capacity_and_payment_downside": 2033,
+        "robotics_delay": 2031
+      },
+      "high_active_target": 1950000,
+      "annual_conventional_install_limit": 460000,
+      "annual_qualified_robotics_install_limit": 5100000,
+      "fraction_of_setup_cost_physically_automatable": 0.27,
+      "export_fee_factor": 0.74,
+      "export_fraction_of_us_new_requests": 0.18,
+      "export_delay_years": 4,
+      "quarterly_retention": 0.57,
+      "reserved_staff_us_and_export_2036_central": {
+        "rn": 3500,
+        "prescriber": 690,
+        "specialist": 255
+      },
+      "reserved_staff_us_and_export_2036_depicted": {
+        "rn": 41400,
+        "prescriber": 6850,
+        "specialist": 3900
+      }
+    },
+    "local_raw_with_bounded_summary": {
+      "paid_unit": "covered active patient course",
+      "us_tam": "active_plan",
+      "us_sam": 8000000,
+      "launchable_export_sam": 6500000,
+      "cash_fee_per_covered_quarter": 980,
+      "nonstaff_direct_cost_per_quarter": 300,
+      "first_install_cost": 184,
+      "upfront_investment": 37000000,
+      "full_first_year_fixed_opex": 20800000,
+      "contracted_staff_hours_per_quarter": {
+        "rn": 2.4,
+        "prescriber": 0.58,
+        "specialist": 0.23
+      },
+      "annual_new_us_requests_central": [
+        3500,
+        11400,
+        29800,
+        75000,
+        132000,
+        220000,
+        350000,
+        510000,
+        650000,
+        765000
+      ],
+      "launch_year": {
+        "base": 2030,
+        "central": 2029,
+        "high": 2029,
+        "capacity_and_payment_downside": 2032,
+        "robotics_delay": 2029
+      },
+      "high_active_target": 2140000,
+      "annual_conventional_install_limit": 610000,
+      "annual_qualified_robotics_install_limit": 5650000,
+      "fraction_of_setup_cost_physically_automatable": 0.24,
+      "export_fee_factor": 0.74,
+      "export_fraction_of_us_new_requests": 0.18,
+      "export_delay_years": 4,
+      "quarterly_retention": 0.57,
+      "reserved_staff_us_and_export_2036_central": {
+        "rn": 1850,
+        "prescriber": 490,
+        "specialist": 175
+      },
+      "reserved_staff_us_and_export_2036_depicted": {
+        "rn": 22700,
+        "prescriber": 5350,
+        "specialist": 2400
+      }
+    },
+    "managed_remote_monitoring": {
+      "paid_unit": "covered active patient course",
+      "us_tam": "active_plan",
+      "us_sam": 9700000,
+      "launchable_export_sam": 9150000,
+      "cash_fee_per_covered_quarter": 548,
+      "nonstaff_direct_cost_per_quarter": 162,
+      "first_install_cost": 118,
+      "upfront_investment": 26500000,
+      "full_first_year_fixed_opex": 15000000,
+      "contracted_staff_hours_per_quarter": {
+        "rn": 1.5,
+        "prescriber": 0.38,
+        "specialist": 0.15
+      },
+      "annual_new_us_requests_central": [
+        5900,
+        18500,
+        54000,
+        112000,
+        201000,
+        330000,
+        495000,
+        640000,
+        790000,
+        940000
+      ],
+      "launch_year": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "capacity_and_payment_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_active_target": 3100000,
+      "annual_conventional_install_limit": 1100000,
+      "annual_qualified_robotics_install_limit": 7300000,
+      "fraction_of_setup_cost_physically_automatable": 0.16,
+      "export_fee_factor": 0.74,
+      "export_fraction_of_us_new_requests": 0.18,
+      "export_delay_years": 4,
+      "quarterly_retention": 0.57,
+      "reserved_staff_us_and_export_2036_central": {
+        "rn": 2100,
+        "prescriber": 550,
+        "specialist": 225
+      },
+      "reserved_staff_us_and_export_2036_depicted": {
+        "rn": 20500,
+        "prescriber": 5300,
+        "specialist": 2075
+      }
+    },
+    "clinician_visits_external_chart": {
+      "paid_unit": "covered active patient course",
+      "us_tam": "active_plan",
+      "us_sam": 7400000,
+      "launchable_export_sam": 5850000,
+      "cash_fee_per_covered_quarter": 1320,
+      "nonstaff_direct_cost_per_quarter": 423,
+      "first_install_cost": 190,
+      "upfront_investment": 31000000,
+      "full_first_year_fixed_opex": 19500000,
+      "contracted_staff_hours_per_quarter": {
+        "rn": 4.0,
+        "prescriber": 0.85,
+        "specialist": 0.38
+      },
+      "annual_new_us_requests_central": [
+        1800,
+        7600,
+        19200,
+        42000,
+        92500,
+        160000,
+        246000,
+        383000,
+        500000,
+        620000
+      ],
+      "launch_year": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "capacity_and_payment_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_active_target": 1250000,
+      "annual_conventional_install_limit": 510000,
+      "annual_qualified_robotics_install_limit": 3280000,
+      "fraction_of_setup_cost_physically_automatable": 0.2,
+      "export_fee_factor": 0.74,
+      "export_fraction_of_us_new_requests": 0.18,
+      "export_delay_years": 4,
+      "quarterly_retention": 0.57,
+      "reserved_staff_us_and_export_2036_central": {
+        "rn": 2390,
+        "prescriber": 510,
+        "specialist": 237
+      },
+      "reserved_staff_us_and_export_2036_depicted": {
+        "rn": 16400,
+        "prescriber": 3600,
+        "specialist": 1680
+      }
+    },
+    "adjacent_clinical_custody_verification": {
+      "paid_unit": "provider agreement per quarter",
+      "us_tam": 165000,
+      "us_sam": 74000,
+      "launchable_export_sam": 69000,
+      "cash_fee_per_covered_quarter": 9200,
+      "nonstaff_direct_cost_per_quarter": 3820,
+      "first_install_cost": 16100,
+      "upfront_investment": 18400000,
+      "full_first_year_fixed_opex": 11500000,
+      "contracted_staff_hours_per_quarter": {
+        "rn": 0,
+        "prescriber": 0,
+        "specialist": 0
+      },
+      "annual_new_us_requests_central": [
+        90,
+        230,
+        530,
+        950,
+        1300,
+        1800,
+        2380,
+        3200,
+        3900,
+        4500
+      ],
+      "launch_year": {
+        "base": 2029,
+        "central": 2029,
+        "high": 2029,
+        "capacity_and_payment_downside": 2030,
+        "robotics_delay": 2029
+      },
+      "high_active_target": 28500,
+      "annual_conventional_install_limit": 4160,
+      "annual_qualified_robotics_install_limit": 18900,
+      "fraction_of_setup_cost_physically_automatable": 0.07,
+      "export_fee_factor": 0.74,
+      "export_fraction_of_us_new_requests": 0.18,
+      "export_delay_years": 4,
+      "quarterly_retention": 0.972,
+      "reserved_staff_us_and_export_2036_central": {},
+      "reserved_staff_us_and_export_2036_depicted": {}
+    }
+  },
+  "cases": {
+    "base": {
+      "new_multiplier": 0.53,
+      "retention_factor": 0.96,
+      "cost_multiplier": 1.1,
+      "price_multiplier": 0.94,
+      "robotics_ready": 2036,
+      "staff_capacity_factor": 0.74
+    },
+    "central": {
+      "new_multiplier": 1.0,
+      "retention_factor": 1.0,
+      "cost_multiplier": 1.0,
+      "price_multiplier": 1.0,
+      "robotics_ready": 2033,
+      "staff_capacity_factor": 1.0
+    },
+    "high": {
+      "new_multiplier": 1.0,
+      "retention_factor": 1.02,
+      "cost_multiplier": 1.02,
+      "price_multiplier": 0.95,
+      "robotics_ready": 2031,
+      "staff_capacity_factor": 1.18
+    },
+    "capacity_and_payment_downside": {
+      "new_multiplier": 0.56,
+      "retention_factor": 0.88,
+      "cost_multiplier": 1.23,
+      "price_multiplier": 0.86,
+      "robotics_ready": 2036,
+      "staff_capacity_factor": 0.62
+    },
+    "robotics_delay": {
+      "new_multiplier": 0.89,
+      "retention_factor": 0.98,
+      "cost_multiplier": 1.07,
+      "price_multiplier": 1.0,
+      "robotics_ready": 2041,
+      "staff_capacity_factor": 0.88
+    }
+  },
+  "public": {
+    "eligible_supported_pool": 3600000,
+    "quarterly_fee_substitute": 1586,
+    "new_service_setup_cost": 269,
+    "fixed_annual_program_cost": 25900000,
+    "initial_program_preparation": 38900000,
+    "annual_original_first_invites": [
+      5000,
+      15800,
+      41000,
+      67000,
+      117000,
+      186000,
+      253000,
+      332000,
+      421000,
+      532000
+    ],
+    "first_offers_annual_human_capacity": 415000,
+    "first_offers_annual_qualified_robotic_capacity": 2450000,
+    "case": {
+      "base": [
+        2032,
+        0.55,
+        0.56,
+        0.54,
+        1.1,
+        0.55
+      ],
+      "central": [
+        2030,
+        1.0,
+        0.6,
+        0.69,
+        1.0,
+        0.45
+      ],
+      "high": [
+        2029,
+        2.2,
+        0.63,
+        0.85,
+        1.02,
+        0.31
+      ],
+      "capacity_and_payment_downside": [
+        2032,
+        0.6,
+        0.53,
+        0.49,
+        1.27,
+        0.64
+      ],
+      "robotics_delay": [
+        2030,
+        0.86,
+        0.58,
+        0.64,
+        1.12,
+        0.47
+      ]
+    }
+  }
+}
