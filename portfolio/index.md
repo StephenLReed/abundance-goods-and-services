@@ -138,7 +138,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-094](../dossiers/E-094-residual-illness-reversal-risks/README.md) | residual illness and reversal risks | B | Design complete |
 | [E-095](../dossiers/E-095-home-machine-primary-care/README.md) | home machine primary care | B | Design complete |
 | [E-096](../dossiers/E-096-mobile-clinical-care-and-air-transfer/README.md) | clinical mobile units and rapid air | B | Design complete |
-| [E-097](../dossiers/E-097-exercise-machine-coaching-and-spotting/README.md) | machine-assisted exercise | B | Scaffolded |
+| [E-097](../dossiers/E-097-exercise-machine-coaching-and-spotting/README.md) | machine-assisted exercise | B | Design complete |
 | [E-098](../dossiers/E-098-managed-appearance/README.md) | intentional appearance management | B | Scaffolded |
 
 ## Energy, terrestrial compute and capital

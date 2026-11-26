@@ -1,0 +1,5 @@
+case,point_share,drawn_completed_adults,design_effect,effective_n,lower_95,upper_95,point_strict_majority,confidence_interval_clears_half
+central,0.072,12500,2,6250,0.065851,0.078675,False,False
+depicted_high,0.53,12500,2,6250,0.517612,0.542352,True,True
+borderline_nominal_majority,0.504,12500,2,6250,0.491606,0.516389,True,False
+exactly_half,0.5,12500,2,6250,0.487608,0.512392,False,False

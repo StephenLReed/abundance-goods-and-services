@@ -1,0 +1,75 @@
+{
+  "term": {"first_year": 2028, "years": 10, "discount": 0.12, "working_capital": 0.085,
+    "midyear_install_fraction": 0.58, "midyear_retirement_fraction": 0.50, "international_price_fraction": 0.86},
+  "population_groups": {
+    "metro_core": 82000000, "suburban": 98000000, "small_metro_and_rural": 62000000,
+    "adults_with_access_barriers": 28000000
+  },
+  "adoption": {
+    "base": {
+      "schedule": [36000000, 37000000, 20000000, 7000000], "adaptive": [12000000, 12000000, 6000000, 2000000],
+      "spot": [3200000, 3000000, 1500000, 400000], "free": [50000, 55000, 30000, 15000],
+      "passive_only": [4200000, 4100000, 2250000, 650000], "passive_both": [800000, 700000, 500000, 100000],
+      "four_share": 0.23, "home_share": 0.35, "home_adults": 1.16, "home_repeat": 0.69,
+      "shared_hours": 45, "shared_use": 0.57, "shared_peak": 0.80, "set_minutes": 32, "rack_minutes": 35,
+      "shared_site_capacity": 6, "funded_share": 0.13, "participant_funding": 92, "buyer_site_cost": 58000,
+      "deployment": [0.025,0.060,0.12,0.22,0.36,0.52,0.69,0.85,1,1.10],
+      "startup_multiplier": 0.62, "unit_cost_multiplier": 1.05, "robot_year": 2035, "exports": 0.20
+    },
+    "central": {
+      "schedule": [38000000, 43000000, 22000000, 8000000], "adaptive": [19800000, 21600000, 10900000, 3700000],
+      "spot": [7410000, 7290000, 3740000, 1000000], "free": [450000, 610000, 260000, 80000],
+      "passive_only": [10000000, 11000000, 5800000, 2000000], "passive_both": [2100000, 2200000, 1300000, 700000],
+      "four_share": 0.27, "home_share": 0.43, "home_adults": 1.31, "home_repeat": 0.74,
+      "shared_hours": 49, "shared_use": 0.66, "shared_peak": 0.82, "set_minutes": 27, "rack_minutes": 31,
+      "shared_site_capacity": 8, "funded_share": 0.20, "participant_funding": 96, "buyer_site_cost": 49000,
+      "deployment": [0.014,0.038,0.080,0.154,0.262,0.418,0.605,0.805,1,1.14],
+      "startup_multiplier": 1, "unit_cost_multiplier": 1, "robot_year": 2034, "exports": 0.24
+    },
+    "high": {
+      "schedule": [57000000, 62000000, 35000000, 15000000], "adaptive": [54000000, 57000000, 31000000, 13000000],
+      "spot": [50200000, 52700000, 28800000, 11400000], "free": [2600000, 2400000, 1500000, 300000],
+      "passive_only": [3500000, 2800000, 1700000, 1000000], "passive_both": [30000000, 31000000, 18000000, 8000000],
+      "four_share": 0.38, "home_share": 0.45, "home_adults": 1.55, "home_repeat": 0.85,
+      "shared_hours": 50, "shared_use": 0.74, "shared_peak": 0.85, "set_minutes": 25, "rack_minutes": 29,
+      "shared_site_capacity": 8, "funded_share": 0.32, "participant_funding": 100, "buyer_site_cost": 39000,
+      "deployment": [0.006,0.017,0.040,0.095,0.19,0.35,0.60,0.81,1,1.17],
+      "startup_multiplier": 2.60, "unit_cost_multiplier": 0.94, "robot_year": 2032, "exports": 0.20
+    }
+  },
+  "assets": {
+    "home": {"us_tam": 76000000, "foreign_sam": 94000000, "us_sam": 55000000,
+      "price": [2190,1790,1290], "annual_service": 132, "paid_fraction": 0.45, "service_cost": 38,
+      "retirement": 0.052, "integrated_cost_floor": 496, "learnable_cost": 530, "reference_cumulative": 100000,
+      "learning_ratio": 0.86, "max_robots_saving": 85, "install_fulfill_warranty": 261,
+      "startup": 140000000, "line_block": 250000, "new_block_capex": 42500000, "line_ops": 2730000,
+      "annual_fixed": 51000000, "annual_sales_limit": [1400000,4400000,18000000]},
+    "shared": {"us_tam": 2450000, "foreign_sam": 2800000, "us_sam": 1600000,
+      "price": [6390,5490,4190], "annual_service": 510, "paid_fraction": 0.93, "service_cost": 229,
+      "retirement": 0.061, "integrated_cost_floor": 1840, "learnable_cost": 1475, "reference_cumulative": 12000,
+      "learning_ratio": 0.87, "max_robots_saving": 180, "install_fulfill_warranty": 700,
+      "startup": 62000000, "line_block": 15000, "new_block_capex": 17800000, "line_ops": 1550000,
+      "annual_fixed": 18400000, "annual_sales_limit": [74000,190000,620000]},
+    "rack": {"us_tam": 285000, "foreign_sam": 220000, "us_sam": 150000,
+      "price": [13100,10900,8990], "annual_service": 890, "paid_fraction": 0.86, "service_cost": 415,
+      "retirement": 0.062, "integrated_cost_floor": 3090, "learnable_cost": 3580, "reference_cumulative": 4000,
+      "learning_ratio": 0.88, "max_robots_saving": 260, "install_fulfill_warranty": 1110,
+      "startup": 38000000, "line_block": 2600, "new_block_capex": 6100000, "line_ops": 570000,
+      "annual_fixed": 8300000, "annual_sales_limit": [4500,14000,48000]}
+  },
+  "adjacent": {
+    "term": {"first_year": 2028, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.085},
+    "offer": {"us_tam": 68000, "us_sam": 32500, "export_sam": 62000, "annual_us_fee": 7300,
+      "export_price_fraction": 0.84, "annual_account_cost": 1830, "acquisition_and_onboarding_cost": 4150,
+      "first_year_fixed_opex": 3900000, "fixed_opex_annual_growth": 0.12, "initial_investment": 10800000,
+      "ongoing_capex_per_active_account": 380, "central_us_new": [140,280,480,710,1100,1540,2130,2840,3500,4110],
+      "export_open_year": 4, "export_new_fraction_of_us": 0.28, "robot_dependent_new_account_fraction": 0.03},
+    "cases": {
+      "base": {"churn": 0.17, "price_multiplier": 0.90, "cost_multiplier": 1.13, "new_account_multiplier": 0.57},
+      "central": {"churn": 0.116, "price_multiplier": 1, "cost_multiplier": 1, "new_account_multiplier": 1},
+      "high": {"churn": 0.087, "price_multiplier": 0.87, "cost_multiplier": 0.93, "new_account_multiplier": 2.05},
+      "downside": {"churn": 0.23, "price_multiplier": 0.81, "cost_multiplier": 1.21, "new_account_multiplier": 0.43},
+      "robotics_delay": {"churn": 0.12, "price_multiplier": 1, "cost_multiplier": 1.018, "new_account_multiplier": 1}
+    }
+  }
+}

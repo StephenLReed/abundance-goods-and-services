@@ -1,0 +1,14 @@
+# E-097 · Consullo Seed AI objectives
+
+| Stage | Objective and independent acceptance evidence |
+|---|---|
+| 1 · Register a valid time-and-use study | Preregister the 12 sampled weeks, national adult denominator, diary calibration, validation sample and nonresponse analysis. Demonstrate episode-level reconciliation and consent. Test sampled, unplanned, incomplete, duplicated, 49/71-minute and wrong-week episodes. |
+| 2 · Verify useful adaptive coaching | In multiple exercise classes test independent cue utility, appropriateness, response and subgroup outcomes versus trained raters. Demonstrate timing and personalization from measured motion or effort during active exercise. Define allowable quality and accessibility uncertainty before looking at results. |
+| 3 · Qualify a controlled load path | Release a bounded resistance mode for a stated family of tasks, sites and users. Confirm safe behavior, failover, independent local operation, appropriate timing and stability in a required test matrix. Verify protective state throughout scored sets. Compare like task exposure to trained or passive spotting. |
+| 4 · Pilot home and shared service | Operate both in at least two geographic and demographic settings. Independently measure repeat use, simultaneous high-demand access, discontinuation, cycle exposure, accessibility, field failure and funded costs. Require observed conversion above the intended program's underwriting threshold before purchasing wider rollout. |
+| 5 · Resolve the separate advanced movement gate | In a fixture-based independently observed release show support, stop, clearance and controlled recovery of an independently moving load under the relevant adverse conditions. Retain passive protection in scope. Resolve paid demand and facility capital for it separately. |
+| 6 · Reconcile national reach and alternative access | Validate same-person, same-week schedule, coach and spotter overlap. Publish three and four-session versions, active reach at 10%, 25% and strictly above 50%, independent free-load reach and equivalent-frequency human or passive reach. Examine conservative uncertainty and distribution as well as the point estimate. |
+| 7 · Fund a repeatable rollout | Compare finance and staffing with field service and automated assembly. Verify 25-minute protected bookings when underwriting the high, readiness of the July installed stock, production slots and funded access. Rerun distance, household drop-off and peak disruption assumptions against measured populations. |
+| 8 · Publish resolution | Freeze actual 2036 cases and qualified evidence through September 2038. Publish protocol, independent release, missingness and population and safety uncertainty. Resolve the source scenario without requiring outcomes unavailable in its defined horizon. |
+
+Run the synthetic scope and economics replays before funding field trials. Adoption and revenue need executed agreements and qualified independent evidence.

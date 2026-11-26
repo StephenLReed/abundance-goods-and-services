@@ -1,0 +1,6 @@
+case,mass_kg,entry_speed_m_s,unsupported_travel_m,stopping_travel_m,time_to_first_support_ms,kinetic_energy_at_support_j,ideal_mean_upward_force_n
+lighter_stall,50,0,0.1,0.08,142.784,49.05,1103.62
+reference_drop,100,0,0.1,0.08,142.784,98.1,2207.25
+moving_load,100,1,0.1,0.08,73.501,148.1,2832.25
+short_stop_stroke,100,1,0.1,0.03,73.501,148.1,5917.67
+heavier_moving_load,180,1,0.1,0.06,73.501,266.58,6208.8

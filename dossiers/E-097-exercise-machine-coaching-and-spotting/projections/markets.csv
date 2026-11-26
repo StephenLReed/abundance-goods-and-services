@@ -1,0 +1,5 @@
+embodiment,measurement,us_units_tam,us_units_sam,foreign_units_sam,us_unit_price,export_price,us_tam_value,us_sam_value,foreign_sam_value
+home,installed_slots_not_annual,76000000,55000000,94000000,1790,1539.4,136040000000,98450000000,144703600000
+shared,installed_slots_not_annual,2450000,1600000,2800000,5490,4721.4,13450500000,8784000000,13219920000
+rack,installed_slots_not_annual,285000,150000,220000,10900,9374.0,3106500000,1635000000,2062280000
+adjacent_coach_and_access,annual_site_contracts,68000,32500,62000,7300,6132.0,496400000,237250000,380184000

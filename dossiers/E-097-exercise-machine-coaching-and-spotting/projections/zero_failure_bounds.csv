@@ -1,0 +1,6 @@
+independent_representative_trials,observed_failures,one_sided_95_percent_upper_failures_per_million
+1000,0,2991.249545
+10000,0,299.52836
+100000,0,29.956874
+3000000,0,0.998577
+30000000,0,0.099858
