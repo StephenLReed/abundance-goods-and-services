@@ -1,0 +1,16 @@
+case,candidate_capacity_multiple,verified_accessible_offers,offer_divisions,access_gate,initial_values_refusals,confirmed_unique_refusals,refusal_count_gate,community_divisions,first_poll,first_poll_lower95,second_poll,second_poll_lower95,independent_unprompted,recognition,recognition_at_one_percent,recognition_at_ten_percent,overlap_audit_invites,overlap_audit_replies,overlap_audit_yes,national_overlap_lower,national_overlap_upper,overlap_gate,full_event,recognized_movement_without_access_gate
+base,0.64,0,0,False,0,0,False,2,0.028,0.022448,0.033,0.026971,True,below,False,False,0,0,0,0,1,unresolved,below,False
+central,1.0,8334,4,False,1208,588,False,4,0.059,0.050772,0.06,0.051756,True,passes,True,False,380,277,94,0.180184,0.61714,unresolved,below,True
+depicted_high,1.11,16003,6,True,3361,1923,True,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,530,477,229,0.356866,0.610474,passes,passes,False
+high_with_late_evidence,1.11,7929,6,False,1666,616,False,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,530,477,229,0.356866,0.610474,passes,below,True
+high_with_biomarker_only,1.11,0,0,False,0,0,False,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,0,0,0,0,1,unresolved,below,True
+high_without_affordability_topups,1.11,7343,6,False,1542,882,False,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,530,477,229,0.356866,0.610474,passes,below,True
+high_unusable_slots,1.11,8170,6,False,1715,980,False,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,530,477,229,0.356866,0.610474,passes,below,True
+high_after_refusal_cutoff,1.11,16095,6,True,3380,0,False,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,0,0,0,0,1,unresolved,below,False
+high_as_nonuse_proxy,1.11,16003,6,True,0,0,False,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,0,0,0,0,1,unresolved,below,False
+high_with_one_prompted_poll,1.11,16003,6,True,3361,1923,True,6,0.066,0.057289,0.063,0.054549,False,unresolved,False,False,530,477,229,0.356866,0.610474,passes,unresolved,False
+high_with_weak_second_poll,1.11,16003,6,True,3361,1923,True,6,0.087,0.077007,0.057,0.048969,True,unresolved,True,False,530,477,229,0.356866,0.610474,passes,unresolved,False
+high_with_unlinked_identity,1.11,16003,6,True,3361,1923,True,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,530,329,158,0.12815,0.86,unresolved,unresolved,False
+high_with_concentrated_offers,1.11,16003,2,False,3361,1923,True,6,0.066,0.057289,0.063,0.054549,True,passes,True,False,530,477,229,0.356866,0.610474,passes,below,True
+high_with_thin_community,1.11,16003,6,True,3361,1923,True,2,0.066,0.057289,0.063,0.054549,True,below,False,False,530,477,229,0.356866,0.610474,passes,below,False
+high_without_recognition,1.11,16003,6,True,3361,1923,True,6,0.035,0.028738,0.039,0.03241,True,below,True,False,530,477,229,0.356866,0.610474,passes,below,False

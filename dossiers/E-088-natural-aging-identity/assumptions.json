@@ -1,0 +1,60 @@
+{
+  "first_year": 2031,
+  "annual_candidate_slots": [0, 0, 500, 3100, 5150, 8100, 10500, 13100, 15700, 18100],
+  "quarter_weights": [0.24, 0.24, 0.26, 0.26],
+  "income_strata": [[0,0.02],[24000,0.16],[42000,0.19],[60000,0.20],[90000,0.19],[128000,0.14],[170000,0.10]],
+  "first_window_year": 2034,
+  "last_window_year": 2036,
+  "thresholds": {"offers":10000,"divisions":3,"confirmed":1000,"motive_overlap":0.25,"recognition":0.05},
+  "high_targets": {"offers":16000,"recognition":[0.066,0.063]},
+  "base_premise": {
+    "slot_multiple":1.0,"clinical_ready":"2034-07-01","clinical_gate":true,
+    "clear_slot_share":0.86,"complete_unique_share":0.95,"unsubsidized_cost":745,"subsidy_reach":0.45,
+    "initial_values_decline":0.145,"verified_independent_after_six_months":0.68,
+    "accepted_and_starts":0.62,"offer_divisions":4,"community_divisions":4,
+    "poll_rates":[0.059,0.060],"independent_unprompted":true,
+    "overlap_population_coverage":0.88,"overlap_response":0.73,"overlap_yes_among_respondents":0.34,"overlap_audit_n":380
+  },
+  "cases": {
+    "base":{"slot_multiple":0.64,"clinical_ready":"2037-01-01","community_divisions":2,"poll_rates":[0.028,0.033]},
+    "central":{},
+    "depicted_high":{"slot_multiple":null,"clinical_ready":"2034-01-01","clear_slot_share":0.96,"complete_unique_share":0.98,
+      "subsidy_reach":0.89,"initial_values_decline":0.21,"verified_independent_after_six_months":0.77,
+      "accepted_and_starts":0.61,"offer_divisions":6,"community_divisions":6,
+      "overlap_population_coverage":0.92,"overlap_response":0.90,"overlap_yes_among_respondents":0.48,"overlap_audit_n":530},
+    "high_with_late_evidence":{"inherit":"depicted_high","clinical_ready":"2036-01-01"},
+    "high_with_biomarker_only":{"inherit":"depicted_high","clinical_gate":false},
+    "high_without_affordability_topups":{"inherit":"depicted_high","subsidy_reach":0},
+    "high_unusable_slots":{"inherit":"depicted_high","clear_slot_share":0.49},
+    "high_after_refusal_cutoff":{"inherit":"depicted_high","clinical_ready":"2036-07-01","end_loaded_multiple":2.03},
+    "high_as_nonuse_proxy":{"inherit":"depicted_high","initial_values_decline":0.0},
+    "high_with_one_prompted_poll":{"inherit":"depicted_high","independent_unprompted":false},
+    "high_with_weak_second_poll":{"inherit":"depicted_high","poll_rates":[0.087,0.057]},
+    "high_with_unlinked_identity":{"inherit":"depicted_high","overlap_population_coverage":0.49,"overlap_response":0.62},
+    "high_with_concentrated_offers":{"inherit":"depicted_high","offer_divisions":2},
+    "high_with_thin_community":{"inherit":"depicted_high","community_divisions":2},
+    "high_without_recognition":{"inherit":"depicted_high","poll_rates":[0.035,0.039]}
+  },
+  "polls":[{"n":3500,"design_effect":1.28},{"n":3800,"design_effect":1.37}],
+  "public": {
+    "discount":0.04,"clinical_offer_cost":84,"independent_followup_cost":138,
+    "community_cost_per_division":126000,"sample_interview_cost":41,"startup":540000,
+    "central_fixed":228000,"staffed_per_eligible_offer":26,"automated_per_eligible_offer":17,
+    "first_automated_year":2037,"high_first_automated_year":2035,
+    "2036_authority":{"base":670000,"central":2850000,"depicted_high":3800000,"high_staffed":3800000,"high_cost":3200000,"advocacy_only":900000}
+  },
+  "vendor":{
+    "term":{"first_year":2031,"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.10},
+    "offer":{"us_tam":1100,"us_sam":420,"export_sam":760,"annual_us_fee":72000,"export_price_fraction":0.82,"annual_account_cost":24000,"acquisition_and_onboarding_cost":43000,
+      "first_year_fixed_opex":1260000,"fixed_opex_annual_growth":0.06,"initial_investment":2850000,"ongoing_capex_per_active_account":2700,
+      "central_us_new":[4,7,12,19,28,38,47,51,54,56],"export_open_year":4,"export_new_fraction_of_us":0.23,
+      "robot_dependent_new_account_fraction":0.04},
+    "cases":{
+      "base":{"churn":0.17,"price_multiplier":0.93,"cost_multiplier":1.09,"new_account_multiplier":0.56},
+      "central":{"churn":0.10,"price_multiplier":1.0,"cost_multiplier":1.0,"new_account_multiplier":1.0},
+      "depicted_high":{"churn":0.08,"price_multiplier":0.97,"cost_multiplier":0.96,"new_account_multiplier":1.6},
+      "downside":{"churn":0.22,"price_multiplier":0.84,"cost_multiplier":1.17,"new_account_multiplier":0.39},
+      "robotics_delay":{"churn":0.10,"price_multiplier":1.0,"cost_multiplier":1.035,"new_account_multiplier":1.0}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# E-088 · Consullo Seed AI objectives
+
+| Stage | Objective and independent acceptance evidence |
+|---|---|
+| 1 · Qualify clinical basis | Assemble a dated registry of published endpoints, comparator and independent confirmation for each age-directed care option. Require the prescribed patient-relevant effects and 24-month evidence before a given offer can qualify. Demonstrate exclusion of biomarker-only and single-disease cases. |
+| 2 · Verify available choices | Reconcile distinct residents, facility scheduling and complete personal charge quotes, including coverage, access and travel. Test zero income, both cap branches, inaccessible appointments, duplicated offers and missing evidence. Audit the original relevant period and three Census divisions. |
+| 3 · Validate voluntary support | At staffed sites measure understanding, requested follow-up, independence of the decision and continuation of ordinary care. Ensure service is available regardless of public identity and that person-selected contacts are observed. |
+| 4 · Verify decisions and time | Trace a distinct person from a lawful qualifying offer to an explicit values-based prior refusal, independent affirmation six months later and, where mixed motives exist, a documented answer absent the barrier. Exclude cost-only refusal, acceptance then discontinuation and post-June initial decisions from the scored cohort. |
+| 5 · Verify visibility and overlap | Commission two independent weighted national samples with open, unprompted questions, preregistered scoring and independent coders. Collect evidence of community activity and mutual recognition in three divisions. Link to a voluntary representative overlap estimate with uncertainty and a conservative 25% lower bound. |
+| 6 · Reconcile rollout and finance | Independently certify slot and affordability cash commitments, early offer flow, funding and usable support. For the high stress-test 16,000 verified offers and the $3.84m all-uptake exposure in 2036, alongside separately authorized clinical delivery. Compare staffed and qualified automated ancillary activity against the same availability and quality gates. |
+| 7 · Score and improve | Publish through September 2038 the access, refusal, recognition, overlap and conjunction results with limits and 1% and 10% recognition alternatives. Preserve an independent movement-only result and open privacy-safe pathways for people to reconsider. Keep care operations and research follow-up independently auditable. |
+
+Prove the gate logic with synthetic records before accepting authorized live observations. Handle evidence gaps through review and interval bounds. Count only claims supported by the appropriate custodian and the original time and population frame.
