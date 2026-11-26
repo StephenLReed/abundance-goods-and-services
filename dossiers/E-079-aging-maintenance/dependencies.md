@@ -1,0 +1,12 @@
+# E-079 · Dependencies and wider applications
+
+| Dependency | What warrants reliance |
+|---|---|
+| [E-037 general AI evidence](../E-037-broad-superintelligence/README.md) and [E-040 bounded coordination](../E-040-coordinated-specialist-persona/README.md) | Independent improvements in actual trial planning, recruitment, documentation and quality. Protected human oversight and intact elapsed observation. Organize trial and vendor plans where earlier readiness is missing. |
+| [E-084 clinical biological age](../E-084-clinical-biological-age/README.md) and regulatory clinical functions | Independently validate endpoint reliability and outcome relevance in defined populations. Age clocks or exploratory function proxies can aid research while clinical endpoints independently determine the verdict. |
+| [E-093 clinical wearable privacy](../E-093-wearable-reading-privacy/README.md) and [E-095 home machine primary care](../E-095-home-machine-primary-care/README.md) | Consent, scope, reproducible home testing and accepted clinician referrals. Use in-person and staffed care when unqualified. Preserve linkage, missingness and operations during downtime. |
+| [E-066 essential provision](../E-066-free-in-kind-baseline/README.md), [E-076 public funding and inequality](../E-076-inequality-and-public-provision/README.md) and [E-299 free care](../E-299-free-care-and-human-waits/README.md) | Fund selected people and comprehensive actual delivery, including uninsured, with 90-day availability and monitoring. Resolve observed financial and infrastructure shortfalls before assigning scale. |
+| Licensed clinical supply, testing and trial networks | Product and lot evidence, independent operators, controlled function and surveillance, factual harms and authorized procurement and insurance. Qualify signed intensive and brief service routes separately. |
+| Staffed physical work and qualified robotics | Before crediting field support savings, measure reliability, service access and time at the same quality. Maintain a staffed option and distinguish higher cost from fewer active sites. |
+
+The same endpoint ledger and scheduling, authority and claims interfaces are reusable for disease-specific preventive care, age-related rehabilitation, adverse-event registries, rural access, longitudinal research and post-treatment follow-up. The E-080 reversal design uses similar evidence custody and longitudinal follow-up, with new endpoints for restoration and an independent clinical delivery scale.

@@ -1,0 +1,90 @@
+{
+  "reference_month": "2036-09",
+  "census_proxy_50_to_79": 113400000,
+  "domains": ["mobility","cognition","cardiopulmonary","independent_physiology"],
+  "event_classes": ["major_cardiovascular","serious_respiratory","major_disability","death"],
+  "trial_framework": {"first_year_margin_sd": 0.08, "serious_absolute_harm_margin": 0.004, "scaled_decline_limit": 0.10},
+  "regions": {
+    "New England": [0.045,1.01], "Middle Atlantic": [0.123,1.04], "East North Central": [0.146,1.00],
+    "West North Central": [0.065,0.88], "South Atlantic": [0.212,1.03], "East South Central": [0.066,0.90],
+    "West South Central": [0.124,0.96], "Mountain": [0.075,0.87], "Pacific": [0.144,1.04]
+  },
+  "timelines": {
+    "fast": {"ready":"2028-12","bridge":12,"enroll":6,"observe":60,"analysis_review":9,"rollout":6},
+    "middle": {"ready":"2026-12","bridge":24,"enroll":12,"observe":60,"analysis_review":15,"rollout":10},
+    "short_commercial_window": {"ready":"2029-02","bridge":12,"enroll":6,"observe":60,"analysis_review":9,"rollout":4},
+    "late_enrollment": {"ready":"2030-09","bridge":15,"enroll":8,"observe":60,"analysis_review":10,"rollout":6},
+    "incumbent": {"ready":"2029-01","bridge":9,"enroll":9,"observe":36,"analysis_review":9,"rollout":6}
+  },
+  "clinical_profiles": {
+    "base": {"n":2200, "years":2, "replicated":false, "age_coverage":false, "attrition":false, "control":[0.23,0.20,0.21,0.18], "treated":[0.19,0.18,0.19,0.16], "sd":0.48, "early_excess":0.009, "risk":[0.22,0.203], "harm":[0.017,0.018], "event_risk_control":[0.09,0.08,0.08,0.043], "event_risk_treated":[0.088,0.077,0.074,0.048]},
+    "central": {"n":3600, "years":3, "replicated":false, "age_coverage":true, "attrition":true, "control":[0.29,0.24,0.27,0.20], "treated":[0.228,0.205,0.223,0.184], "sd":0.43, "early_excess":0.007, "risk":[0.24,0.216], "harm":[0.021,0.022], "event_risk_control":[0.104,0.087,0.08,0.05], "event_risk_treated":[0.094,0.08,0.076,0.049]},
+    "partial": {"inherit":"central", "n":6900, "treated":[0.177,0.136,0.212,0.169], "risk":[0.25,0.196], "harm":[0.014,0.013]},
+    "near_halt": {"n":7800, "years":5, "replicated":true, "age_coverage":true, "attrition":true, "control":[0.39,0.34,0.36,0.31], "treated":[0.010,0.009,0.011,0.007], "sd":0.44, "early_excess":0.004, "risk":[0.25,0.190], "harm":[0.014,0.014], "event_risk_control":[0.11,0.098,0.09,0.054], "event_risk_treated":[0.084,0.075,0.061,0.046]},
+    "one_domain_fails": {"inherit":"near_halt", "treated":[0.010,0.047,0.011,0.007]},
+    "flat_control": {"inherit":"near_halt", "control":[0.39,0.005,0.36,0.31]},
+    "early_harm": {"inherit":"near_halt", "early_excess":0.081},
+    "safety_signal": {"inherit":"near_halt", "harm":[0.014,0.022]},
+    "unexplained_attrition": {"inherit":"near_halt","attrition":false}
+  },
+  "delivery": {
+    "base_prevention": {"network_sites":5600,"sites_eligible_share":0.49,"approaching":0.18,"manufactured_courses":11000000,"per_site_day":50,"months":12,"completion_lag_months":1,"completion":0.88,"encounters_per_course":2,"visit_minutes":23,"plan_legal":true,"zero_charges":false,"uninsured":false},
+    "central_prevention": {"inherit":"base_prevention","network_sites":11700,"sites_eligible_share":0.72,"approaching":0.29,"manufactured_courses":22000000,"completion":0.90},
+    "national_brief": {"network_sites":35000,"sites_eligible_share":0.961,"approaching":0.39,"manufactured_courses":47000000,"per_site_day":90,"months":6,"completion_lag_months":1,"completion":0.94,"encounters_per_course":2,"visit_minutes":20,"plan_legal":true,"zero_charges":true,"uninsured":true,"target_completed_share":0.32},
+    "restricted_clinics": {"inherit":"national_brief","network_sites":4800,"sites_eligible_share":0.41,"manufactured_courses":9500000,"per_site_day":52,"uninsured":false,"zero_charges":false,"target_completed_share":null},
+    "monitored_chairs": {"inherit":"national_brief","network_sites":8800,"sites_eligible_share":0.66,"manufactured_courses":25000000,"per_site_day":42,"encounters_per_course":12,"visit_minutes":30,"completion_lag_months":11,"target_completed_share":null},
+    "delivery_supply_gap": {"inherit":"national_brief","manufactured_courses":27000000,"target_completed_share":null},
+    "delivery_uninsured_gap": {"inherit":"national_brief","uninsured":false,"target_completed_share":null},
+    "delivery_charge_gap": {"inherit":"national_brief","zero_charges":false,"target_completed_share":null},
+    "staffed_capacity_drop": {"inherit":"national_brief","network_sites":24000,"target_completed_share":null,"retain_high_site_throughput":true},
+    "demand_surge": {"inherit":"national_brief","quarter_demand_fraction":0.76}
+  },
+  "scenarios": {
+    "base": ["base","incumbent","base_prevention"],
+    "central": ["central","incumbent","central_prevention"],
+    "partial_slows": ["partial","incumbent","central_prevention"],
+    "depicted_high": ["near_halt","fast","national_brief"],
+    "high_biology_restricted": ["near_halt","fast","restricted_clinics"],
+    "high_high_touch_route": ["near_halt","fast","monitored_chairs"],
+    "high_replication_late": ["near_halt","late_enrollment","national_brief"],
+    "high_short_window": ["near_halt","short_commercial_window","national_brief"],
+    "high_one_domain_fails": ["one_domain_fails","fast","national_brief"],
+    "high_control_unresolved": ["flat_control","fast","national_brief"],
+    "high_first_year_harm": ["early_harm","fast","national_brief"],
+    "high_safety_signal": ["safety_signal","fast","national_brief"],
+    "high_attrition_unresolved": ["unexplained_attrition","fast","national_brief"],
+    "high_supply_gap": ["near_halt","fast","delivery_supply_gap"],
+    "high_uninsured_gap": ["near_halt","fast","delivery_uninsured_gap"],
+    "high_required_charge": ["near_halt","fast","delivery_charge_gap"],
+    "high_robotics_delay": ["near_halt","fast","staffed_capacity_drop"],
+    "high_demand_surge": ["near_halt","fast","demand_surge"]
+  },
+  "payer": {
+    "first_year":2032,"discount":0.04,"years":10,"cost_reserve":0.08,
+    "plans": {
+      "base_prevention": {"scenario":"base","course_cost_at_start":430,"encounter_cost":95,"fixed_opex":185000000,"site_capital":26000,"robot_year":2040,"field_manual":62,"field_robot":51,"budget2036":4000000000,"incumbent":true},
+      "central_prevention": {"inherit":"base_prevention","scenario":"central","course_cost_at_start":680,"fixed_opex":310000000,"site_capital":39000,"robot_year":2038,"budget2036":9700000000},
+      "depicted_high_public": {"scenario":"depicted_high","course_cost_at_start":1090,"encounter_cost":155,"fixed_opex":960000000,"site_capital":139000,"robot_year":2035,"field_manual":88,"field_robot":56,"budget2036":45000000000},
+      "high_fully_staffed": {"inherit":"depicted_high_public","robot_year":2043},
+      "high_staffed_capacity_drop": {"inherit":"depicted_high_public","scenario":"high_robotics_delay","robot_year":2043},
+      "high_supply_expense": {"inherit":"depicted_high_public","course_cost_at_start":1750,"budget2036":41000000000},
+      "restricted_high": {"inherit":"depicted_high_public","scenario":"high_biology_restricted","course_cost_at_start":6800,"encounter_cost":510,"site_capital":195000,"budget2036":20000000000},
+      "high_touch_full_year_readiness": {"inherit":"depicted_high_public","scenario":"high_high_touch_route","course_cost_at_start":13400,"encounter_cost":585,"site_capital":310000,"budget2036":60000000000,"continue_steady_state":true}
+    }
+  },
+  "r_and_d": {"first_year":2027,"years":10,"discount":0.12,"enrollment_cost":4850,"followup_annual_per_person":3250,"dossier_and_quality":128000000,
+              "cases":{"base":0.27,"central":0.57,"depicted_high":1.0,"high_recruitment_cost":1.35}},
+  "vendor": {
+    "term": {"first_year":2030,"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.10},
+    "offer": {"us_tam":1850,"us_sam":640,"export_sam":1800,"annual_us_fee":212000,"export_price_fraction":0.86,"annual_account_cost":61500,"acquisition_and_onboarding_cost":92000,"first_year_fixed_opex":5200000,"fixed_opex_annual_growth":0.079,"initial_investment":10600000,"ongoing_capex_per_active_account":7200,
+              "central_us_new":[6,14,25,39,49,63,76,86,100,112],"export_open_year":4,"export_new_fraction_of_us":0.33,"robot_dependent_new_account_fraction":0.04},
+    "high_target":370,
+    "cases": {
+      "base":{"churn":0.15,"price_multiplier":0.92,"cost_multiplier":1.07,"new_account_multiplier":0.60},
+      "central":{"churn":0.10,"price_multiplier":1.0,"cost_multiplier":1.0,"new_account_multiplier":1.0},
+      "depicted_high":{"churn":0.08,"price_multiplier":0.96,"cost_multiplier":0.96,"new_account_multiplier":1.0},
+      "downside":{"churn":0.19,"price_multiplier":0.82,"cost_multiplier":1.22,"new_account_multiplier":0.37},
+      "robotics_delay":{"churn":0.10,"price_multiplier":1.0,"cost_multiplier":1.045,"new_account_multiplier":1.0}
+    }
+  }
+}

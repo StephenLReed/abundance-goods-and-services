@@ -120,7 +120,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
-| [E-079](../dossiers/E-079-aging-maintenance/README.md) | aging maintenance | A | Scaffolded |
+| [E-079](../dossiers/E-079-aging-maintenance/README.md) | aging maintenance | A | Design complete |
 | [E-080](../dossiers/E-080-aging-reversal/README.md) | aging reversal | A | Scaffolded |
 | [E-081](../dossiers/E-081-life-to-130/README.md) | life-to-130 expectation | A | Scaffolded |
 | [E-082](../dossiers/E-082-longevity-escape-velocity/README.md) | longevity escape velocity | A | Scaffolded |
