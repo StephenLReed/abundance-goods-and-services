@@ -112,7 +112,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-073](../dossiers/E-073-industrial-site-displacement/README.md) | large-campus displacement | A | Design complete |
 | [E-074](../dossiers/E-074-human-work-premium/README.md) | human-work premium | B | Design complete |
 | [E-075](../dossiers/E-075-fixed-debt-and-deflation/README.md) | fixed-debt deflation | B | Design complete |
-| [E-076](../dossiers/E-076-inequality-and-public-provision/README.md) | inequality and public provision | B | Scaffolded |
+| [E-076](../dossiers/E-076-inequality-and-public-provision/README.md) | inequality and public provision | B | Design complete |
 | [E-077](../dossiers/E-077-discretionary-time/README.md) | discretionary time | B | Scaffolded |
 | [E-078](../dossiers/E-078-scarce-human-consumption/README.md) | scarce human consumption | C | Scaffolded |
 

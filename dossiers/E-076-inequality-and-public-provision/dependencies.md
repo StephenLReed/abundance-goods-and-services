@@ -1,0 +1,13 @@
+# E-076 · Dependencies and generalization
+
+| Dependency | Needed evidence |
+|---|---|
+| [E-054 output growth](../E-054-global-real-output-acceleration/README.md) and [E-056 delivered costs](../E-056-sustained-goods-energy-deflation-and-scarcity/README.md) | Maintain separate official aggregate resources, matched eligible prices and operating capacity. Growth and spot prices provide different inputs. |
+| [E-062 valuation and appeals](../E-062-owner-level-machine-valuation/README.md) and [E-061 recurring assessment](../E-061-recurring-unrealized-gains-assessment/README.md) | Auditable attribution, liability and separately appropriated cash may contribute to finance. Keep household balance-sheet measures independent of taxable measurement and earmarks. |
+| [E-064 monthly payment](../E-064-universal-federal-monthly-stipend/README.md), [E-065 indexed Share](../E-065-output-indexed-share-and-purchasing-power/README.md), [E-069 contribution payments](../E-069-contribution-dividend/README.md) | Validate net household cash, authority, payment timing and liability. Spendable program overlap displaces the corresponding modeled increment. |
+| [E-066 accessible essentials](../E-066-free-in-kind-baseline/README.md) and [E-070 Opt-In Zones](../E-070-opt-in-zones/README.md) | Evidence of actual capacity, use, quality, appeals, net receipts and geographic variance. Keep zone samples, the lower-income standardized frame and national universal eligibility distinct. |
+| [E-071 affordability](../E-071-paid-work-financially-optional/README.md), [E-072 displacement](../E-072-widespread-automation-work-displacement/README.md), [E-075 debt](../E-075-fixed-debt-and-deflation/README.md) | Inform cash, work and housing baselines and lender exposure. Preserve outcome windows, tax and debt treatment, and original cohort rules. |
+| Regional providers and service robotics | Sign practical service, logistics, maintenance and assisted access. Qualify machines on actual use and matched service cost. Operate with signed staffed fallback until that passes. |
+| Authorized public and independent records | Validate Census, Fed and benefits methodologies, release vintages, privacy, payment and custody agreements separately. Record threshold uncertainty and duplicate household counts. |
+
+The matched-rule and provider capacity ledger applies to affordability audits, state aid, insurance, service waivers and philanthropic grants. Standardize distinct population types and independent fiscal provenance each time. Maintain one broadly usable vendor product with explicit, reviewable rulebooks and correction rights. E-077 can draw on service time and availability rather than using the E-076 money, cash or wealth totals as time use.
