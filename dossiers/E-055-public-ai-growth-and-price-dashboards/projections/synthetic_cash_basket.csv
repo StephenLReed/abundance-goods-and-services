@@ -1,0 +1,4 @@
+item,fixed_baseline_quantity,baseline_unit_cash,observed_current_unit_cash,substitution_or_gap,historical_basket_component,comparable_current_cash_component
+matched_food_pack,4,10,10.5,same_product,40,42.0
+unavailable_original_appliance,1,90,99,documented_replacement,90,99
+optional_bundle_unavailable,2,12,,unpriced_gap,24,

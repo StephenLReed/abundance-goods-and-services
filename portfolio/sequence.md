@@ -41,4 +41,6 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 
 [E-054 global real output acceleration](../dossiers/E-054-global-real-output-acceleration/README.md) used E-037, E-072/E-073 and terrestrial capacity. Its official endpoint score is separate from interim estimates, prices, production scope and model forecasts.
 
-Next design [E-055 public economic dashboards](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md) using E-054 vintage control, E-053 receipts and independent household comprehension. The [portfolio index](index.md) retains the full scope and progress.
+[E-055 public economic dashboards](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md) joins dated model estimates, official output vintages, fixed category weighting, cash-basket evidence and independently measured comprehension.
+
+Next design [E-056 goods and energy deflation with scarcity](../dossiers/E-056-sustained-goods-energy-deflation-and-scarcity/README.md) from E-055 price distinctions, E-054 real volume, E-099 power and E-133 production, keeping physical scarcity and quality-adjustment separate from nominal checkout budgets. Then carry that evidence into [E-057 land and compute constraints](../dossiers/E-057-land-compute-and-energy-bottlenecks/README.md). The [portfolio index](index.md) retains the full scope and progress.

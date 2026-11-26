@@ -91,7 +91,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
 | [E-054](../dossiers/E-054-global-real-output-acceleration/README.md) | global real output acceleration | A | Design complete |
-| [E-055](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md) | public economic dashboard use | B | Scaffolded |
+| [E-055](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md) | public economic dashboard use | B | Design complete |
 | [E-056](../dossiers/E-056-sustained-goods-energy-deflation-and-scarcity/README.md) | sustained goods and energy deflation | A | Scaffolded |
 | [E-057](../dossiers/E-057-land-compute-and-energy-bottlenecks/README.md) | land and compute bottlenecks | A | Scaffolded |
 | [E-058](../dossiers/E-058-ai-capital-allocation-and-risk/README.md) | capital allocation and risk | A | Scaffolded |

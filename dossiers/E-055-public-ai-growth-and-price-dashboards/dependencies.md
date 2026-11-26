@@ -1,0 +1,10 @@
+# E-055 · dependencies and broader use
+
+| Source or interface | Field-ready evidence | Starting path and reuse |
+|---|---|---|
+| [E-054 actual output](../E-054-global-real-output-acceleration/README.md), BEA nowcast data and BLS CPI-U | Original publication schedules and native vintages, current definition and instrument scopes, stable GDP and CPI category comparators. | Conventional public benchmark and archived publication metadata. Carry original official measures to every dashboard embed. |
+| [E-053 evidence](../E-053-verifiable-origination-and-edit-history/README.md) and [E-060 accountable review](../E-060-human-governance-machine-execution/README.md) | Original model, data availability and release proofs, independent adjudication and correction from a prior version. | Separate numbered archives with signed independent checks. |
+| [E-034 scoped data](../E-034-fleet-privacy-and-sealed-boundaries/README.md) | Consent and deduplication for survey/behavioral events, purpose-limited partner records and private-data deletion. | Independently recruited probability sample and separate anonymous coverage summaries. |
+| [E-056 pricing/shifts](../E-056-sustained-goods-energy-deflation-and-scarcity/README.md) and independent price samples | Stable products, comparable quantities, quality, access, actual cash and original survey categories. | Narrow fixed basket, explicit substitution scope and reliable conventional consumer price series. |
+| Fitted-model capability and calibration | Reproduce a material effect of fitted models on both measured outputs under the same lock windows and defend uncertainty, coverage and early revisions. | Conventional nowcasts and published BLS measures until the fitted comparator improves qualified results. |
+| Independent operator, survey and delivery partners | Verified public availability, timely origin, no suppression or preferred results, representative correct recurring use and funded continuity. | Support agreements across media, libraries and institutional users. Reuse receipts and comprehension instruments in public workforce and service dashboards. |

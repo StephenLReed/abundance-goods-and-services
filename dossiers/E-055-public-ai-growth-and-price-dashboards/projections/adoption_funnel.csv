@@ -1,0 +1,7 @@
+delivery,case,us_adults_2036_planning,distinct_reach_share,dual_repeat_among_reached,understands_among_repeating,all_adult_monthly_qualifying_share,all_adult_weekly_qualifying_share,monthly_qualified_adults,weekly_qualified_adults
+integrated_public,base,284072022,0.42,0.34,0.71,0.101388,0.0354858,28801494,10080523
+integrated_public,central,284072022,0.69,0.45,0.77,0.239085,0.10758825,67917359,30562812
+integrated_public,high,284072022,0.93,0.75018755,0.86,0.6,0.45,170443213,127832410
+conventional_coalition,base,284072022,0.48,0.33,0.71,0.112464,0.03486384,31947876,9903842
+conventional_coalition,central,284072022,0.62,0.41,0.76,0.193192,0.06954912,54880442,19756959
+conventional_coalition,high,284072022,0.88,0.61728395,0.81,0.44,0.25,124991690,71018006

@@ -1,0 +1,57 @@
+{
+  "start_year": 2031,
+  "years": 10,
+  "us_adults_2036_census_main_2023": 284072022,
+  "us_total_2036_census_main_2023": 351860944,
+  "real_discount": 0.12,
+  "public_reserve": 0.12,
+  "price_categories": {
+    "food_at_home": {"series": "CUUR0000SAF11", "relative_importance_2025_fixture": 8.325},
+    "new_vehicles": {"series": "CUUR0000SETA01", "relative_importance_2025_fixture": 3.838},
+    "apparel": {"series": "CUUR0000SAA", "relative_importance_2025_fixture": 2.368},
+    "electricity": {"series": "CUUR0000SEHF01", "relative_importance_2025_fixture": 2.489},
+    "prescription_drugs": {"series": "CUUR0000SEMF01", "relative_importance_2025_fixture": 0.973}
+  },
+  "ramp": [0.06, 0.14, 0.30, 0.53, 0.76, 1, 1.08, 1.16, 1.22, 1.28],
+  "audience": {
+    "integrated_public": {
+      "base": [0.42, 0.34, 0.71, 0.35],
+      "central": [0.69, 0.45, 0.77, 0.45],
+      "high": [0.93, 0.60, 0.86, 0.45]
+    },
+    "conventional_coalition": {
+      "base": [0.48, 0.33, 0.71, 0.31],
+      "central": [0.62, 0.41, 0.76, 0.36],
+      "high": [0.88, 0.44, 0.81, 0.25]
+    }
+  },
+  "cases": {
+    "base": {"load": 1, "cost": 1.10, "price": 1, "churn": 0.20, "automation": 2039},
+    "central": {"load": 1, "cost": 1, "price": 1, "churn": 0.14, "automation": 2037},
+    "depicted_high": {"load": 1, "cost": 1, "price": 0.90, "churn": 0.08, "automation": 2033},
+    "depicted_high_funded": {"load": 1, "cost": 1, "price": 0.90, "churn": 0.08, "automation": 2033, "fund": true},
+    "late_robotics": {"load": 0.88, "cost": 1.13, "price": 1, "churn": 0.18, "automation": 2041},
+    "downside": {"load": 0.56, "cost": 1.25, "price": 0.86, "churn": 0.26, "automation": 2041}
+  },
+  "public": {
+    "integrated_public": {
+      "init": 15600000, "fixed": 9200000, "fixed_growth": 0.10,
+      "variable_before": 0.265, "variable_after": 0.167, "before_cap": 57000000,
+      "auto_first_cap": 65000000, "auto_growth": 1.22, "auto_max_cap": 135000000,
+      "cost_added_slot": 0.16, "ongoing_capex_per_supported": 0.021
+    },
+    "conventional_coalition": {
+      "init": 10500000, "fixed": 7700000, "fixed_growth": 0.085,
+      "variable_before": 0.218, "variable_after": 0.157, "before_cap": 63000000,
+      "auto_first_cap": 68000000, "auto_growth": 1.18, "auto_max_cap": 142000000,
+      "cost_added_slot": 0.14, "ongoing_capex_per_supported": 0.015
+    }
+  },
+  "private_api": {
+    "init": 4400000, "fixed": 2850000, "fixed_growth": 0.10,
+    "us_sam": 2400, "abroad_sam": 1600, "central_us_2036": 250, "high_us_2036": 950, "foreign_fraction": 0.44,
+    "onboard_price": 24000, "annual_price": 66000, "onboard_cost": 15800, "support_before": 22400, "support_after": 15700,
+    "before_new_cap": 90, "auto_first_new_cap": 130, "auto_growth": 1.55, "auto_max_new_cap": 585,
+    "capital_per_activation": 4800, "cost_added_slot": 9900
+  }
+}

@@ -1,0 +1,7 @@
+fixture,block1_distinct_indicators,block2_distinct_indicators,block3_distinct_indicators,correct_price_change,correct_estimate_vs_revision,overall_correct_answers,direct_meaningful_use,qualifies
+repeat_and_understood,2,2,2,1,1,4,True,True
+missed_quarterly_metric_one_month,2,1,2,1,1,5,True,False
+wrong_price_interpretation,2,2,2,0,1,4,True,False
+wrong_revision_interpretation,2,2,2,1,0,4,True,False
+just_saw_widget,2,2,2,1,1,5,False,False
+nonuser,0,0,0,1,1,5,False,False
