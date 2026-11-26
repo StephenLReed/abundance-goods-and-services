@@ -1,0 +1,55 @@
+{
+  "first_year": 2031,
+  "final_year": 2040,
+  "target_year": 2036,
+  "us_homes_2036": 143310000,
+  "e156_path": "../E-156-tiered-household-skill-catalog/projections/annual.csv",
+  "discount": 0.12,
+  "working_capital": 0.10,
+  "cases": {
+    "base": {"attach": 0.16, "reversal": 0.065, "price": 1, "cost": 1.15, "automate": 2039},
+    "central": {"attach": 0.30, "reversal": 0.04, "price": 1, "cost": 1, "automate": 2037},
+    "depicted_high": {"attach": 0.30, "reversal": 0.025, "price": 0.83, "cost": 1, "automate": 2033},
+    "depicted_high_funded": {"attach": 0.30, "reversal": 0.025, "price": 0.83, "cost": 1, "automate": 2033, "expand": true},
+    "late_robotics": {"attach": 0.30, "reversal": 0.05, "price": 1, "cost": 1.12, "automate": 2041},
+    "downside": {"attach": 0.12, "reversal": 0.09, "price": 0.82, "cost": 1.27, "automate": 2041}
+  },
+  "offers": {
+    "first_install": {
+      "purchases_per_home": 1.5, "share": 0.12, "export_ratio": 0.45, "export_price": 0.85, "first_install_price": 10,
+      "completion_price": 0, "annual_license_price": 0, "annual_licenses_per_homes": 0, "setup_support": 1.5, "completed_support": 0,
+      "channel_fraction": 0.30, "author_per_install": 2.5, "author_per_use": 0, "recording_fee": 0, "author_license_share": 0,
+      "init": 1700000, "fixed": 460000, "fixed_growth": 0.10, "pre_skills": 25, "auto_skills": 120,
+      "skill_cap_growth": 1.8, "max_skills_per_year": 450, "pilot_skills": 2, "annual_skill_first_activation_slots": 2600,
+      "validation_before": 22500, "validation_after": 5600, "hardware_test_capex_per_skill": 750,
+      "roadmap_new_releases_at_scale": 60, "external_slot_cost": 0.55
+    },
+    "commissioned_recording": {
+      "purchases_per_home": 1.3, "share": 0.15, "export_ratio": 0.55, "export_price": 0.88, "first_install_price": 8,
+      "completion_price": 0, "annual_license_price": 0, "annual_licenses_per_homes": 0, "setup_support": 1.3, "completed_support": 0,
+      "channel_fraction": 0.27, "author_per_install": 0, "author_per_use": 0, "recording_fee": 6000, "author_license_share": 0,
+      "init": 1200000, "fixed": 340000, "fixed_growth": 0.09, "pre_skills": 28, "auto_skills": 100,
+      "skill_cap_growth": 1.8, "max_skills_per_year": 550, "pilot_skills": 2, "annual_skill_first_activation_slots": 3000,
+      "validation_before": 16500, "validation_after": 4500, "hardware_test_capex_per_skill": 550,
+      "roadmap_new_releases_at_scale": 45, "external_slot_cost": 0.50
+    },
+    "completed_use_pool": {
+      "purchases_per_home": 1.4, "share": 0.13, "export_ratio": 0.42, "export_price": 0.88, "first_install_price": 3,
+      "completion_price": 2.9, "annual_license_price": 0, "annual_licenses_per_homes": 0, "setup_support": 1.15, "completed_support": 0.42,
+      "channel_fraction": 0.19, "author_per_install": 0, "author_per_use": 0.66, "recording_fee": 2000, "author_license_share": 0,
+      "init": 1920000, "fixed": 395000, "fixed_growth": 0.10, "pre_skills": 20, "auto_skills": 95,
+      "skill_cap_growth": 1.75, "max_skills_per_year": 480, "pilot_skills": 2, "annual_skill_first_activation_slots": 2200,
+      "validation_before": 19000, "validation_after": 4850, "hardware_test_capex_per_skill": 670,
+      "roadmap_new_releases_at_scale": 50, "external_slot_cost": 0.55
+    },
+    "oem_license": {
+      "purchases_per_home": 1.25, "share": 0.10, "export_ratio": 0.65, "export_price": 0.90, "first_install_price": 0,
+      "completion_price": 0, "annual_license_price": 24, "annual_licenses_per_homes": 0.40, "setup_support": 1.2, "completed_support": 0,
+      "channel_fraction": 0.12, "author_per_install": 0, "author_per_use": 0, "recording_fee": 2500, "author_license_share": 0.13,
+      "init": 1550000, "fixed": 400000, "fixed_growth": 0.10, "pre_skills": 21, "auto_skills": 105,
+      "skill_cap_growth": 1.75, "max_skills_per_year": 430, "pilot_skills": 2, "annual_skill_first_activation_slots": 2500,
+      "validation_before": 18500, "validation_after": 4900, "hardware_test_capex_per_skill": 640,
+      "roadmap_new_releases_at_scale": 46, "external_slot_cost": 0.50
+    }
+  }
+}

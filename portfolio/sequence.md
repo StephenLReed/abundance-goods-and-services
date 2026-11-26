@@ -31,4 +31,6 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 
 [E-156 tiered household skill catalog](../dossiers/E-156-tiered-household-skill-catalog/README.md) used E-155 qualification, E-233 field release, and E-134, E-154 and E-300 scope and receipt. Preserve the first available version, attributed entitlement, compatible execution and shared capacity.
 
-Next design [E-157 skill royalties](../dossiers/E-157-install-royalties-for-recorded-physical-skills/README.md) using separate household–skill activation and paid physical outcome records, version lineage and reconciled financial events. Follow with [E-158 funded baseline fleet](../dossiers/E-158-state-issued-baseline-household-fleet/README.md) using the E-133 hardware fleet, verified inclusive entitlement and procurement capabilities. The [portfolio index](index.md) retains the full scope and progress.
+[E-157 skill royalties](../dossiers/E-157-install-royalties-for-recorded-physical-skills/README.md) established separate unique activation, lineage, physical-use and receipt contracts for recording, installs, use and funding.
+
+Next design [E-158 funded baseline fleet](../dossiers/E-158-state-issued-baseline-household-fleet/README.md) using E-133 hardware, verified inclusive entitlement and procurement capabilities. The [portfolio index](index.md) retains the full scope and progress.
