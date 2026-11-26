@@ -304,7 +304,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-230](../dossiers/E-230-venus-cloud-habitat-program/README.md) | private Venus cloud habitat program | B | Scaffolded |
 | [E-231](../dossiers/E-231-sovereign-ground-station-control/README.md) | sovereign ground-station control | B | Scaffolded |
 | [E-232](../dossiers/E-232-coupled-orbital-power-and-clinical-outage/README.md) | coupled orbital, electric and clinical outage | A | Scaffolded |
-| [E-233](../dossiers/E-233-centrally-distributed-robot-skill-safety/README.md) | centrally distributed robot skill safety | B | Scaffolded |
+| [E-233](../dossiers/E-233-centrally-distributed-robot-skill-safety/README.md) | centrally distributed robot skill safety | B | Design complete |
 | [E-234](../dossiers/E-234-interim-corporate-control-and-key-custody/README.md) | interim corporate authority | B | Scaffolded |
 | [E-235](../dossiers/E-235-household-acute-stabilization/README.md) | household acute stabilization | B | Scaffolded |
 | [E-236](../dossiers/E-236-prolonged-immersive-session/README.md) | prolonged immersive session | B | Scaffolded |
