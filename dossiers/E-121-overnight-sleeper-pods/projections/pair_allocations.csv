@@ -1,0 +1,40 @@
+case,product,candidate_pair,through_departure_pool,nights_each_way,berths_released_on_each_operated_candidate_leg,annual_eligible_paid_berths_at_assumed_rate,eligible_pair_ge_1000_at_assumed_rate
+base,private_rail_rooms,candidate pair 1,slot program 1,5,5,1092,True
+base,private_rail_rooms,candidate pair 2,slot program 1,5,4,873,False
+central,private_rail_rooms,Sacramento–Klamath Falls,Coast Starlight,7,8,3750,True
+central,private_rail_rooms,Davis–Klamath Falls,Coast Starlight,7,8,3750,True
+central,private_rail_rooms,Los Angeles–Maricopa,Sunset Limited,3,16,3214,True
+central,dedicated_rail_minicabins,candidate pair 1,slot program 1,3,24,4065,True
+series_high,private_rail_rooms,candidate pair 1,slot program 1,6,8,3378,True
+series_high,private_rail_rooms,candidate pair 7,slot program 1,6,8,3378,True
+series_high,private_rail_rooms,candidate pair 2,slot program 2,6,8,3378,True
+series_high,private_rail_rooms,candidate pair 8,slot program 2,6,8,3378,True
+series_high,private_rail_rooms,candidate pair 3,slot program 3,6,8,3378,True
+series_high,private_rail_rooms,candidate pair 9,slot program 3,6,8,3378,True
+series_high,private_rail_rooms,candidate pair 4,slot program 4,6,16,6757,True
+series_high,private_rail_rooms,candidate pair 5,slot program 5,6,16,6757,True
+series_high,private_rail_rooms,candidate pair 6,slot program 6,6,16,6757,True
+series_high,dedicated_rail_minicabins,candidate pair 1,slot program 1,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 2,slot program 2,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 3,slot program 3,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 4,slot program 4,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 5,slot program 5,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 6,slot program 6,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 7,slot program 7,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 8,slot program 8,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 9,slot program 9,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 10,slot program 10,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 11,slot program 11,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 12,slot program 12,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 13,slot program 13,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 14,slot program 14,5,30,11411,True
+series_high,dedicated_rail_minicabins,candidate pair 15,slot program 15,5,30,11411,True
+series_high,motion_approved_sleeper_coach,candidate pair 1,slot program 1,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 2,slot program 2,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 3,slot program 3,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 4,slot program 4,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 5,slot program 5,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 6,slot program 6,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 7,slot program 7,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 8,slot program 8,5,18,6615,True
+series_high,motion_approved_sleeper_coach,candidate pair 9,slot program 9,5,18,6615,True

@@ -1,0 +1,37 @@
+source_track,endpoint,probability_pct
+constrained,"One program, including all qualifying main cases",75.667
+constrained,Three route pairs with private berths,35.966
+constrained,Dedicated solo pods on three route pairs,2.826
+constrained,"Other private berths on three pairs, ordered",33.14
+constrained,Three distinct through lines with private berths,5.035
+constrained,Full-height opaque private accommodation on three pairs,33.804
+constrained,Non-combustion electric propulsion on the qualifying routes,1.618
+constrained,No onboard driving fallback on the qualifying routes,0.539
+constrained,Majority among matched paid overnight journeys,0.899
+constrained,"Conventional overnight seating without qualifying private service, ordered",48.026
+constrained,"Insufficient or remaining service patterns, ordered",16.009
+constrained,Dedicated share of the two qualifying private outcomes,7.859
+central,"One program, including all qualifying main cases",91.811
+central,Three route pairs with private berths,62.776
+central,Dedicated solo pods on three route pairs,9.924
+central,"Other private berths on three pairs, ordered",52.852
+central,Three distinct through lines with private berths,17.577
+central,Full-height opaque private accommodation on three pairs,59.863
+central,Non-combustion electric propulsion on the qualifying routes,7.533
+central,No onboard driving fallback on the qualifying routes,2.825
+central,Majority among matched paid overnight journeys,4.08
+central,"Conventional overnight seating without qualifying private service, ordered",31.268
+central,"Insufficient or remaining service patterns, ordered",5.956
+central,Dedicated share of the two qualifying private outcomes,15.808
+expansion,"One program, including all qualifying main cases",98.374
+expansion,Three route pairs with private berths,86.448
+expansion,Dedicated solo pods on three route pairs,26.46
+expansion,"Other private berths on three pairs, ordered",59.988
+expansion,Three distinct through lines with private berths,41.495
+expansion,Full-height opaque private accommodation on three pairs,84.739
+expansion,Non-combustion electric propulsion on the qualifying routes,25.07
+expansion,No onboard driving fallback on the qualifying routes,11.238
+expansion,Majority among matched paid overnight journeys,13.832
+expansion,"Conventional overnight seating without qualifying private service, ordered",12.197
+expansion,"Insufficient or remaining service patterns, ordered",1.355
+expansion,Dedicated share of the two qualifying private outcomes,30.608

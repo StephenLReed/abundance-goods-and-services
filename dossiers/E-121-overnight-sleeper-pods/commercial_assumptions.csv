@@ -1,0 +1,4 @@
+product,physical_cost_per_run,avoidable_paid_cost_per_guest,station_and_track_commitment_per_active_route,share_of_per_run_cost_automatable,initial_design_cash,base_first_paid,central_first_paid,high_first_paid,high_route_target_2036,central_route_target_2036,base_route_target_2036,us_candidate_corridors,international_candidate_corridors,one_way_miles,calendar_per_route_build_cap
+private_rail_rooms,1100,25,220000,0.24,8000000,2029,2028,2028,6,2,1,44,110,370,3
+dedicated_rail_minicabins,1650,22,280000,0.22,21000000,2033,2031,2029,15,1,0,58,250,380,5
+motion_approved_sleeper_coach,1850,19,120000,0.34,16000000,2035,2033,2030,9,0,0,125,260,415,4
