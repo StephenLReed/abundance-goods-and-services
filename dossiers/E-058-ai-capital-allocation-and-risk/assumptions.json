@@ -1,0 +1,23 @@
+{
+  "first_year": 2031, "years": 10, "discount_rate": 0.12,
+  "fixture_organizations": 6, "fixture_assignments_per_organization": 4, "original_dollars_per_assignment": 5000000,
+  "synthetic_paths": {
+    "central": {"machine_edge": 0.012, "machine_tail_multiplier": 0.96, "market_fill": 0.84, "corporate_edge": 0.006, "corp_adverse": 0.93, "corporate_fill": 0.84},
+    "depicted_high": {"machine_edge": 0.027, "machine_tail_multiplier": 0.84, "market_fill": 0.93, "corporate_edge": 0.029, "corp_adverse": 0.79, "corporate_fill": 0.92},
+    "crowded_tail": {"machine_edge": 0.068, "machine_tail_multiplier": 1.39, "market_fill": 0.91, "corporate_edge": 0.035, "corp_adverse": 1.34, "corporate_fill": 0.90}
+  },
+  "years_ramp": [0.05, 0.14, 0.31, 0.52, 0.75, 1, 1.19, 1.38, 1.57, 1.75],
+  "service_cases": {
+    "base": {"demand": 0.62, "cost": 1.12, "price": 1, "churn": 0.23, "field_gate": 2039},
+    "central": {"demand": 1, "cost": 1, "price": 1, "churn": 0.15, "field_gate": 2037},
+    "depicted_high": {"demand": 1, "cost": 1, "price": 0.90, "churn": 0.08, "field_gate": 2033},
+    "depicted_high_funded": {"demand": 1, "cost": 1, "price": 0.90, "churn": 0.08, "field_gate": 2033, "fund": true},
+    "late_robotics": {"demand": 0.86, "cost": 1.12, "price": 1, "churn": 0.18, "field_gate": 2041},
+    "downside": {"demand": 0.49, "cost": 1.25, "price": 0.88, "churn": 0.27, "field_gate": 2041}
+  },
+  "products": {
+    "delegated_allocator": {"us_sam": 1850, "non_us_sam": 1500, "central": 106, "high": 620, "foreign": 0.56, "annual": 272000, "setup": 183000, "onboard": 126000, "run_pre": 117000, "run_post": 95000, "initial": 9200000, "fixed": 3850000, "fixed_growth": 0.09, "capex": 26000, "pre": 30, "post": 63, "cap_growth": 1.55, "maximum": 420, "extra": 58000},
+    "professional_plus_ai": {"us_sam": 3600, "non_us_sam": 3200, "central": 265, "high": 1120, "foreign": 0.57, "annual": 114000, "setup": 62000, "onboard": 38400, "run_pre": 41000, "run_post": 35900, "initial": 4900000, "fixed": 2600000, "fixed_growth": 0.086, "capex": 8700, "pre": 82, "post": 130, "cap_growth": 1.45, "maximum": 580, "extra": 21500},
+    "independent_risk_assurance": {"us_sam": 2800, "non_us_sam": 2700, "central": 180, "high": 770, "foreign": 0.53, "annual": 146000, "setup": 74000, "onboard": 48500, "run_pre": 57000, "run_post": 46700, "initial": 5100000, "fixed": 2400000, "fixed_growth": 0.087, "capex": 12600, "pre": 55, "post": 110, "cap_growth": 1.44, "maximum": 480, "extra": 24300}
+  }
+}

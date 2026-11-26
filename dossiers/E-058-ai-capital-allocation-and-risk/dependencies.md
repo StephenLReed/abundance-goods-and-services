@@ -1,0 +1,9 @@
+# E-058 · dependencies
+
+| Capability or supplier | Observable readiness | Starting path and leverage |
+|---|---|---|
+| [E-060 enforceable governance](../E-060-human-governance-machine-execution/README.md) and [E-053 receipts](../E-053-verifiable-origination-and-edit-history/README.md) | Verified final authority, original mandate receipts and effective override, reconciliation before/after commitment. | Begin in matched advice or audited shadow. Reuse authority and outcome interfaces in E-059. |
+| [E-057 scarce-resource scope](../E-057-land-compute-and-energy-bottlenecks/README.md), [E-108 finance](../E-108-vance-field-infrastructure-finance/README.md) and [E-054 real output](../E-054-global-real-output-acceleration/README.md) | Signed opportunity scope, production and payment evidence, no double-counting constraints, capital and realized cash. | Separate site and finance audits. Freeze uncertainty and evaluate actual realized data before pricing rollout. |
+| [E-034 privacy](../E-034-fleet-privacy-and-sealed-boundaries/README.md) and professional custody/ERP providers | Purpose-limited accountable record rights and independent access to policy, order, committed sum and reversal. | Secure sampled records and blinded comparator. Never treat provider marketing as original realized history. |
+| [E-037 capability and access](../E-037-broad-superintelligence/README.md) | Real verified planning, evidence and constraints under authorized timely use. | Ordinary arrangements, audited human allocation, hybrid or conventional rules. |
+| Qualified counterparties and independent statisticians/accountants | Auditable costs, matched authority, sufficient true clusters, comparable scopes and independent governance. | Restricted bilateral pilots in separate industries or provider-independent verification. |

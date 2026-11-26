@@ -94,7 +94,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-055](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md) | public economic dashboard use | B | Design complete |
 | [E-056](../dossiers/E-056-sustained-goods-energy-deflation-and-scarcity/README.md) | sustained goods and energy deflation | A | Design complete |
 | [E-057](../dossiers/E-057-land-compute-and-energy-bottlenecks/README.md) | land and compute bottlenecks | A | Design complete |
-| [E-058](../dossiers/E-058-ai-capital-allocation-and-risk/README.md) | capital allocation and risk | A | Scaffolded |
+| [E-058](../dossiers/E-058-ai-capital-allocation-and-risk/README.md) | capital allocation and risk | A | Design complete |
 | [E-059](../dossiers/E-059-binding-machine-capital-headquarters/README.md) | binding AI headquarters | A | Scaffolded |
 | [E-060](../dossiers/E-060-human-governance-machine-execution/README.md) | human governance and machine execution | B | Design complete |
 | [E-061](../dossiers/E-061-recurring-unrealized-gains-assessment/README.md) | recurring unrealized gains assessment | A | Scaffolded |
