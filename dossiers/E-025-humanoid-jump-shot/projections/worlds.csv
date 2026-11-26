@@ -1,0 +1,10 @@
+source_event,central_percent,scenario_low_percent,scenario_high_percent
+physical_sequence,91.29,69.86,96.81
+audited_protocol,78.3,45.67,89.47
+recreational,73.29,38.14,88.71
+recreational_and_trained,53.55,19.28,80.9
+all_three,21.22,4.89,46.06
+two_ranges,35.46,8.45,72.85
+holdout_joint,36.19,8.64,74.07
+household_humanoid_trained,13.66,3.0,30.98
+planted_beats_both,96.04,95.6,96.7

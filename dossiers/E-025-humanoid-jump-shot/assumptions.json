@@ -1,0 +1,60 @@
+{
+  "target_year":2036,
+  "term":{"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.066,"prelaunch_fixed_cost_fraction":0.44,"extended_ramp_annual_growth":0.065},
+  "cases":{
+    "base":{"churn":0.173,"price_multiplier":0.93,"cost_multiplier":1.13,"new_account_multiplier":0.47,"qualified_automation":2038},
+    "central":{"churn":0.101,"price_multiplier":1,"cost_multiplier":1,"new_account_multiplier":1,"qualified_automation":2034},
+    "high":{"churn":0.074,"price_multiplier":0.95,"cost_multiplier":0.95,"new_account_multiplier":1.54,"qualified_automation":2032},
+    "weak_sales":{"churn":0.22,"price_multiplier":0.82,"cost_multiplier":1.22,"new_account_multiplier":0.44,"qualified_automation":2039},
+    "robotics_delay":{"churn":0.112,"price_multiplier":1,"cost_multiplier":1.054,"new_account_multiplier":1,"qualified_automation":2039}
+  },
+  "offers":{
+    "planted_training":{
+      "unit":"contracted practice or research court","first_year":2028,"us_tam":25900,"us_sam":9250,"export_sam":22900,
+      "annual_us_fee":9900,"export_price_fraction":0.85,"annual_account_cost":2450,"acquisition_and_onboarding_cost":4750,
+      "initial_investment":5400000,"first_year_fixed_opex":2730000,"fixed_opex_annual_growth":0.09,"ongoing_capex_per_active_account":430,
+      "central_us_new":[65,105,156,222,304,403,493,591,690,814],"export_open_year":4,"export_new_fraction_of_us":0.40,
+      "robot_dependent_new_account_fraction":0.075,"high_target":6260,
+      "qualified_first":{"base":2028,"central":2028,"high":2028,"weak_sales":2028,"robotics_delay":2028},
+      "max_new_pre_robot":2700,"max_new_robot":6500,"onboarding_saving":0.12,"service_saving":0.08
+    },
+    "sport_biped":{
+      "unit":"audited specialist biped lease at an approved court","first_year":2030,"us_tam":7900,"us_sam":3450,"export_sam":8550,
+      "annual_us_fee":58000,"export_price_fraction":0.87,"annual_account_cost":15600,"acquisition_and_onboarding_cost":33000,
+      "initial_investment":11300000,"first_year_fixed_opex":6100000,"fixed_opex_annual_growth":0.087,"ongoing_capex_per_active_account":4940,
+      "central_us_new":[18,30,53,93,130,168,218,270,330,382],"export_open_year":4,"export_new_fraction_of_us":0.29,
+      "robot_dependent_new_account_fraction":0.23,"high_target":1250,
+      "qualified_first":{"base":2038,"central":2034,"high":2032,"weak_sales":2035,"robotics_delay":2037},
+      "max_new_pre_robot":330,"max_new_robot":1470,"onboarding_saving":0.13,"service_saving":0.11
+    },
+    "household_skill":{
+      "unit":"one activated eligible premium humanoid household","first_year":2032,"us_tam":235000,"us_sam":79000,"export_sam":160000,
+      "annual_us_fee":1620,"export_price_fraction":0.89,"annual_account_cost":475,"acquisition_and_onboarding_cost":530,
+      "initial_investment":4650000,"first_year_fixed_opex":2230000,"fixed_opex_annual_growth":0.105,"ongoing_capex_per_active_account":93,
+      "central_us_new":[625,1050,1940,2850,4100,4850,5920,7200,8050,9300],"export_open_year":4,"export_new_fraction_of_us":0.26,
+      "robot_dependent_new_account_fraction":0.4,"high_target":15400,
+      "qualified_first":{"base":null,"central":2037,"high":2034,"weak_sales":2036,"robotics_delay":2039},
+      "max_new_pre_robot":4800,"max_new_robot":37000,"onboarding_saving":0.14,"service_saving":0.15,
+      "platform_2036":{"base":0,"central":0,"high":26000,"weak_sales":8200,"robotics_delay":0},
+      "platform_initial_fraction":0.43,"platform_post_2036_annual_growth":0.36,"platform_initial_if_late":4400,"export_platform_ceiling_multiple":1.8
+    },
+    "independent_benchmark":{
+      "unit":"funded site or manufacturer test program","first_year":2028,"us_tam":1750,"us_sam":770,"export_sam":2250,
+      "annual_us_fee":59000,"export_price_fraction":0.85,"annual_account_cost":24100,"acquisition_and_onboarding_cost":14500,
+      "initial_investment":3700000,"first_year_fixed_opex":2390000,"fixed_opex_annual_growth":0.082,"ongoing_capex_per_active_account":2420,
+      "central_us_new":[12,18,30,42,54,67,84,97,113,124],"export_open_year":4,"export_new_fraction_of_us":0.32,
+      "robot_dependent_new_account_fraction":0.03,"high_target":575,
+      "qualified_first":{"base":2028,"central":2028,"high":2028,"weak_sales":2028,"robotics_delay":2028},
+      "max_new_pre_robot":345,"max_new_robot":750,"onboarding_saving":0.055,"service_saving":0.042
+    },
+    "dynamic_handling_integration":{
+      "unit":"supported industrial or sport-equipment product or site contract","first_year":2029,"us_tam":12000,"us_sam":3750,"export_sam":9600,
+      "annual_us_fee":67500,"export_price_fraction":0.85,"annual_account_cost":25000,"acquisition_and_onboarding_cost":22500,
+      "initial_investment":6400000,"first_year_fixed_opex":3780000,"fixed_opex_annual_growth":0.10,"ongoing_capex_per_active_account":3750,
+      "central_us_new":[24,43,69,94,126,162,206,269,345,424],"export_open_year":4,"export_new_fraction_of_us":0.37,
+      "robot_dependent_new_account_fraction":0.19,"high_target":2180,
+      "qualified_first":{"base":2029,"central":2029,"high":2029,"weak_sales":2029,"robotics_delay":2029},
+      "max_new_pre_robot":880,"max_new_robot":2110,"onboarding_saving":0.10,"service_saving":0.11
+    }
+  }
+}

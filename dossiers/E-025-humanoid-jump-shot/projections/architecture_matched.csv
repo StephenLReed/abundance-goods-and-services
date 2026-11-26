@@ -1,0 +1,8 @@
+case,jump_passes_both_cohorts,planted_passes_both_cohorts,planted_minus_jump_pp,paired_two_sided_lower95_pp,paired_two_sided_upper95_pp,result
+planted_leads,True,True,17.53472,14.40972,20.65972,planted_leads
+jump_leads,True,True,-17.01389,-20.65972,-13.54167,jump_leads
+equivalent,True,True,-0.52083,-1.04167,-0.17361,demonstrated_equivalence
+unresolved_variation,True,True,-6.25,-15.10417,2.60417,unresolved_head_to_head
+only_planted_qualifies,False,True,,,,planted_availability_priority
+neither_qualifies,False,False,,,,neither_qualifies
+only_jump_qualifies,True,False,,,,jump_availability_priority
