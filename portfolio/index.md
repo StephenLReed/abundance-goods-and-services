@@ -110,7 +110,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-071](../dossiers/E-071-paid-work-financially-optional/README.md) | paid work financially optional | A | Design complete |
 | [E-072](../dossiers/E-072-widespread-automation-work-displacement/README.md) | widespread automation work displacement | A | Design complete |
 | [E-073](../dossiers/E-073-industrial-site-displacement/README.md) | large-campus displacement | A | Design complete |
-| [E-074](../dossiers/E-074-human-work-premium/README.md) | human-work premium | B | Scaffolded |
+| [E-074](../dossiers/E-074-human-work-premium/README.md) | human-work premium | B | Design complete |
 | [E-075](../dossiers/E-075-fixed-debt-and-deflation/README.md) | fixed-debt deflation | B | Scaffolded |
 | [E-076](../dossiers/E-076-inequality-and-public-provision/README.md) | inequality and public provision | B | Scaffolded |
 | [E-077](../dossiers/E-077-discretionary-time/README.md) | discretionary time | B | Scaffolded |

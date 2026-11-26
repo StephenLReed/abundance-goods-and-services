@@ -1,0 +1,12 @@
+# E-074 · Dependencies and broader applications
+
+| Dependency | Input and qualification |
+|---|---|
+| [E-037 broad superintelligence](../E-037-broad-superintelligence/README.md) and [E-056 delivered costs](../E-056-sustained-goods-energy-deflation-and-scarcity/README.md) | Verify competitively priced, useful scalable rivals in the same market modes. Keep independently measured prices, quality and actual availability. Better substitutes can compress or widen the ratio without a shift in prestige. |
+| [E-064 cash delivery](../E-064-universal-federal-monthly-stipend/README.md), [E-065 purchasing power](../E-065-output-indexed-share-and-purchasing-power/README.md), and [E-067 spendability](../E-067-spendable-share/README.md) | Use net discretionary spending when measuring willingness and recurring demand. The market can launch before public transfer policy if pilot customer economics hold. |
+| [E-071 household affordability](../E-071-paid-work-financially-optional/README.md) and [E-070 Opt-In Zones](../E-070-opt-in-zones/README.md) | Include different levels of household budget resilience and supply. Keep distinct windows and representative frames by earnings and participation. |
+| [E-066 essentials access](../E-066-free-in-kind-baseline/README.md) and [E-068 fair-use reservations](../E-068-fair-use-reservations/README.md) | Measure available free substitutes and their access. Respect capacity, gifting and public-queue rules. Give zero-price rivals a separate absolute price assessment. |
+| [E-133 domestic robotics](../E-133-household-robot-form/README.md) and verified supplier automation | Prototype handling and processing where practical. Verify production, staging and logistics qualifications independently. Retain attributable human task evidence. |
+| Independent verification operators | Qualify identity and provenance assertion, privacy-aware study linkage, paid checkout, mobile verification and interoperable audit. Procure outside custody and review separately from business revenue. |
+
+The signed work and price record applies to repair histories, accessibility accommodations, asset provenance, credentialing and regulated supplier evidence after distinct validation. Export compatible records with consent and independently challenge invalid credentials. Feed primary signed transaction weights and household choices to E-078, where substitution and shares of total expenditure need new evidence. Use the same role schema for future providers of directly human work without requiring a public-status premium.

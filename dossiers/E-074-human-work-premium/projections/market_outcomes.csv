@@ -1,0 +1,9 @@
+case,broad_price_classes,verified_joint_classes,niche_classes,price_classes_with_intervals_crossing_1_30,result
+base,0,0,0,0,insufficient_qualifying_evidence
+central,0,0,2,2,broad_price_unresolved
+depicted_high,2,2,3,1,broad_price_and_status
+high_price_only,2,0,3,1,broad_price_only
+high_provenance_loss,0,0,1,0,niche
+high_comparator_free,1,1,2,0,niche
+high_robotics_delay,2,2,3,1,broad_price_and_status
+downside,0,0,0,0,insufficient_qualifying_evidence
