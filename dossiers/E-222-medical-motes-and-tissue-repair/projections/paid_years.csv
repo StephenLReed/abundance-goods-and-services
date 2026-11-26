@@ -1,0 +1,13 @@
+case,year,operating_year,label_and_evidence_gate,authorized_calendar_days_target,ordinary_independent_centers_per_indication,last_possible_enrollment_for_year_of_persistence,planned_feasibility_enrollments,planned_comparative_enrollments,distinct_comparative_datasets_per_indication_target,modeled_indicated_paid_patients_per_organ,modeled_indicated_paid_all_organs,modeled_paid_gate_for_each_organ,strict_action_target,capital_and_qualification,annual_quality_and_center_cost,trial_and_followup_cost,kit_and_case_cost,total_expense,manufacturer_cash_receipts,partner_funding_assumed,uncovered_cost,cumulative_cash_gap,discounted_residual_cash
+base_supervised_comparator_and_feasibility,2035,7,,0,0,,0,0,0,0,0,False,False,0,4500000,0,0,4500000,0,2610000,1890000,31374000,-24755076
+base_supervised_comparator_and_feasibility,2036,8,,0,0,,0,0,0,0,0,False,False,0,4500000,0,0,4500000,0,2610000,1890000,33264000,-25436629
+central_indication_specific_authorization,2035,6,2036-11-01,0,0,2035-10-01,0,88,2,0,0,False,False,0,10500000,7781500,0,18281500,0,11517345,6764155,75779996,-54577966
+central_indication_specific_authorization,2036,7,2036-11-01,61,12,2035-10-01,0,0,2,302,302,False,False,0,16020000,2433200,6051476,24504676,5073600,12241578,7189498,82969494,-57170571
+conditional_series_one_direct_indication,2035,6,2035-01-01,365,12,2033-12-01,0,0,2,1521,1521,True,True,0,21940000,0,35776962,57716962,32701500,16260050,8755412,120587413,-86629281
+conditional_series_one_direct_indication,2036,7,2035-01-01,366,12,2033-12-01,0,0,2,1521,1521,True,True,0,21940000,0,35776962,57716962,32701500,16260050,8755412,129342825,-89786570
+conditional_series_full_three_organ,2035,6,2035-01-01,365,14,2033-12-01,0,0,2,1794,5382,True,True,0,48720000,0,146864016,195584016,128629800,45528867,21425349,237462468,-159348576
+conditional_series_full_three_organ,2036,7,2035-01-01,366,14,2033-12-01,0,0,2,1794,5382,True,True,0,48720000,0,146864016,195584016,128629800,45528867,21425349,258887817,-167074772
+clinical_evidence_delays_paid_gate,2035,6,2035-09-01,122,14,2034-09-01,0,0,2,600,1800,False,True,0,49640000,22088850,49462200,121191050,43020000,50029472,28141578,267302952,-178767373
+clinical_evidence_delays_paid_gate,2036,7,2035-09-01,366,14,2034-09-01,0,0,2,1794,5382,True,True,0,49640000,0,147891978,197531978,128629800,44097394,24804784,292107736,-187712227
+series_staffed_factory_and_sites,2035,6,2035-01-01,365,11,2033-12-01,0,0,2,1249,3747,True,True,0,49721000,0,124400400,174121400,89553300,54123584,30444516,289497276,-192372116
+series_staffed_factory_and_sites,2036,7,2035-01-01,366,11,2033-12-01,0,0,2,1249,3747,True,True,0,49721000,0,124400400,174121400,89553300,54123584,30444516,319941792,-203350714

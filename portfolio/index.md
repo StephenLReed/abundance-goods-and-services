@@ -288,7 +288,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-219](../dossiers/E-219-soil-river-and-waste-remediation/README.md) | soil, river and waste remediation | B | Design complete |
 | [E-220](../dossiers/E-220-reef-and-forest-restoration/README.md) | reef and forest restoration | B | Design complete |
 | [E-221](../dossiers/E-221-self-healing-building-materials/README.md) | self-healing building materials | B | Design complete |
-| [E-222](../dossiers/E-222-medical-motes-and-tissue-repair/README.md) | medical motes and tissue repair | A | Scaffolded |
+| [E-222](../dossiers/E-222-medical-motes-and-tissue-repair/README.md) | medical motes and tissue repair | A | Design complete |
 
 ## Dated and cross-domain claims from character and story records
 

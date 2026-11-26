@@ -1,0 +1,12 @@
+# Consullo Seed objectives
+
+| Stage | Accountable owner | Observable deliverable |
+|---|---|---|
+| 2027–2030 · Approve evidence plan and launch adjacent service | Regulatory lead, appropriate sites and independent validation owner | Name one specific indication and comparison. Preserve review, adverse signals, actual logistics, allowed tests and signed paid adjacent work. |
+| 2029–2032 · Independent preclinical and initial human feasibility | Qualified investigators and independent welfare and safety boards | Independently verify ≤10 mm deployed working state, active route, physical action or delivery, adequate target proxy and device fate in approved conditions. When properly authorized, follow ≥20 original indicated participants across at least two independent U.S. institutions through 90 days including aborted procedures. |
+| 2031–2035 · Independent proof | Two independent clinical and statistical teams | Freeze the outcome and clinical margin before comparative results. Show durable objective and functional repair and acceptable benefit–risk in independent datasets, including randomization where feasible. Monitor all allocated patients and verify endpoints at 90 days and 12 months. |
+| 2035–2036 · Exact approval and commercial delivery | Clinical and regulatory leads, manufacturing and payer owners | Obtain indication-specific authorization with sufficient prior comparative evidence. Deliver ≥1,000 actual distinct paid indicated treatments in each year at ≥10 independently controlled U.S. centers. Confirm production, professional oversight and actual eligibility. |
+| 2035–2037 · Same-family strict and shared evidence | Separate indication and patient-outcome teams | Verify physically direct untethered work, actual documented indication use and independent durable follow-up through 2037. Require every organ system to qualify before broadening the claim. |
+| Through September 2038 · Resolve independent proof | Independent evidence review board | Reconcile unsuccessful, unverified or missed original interventions with registry, safety and actual payment and operating scope. Report comparator oversight, limitation, costs and count of distinct sites. |
+
+Pause clinical work when adverse events, patient rights, device custody or relevant regulatory scope necessitate independent review. Restore approved standard care and ordinary safety provisions while resolving the failure. Keep all allocated observations, including discontinued treatment, in the evidence.

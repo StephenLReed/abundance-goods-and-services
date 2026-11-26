@@ -1,0 +1,4 @@
+case,preclinical_pct,human_feasibility_pct,comparative_benefit_pct,authorized_pct,direct_authorized_pct,direct_untethered_authorized_pct,routine_pct,routine_strict_pct,three_organ_pct,tethered_ordered_pct,local_tissue_care_ordered_pct,manual_ordered_pct
+limited,70.5792,30.32053,10.16078,6.90949,2.54348,1.04082,2.54804,0.45557,0.04501,56.96385,30.53304,8.38314
+central,85.9052,49.59439,21.21678,15.85169,6.8283,2.94155,6.90398,1.33057,0.12075,65.03859,22.55553,4.85261
+strong,93.5224,66.43961,34.87585,28.06826,14.76154,8.01098,14.44825,4.13125,0.495,66.93055,16.02631,2.37317

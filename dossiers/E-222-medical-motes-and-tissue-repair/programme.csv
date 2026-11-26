@@ -1,0 +1,7 @@
+case,first_service,evidence_gate,marketing_gate,declared_organ_systems,available_centers_first_qualified_year,post_gate_monthly_bookings_at_each_center,paid_indicated_conversion,direct_and_untethered,feasibility_patients,comparative_patients_per_organ,independent_comparative_datasets_per_organ,qualification_and_platform_capex,annual_quality_and_oversight,annual_maintenance_at_each_center,cost_per_feasibility_patient,cost_per_comparative_patient,cost_per_postmarket_patient,kit_per_patient,cash_price_per_paid_case,partner_share,qualified_factory_robot_year
+base_supervised_comparator_and_feasibility,2029,0,0,1,4,12,.78,0,24,0,0,33000000,4500000,365000,50000,70000,8200,9600,0,.58,2045
+central_indication_specific_authorization,2030,20361001,20361101,1,12,15,.84,0,32,440,2,76000000,10500000,460000,62000,79000,9300,11800,16800,.63,2035
+conditional_series_one_direct_indication,2030,20341201,20350101,1,12,12,.88,1,40,620,2,130000000,15700000,520000,79000,98000,10600,14200,21500,.65,2033
+conditional_series_full_three_organ,2030,20341201,20350101,3,14,12,.89,1,42,770,2,230000000,23100000,610000,86000,108000,12000,16800,23900,.68,2033
+clinical_evidence_delays_paid_gate,2030,20350901,20350701,3,14,12,.89,1,42,770,2,235000000,23600000,620000,86000,109000,12100,16900,23900,.64,2033
+series_staffed_factory_and_sites,2030,20341201,20350101,3,11,11,.86,1,38,770,2,238000000,25400000,737000,91500,116000,14000,19200,23900,.64,2045
