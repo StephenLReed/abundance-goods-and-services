@@ -1,0 +1,13 @@
+case,modeled_lead,paid_end_us,used_scope_fraction,units_per_independent_qualified_home,independent_households_verified_before_overlap,national_home_scope_requirement
+base,mass_one_confirmation_seat,3687821,0.21,1.14,679335,1132309
+base,integrated_replacement_fixture,1142547,0.23,1.19,220828,1132309
+base,accessible_home_and_fitting,494896,0.48,1.06,224103,1132309
+base,personalized_controls_kit_same_article_adaptive_branch,1553218,0.13,1.16,174067,362339
+central,mass_one_confirmation_seat,10377098,0.62,1.14,5643684,9205819
+central,integrated_replacement_fixture,3372489,0.64,1.19,1813775,9205819
+central,accessible_home_and_fitting,1580000,0.69,1.06,1028490,9205819
+central,personalized_controls_kit_same_article_adaptive_branch,4566058,0.49,1.16,1928765,5615550
+series_high,mass_one_confirmation_seat,38000003,0.82,1.14,27333335,109953054
+series_high,integrated_replacement_fixture,11981916,0.85,1.19,8558511,109953054
+series_high,accessible_home_and_fitting,4700003,0.88,1.06,3901889,109953054
+series_high,personalized_controls_kit_same_article_adaptive_branch,22000004,0.73,1.16,13844830,91261035

@@ -1,0 +1,10 @@
+assumed_equal_expected_comparative_success,assumed_paired_discordance,one_sided_test_alpha,illustrative_target_power,noninferiority_margin,independent_effective_pair_requirement_under_model,illustrative_design_effect,assumed_usable_follow_up,original_eligible_pair_recruitment_after_design_effect
+True,0.06,0.05,0.8,0.05,149,1,0.9,166
+True,0.06,0.05,0.8,0.05,149,1.75,0.9,290
+True,0.06,0.05,0.8,0.05,149,2.5,0.9,414
+True,0.1,0.05,0.8,0.05,248,1,0.9,276
+True,0.1,0.05,0.8,0.05,248,1.75,0.9,483
+True,0.1,0.05,0.8,0.05,248,2.5,0.9,689
+True,0.16,0.05,0.8,0.05,396,1,0.9,440
+True,0.16,0.05,0.8,0.05,396,1.75,0.9,770
+True,0.16,0.05,0.8,0.05,396,2.5,0.9,1100

@@ -1,0 +1,12 @@
+case,two_independent_qualified_offer_organizations,original_primary_adults,one_confirmation_minus_usual_risk_difference_points,original_person_cluster_one_sided_lower_points,paid_one_confirmation_primary_gate,adaptive_minus_frozen_improvement_points,adaptive_person_cluster_lower_points,adaptive_false_completion_over_eligible_episodes,independent_adaptive_qualification,additional_access_original_adults,additional_access_lb_points,independent_access_cohort_qualification
+complete_same_fixture_repeat_use,True,56,2.232143,1.339286,True,8.928571,7.366071,0.0,True,56,1.339286,True
+original_one_offer_repeatedly_incomplete,True,56,2.232143,1.339286,False,8.928571,7.366071,0.0,False,56,1.339286,False
+original_homes_with_unavailable_approved_product,True,56,2.232143,1.339286,False,8.928571,7.366071,0.0,False,56,1.339286,False
+one_controller_or_maker_governs_both_brands,False,56,2.232143,1.339286,False,8.928571,7.366071,0.0,False,56,1.339286,False
+paid_path_passes_but_paired_uncertainty_too_large,True,56,-3.571429,-12.5,False,8.928571,7.366071,0.0,False,56,1.339286,False
+too_few_original_homes,True,56,2.232143,1.339286,False,8.928571,7.366071,0.0,False,56,1.339286,False
+withdrawal_or_temperature_stop_failure,True,56,2.232143,1.339286,False,8.928571,7.366071,0.0,False,56,1.339286,False
+adaptive_signal_reports_false_completion,True,56,2.232143,1.339286,True,8.928571,7.366071,0.04017857142857143,False,56,1.339286,True
+adaptive_improvement_too_small,True,56,2.232143,1.339286,True,2.232143,1.339286,0.0,False,56,1.339286,True
+access_lane_has_too_few_additional_original_adults,True,56,2.232143,1.339286,True,8.928571,7.366071,0.0,True,36,1.041667,False
+same_original_access_cohort_with_specific_failure,True,56,2.232143,1.339286,True,8.928571,7.366071,0.0,True,56,-5.357143,False

@@ -1,0 +1,12 @@
+# Dependencies and readiness
+
+| Dependency | Owner, evidence and fallback |
+|---|---|
+| Verified fixture, electrical and water installation | Independent test labs, plumbing and product OEM partners and [E-149 installed retrofits](../E-149-extensive-existing-building-retrofits/README.md). Require accepted original fit, powered operation, accessible ordinary use, electrical and backflow protections and compatible maintenance. Keep ordinary supply and controls. |
+| Validated output and supply | Independent ergonomic, usability and accessibility investigators. Demonstrate the same original paired physical, comfort and timing scope across manufacturers, actual material and body ranges and repeated household use. Provide approved staged controls during ordinary use pending stronger validation. |
+| Consent, confidential local controls and withdrawal | [E-034 fleet privacy](../E-034-fleet-privacy-and-sealed-boundaries/README.md), [E-052 scoped authority](../E-052-consent-bound-cross-domain-authority/README.md) and [E-139 local stop](../E-139-machine-state-and-manual-stop-conventions/README.md). Verify independent local shutdown, authorized operation, non-image measurement and default restart. |
+| Accessible controls and transfer | Independent access advisors and [E-255 supported personal assistance](../E-255-balance-safe-robot-dressing/README.md) as a separate transfer and consent analogy. Verify reach and ordinary assistance by original cohort. Respect the user's exit decision and track helper contribution without automatic inclusion. |
+| Assembly, site work and returns | Conventional manufacturers and installers, and [E-224 validated ground work](../E-224-robot-job-training-by-demonstration/README.md). Measure successful site capacity, independent original care outcomes and safe returns before robotic substitution or new price promises. |
+| Linked hygiene settings and independently observed costs | [E-015 fixture cleaning](../E-015-automatic-toilet-fixture-cleaning/README.md) keeps a separate empty-seat and surface process. [E-287 home-care costs](../E-287-home-care-system-costs/README.md) may use separately verified task substitution and continued care scope. Broader care reduction requires its own evidence. |
+
+The fixture safety, moisture and accessible consent tests can also support adjacent bathroom controls, temporary housing and approved facilities. Maintain original home and institutional effects by distinct activity and use group.

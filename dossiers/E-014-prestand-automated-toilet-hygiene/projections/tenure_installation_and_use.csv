@@ -1,0 +1,7 @@
+case,tenure,occupied_us_home_frame,installed_plumbing_power_and_fixture_eligibility,approved_property_or_occupant_permission,buy_or_funded_install_uptake,repeat_qualifying_use_given_install,independently_eligible_and_permitted_homes,properly_installed_homes,qualified_ordinary_recurrent_homes
+base,own,94090946,0.58,0.94,0.022,0.83,51298384,1128564,936708
+base,rent,50664355,0.42,0.59,0.019,0.82,12554627,238538,195601
+central,own,94090946,0.74,0.96,0.133,0.875,66842208,8890014,7778762
+central,rent,50664355,0.57,0.68,0.086,0.845,19637504,1688825,1427057
+series_high,own,94090946,0.95,0.99,0.928,0.905,88492535,82121072,74319570
+series_high,rent,50664355,0.92,0.94,0.92,0.884,43814534,40309371,35633484

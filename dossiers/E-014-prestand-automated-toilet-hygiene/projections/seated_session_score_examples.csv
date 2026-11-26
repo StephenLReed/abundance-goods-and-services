@@ -1,0 +1,13 @@
+case,eligible_original_assignment,refused_prior_to_permission,independent_physical_and_comfort_endpoint,safe_permission_and_stop_scope,transfer_only_support,verified_one_confirmation_original_completion,same_endpoint_with_staged_controls,completion_signal_misrepresents_eligible_physical_outcome
+one_request_and_all_physical_outcomes,True,False,True,True,False,True,False,False
+twelve_seconds_of_unrecorded_transition,True,False,False,True,False,False,False,True
+early_first_exit_before_nominal_complete,True,False,False,True,False,False,False,True
+required_helper_to_finish,True,False,False,True,False,False,False,True
+transfer_help_only,True,False,True,True,True,True,False,False
+in_scope_missing_outcome_retained,True,False,False,True,False,False,False,True
+multi_control_path_can_qualify_as_alternative,True,False,True,True,False,False,True,False
+refused_before_enrollment,False,True,True,True,False,False,False,False
+local_stop_and_exit_was_exercised,True,False,True,True,False,False,False,False
+automatic_start_on_occupancy_only,True,False,True,False,False,False,False,True
+dry_but_uncomfortable,True,False,False,True,False,False,False,True
+dry_but_measured_residue_present,True,False,False,True,False,False,False,True
