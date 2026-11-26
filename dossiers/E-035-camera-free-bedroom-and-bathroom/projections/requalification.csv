@@ -1,0 +1,9 @@
+prior_serious_event_retained,correction_independently_verified,fresh_ordinary_days,may_requalify_if_new_all_gates_pass
+True,False,60,False
+True,False,89,False
+True,False,90,False
+True,False,120,False
+True,True,60,False
+True,True,89,False
+True,True,90,True
+True,True,120,True

@@ -1,0 +1,7 @@
+scenario,group,original_occupied_sampled,independent_audits,self_reported_among_respondents,verified_weighted_share,unresolved_weighted_may_qualify,one_sided_lower_95,one_sided_upper_95,ten_percent_gate
+central,owner,2240,1390,0.1251139,0.0899803,0.0183627,0.0822561,0.1187062,unresolved
+central,renter,2240,1431,0.1191834,0.079115,0.0256476,0.0664325,0.1153991,unresolved
+series_high,owner,2240,1647,0.7696179,0.7923915,0.0183995,0.779759,0.8259501,passed
+series_high,renter,2240,1651,0.7662082,0.7844851,0.0255381,0.771728,0.8224772,passed
+inspections_missing,owner,2240,745,0.1750093,0.0717935,0.4830041,0.0642655,0.5733334,unresolved
+inspections_missing,renter,2240,745,0.1765909,0.0681826,0.4941867,0.0559545,0.5865694,unresolved

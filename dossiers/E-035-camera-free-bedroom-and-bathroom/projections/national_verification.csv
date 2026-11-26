@@ -1,0 +1,7 @@
+scenario,group,original_occupied_sampled,independent_audits,self_reported_among_respondents,verified_weighted_share,unresolved_weighted_may_qualify,one_sided_lower_95,one_sided_upper_95,ten_percent_gate
+base,all,4480,2737,0.0663113,0.0236483,0.023704,0.0177488,0.056094,below
+central,all,4480,2821,0.1233919,0.0866447,0.0205992,0.0800556,0.1129234,unresolved
+series_high,all,4480,3298,0.7686252,0.7899642,0.020591,0.7792888,0.8216494,passed
+near_threshold,all,4480,2827,0.1433146,0.1054608,0.0347127,0.0960108,0.1505597,unresolved
+inspections_missing,all,4480,1490,0.1754707,0.070685,0.4864372,0.0637316,0.5722287,unresolved
+separate_room_claims,all,4480,3032,0.4460984,0.0563203,0.0329407,0.0500831,0.0968766,below

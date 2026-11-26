@@ -1,0 +1,22 @@
+offer,component_or_assigned_material_group,cost_per_new_unit
+strict_paired_retrofit,local controller and independent cutoff interface,48
+strict_paired_retrofit,bed pressure plus light and air links,49
+strict_paired_retrofit,bath contact and appliance links,57
+strict_paired_retrofit,approved fixed installation extras and packaging,42
+coarse_zone_bundle,controller and cutoffs,39
+coarse_zone_bundle,coarse bounded event sensor and bedroom interface,49
+coarse_zone_bundle,bath contact/certified fixture interface,48
+coarse_zone_bundle,install supplies and packaging,36
+local_outage_pair,local controller and fixture isolator,73
+local_outage_pair,independent signed diagnostics,32
+local_outage_pair,bedroom and wash links,109
+local_outage_pair,interlocks field supplies and packaging,49
+matched_manual_controls,manual light and air controls,52
+matched_manual_controls,exhaust and bounded wash interface,62
+matched_manual_controls,moisture-rated fixed fittings and packaging,32
+independent_opted_in_testing,controlled equipment,2700
+independent_opted_in_testing,independent measurement,2200
+independent_opted_in_testing,isolated facility integration,3100
+adjacent_private_environment,multi-zone durable controller,1750
+adjacent_private_environment,purpose-specific nonimaging sensors,1140
+adjacent_private_environment,assembly and reference test equipment,788

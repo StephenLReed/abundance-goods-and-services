@@ -1,0 +1,7 @@
+offer,paid_unit,us_tam,us_sam,non_us_launchable_sam,recurring_fee,direct_annual_cost,new_install_kit_and_labour_price,projected_component_cost_per_new,manual_labour_per_new,variable_qualification_sales_cost_per_new
+strict_paired_retrofit,active original two-room household,143310000,61500000,80000000,64,23,489,196,147,34
+coarse_zone_bundle,active original two-room household,143310000,70000000,90000000,54,19,425,172,130,30
+local_outage_pair,active household using qualified stable local pair,143310000,46400000,65500000,84,31,609,263,165,44
+matched_manual_controls,household retaining all four scoped fixture functions,143310000,80500000,93500000,39,14,319,146,92,24
+independent_opted_in_testing,consented test site evaluating matched control,28000,15400,18700,3900,1470,16500,8000,2800,1920
+adjacent_private_environment,property or installer zone-control agreement,242000,123000,154000,4800,1890,8950,3678,1830,1150

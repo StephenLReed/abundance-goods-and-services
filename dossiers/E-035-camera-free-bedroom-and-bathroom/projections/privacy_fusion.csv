@@ -1,0 +1,7 @@
+profile,examined_streams,training_synthetic_states,held_out_synthetic_states,held_accuracy,four_class_baseline,privacy_review_trigger_at_40_percent
+independent_coarse,stream_1,384,384,0.25,0.25,False
+independent_coarse,stream_2,384,384,0.2578125,0.25,False
+independent_coarse,both,384,384,0.2395833,0.25,False
+feature_combination_leak,stream_1,384,384,0.2473958,0.25,False
+feature_combination_leak,stream_2,384,384,0.2161458,0.25,False
+feature_combination_leak,both,384,384,1.0,0.25,True
