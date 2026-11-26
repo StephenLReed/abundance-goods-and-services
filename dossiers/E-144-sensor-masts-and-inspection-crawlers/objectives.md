@@ -1,0 +1,11 @@
+# Consullo Seed AI objectives
+
+| Objective | Acceptance |
+|---|---|
+| Prove elevated mast utility | Prove wheel- or track-powered travel with an elevated sensor head, documented inspection-beneficial vantage and matched chassis-height baseline for each field and warehouse design. Verify two distinct sites and independent paid operators in each domain. |
+| Prove crawler autonomy | Verify self-propulsion along an actual interior pipe and an exterior or overhead infrastructure surface, with two separately operated paid programs on distinct assets per domain. A tether may support a device but externally hoisted, flowed or driven motions stay distinguishable. |
+| Establish recurring paid coverage | For each program predefine coverage and deadline, then verify ≥30 unique scheduled missions within 90 consecutive days in 2036. All three 30-day blocks must have missions. At least 85% pass without continuous teleoperation and within the original window. At 30 assignments, require at least 26. Include misses, externally driven and restarted assignments in the original cohort. |
+| Diagnose actual inspection quality | Predefine required area and independent ground truth, defect classes, size and material. Report quality, uninspected areas, independence of test units, noise and expected review burden. Document regulated asset acceptance separately. |
+| Verify strict extension | Repeat the core tests and verify one separate paid perimeter mast property, one glass-facade crawler program and one stay-cable crawler program. Keep each domain's operator uniqueness and mission denominator. Preserve independently audited evidence through September 2038. |
+| Compare credible alternative | Use the same warehouse, field, pipe and exterior output requirements with fixed sensing, attended scouting, conventional pipe cameras and approved surface or aerial inspection. Reconcile staff setup, deployment, review and interventions, first-pass and eventual success, downtime and cash. |
+| Authorize staged deployment | For each supported caliber of device and route, approve paid pilot, release, permission and recovery on measured field evidence. Verify returns, repair logistics and seller and buyer cost against ordinary staffing. Expand only against legible unit economics and scope. |

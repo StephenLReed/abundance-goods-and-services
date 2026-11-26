@@ -1,0 +1,8 @@
+segment,reference_units,screened_programs,initial_serviceable_programs,price_per_program_year,addressable_screen_annual,initial_serviceable_annual
+warehouse,23697,3318,829,48000,159243840,39810960
+field,160000,4480,762,26300,117824000,20030080
+pipe,1442,332,106,76000,25206160,8065971
+overhead_surface,8528,1194,275,88000,105064960,24164941
+perimeter,5918000,2071,228,38000,78709400,8658034
+window,20000,1200,144,55500,66600000,7992000
+bridge_cable,11,11,6,75500,830500,456775

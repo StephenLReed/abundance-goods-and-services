@@ -1,0 +1,412 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "real_discount": 0.08,
+    "year_end_receivables_fraction": 0.08,
+    "hardware_life_years": 6
+  },
+  "source": {
+    "calendar_year": 2036,
+    "window_days": 90,
+    "minimum_missions": 30,
+    "minimum_acceptance": 0.85,
+    "minimum_core_distinct_programs": 2,
+    "minimum_extension_programs": 1
+  },
+  "operations": {
+    "real_staff_cost_hour": 62,
+    "rework_minutes": 90,
+    "rework_acceptance": 0.8,
+    "staff_available_hours": 1600,
+    "physical_assist_first_year": 2032,
+    "physical_delay_years": 3,
+    "delay_new_programs_fraction": 0.74
+  },
+  "cases": {
+    "base": {
+      "launch_scale": 0.5,
+      "price": 0.94,
+      "cost": 1.1,
+      "acceptance_add": -0.035,
+      "renewal": 0.8
+    },
+    "central": {
+      "launch_scale": 1.0,
+      "price": 1.0,
+      "cost": 1.0,
+      "acceptance_add": 0.0,
+      "renewal": 0.88
+    },
+    "depicted_high": {
+      "launch_scale": 1.0,
+      "price": 0.95,
+      "cost": 0.9,
+      "acceptance_add": 0.15,
+      "renewal": 0.94
+    },
+    "downside": {
+      "launch_scale": 0.3,
+      "price": 0.82,
+      "cost": 1.24,
+      "acceptance_add": -0.12,
+      "renewal": 0.71
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "cost": 1.06,
+      "delay": true,
+      "delayed_acceptance_add": -0.03
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "cost": 1.03,
+      "delay": true,
+      "delayed_acceptance_add": -0.06
+    }
+  },
+  "offers": {
+    "managed_autonomous": {
+      "revenue_fraction": 1.0,
+      "setup_price_fraction": 1.0,
+      "setup_cost_fraction": 1.0,
+      "autonomy_candidate": true,
+      "telemetry_verification_cost_mission": 9,
+      "labor_fraction": 1.0,
+      "hardware_fraction": 1.0,
+      "sites_per_unit_fraction": 1.0,
+      "base_annual_opex": 620000,
+      "setup": 1050000
+    },
+    "customer_operated_rental": {
+      "revenue_fraction": 0.58,
+      "setup_price_fraction": 0.8,
+      "setup_cost_fraction": 0.68,
+      "autonomy_candidate": true,
+      "telemetry_verification_cost_mission": 6,
+      "labor_fraction": 0.38,
+      "hardware_fraction": 1.0,
+      "sites_per_unit_fraction": 0.74,
+      "base_annual_opex": 380000,
+      "setup": 720000,
+      "acceptance_add": -0.04
+    },
+    "attended_method_mix": {
+      "revenue_fraction": 1.04,
+      "setup_price_fraction": 0.68,
+      "setup_cost_fraction": 0.67,
+      "autonomy_candidate": false,
+      "telemetry_verification_cost_mission": 8,
+      "labor_fraction": 1.0,
+      "hardware_fraction": 0.56,
+      "sites_per_unit_fraction": 1.24,
+      "base_annual_opex": 460000,
+      "setup": 820000
+    }
+  },
+  "segments": {
+    "warehouse": {
+      "yearly_missions": 190,
+      "managed_price_year": 48000,
+      "setup_fee": 9500,
+      "setup_cost": 6800,
+      "device_cost": 53000,
+      "programs_per_device": 1.2,
+      "first_accept": 0.9,
+      "staff_minutes": 50,
+      "shorter_staff_minutes": 43,
+      "attended_accept": 0.93,
+      "attended_minutes": 84,
+      "annual_nonlabor_cost": 2350,
+      "central_new": [
+        4,
+        8,
+        14,
+        22,
+        33,
+        46,
+        61,
+        75,
+        94,
+        116
+      ],
+      "high_new": [
+        6,
+        14,
+        22,
+        40,
+        65,
+        94,
+        132,
+        180,
+        244,
+        325
+      ]
+    },
+    "field": {
+      "yearly_missions": 70,
+      "managed_price_year": 26300,
+      "setup_fee": 6500,
+      "setup_cost": 4300,
+      "device_cost": 48000,
+      "programs_per_device": 3.5,
+      "first_accept": 0.75,
+      "staff_minutes": 72,
+      "shorter_staff_minutes": 60,
+      "attended_accept": 0.93,
+      "attended_minutes": 84,
+      "annual_nonlabor_cost": 3200,
+      "central_new": [
+        1,
+        3,
+        6,
+        9,
+        13,
+        18,
+        23,
+        30,
+        39,
+        50
+      ],
+      "high_new": [
+        3,
+        5,
+        11,
+        17,
+        30,
+        48,
+        76,
+        105,
+        151,
+        205
+      ]
+    },
+    "pipe": {
+      "yearly_missions": 85,
+      "managed_price_year": 76000,
+      "setup_fee": 14000,
+      "setup_cost": 10400,
+      "device_cost": 96000,
+      "programs_per_device": 2.4,
+      "first_accept": 0.84,
+      "staff_minutes": 145,
+      "shorter_staff_minutes": 122,
+      "attended_accept": 0.94,
+      "attended_minutes": 175,
+      "annual_nonlabor_cost": 9500,
+      "central_new": [
+        1,
+        3,
+        5,
+        8,
+        12,
+        16,
+        19,
+        24,
+        31,
+        40
+      ],
+      "high_new": [
+        2,
+        5,
+        8,
+        16,
+        28,
+        42,
+        60,
+        81,
+        115,
+        155
+      ]
+    },
+    "overhead_surface": {
+      "yearly_missions": 72,
+      "managed_price_year": 88000,
+      "setup_fee": 17000,
+      "setup_cost": 12300,
+      "device_cost": 156000,
+      "programs_per_device": 2.1,
+      "first_accept": 0.78,
+      "staff_minutes": 185,
+      "shorter_staff_minutes": 159,
+      "attended_accept": 0.93,
+      "attended_minutes": 220,
+      "annual_nonlabor_cost": 12500,
+      "central_new": [
+        1,
+        1,
+        3,
+        5,
+        8,
+        12,
+        16,
+        19,
+        25,
+        31
+      ],
+      "high_new": [
+        1,
+        3,
+        5,
+        9,
+        15,
+        25,
+        40,
+        60,
+        80,
+        112
+      ]
+    },
+    "perimeter": {
+      "yearly_missions": 130,
+      "managed_price_year": 38000,
+      "setup_fee": 8500,
+      "setup_cost": 6400,
+      "device_cost": 49500,
+      "programs_per_device": 1.1,
+      "first_accept": 0.86,
+      "staff_minutes": 58,
+      "shorter_staff_minutes": 48,
+      "attended_accept": 0.92,
+      "attended_minutes": 79,
+      "annual_nonlabor_cost": 5300,
+      "central_new": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "high_new": [
+        0,
+        0,
+        1,
+        3,
+        6,
+        12,
+        18,
+        27,
+        42,
+        64
+      ]
+    },
+    "window": {
+      "yearly_missions": 37,
+      "managed_price_year": 55500,
+      "setup_fee": 12500,
+      "setup_cost": 10200,
+      "device_cost": 131000,
+      "programs_per_device": 3.2,
+      "first_accept": 0.72,
+      "staff_minutes": 210,
+      "shorter_staff_minutes": 178,
+      "attended_accept": 0.89,
+      "attended_minutes": 240,
+      "annual_nonlabor_cost": 10200,
+      "central_new": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ],
+      "high_new": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        7,
+        13,
+        21,
+        33
+      ]
+    },
+    "bridge_cable": {
+      "yearly_missions": 36,
+      "managed_price_year": 75500,
+      "setup_fee": 16500,
+      "setup_cost": 13200,
+      "device_cost": 68000,
+      "programs_per_device": 3.3,
+      "first_accept": 0.73,
+      "staff_minutes": 205,
+      "shorter_staff_minutes": 179,
+      "attended_accept": 0.9,
+      "attended_minutes": 247,
+      "annual_nonlabor_cost": 12600,
+      "central_new": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "high_new": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "market": {
+    "warehouse": {
+      "reference_units": 23697,
+      "treatable_and_procured_fraction": 0.14,
+      "early_region_share": 0.25
+    },
+    "field": {
+      "reference_units": 160000,
+      "treatable_and_procured_fraction": 0.028,
+      "early_region_share": 0.17
+    },
+    "pipe": {
+      "reference_units": 1442,
+      "treatable_and_procured_fraction": 0.23,
+      "early_region_share": 0.32
+    },
+    "overhead_surface": {
+      "reference_units": 8528,
+      "treatable_and_procured_fraction": 0.14,
+      "early_region_share": 0.23
+    },
+    "perimeter": {
+      "reference_units": 5918000,
+      "treatable_and_procured_fraction": 0.00035,
+      "early_region_share": 0.11
+    },
+    "window": {
+      "reference_units": 20000,
+      "treatable_and_procured_fraction": 0.06,
+      "early_region_share": 0.12
+    },
+    "bridge_cable": {
+      "reference_units": 11,
+      "treatable_and_procured_fraction": 1.0,
+      "early_region_share": 0.55
+    }
+  }
+}
