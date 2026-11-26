@@ -1,0 +1,285 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "discount_real": 0.08,
+    "working_capital_fraction": 0.09,
+    "machine_financial_life": 10
+  },
+  "source": {
+    "score_year": 2036,
+    "minimum_independent_operators": 2,
+    "scheduled_per_project": 30,
+    "minimum_success": 0.85,
+    "wheel_legs": 6,
+    "outriggers": 4,
+    "min_extension_m": 20,
+    "max_extension_m": 30
+  },
+  "engineering": {
+    "element_kg": 1000,
+    "spreader_kg": 250,
+    "vertical_raise_m": 8,
+    "radii_m": [
+      5,
+      10,
+      18
+    ],
+    "shift_hours": 8,
+    "idle_kw": 3,
+    "battery_usable_fraction": 0.78,
+    "electricity_price_per_kwh": 0.19,
+    "charge_efficiency": 0.9,
+    "first_physical_readiness_year": 2032,
+    "physical_delay_years": 3,
+    "delayed_unit_addition_factor": 0.66
+  },
+  "profiles": {
+    "prepared": {
+      "setup_minutes": 20,
+      "minutes_per_lift": 6,
+      "powered_kw": 10,
+      "uptime": 0.972,
+      "attempt_acceptance": 0.938
+    },
+    "tight_lot": {
+      "setup_minutes": 45,
+      "minutes_per_lift": 9,
+      "powered_kw": 18,
+      "uptime": 0.93,
+      "attempt_acceptance": 0.925
+    },
+    "weather_constrained": {
+      "setup_minutes": 75,
+      "minutes_per_lift": 14,
+      "powered_kw": 22,
+      "uptime": 0.855,
+      "attempt_acceptance": 0.89
+    }
+  },
+  "offers": {
+    "exact_wheel_leg_battery": {
+      "cabless": true,
+      "electric_lift": true,
+      "onboard_battery": true,
+      "wheel_legs": 6,
+      "outriggers": 4,
+      "extension_m": 25,
+      "independent_placement_candidate": true,
+      "energy_capacity_kwh": 165,
+      "project_fee": 10500,
+      "capex_each": 1030000,
+      "yearly_maintenance_and_insurance": 81000,
+      "staffed_crew_cost_per_project": 3850,
+      "robot_assisted_crew_cost": 3025,
+      "per_project_site_civils_buyer": 2300,
+      "nonlabor_mobilization_per_project": 1080,
+      "setup": 4600000,
+      "annual_overhead": 1440000,
+      "central_units": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "high_units": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ]
+    },
+    "conventional_cabless_battery": {
+      "cabless": true,
+      "electric_lift": true,
+      "onboard_battery": true,
+      "wheel_legs": 0,
+      "outriggers": 4,
+      "extension_m": 25,
+      "independent_placement_candidate": true,
+      "energy_capacity_kwh": 185,
+      "project_fee": 8500,
+      "capex_each": 650000,
+      "yearly_maintenance_and_insurance": 63300,
+      "staffed_crew_cost_per_project": 3580,
+      "robot_assisted_crew_cost": 2780,
+      "per_project_site_civils_buyer": 3150,
+      "nonlabor_mobilization_per_project": 1040,
+      "setup": 1700000,
+      "annual_overhead": 820000,
+      "central_units": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        11,
+        14,
+        16,
+        20
+      ],
+      "high_units": [
+        1,
+        3,
+        5,
+        9,
+        14,
+        19,
+        26,
+        33,
+        41,
+        49
+      ]
+    },
+    "cabbed_electric_hoist": {
+      "cabless": false,
+      "electric_lift": true,
+      "onboard_battery": false,
+      "wheel_legs": 0,
+      "outriggers": 4,
+      "extension_m": 25,
+      "independent_placement_candidate": false,
+      "energy_capacity_kwh": 0,
+      "project_fee": 7600,
+      "capex_each": 535000,
+      "yearly_maintenance_and_insurance": 58700,
+      "staffed_crew_cost_per_project": 3480,
+      "robot_assisted_crew_cost": 3090,
+      "per_project_site_civils_buyer": 3390,
+      "nonlabor_mobilization_per_project": 990,
+      "setup": 1180000,
+      "annual_overhead": 610000,
+      "central_units": [
+        2,
+        3,
+        4,
+        7,
+        10,
+        14,
+        17,
+        21,
+        24,
+        28
+      ],
+      "high_units": [
+        2,
+        4,
+        7,
+        11,
+        16,
+        21,
+        28,
+        35,
+        42,
+        49
+      ]
+    },
+    "attended_conventional": {
+      "cabless": false,
+      "electric_lift": false,
+      "onboard_battery": false,
+      "wheel_legs": 0,
+      "outriggers": 4,
+      "extension_m": 25,
+      "independent_placement_candidate": false,
+      "energy_capacity_kwh": 0,
+      "project_fee": 6800,
+      "capex_each": 431000,
+      "yearly_maintenance_and_insurance": 58900,
+      "staffed_crew_cost_per_project": 3260,
+      "robot_assisted_crew_cost": 2990,
+      "per_project_site_civils_buyer": 3850,
+      "nonlabor_mobilization_per_project": 940,
+      "setup": 910000,
+      "annual_overhead": 580000,
+      "central_units": [
+        3,
+        5,
+        7,
+        9,
+        13,
+        15,
+        18,
+        22,
+        27,
+        32
+      ],
+      "high_units": [
+        3,
+        5,
+        8,
+        12,
+        18,
+        22,
+        29,
+        37,
+        45,
+        52
+      ],
+      "site_fuel_and_fueling_cost": 155
+    }
+  },
+  "cases": {
+    "base": {
+      "scale": 0.55,
+      "price": 0.94,
+      "cost": 1.1,
+      "projects_per_full_unit": 30,
+      "uptime_add": -0.01,
+      "fit_add": -0.025
+    },
+    "central": {
+      "scale": 1,
+      "price": 1,
+      "cost": 1,
+      "projects_per_full_unit": 50,
+      "uptime_add": 0,
+      "fit_add": 0
+    },
+    "depicted_high": {
+      "scale": 1,
+      "price": 0.96,
+      "cost": 0.88,
+      "projects_per_full_unit": 75,
+      "uptime_add": 0.018,
+      "fit_add": 0.025
+    },
+    "downside": {
+      "scale": 0.28,
+      "price": 0.86,
+      "cost": 1.22,
+      "projects_per_full_unit": 18,
+      "uptime_add": -0.09,
+      "fit_add": -0.07
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "cost": 1.1
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "cost": 1.0
+    }
+  },
+  "market": {
+    "u_s_single_family_starts_2025": 940000,
+    "suitable_crane_placements_share": 0.02,
+    "initial_reachable_share": 0.18,
+    "reference_price_per_project": 8500
+  }
+}

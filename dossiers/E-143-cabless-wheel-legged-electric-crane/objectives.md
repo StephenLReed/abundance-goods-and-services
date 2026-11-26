@@ -1,0 +1,10 @@
+# Consullo Seed AI objectives
+
+| Objective | Independent acceptance |
+|---|---|
+| Verify configuration | Record a cabless battery-electric vehicle, six articulated wheel-legs actually rolling and leveling part of the lot, four outriggers independently deployed per credited placement and a load-spreading attachment. Audit useful motion, power and support configuration. |
+| Verify reach and fit | Observe ≥1 qualified placement at 20–30 m telescoping boom extension at each site. Record actual horizontal radius separately. Register and report all accepted, interrupted and omitted placements by category and a dedicated long-extension denominator. |
+| Establish paid recurrence | Verify two independent paid U.S. housing projects completing their framing-phase cohorts in 2036. Each has ≥30 predeclared comparable wall panel, roof frame or cassette placements. At least 85% at each project meet signed fit without continuous human motion directions. Require 26 at 30 and log named safety operator and separate independent observer. |
+| Preserve human and automated work roles | Include weather stoppage after scheduling, rejected fit, interventions and rescheduling in the original cohort. Separately report site-precluded placements, minutes, rigger and transit crew, alignment handoff and exact actions. Within-window automated recovery stays on same assignment. |
+| Check stricter outcome and alternatives | Verify actual authorized road transit and routine robotic alignment under the stricter test separately. Run comparable ordinary-wheel battery, cabbed electric and supervised alternatives on equal cohort, quality and delivery work. Report human control, power source, transport and limits separately. |
+| Reproduce measurement and cash | Establish workload, site requirements, mounted functioning and approved safety. Obtain actual rate, crew, project utility and standardized records from both projects through September 2038. Separate risk approval, vendor evidence, individual successful outcomes and financial forecast. |
