@@ -1,0 +1,12 @@
+# E-155 Consullo acceptance
+
+| Stage | Acceptance criteria |
+|---|---|
+| Prove useful home tasks | Freeze bodies, qualified versions, definitions, activation and actual initial user setup. Independently measure ordinary held-out cleaning, food-prep logistics and household organization. Observe blocks, external help, repeat completion and cleanup. |
+| Demonstrate paid catalog | By September 2036, at least 20 named physical skills across three families in at least two dated releases and 10,000 actively qualifying U.S. homes, paid or bona fide benefit-supported. Independent tests and a separate home-use sample verify at least three nonconsecutive days in the prior month and a capability added after original setup. |
+| Pass strict portability and affordability | At least 100 catalog skills, with ≥25 representative jointly eligible skills across three classes and ≥3 substantially different bodies from ≥2 OEMs. At least 1,000 active qualifying homes per each of two manufacturers within the 10,000-home strict cohort. Use those cross-vendor skills for the actual repeat-use measure. Report independently sampled remaining skills and compatibility gaps. |
+| Qualify use | Each preregistered skill–body pair has ≥90% unassisted completion over original held-out eligible attempts, including blocked attempts. Zero severe safety failures in the scored tests and ≥95% safe fallback on preregistered benign disruption cases. Technically eligible activation under one minute without owner demo and under $10 marginal first-year skill-specific software spend at original task frequency. Track new hardware, setup, cloud and help costs separately. |
+| Verify depicted adoption | Independent monthly active and paid or funded usage across ≥75% of eligible domestic-robot homes in the high case. Require ≥40% of such homes to meet the strict cross-vendor use criteria. Use measured ordinary supported tasks and activation. Publish unsupported tasks and price differences for commissioned skills. |
+| Validate field value and commercial scale | Measure time and paid labor displaced, retained weekly use, verified outcome quality, setup burden and price acceptance. Renew on completed chores and operator budget. Raise release caps only after independent containment evidence. |
+
+Route unrelated medical or high-consequence claims to their separate safety and intended-use tests. User feedback is sampled without collecting unrelated home activity. Incomplete household or repeated-use evidence remains unresolved.

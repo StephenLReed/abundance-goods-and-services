@@ -216,7 +216,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
-| [E-155](../dossiers/E-155-validated-household-robot-skills/README.md) | validated skill catalog | B | Scaffolded |
+| [E-155](../dossiers/E-155-validated-household-robot-skills/README.md) | validated skill catalog | B | Design complete |
 | [E-156](../dossiers/E-156-tiered-household-skill-catalog/README.md) | tiered access to household skills | C | Scaffolded |
 | [E-157](../dossiers/E-157-install-royalties-for-recorded-physical-skills/README.md) | install royalties for physical skills | B | Scaffolded |
 | [E-158](../dossiers/E-158-state-issued-baseline-household-fleet/README.md) | free public baseline fleet | B | Scaffolded |
