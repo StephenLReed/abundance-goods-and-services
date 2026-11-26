@@ -1,0 +1,47 @@
+{
+  "term": {"first_year": 2030, "years": 10, "year_hours": 8760, "discount_rate": 0.10, "campus_precommitment": 0.30},
+  "physics": {
+    "target_year": 2036, "reference_pue": 1.17, "accelerated_it_fraction": 0.85, "rack_kw": 120,
+    "accelerators_per_rack": 72, "standard_transformer_mva": 250, "power_factor": 0.95, "max_bank_fraction": 0.90,
+    "observed_window_hours": 2160, "refresh_years": 4, "nominal_capacity_reserve": 0.15
+  },
+  "funded_high_compact_supply_gw": {"solar_plus_storage": 55, "dependably_callable_generation": 13.5, "additional_nonoverlapping_firm_contracts": 12},
+  "distributed_campuses_by_region": [25, 20, 15, 10],
+  "expense": {"working_capital_fraction": 0.08, "contract_kw_month_per_peak_kw": 8.5, "technology_cost_decline_per_year": 0.045},
+  "robotics_delay": {"first_year": 2032, "years": 3, "throughput": 0.72, "construction_surcharge": 0.07},
+  "cases": {
+    "base": {"site_scale": 0.55, "capex_factor": 1.12, "hardware_factor": 1.08, "power_price_factor": 1.12, "price_factor": 0.85, "draw": 0.64, "billable": 0.53},
+    "central": {"site_scale": 1.0, "capex_factor": 1.0, "hardware_factor": 1.0, "power_price_factor": 1.0, "price_factor": 1.0, "draw": 0.75, "billable": 0.63},
+    "depicted_high": {"site_scale": 1.0, "capex_factor": 0.68, "hardware_factor": 0.76, "power_price_factor": 0.97, "price_factor": 1.12, "draw": 0.76, "billable": 0.67},
+    "downside": {"site_scale": 0.36, "capex_factor": 1.20, "hardware_factor": 1.15, "power_price_factor": 1.22, "price_factor": 0.73, "draw": 0.57, "billable": 0.42},
+    "robotics_delay": {"site_scale": 1.0, "capex_factor": 1.0, "hardware_factor": 1.0, "power_price_factor": 1.02, "price_factor": 1.0, "draw": 0.75, "billable": 0.63},
+    "depicted_robotics_delay": {"site_scale": 1.0, "capex_factor": 0.68, "hardware_factor": 0.76, "power_price_factor": 1.01, "price_factor": 1.12, "draw": 0.76, "billable": 0.67}
+  },
+  "offers": {
+    "compact": {
+      "site_gw": 1, "pue": 1.17, "construction_per_it_w": 12.6, "setup": 780000000, "hardware_cost": 23000, "server_and_fabric_uplift": 0.34,
+      "nonaccelerated_it_capex_per_w": 6.3, "electricity_per_mwh": 68, "fixed_opex_per_active_campus": 230000000, "network_and_metered_opex_per_billable_hour": 0.13,
+      "realized_price_per_billable_hour": 1.44, "central_sites": [0, 0, 1, 1, 1, 2, 2, 3, 3, 3],
+      "depicted_sites": [3, 7, 10, 14, 14, 14, 8, 0, 0, 0]
+    },
+    "distributed": {
+      "site_gw": 1, "pue": 1.15, "construction_per_it_w": 12.4, "setup": 620000000, "hardware_cost": 22000, "server_and_fabric_uplift": 0.36,
+      "nonaccelerated_it_capex_per_w": 6.2, "electricity_per_mwh": 61, "fixed_opex_per_active_campus": 215000000, "network_and_metered_opex_per_billable_hour": 0.17,
+      "realized_price_per_billable_hour": 1.47, "central_sites": [1, 2, 2, 3, 4, 5, 6, 7, 7, 8],
+      "depicted_sites": [3, 6, 10, 13, 15, 15, 8, 5, 6, 7]
+    },
+    "compact_staged": {
+      "site_gw": 1, "pue": 1.20, "construction_per_it_w": 11.9, "setup": 275000000, "hardware_cost": 20500, "server_and_fabric_uplift": 0.32,
+      "nonaccelerated_it_capex_per_w": 5.8, "electricity_per_mwh": 66, "fixed_opex_per_active_campus": 194000000, "network_and_metered_opex_per_billable_hour": 0.13,
+      "realized_price_per_billable_hour": 1.38, "central_sites": [0, 1, 1, 1, 2, 2, 2, 3, 3, 4],
+      "depicted_sites": [1, 1, 2, 3, 4, 5, 8, 2, 2, 2]
+    },
+    "efficient_service": {
+      "site_gw": 1, "pue": 1.09, "construction_per_it_w": 14.2, "setup": 380000000, "hardware_cost": 28500, "server_and_fabric_uplift": 0.35,
+      "nonaccelerated_it_capex_per_w": 6.8, "electricity_per_mwh": 70, "fixed_opex_per_active_campus": 240000000, "network_and_metered_opex_per_billable_hour": 0.16,
+      "realized_price_per_billable_hour": 1.49, "central_sites": [0, 0, 1, 1, 2, 3, 3, 4, 4, 4],
+      "depicted_sites": [1, 2, 3, 4, 5, 6, 9, 0, 0, 0],
+      "depicted_facility_draw_fraction": 0.95, "depicted_work_per_facility_joule": 1.95, "central_work_per_facility_joule": 1.25
+    }
+  }
+}
