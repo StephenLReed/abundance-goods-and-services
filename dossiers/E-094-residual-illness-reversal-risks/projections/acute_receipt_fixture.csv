@@ -1,0 +1,11 @@
+fixture,episode_key,eligibility,increment_unique
+verified_life_support,s1,True,True
+contiguous_transfer,s1,True,False
+same_episode_readmission,s1,True,False
+separate_eligible_presentation,s2,True,True
+late_life_support,s3,False,False
+known_instability,s4,False,False
+clearly_traumatic,s5,False,False
+no_severe_new_failure,s6,False,False
+underage,s7,False,False
+pre_first_presentation_time,s8,False,False

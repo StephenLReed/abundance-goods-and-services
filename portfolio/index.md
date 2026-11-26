@@ -135,7 +135,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-091](../dossiers/E-091-programmable-wearable-delivery/README.md) | programmable patch delivery | A | Design complete |
 | [E-092](../dossiers/E-092-patch-intervention-ladder/README.md) | patch intervention ladder | B | Design complete |
 | [E-093](../dossiers/E-093-wearable-reading-privacy/README.md) | wearable reading privacy | B | Design complete |
-| [E-094](../dossiers/E-094-residual-illness-reversal-risks/README.md) | residual illness and reversal risks | B | Scaffolded |
+| [E-094](../dossiers/E-094-residual-illness-reversal-risks/README.md) | residual illness and reversal risks | B | Design complete |
 | [E-095](../dossiers/E-095-home-machine-primary-care/README.md) | home machine primary care | B | Scaffolded |
 | [E-096](../dossiers/E-096-mobile-clinical-care-and-air-transfer/README.md) | clinical mobile units and rapid air | B | Scaffolded |
 | [E-097](../dossiers/E-097-exercise-machine-coaching-and-spotting/README.md) | machine-assisted exercise | B | Scaffolded |
