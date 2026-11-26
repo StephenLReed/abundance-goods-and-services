@@ -1,0 +1,49 @@
+kind,condition,unit,value
+flat_field_of_view,180 mm full width at 70 mm,degrees,104.25003
+flat_field_of_view,180 mm full width at 80 mm,degrees,96.73292
+flat_field_of_view,180 mm full width at 100 mm,degrees,83.97442
+flat_field_of_view,180 mm full width at 120 mm,degrees,73.7398
+flat_field_of_view,180 mm full width at 130 mm,degrees,69.39031
+uncompensated_capture_to_output_motion,10 mm/s × 20 ms,mm,0.2
+illustrative_combined_error_rss,10 mm/s × 20 ms,mm,0.84261
+uncompensated_capture_to_output_motion,10 mm/s × 35 ms,mm,0.35
+illustrative_combined_error_rss,10 mm/s × 35 ms,mm,0.84567
+uncompensated_capture_to_output_motion,10 mm/s × 50 ms,mm,0.5
+illustrative_combined_error_rss,10 mm/s × 50 ms,mm,0.85037
+uncompensated_capture_to_output_motion,10 mm/s × 100 ms,mm,1.0
+illustrative_combined_error_rss,10 mm/s × 100 ms,mm,0.8775
+uncompensated_capture_to_output_motion,30 mm/s × 20 ms,mm,0.6
+illustrative_combined_error_rss,30 mm/s × 20 ms,mm,0.8544
+uncompensated_capture_to_output_motion,30 mm/s × 35 ms,mm,1.05
+illustrative_combined_error_rss,30 mm/s × 35 ms,mm,0.88114
+uncompensated_capture_to_output_motion,30 mm/s × 50 ms,mm,1.5
+illustrative_combined_error_rss,30 mm/s × 50 ms,mm,0.92094
+uncompensated_capture_to_output_motion,30 mm/s × 100 ms,mm,3.0
+illustrative_combined_error_rss,30 mm/s × 100 ms,mm,1.12694
+uncompensated_capture_to_output_motion,60 mm/s × 20 ms,mm,1.2
+illustrative_combined_error_rss,60 mm/s × 20 ms,mm,0.89303
+uncompensated_capture_to_output_motion,60 mm/s × 35 ms,mm,2.1
+illustrative_combined_error_rss,60 mm/s × 35 ms,mm,0.99153
+uncompensated_capture_to_output_motion,60 mm/s × 50 ms,mm,3.0
+illustrative_combined_error_rss,60 mm/s × 50 ms,mm,1.12694
+uncompensated_capture_to_output_motion,60 mm/s × 100 ms,mm,6.0
+illustrative_combined_error_rss,60 mm/s × 100 ms,mm,1.71974
+phantom_flow_during_actual_deposition,0.24 g captured with 0.5 transfer over 1.86 s,mg/s,258.06452
+phantom_flow_during_actual_deposition,0.24 g captured with 0.5 transfer over 2.84 s,mg/s,169.01408
+phantom_flow_during_actual_deposition,0.24 g captured with 0.5 transfer over 3 s,mg/s,160.0
+phantom_flow_during_actual_deposition,0.24 g captured with 0.5 transfer over 5 s,mg/s,96.0
+phantom_flow_during_actual_deposition,0.24 g captured with 0.5 transfer over 31.5 s,mg/s,15.2381
+phantom_flow_during_actual_deposition,0.24 g captured with 0.5 transfer over 60 s,mg/s,8.0
+phantom_flow_during_actual_deposition,0.24 g captured with 0.8 transfer over 1.86 s,mg/s,161.29032
+phantom_flow_during_actual_deposition,0.24 g captured with 0.8 transfer over 2.84 s,mg/s,105.6338
+phantom_flow_during_actual_deposition,0.24 g captured with 0.8 transfer over 3 s,mg/s,100.0
+phantom_flow_during_actual_deposition,0.24 g captured with 0.8 transfer over 5 s,mg/s,60.0
+phantom_flow_during_actual_deposition,0.24 g captured with 0.8 transfer over 31.5 s,mg/s,9.52381
+phantom_flow_during_actual_deposition,0.24 g captured with 0.8 transfer over 60 s,mg/s,5.0
+one_sided_95_zero_observed_rate,100 independent opportunities,fraction,0.02951305
+one_sided_95_zero_observed_rate,500 independent opportunities,fraction,0.00597355
+one_sided_95_zero_observed_rate,"1,000 independent opportunities",fraction,0.00299125
+one_sided_95_zero_observed_rate,"5,000 independent opportunities",fraction,0.00059897
+one_sided_95_zero_observed_rate,"30,000 independent opportunities",fraction,9.985e-05
+illustrative_cycle_electrical_energy,sum of four illustrative phase power budgets,joules,47.343
+illustrative_cycle_electrical_energy,sum of four illustrative phase power budgets,watt-hours,0.013151

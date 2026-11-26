@@ -1,0 +1,10 @@
+world,fixtures,paid_single_region,paid_staged_two_minute,paid_fitted_five_second_treatment,paid_compact_sixty_seconds,paid_compact_five_seconds,paid_compact_three_seconds,paid_compact_verified_lash,ordered_contact_five_second,ordered_staged_alternative,exclusive_precedence
+base,single_region,True,False,False,False,False,False,False,False,False,remaining
+central,single_region|staged,True,True,False,False,False,False,False,False,True,staged
+conditional_sixty_seconds,single_region|staged|relaxed_compact,True,True,False,True,False,False,False,False,True,staged
+contact_alternative,single_region|staged|closed_fixture,True,True,True,False,False,False,False,True,False,fixture
+depicted_high,single_region|staged|closed_fixture|five_second_compact,True,True,True,True,True,False,False,False,False,strict
+literal_three_seconds,three_second_compact|closed_fixture|staged,False,True,True,True,True,True,False,False,False,strict
+timing_slip_with_all_qualifying_alternatives,look_scan_before_pass|closed_fixture|staged,False,True,True,True,False,False,False,True,False,fixture
+transfer_safety_evidence_unresolved,detection_limit_unverified|staged,False,True,False,False,False,False,False,False,True,staged
+no_qualified_route,requires_manual_primer|render_without_physical_deposit,False,False,False,False,False,False,False,False,False,remaining

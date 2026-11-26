@@ -1,0 +1,8 @@
+offer,market_denominator,us_tam_units,us_sam_units,non_us_sam_units,central_us_price,us_tam_value,us_sam_value,non_us_sam_value
+single_region,potential installed hardware at central offer price,28000000,15500000,25400000,119,3332000000,1844500000,2538984000
+staged,potential installed hardware at central offer price,26100000,13800000,31300000,199,5193900000,2746200000,5232108000
+fixture,potential installed hardware at central offer price,18900000,9100000,21500000,429,8108100000,3903900000,7747740000
+sixty_second_compact,potential installed hardware at central offer price,24700000,12300000,28300000,485,11979500000,5965500000,11529420000
+five_second_compact,potential installed hardware at central offer price,30200000,16400000,35700000,499,15069800000,8183600000,14964012000
+three_second_compact,potential installed hardware at central offer price,13300000,6200000,16100000,655,8711500000,4061000000,8858220000
+component_quality_and_color,annual institutional contracts,5900,2600,8800,42800,252520000,111280000,320144000

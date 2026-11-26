@@ -41,7 +41,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-017](../dossiers/E-017-simultaneous-whole-mouth-cleaning/README.md) | compact simultaneous whole-mouth hygiene | B | Scaffolded |
 | [E-018](../dossiers/E-018-compact-automated-nasal-rinsing/README.md) | compact automated nasal rinsing | B | Scaffolded |
 | [E-019](../dossiers/E-019-facial-skincare-by-machine/README.md) | machine-operated facial skincare | B | Design complete |
-| [E-020](../dossiers/E-020-compact-whole-face-makeup/README.md) | Compact five-second whole-face makeup | A | Scaffolded |
+| [E-020](../dossiers/E-020-compact-whole-face-makeup/README.md) | Compact five-second whole-face makeup | A | Design complete |
 | [E-021](../dossiers/E-021-compact-one-pass-look-change/README.md) | Compact one-pass look change | B | Scaffolded |
 | [E-022](../dossiers/E-022-compact-complete-makeup-removal/README.md) | Compact removes makeup and cares for bare skin | B | Scaffolded |
 | [E-023](../dossiers/E-023-private-compact-looks-and-persona/README.md) | Compact private saved look and contextual persona | C | Scaffolded |
