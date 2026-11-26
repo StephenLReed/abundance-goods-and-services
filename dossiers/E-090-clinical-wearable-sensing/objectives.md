@@ -1,0 +1,14 @@
+# E-090 · Consullo Seed AI objectives
+
+| Stage | Objective and independent acceptance evidence |
+|---|---|
+| 1 · Establish analytical feasibility | Verify separate assay or signal acquisition for the chosen three chemicals. Require repeatable response, calibrated range, interference and change detection against traceable references before selecting an intact-skin or shallow hardware candidate. Score candidate paths separately. |
+| 2 · Freeze protocol and geometry | Declare intended adult use, clinical reference, applied footprint and thickness, both calf sides, withdrawal handling, ordinary clothing and contact disturbances. Version the model before an independent, blinded prospective test. |
+| 3 · Verify accuracy and timeliness | Require the adult clinical glucose and ketone controls, third-channel analytic and alert bounds, native time and no critical reversals. Reconcile physiological lag, processing, display and elapsed reference-change timing. Drill wearable silence and stale timestamps. |
+| 4 · Verify ordinary-use coverage | At the per-wear level require seven completed days and ≥90% valid simultaneous signal with a qualifying timely reference comparison. Reconcile all failed starts, subgroups and repeat attempts. Repeat with independent sites and production-representative lots. |
+| 5 · Establish lawful scope and safe operation | Obtain independent clinical and regulatory release for each claim. Validate user-facing uncertainty, support, replacements and provider review. Qualify field and assembly automation only against reviewed staffed baselines and exercise revertible breaks. |
+| 6 · Deliver and verify ordinary scale | Trace accepted units, factory starts, distinct verified users and reached divisions. Meet 10,000 actual users across at least three divisions by December 2036. Verify staged manufacturing and finance for the 13,000 high and report full-year and 100,000-user capacity separately. |
+| 7 · Evaluate comparators and subplot separately | Publish the four counterfactual pathways, the any-site and calf-specific pregnancy-risk protocols, and proof of protected clinician or wearer-controlled access. Report a prospective alert separately from confirmed pregnancy and device use. |
+| 8 · Document through the evidence date | Publish auditable source time, device registry, production lot status, participant-level safe aggregates and service cash through September 2038. Keep assay, authorization, support, enrollment and regulatory reporting traceable to original records. |
+
+The initial build should include the metric and timestamp replay, narrow alert protocol and an independent manufacturing and user-evidence package. Reuse the proven comparator service while the intact-skin evidence is developed. Shared knowledge tools assist the independent work and keep product changes versioned.

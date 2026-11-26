@@ -131,7 +131,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-087](../dossiers/E-087-term-vows/README.md) | term vows | B | Design complete |
 | [E-088](../dossiers/E-088-natural-aging-identity/README.md) | choosing to age | B | Design complete |
 | [E-089](../dossiers/E-089-pro-amateur-age-treatment/README.md) | sports eligibility | B | Design complete |
-| [E-090](../dossiers/E-090-clinical-wearable-sensing/README.md) | lower-leg clinical sensing | A | Scaffolded |
+| [E-090](../dossiers/E-090-clinical-wearable-sensing/README.md) | lower-leg clinical sensing | A | Design complete |
 | [E-091](../dossiers/E-091-programmable-wearable-delivery/README.md) | programmable patch delivery | A | Scaffolded |
 | [E-092](../dossiers/E-092-patch-intervention-ladder/README.md) | patch intervention ladder | B | Scaffolded |
 | [E-093](../dossiers/E-093-wearable-reading-privacy/README.md) | wearable reading privacy | B | Scaffolded |

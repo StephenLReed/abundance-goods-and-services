@@ -1,0 +1,6 @@
+case,prospective,calf_scope,timely_positive_episodes,confirmed_positive_episodes,false_alerts,verified_negative_cycles,timely_sensitivity,observed_false_alert_rate,timely_sensitivity_lower95,false_alert_upper95,passes_any_mode,passes_calf_specific,conservative_ppv_at_2pct
+exploratory_signal,False,False,30,30,0,0,1.0,,0.904966,1,False,False,0.018134
+powered_any_wearable,True,False,174,200,0,310,0.87,0.0,0.824229,0.009617,True,False,0.636241
+powered_calf,True,True,176,200,0,310,0.88,0.0,0.835405,0.009617,True,True,0.639352
+false_alert_stress,True,True,176,200,4,310,0.88,0.012903,0.835405,0.029283,False,False,0.367978
+late_alert_stress,True,True,159,200,0,310,0.795,0.0,0.742383,0.009617,False,False,0.611709
