@@ -1,0 +1,10 @@
+event,source_slow_percent,source_central_percent,source_rapid_percent
+eligible_major_infrastructure_outage,74,93,98.9
+first_outage_with_prior_exposure_all_domains,22.2,55.8,79.12
+strict_actual_selected_incident,1.665,13.113,37.9776
+strict_given_first_exposed_outage,7.5,23.5,48.0
+alert_inclusive,7.8255,29.33406,60.60592
+exact_e091_national_qualification,0.304974,1.109415,3.538849
+exposed_e091_strict_joint,0.00488,0.083206,0.672381
+ordered_independent_essential_continuity,15.81195,37.56456,38.673856
+ordered_main_share,9.526834,25.875358,49.54583

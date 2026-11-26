@@ -1,0 +1,8 @@
+fixture,time_reconciled,current_scope_confirmed,local_actuation_records_reconciled,clinician_review_completed_when_needed,authorized_site_inspection_passed,duplicate_outcome_record,may_begin_new_separately_authorized_normal_service,queued_actions_replayed_automatically
+normal_authorization_before_supervised_restart,True,True,True,True,True,False,True,False
+past_missed_medication_initial_state_unknown,True,True,False,False,True,False,False,False
+delayed_location_request_outside_current_scope,True,False,True,True,True,False,False,False
+earlier_action_already_observed,True,True,True,True,True,True,False,False
+local_clock_has_not_reconciled,False,True,True,True,True,False,False,False
+operator_permission_changed,True,True,True,False,True,False,False,False
+access_route_under_independent_inspection,True,True,True,True,False,False,False,False

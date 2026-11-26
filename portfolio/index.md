@@ -78,7 +78,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-044](../dossiers/E-044-grief-persona-fidelity/README.md) | convincing grief persona | B | Design complete |
 | [E-045](../dossiers/E-045-absence-of-human-mind-upload/README.md) | absence of human mind upload | C | Design complete |
 | [E-046](../dossiers/E-046-ordinary-consented-child-location/README.md) | ordinary permissioned child location | B | Design complete |
-| [E-047](../dossiers/E-047-shared-outage-tracking-doors-and-dosing/README.md) | common outage of location, automatic access and dosing | A | Scaffolded |
+| [E-047](../dossiers/E-047-shared-outage-tracking-doors-and-dosing/README.md) | common outage of location, automatic access and dosing | A | Design complete |
 | [E-048](../dossiers/E-048-shared-room-displays/README.md) | three shared projection scales | B | Scaffolded |
 | [E-049](../dossiers/E-049-private-lens-and-surface-displays/README.md) | private lens and surface display mix | B | Scaffolded |
 | [E-050](../dossiers/E-050-reflowed-digital-reports-and-contracts/README.md) | section-native reports and contracts | C | Scaffolded |

@@ -1,0 +1,3 @@
+proxy,training_2015_to_2022_exponential_growth,doubling_years,full_series_growth,fixed_holdout_mean_absolute_error,holdout_persistence_error
+ieee_total_min,0.06951696,10.3136,0.03982243,177.2252,142.33333
+ieee_excluding_major_event_days_min,0.0121891,57.21204,0.0097962,3.9838,4.5

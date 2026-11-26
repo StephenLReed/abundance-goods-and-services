@@ -1,0 +1,7 @@
+alternative,original_opportunities_per_service,timely_verified_location_or_confirmation,automatic_crossings_affected,verified_safe_local_access_and_egress,actual_clinically_accepted_continuity,timely_clinician_requested_alerts,location_cases_needing_staff_time,modeled_prep_trial_staff_minutes,goals_of_matched_essential_continuity_met
+dependent_services_scene,120,62,65,65,110,92,41,468,False
+locally_authorized_edges_and_staffed_care,120,90,11,11,118,109,15,148,True
+unequal_remote_links_and_operations,120,86,24,24,116,103,24,248,True
+staff_only_and_preagreed_meeting,120,68,120,119,116,96,41,395,True
+local_design_staff_capacity_shortfall,120,78,10,10,113,109,14,210,False
+communications_restored_but_shared_power_unavailable,120,62,61,60,114,112,17,231,False

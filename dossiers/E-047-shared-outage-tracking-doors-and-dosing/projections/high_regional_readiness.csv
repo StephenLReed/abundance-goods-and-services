@@ -1,0 +1,5 @@
+year,funded_region_slots,minimum_lawful_location_accounts_to_cover_equal_footprints,minimum_access_doorways_to_cover_equal_footprints,minimum_normal_clinical_dosing_patients_to_cover_equal_footprints,minimum_distinct_local_sites_to_cover_equal_footprints,assumes_nonoverlapping_registered_regions_for_scale
+2030,52,10400,1300,5200,260,True
+2032,102,20400,2550,10200,510,True
+2034,160,32000,4000,16000,800,True
+2036,223,44600,5575,22300,1115,True

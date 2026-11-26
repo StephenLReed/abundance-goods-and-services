@@ -1,0 +1,5 @@
+fixed_location_pr,fixed_access_pr,fixed_treatment_pr,severe_state_share,ordinary_location,ordinary_access,ordinary_treatment,same_footprint_joint,dependence_free_lower,dependence_free_upper
+0.7,0.6,0.1,0,0.7,0.6,0.1,0.042,0,0.1
+0.7,0.6,0.1,0.07,0.6811828,0.5774194,0.0774194,0.05225963,0,0.1
+0.7,0.6,0.1,0.15,0.6558824,0.5470588,0.0470588,0.06565225,0,0.1
+0.7,0.6,0.1,0.22,0.6294872,0.5153846,0.0153846,0.07913314,0,0.1
