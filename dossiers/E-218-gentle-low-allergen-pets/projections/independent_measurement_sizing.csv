@@ -1,0 +1,5 @@
+min_lower95_threshold,assumed_true_mean_difference,selected_common_sd,selected_design_effect,approx_independent_units_per_arm,recruit_per_arm_allowing_15pct_unavailable
+0.3,0.42,0.45,1,174,205
+0.3,0.42,0.45,1.5,261,307
+0.2,0.32,0.4,1.5,207,243
+0.2,0.25,0.4,1.5,1188,1397

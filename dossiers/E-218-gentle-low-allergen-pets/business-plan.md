@@ -1,0 +1,38 @@
+# Household support, verified ownership and placement economics
+
+Owners buy suitable pet support, measurement and ordinary household service. Shelters, breeders, laboratories and practices buy verified case and workflow services. The rare fully qualified clinical-and-line outcome needs independent funding and safety oversight. Exact programmes receive credit for actual qualified ownership, independent of total new pets sold or unproven marketing. [Approved forecast](projections/approved_forecast.csv)
+
+## Adoption and programme finance
+
+| Validation case | Planned 2036 cat / dog stock | 2036 total cost | Uncovered after modeled partners |
+|---|---:|---:|---:|
+| Planning base, evidence and existing-pet support | 0 / 0 qualified-line homes | $2.02M | $0.95M |
+| Central, conditional on one qualified cat line | 36,694 / 0 | $6.24M | $2.68M |
+| Depicted verified options | 244,005 / 137,745 | $23.14M | $8.10M |
+| Both species at common use, contingent industry expansion | 2.70M / 3.49M | $213.94M | $70.60M |
+| Both species with validation delayed two years | 2.25M / 2.91M | $213.94M | $70.60M |
+| Both species with staffed operations and limited verified placement | 1.06M / 1.28M | $99.93M | $35.98M |
+
+The central schedule has **29,198 cat homes** in 2035 and **36,694** in 2036 after a conditional 2033 clearance. This would meet both 10,000-home targets if independently verified. It does not give the likelihood of clearing or transport external evidence into observed approval. Field programme readiness includes credible, completed studies and timely publication, or approval follows the delayed case. Base resources support monitoring, referral and adoption matching without assuming a verified line. The series gives established breed availability without quantifying volume. Model verified options in both species at **206,824 cat** and **116,756 dog** homes in 2035, fed by 62,000 and 35,000 new qualifying homes yearly from 2032. This is a quantitative target chosen for meaningful availability and not a national majority. [Series catalog](/home/reed/git/empire-of-abundance/docs/series-bible/canon/world/daily-life-catalog.md) · [Paired-year programme](projections/programme_2035_36.csv)
+
+## Scale check for the 5% extensions
+
+AVMA's 2026 owner estimates for cat and dog households provide distinct denominators of **46.0M** and **58.9M**. At those stocks 5% represents **2.30M cat-owning** or **2.945M dog-owning households**. A home with both can appear separately. Assume 12% annual household stock turnover and an independently verified 1% original qualified stock. To reach 5.3% by 2035 after six annual cohorts would take about **9.03%** of new households in each species, or **498,370 annual cat** and **638,131 annual dog qualified additions**. The expansion budgets annual capacity of 510,000 and 660,000 respectively with verified release in 2030, 25,000 representative surveyed homes per species each year and six months of measurement for reported clinical programmes. Surveys need representative reach and design-adjusted bounds. [AVMA survey](https://avma.org/resources-tools/reports-statistics/us-pet-ownership-statistics) · [Thresholds](projections/reference_species_thresholds.csv) · [Distribution](projections/placement_distribution.csv)
+
+The suggested cat and dog yearly flows alone are equivalent to about 23% and 33% of national 2025 shelter adoption counts respectively. The comparison uses existing scale, not available capacity from shelters. Some placements are breeder or private channels, and verified lineage, individual suitability, welfare and access all reduce deliverable supply. The modeled 5.41% cat and 5.47% dog stocks in 2035 expand to 5.87% and 5.93% in 2036 if fully delivered. Delaying clearance two years while keeping an optimistic 1% baseline at clearance gives 4.30% and 4.34% in 2035 and 4.89% and 4.94% in 2036. Those point estimates miss the 5% threshold before considering sampling uncertainty. [Shelter Animals Count adoption flows](https://www.shelteranimalscount.org/wp-content/uploads/2025-Year-End-Report-FINAL-2.pdf) · [2035–36 cash and stock](projections/programme_2035_36.csv)
+
+The expansion needs existing validated stocks and independent findings by 2030, a $27.1M preparation allocation, $177 per newly verified home and contracted manufacturing, laboratory and field support. The 2036 budget needs roughly **$143.34M** assumed partner coverage. The delayed manual case cannot commission the same placements on time. Model 176,000 new cat homes and 210,000 dog homes annually with $214 per verified home, preserving separately staffed evidence. None of these costs includes the pet's ordinary lifetime spend or credits nonqualified pet-breeding sales. Staffing, source health and adopter interest remain deliverable gates after money is available. [Programme assumptions](programme.csv) · [Ten-year expenditure](projections/programme_cash.csv)
+
+## Commercial alternatives
+
+| Standalone service | Eligible U.S. / global accounts | Annual U.S. / world TAM | Base 2036 revenue | Central 2036 revenue / operating spend | Central ten-year NPV | Adjacent upside NPV |
+|---|---:|---:|---:|---:|---:|---:|
+| Existing-pet exposure support | 5.1M / 12.7M households | $2.86B / $6.18B | $262.2M | $551.0M / $355.2M | +$181.8M | +$443.6M |
+| Independent line and welfare verification | 7,200 / 16,400 operations | $60.5M / $123.8M | $7.35M | $18.56M / $13.22M | −$11.89M | +$2.00M |
+| Clinic-linked observation and matching | 4,450 / 11,750 organizations | $41.39M / $95.70M | $6.63M | $15.50M / $12.50M | −$16.19M | −$9.01M |
+
+Five million U.S. household accounts represent a modeled serviceable segment after pet-specific need, house access, serviceable area, interest and budget. Start with the 79.9M combined household hypothesis in E-167, then screen at 12% for intended support need and roughly 53% for paid eligibility and local service. The 7,200 U.S. verification organizations assume 50 geographic cells with about 120 eligible placement or lab operations each and 1,200 institutional accounts after deduplication. The 4,450 clinical groups use a provisional 13% screen on the 34,296 employer veterinary establishments reported by Census in 2023. Foreign geography goes through qualified partners at 78–82% of U.S. fees. None of the assumptions counts licensed diagnosis or individual health information as a freely transferable input. [E-167 denominator methodology](../E-167-household-robot-pet-care/business-plan.md) · [Census scope](https://data.census.gov/profile/541940_-_Veterinary_services?n=541940) · [Market inputs](offers.csv)
+
+Central targets 834,198 U.S. household exposure subscriptions by year-end 2036. Recruitment uses clinical and shelter referrals plus home equipment and service providers. Verify retention, ordinary access, visit expense and instrumented change before broad launch. Delay in physical automation makes central home-service NPV **+$147.7M** and the independent verification and clinic paths **−$15.38M** and **−$18.78M**. Annual costs include acquisition, staffed field support and direct work. Clinical, lineage and support customers can overlap; recognize an integrated sale once. Profitability of an environmental service depends on paid functional delivery with transparent claims. It supplies no clinical efficacy evidence on its own. [Commercial replays](projections/commercial_2036.csv) · [Year-ten outcomes](projections/commercial_year_10.csv)
+
+Constant 2026 dollars, ten commercial and programme years from ordinary service, 12% real discount, 7.5% of receipts working capital, no tax, debt or terminal value. Research spending, partner obligations and conditional pet stock are distinct from the paid business.

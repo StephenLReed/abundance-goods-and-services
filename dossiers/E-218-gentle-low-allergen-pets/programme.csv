@@ -1,0 +1,7 @@
+case,first_service,commercial_line_clearance_year,initial_cat_share,initial_dog_share,annual_active_turnover,yearly_new_cat_homes,yearly_new_dog_homes,comparison_sites,annual_behavior_cases,annual_exposure_homes,annual_adults,known_release_program_development,fixed_annual,per_site,per_behavior,per_exposure_home,per_clinical_adult,per_new_home_verification,sponsor_fraction,automation_year,ownership_sample_cat,ownership_sample_dog,representative_response_cost
+base_evidence_and_existing_pet,2028,0,0,0,.12,0,0,8,180,180,160,4700000,410000,110000,535,1380,1950,125,.53,2044,1000,1000,35
+central_certified_cat_only,2030,2033,0,0,.12,11000,0,15,450,460,320,10200000,720000,145000,600,1510,2260,142,.57,2035,8000,0,34
+depicted_verified_lines,2030,2032,0,0,.12,62000,35000,22,750,675,510,14700000,1100000,165000,630,1770,2430,164,.65,2033,9000,9000,35
+common_in_both_species,2030,2030,.01,.01,.12,510000,660000,41,1250,1300,1100,27100000,2800000,184000,730,1840,2860,177,.67,2033,25000,25000,36
+both_common_delayed_independent_validation,2030,2032,.01,.01,.12,510000,660000,41,1250,1300,1100,27100000,2800000,184000,730,1840,2860,177,.67,2033,25000,25000,36
+both_common_manual_delivery,2030,2030,.01,.01,.12,176000,210000,33,960,1040,880,28800000,3050000,214000,790,2110,3210,214,.64,2045,18000,18000,40
