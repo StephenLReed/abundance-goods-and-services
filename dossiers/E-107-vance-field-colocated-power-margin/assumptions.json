@@ -1,0 +1,203 @@
+{
+  "term": {
+    "first_year": 2028,
+    "years": 10,
+    "target_year": 2036,
+    "discount_real": 0.08,
+    "quarter_hours": 0.25,
+    "working_capital": 0.07
+  },
+  "source_gates": {
+    "minimum_pv_gw": 5,
+    "minimum_compute_gw": 1,
+    "minimum_solar_capture": 0.5,
+    "increment_per_available_mwh": 10,
+    "nested_pv_gw": 198,
+    "nested_year_fraction": 0.9,
+    "depicted_end_gw": 220
+  },
+  "profiles": {
+    "cash_price_year": 2025,
+    "cash_weather_year": 2023,
+    "verification_pairs": [
+      [
+        2022,
+        2022
+      ],
+      [
+        2023,
+        2023
+      ],
+      [
+        2025,
+        2023
+      ]
+    ],
+    "pv_decrating": 0.98,
+    "dc_to_ac_ratio": 1.3
+  },
+  "commercial": {
+    "energy_kwh_per_hour": 1.65,
+    "hardware_per_equivalent_hour_unit": 22000,
+    "hardware_years": 4,
+    "hardware_amortization_rate": 0.1,
+    "hardware_opex_share": 0.05,
+    "shell_per_gw": 4000000000,
+    "shell_years": 20,
+    "battery_per_usable_gwh": 250000000,
+    "battery_years": 15,
+    "battery_fixed_cost_share": 0.025,
+    "pv_per_dc_gw": 1140000000,
+    "pv_opex_per_dc_gw": 21000000,
+    "pv_years": 25,
+    "battery_rte": 0.88,
+    "local_network_per_billed_hour": 0.055,
+    "local_backup_per_import_mwh": 65,
+    "local_reservation_per_gw": 25000000,
+    "link_upgrade_per_incremental_gw": 550000000,
+    "link_upgrade_fixed_cost_share": 0.02,
+    "link_years": 15,
+    "ppa_price": 50,
+    "merchant_battery_threshold": 65,
+    "remote_service_test_import_mwh": 65,
+    "export_storage_gwh_per_pv_gw": 0.8,
+    "staffed_build_minutes_per_600w_module": 5,
+    "field_hours_per_year": 2000
+  },
+  "central_build": {
+    "pv": [
+      0,
+      0,
+      0.2,
+      0.6,
+      1.1,
+      2.1,
+      3.2,
+      4.4,
+      5.6,
+      7.3
+    ],
+    "compute": [
+      0,
+      0,
+      0,
+      0.08,
+      0.15,
+      0.22,
+      0.46,
+      0.66,
+      1.1,
+      1.32
+    ]
+  },
+  "high_build": {
+    "pv": [
+      5,
+      22,
+      45,
+      75,
+      105,
+      136,
+      166,
+      188,
+      198,
+      220
+    ],
+    "compute": [
+      0,
+      1,
+      3,
+      8,
+      14,
+      23,
+      35,
+      48,
+      63,
+      70
+    ],
+    "target_year_upgrade_quarter": 4
+  },
+  "offers": {
+    "firm_colocated": {
+      "compute_fraction": 1.0,
+      "storage_gwh_per_gw_pv": 1.28,
+      "minimum_hours_battery_inverter": 4,
+      "backup": true,
+      "export_link_per_pv_gw": 0.4
+    },
+    "flexible_hybrid": {
+      "compute_fraction": 1.0,
+      "storage_gwh_per_gw_pv": 0.55,
+      "minimum_hours_battery_inverter": 4,
+      "backup": false,
+      "export_link_per_pv_gw": 0.4
+    },
+    "export_only": {
+      "compute_fraction": 0.0,
+      "storage_gwh_per_gw_pv": 0.0,
+      "minimum_hours_battery_inverter": 4,
+      "backup": false,
+      "export_link_per_pv_gw": 0.4
+    }
+  },
+  "cases": {
+    "base": {
+      "scale_pv": 0.55,
+      "scale_compute": 0.48,
+      "draw": 0.78,
+      "billable": 0.64,
+      "billed_price": 1.16,
+      "capex_multiplier": 1.08,
+      "backup_multiplier": 1.04
+    },
+    "central": {
+      "scale_pv": 1,
+      "scale_compute": 1,
+      "draw": 0.85,
+      "billable": 0.81,
+      "billed_price": 1.55,
+      "capex_multiplier": 1,
+      "backup_multiplier": 1
+    },
+    "depicted_high": {
+      "scale_pv": 1,
+      "scale_compute": 1,
+      "draw": 0.82,
+      "billable": 0.91,
+      "billed_price": 1.5,
+      "capex_multiplier": 0.74,
+      "backup_multiplier": 1
+    },
+    "downside": {
+      "scale_pv": 0.35,
+      "scale_compute": 0.31,
+      "draw": 0.65,
+      "billable": 0.45,
+      "billed_price": 0.87,
+      "capex_multiplier": 1.22,
+      "backup_multiplier": 1.35
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "capex_multiplier": 1.09,
+      "backup_multiplier": 1.08
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "capex_multiplier": 0.84,
+      "backup_multiplier": 1.08
+    }
+  },
+  "delay": {
+    "first_year": 2032,
+    "years": 3,
+    "capacity_share": 0.73
+  },
+  "market": {
+    "ercot_2025_solar_capacity_rating_gw": 37.443,
+    "initial_serviceable_pv_dc_gw": 5.6,
+    "illustrative_price_per_available_mwh": 35
+  }
+}
