@@ -1,0 +1,13 @@
+person,original_month,group,owed_cents,available_cents_through_close,locked_cents_through_close,early_available_cents,late_available_cents,unique_postings,full_on_time
+1,2035-10,standard,10000,10000,0,0,0,1,True
+2,2035-10,minor,10000,10000,0,0,0,1,True
+3,2035-10,minor,10000,10000,0,0,0,1,True
+4,2035-10,territorial,10000,0,0,0,10000,1,False
+5,2035-10,no_address,10000,6000,0,4000,0,2,False
+6,2035-10,voluntary_opt_out,10000,0,0,0,0,0,False
+7,2035-10,new_resident,10000,10000,0,0,0,2,True
+8,2035-10,unbanked,10000,10000,0,0,0,1,True
+9,2035-10,returned_payment,10000,0,0,0,0,2,False
+10,2035-10,mostly_locked,10000,2000,8000,0,0,1,False
+1,2035-11,standard,10000,10000,0,0,0,1,True
+4,2035-11,territorial,10000,10000,0,0,0,1,True

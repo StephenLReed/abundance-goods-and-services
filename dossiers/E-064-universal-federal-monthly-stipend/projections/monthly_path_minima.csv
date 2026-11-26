@@ -1,0 +1,12 @@
+scenario,original_months,original_eligible,program_standard_2025,legal_universal,spendable,uniform_grant_rules,renewal_through_sep2037,settlement_evidence_complete,lowest_month,lowest_full_receipt,average_monthly_full_receipt,maximum_owed_not_full_by_month_end,months_below_95pct,passes_25,passes_100,passes_500,passes_1000,resolution
+thin_universal,12,330000000,100,True,True,True,True,True,2035-10,0.94272121,0.95219455,18902000,3,False,False,False,False,fail
+central_if_universal,12,330000000,100,True,True,True,True,True,2035-10,0.96586061,0.97398061,11266000,0,True,True,False,False,verified_model_pass
+depicted_high,12,330000000,250,True,True,True,True,True,2035-10,0.99849909,0.99876976,495300,0,True,True,False,False,verified_model_pass
+high_september_outage,12,330000000,250,True,True,True,True,True,2036-09,0.94196183,0.99402499,19152595,1,False,False,False,False,fail
+high_territories_excluded,12,330000000,250,False,True,True,True,True,2035-10,0.98886418,0.98913222,3674820,0,False,False,False,False,fail
+high_short_authority,12,330000000,250,True,True,True,False,True,2035-10,0.99849909,0.99876976,495300,0,False,False,False,False,fail
+high_unspendable,12,330000000,250,True,False,True,True,True,2035-10,0.0,0.0,330000000,12,False,False,False,False,fail
+high_grant_specific_recapture,12,330000000,250,True,True,False,True,True,2035-10,0.0,0.0,330000000,12,False,False,False,False,fail
+missing_settlement_audit,12,330000000,250,True,True,True,True,False,2035-10,0.99849909,0.99876976,495300,0,False,False,False,False,unresolved
+payment_coverage_at_500_if_funded,12,330000000,500,True,True,True,True,True,2035-10,0.99849909,0.99876976,495300,0,True,True,True,False,verified_model_pass
+payment_coverage_at_1000_if_funded,12,330000000,1000,True,True,True,True,True,2035-10,0.99849909,0.99876976,495300,0,True,True,True,True,verified_model_pass

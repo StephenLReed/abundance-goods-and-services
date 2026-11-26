@@ -1,0 +1,5 @@
+illustrative_2025_cpi,illustrative_monthly_cpi,nominal_payment,real_2025_payment_display,clears_100_floor
+320,400,124.99,99.9920,False
+320,400,125.00,100.0000,True
+320,405,125.00,98.7654,False
+320,405,126.57,100.0059,True
