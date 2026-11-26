@@ -1,0 +1,13 @@
+synthetic_operator,domain,supplier,platform,paid_days,original_scheduled,block_1,block_2,block_3,accepted_by_deadline,first_task_n,first_task_good,second_task_n,second_task_good,min_loaded_rail_travel_m,deployed_and_stowed,gym_spotting_record_exercised,data_kind
+OP-0-0,kitchen,supplier_A,A.v1,90,100,33,33,34,87,22,20,22,19,1.5,1,0,synthetic
+OP-0-1,kitchen,supplier_A,A.v1,90,100,33,33,34,88,22,20,22,19,1.5,1,0,synthetic
+OP-0-2,kitchen,supplier_A,A.v1,90,100,33,33,34,89,22,20,22,19,1.5,1,0,synthetic
+OP-1-0,workshop,supplier_A,A.v1,90,100,33,33,34,88,22,20,22,19,1.5,1,0,synthetic
+OP-1-1,workshop,supplier_A,A.v1,90,100,33,33,34,89,22,20,22,19,1.5,1,0,synthetic
+OP-1-2,workshop,supplier_A,A.v1,90,100,33,33,34,90,22,20,22,19,1.5,1,0,synthetic
+OP-2-0,gym,supplier_B,B.v2,90,100,33,33,34,89,22,20,22,19,1.5,1,1,synthetic
+OP-2-1,gym,supplier_B,B.v2,90,100,33,33,34,90,22,20,22,19,1.5,1,1,synthetic
+OP-2-2,gym,supplier_B,B.v2,90,100,33,33,34,87,22,20,22,19,1.5,1,1,synthetic
+OP-3-0,clinic,supplier_B,B.v2,90,100,33,33,34,90,22,20,22,19,1.5,1,0,synthetic
+OP-3-1,clinic,supplier_B,B.v2,90,100,33,33,34,87,22,20,22,19,1.5,1,0,synthetic
+OP-3-2,clinic,supplier_B,B.v2,90,100,33,33,34,88,22,20,22,19,1.5,1,0,synthetic

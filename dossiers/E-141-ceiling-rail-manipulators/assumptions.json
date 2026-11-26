@@ -1,0 +1,25 @@
+{
+  "term": {"first_year": 2027, "years": 10, "real_discount": 0.08, "seller_working_capital_share": 0.11, "buyer_economic_life_years": 8},
+  "source": {"score_year": 2036, "minimum_sites": 10, "minimum_domains": 2, "minimum_per_domain": 3, "minimum_suppliers": 2, "minimum_per_supplier": 3, "observation_days": 90, "blocks": 3, "work_per_block": 10, "first_scheduled_attempts": 100, "accepted_min": 85, "task_family_attempt_min": 20, "family_accept_min": 15, "minimum_rail_travel_m": 1.0},
+  "operations": {"first_physical_support_year": 2032, "delay_years": 3, "install_delay_throughput": 0.73, "site_technician_hour": 92, "site_hours_per_fte": 1500, "operating_days_per_year": 250, "extra_rail_install_vs_comparable_base": 20000, "extra_rail_annual_service_vs_base": 1200},
+  "geometry": {"radial_reach_m": 1.0, "vertical_separation_m": [0.60,0.85], "track_length_m": 3.0, "speed_m_per_s": 0.40},
+  "sectors": {
+    "kitchen": {"reference_sites": 270088, "eligible_share": 0.018, "first_reach_share": 0.23, "sell_multiplier": 1.0, "cost_multiplier": 1.04, "success": 0.867, "calls_per_day": 27, "benefit_each": 4.9, "site_civils": 12300, "initial_qualification_year": 2029, "central_installs": [0,0,2,4,7,11,14,20,28,39], "high_installs": [0,0,4,9,16,27,44,70,107,159]},
+    "workshop": {"reference_sites": 402106, "eligible_share": 0.012, "first_reach_share": 0.28, "sell_multiplier": 0.94, "cost_multiplier": 0.91, "success": 0.921, "calls_per_day": 38, "benefit_each": 5.4, "site_civils": 10700, "initial_qualification_year": 2027, "central_installs": [3,5,9,14,20,27,38,50,65,81], "high_installs": [4,7,13,24,39,64,100,149,220,301]},
+    "gym": {"reference_sites": 41556, "eligible_share": 0.012, "first_reach_share": 0.25, "sell_multiplier": 1.09, "cost_multiplier": 1.12, "success": 0.80, "calls_per_day": 19, "benefit_each": 3.5, "site_civils": 16800, "initial_qualification_year": 2033, "central_installs": [0,0,0,0,0,0,1,2,3,5], "high_installs": [0,0,0,0,0,1,3,6,12,22]},
+    "clinic": {"reference_sites": 52058, "eligible_share": 0.022, "first_reach_share": 0.21, "sell_multiplier": 1.23, "cost_multiplier": 1.26, "success": 0.826, "calls_per_day": 16, "benefit_each": 7.1, "site_civils": 19750, "initial_qualification_year": 2032, "central_installs": [0,0,0,0,0,1,3,5,8,13], "high_installs": [0,0,0,0,1,3,7,16,28,46]}
+  },
+  "offers": {
+    "traveling_rail_and_stow": {"rail": true, "equipment_price": 54300, "service_price_annual": 8350, "capital_at_outset": 2130000, "staff_fixed_opex": 1170000, "equipment_purchase": 24600, "labor_staffed_h": 104, "labor_robot_supported_h": 69, "recurring_support": 3980, "civils_factor": 1.0, "site_success_add": 0, "site_scale": 1.0, "rail_installed_m": 3.0, "peak_cycle_capacity_expansion_unit": 790},
+    "fixed_or_task_dedicated": {"rail": false, "equipment_price": 32300, "service_price_annual": 5400, "capital_at_outset": 1080000, "staff_fixed_opex": 700000, "equipment_purchase": 14700, "labor_staffed_h": 66, "labor_robot_supported_h": 47, "recurring_support": 2640, "civils_factor": 0.54, "site_success_add": 0.036, "site_scale": 1.21, "rail_installed_m": 0, "peak_cycle_capacity_expansion_unit": 460, "task_coverage_fraction": 0.76},
+    "floor_mobile_manipulator": {"rail": false, "equipment_price": 44900, "service_price_annual": 7190, "capital_at_outset": 1430000, "staff_fixed_opex": 810000, "equipment_purchase": 21800, "labor_staffed_h": 54, "labor_robot_supported_h": 45, "recurring_support": 3930, "civils_factor": 0.34, "site_success_add": -0.017, "site_scale": 0.79, "rail_installed_m": 0, "peak_cycle_capacity_expansion_unit": 610, "task_coverage_fraction": 0.9}
+  },
+  "cases": {
+    "base": {"scale": 0.54, "price": 0.96, "cost": 1.07, "retention": 0.82, "success_add": -0.031, "calls_scale": 0.75},
+    "central": {"scale": 1.0, "price": 1.0, "cost": 1.0, "retention": 0.90, "success_add": 0, "calls_scale": 1.0},
+    "depicted_high": {"scale": 1.0, "price": 0.96, "cost": 0.89, "retention": 0.94, "success_add": 0.078, "calls_scale": 1.19, "gym_spotting_scope_booked": true},
+    "downside": {"scale": 0.32, "price": 0.88, "cost": 1.22, "retention": 0.72, "success_add": -0.075, "calls_scale": 0.53},
+    "robotics_delay": {"inherit": "central", "delay": true, "cost": 1.08},
+    "depicted_robotics_delay": {"inherit": "depicted_high", "delay": true, "cost": 1.01}
+  }
+}

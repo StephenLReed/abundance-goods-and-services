@@ -1,0 +1,13 @@
+offer,domain,reference_establishments,eligible_stock,one_install_tam,initial_sam
+traveling_rail_and_stow,kitchen,270088,4862,263984011,60716323
+traveling_rail_and_stow,workshop,402106,4825,246291533,68961629
+traveling_rail_and_stow,gym,41556,499,29514900,7378725
+traveling_rail_and_stow,clinic,52058,1145,76491839,16063286
+fixed_or_task_dedicated,kitchen,270088,4862,157029163,36116708
+fixed_or_task_dedicated,workshop,402106,4825,146504908,41021374
+fixed_or_task_dedicated,gym,41556,499,17556745,4389186
+fixed_or_task_dedicated,clinic,52058,1145,45500670,9555141
+floor_mobile_manipulator,kitchen,270088,4862,218285122,50205578
+floor_mobile_manipulator,workshop,402106,4825,203655430,57023520
+floor_mobile_manipulator,gym,41556,499,24405506,6101377
+floor_mobile_manipulator,clinic,52058,1145,63250158,13282533
