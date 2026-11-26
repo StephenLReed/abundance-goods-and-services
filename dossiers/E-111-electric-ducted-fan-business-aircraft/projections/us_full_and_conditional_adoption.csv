@@ -1,0 +1,5 @@
+case,potentially_addressable_us_large_aircraft,verified_quiet_conventional,strict_quiet_electric_turbogenerator,strict_quiet_electric_fuel_cell,strict_quiet_battery,distinct_strict_quiet_electric_at_500nm,strict_1000nm_subset,strict_1500nm_subset,exact_same_e110_tails_and_missions,qualified_normal_airports,annual_recurrent_operating_hours,annual_ordinary_qualified_legs,annual_estimated_boardings_at_6_4
+base,5500,220,0,0,0,0,0,0,0,0,0,0,0
+central,6500,810,0,0,0,0,0,0,0,0,0,0,0
+conditional_central_if_authorized_early,6500,810,8,4,0,12,4,0,0,6,4920,1968,12595
+series_high,7800,1900,190,65,5,260,145,53,88,47,106600,42640,272896

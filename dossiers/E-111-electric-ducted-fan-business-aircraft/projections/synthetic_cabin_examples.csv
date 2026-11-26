@@ -1,0 +1,5 @@
+case,same_20_minute_occupied_measurement,max_cruise_row_laeq_dba,all_rows_55_dba_or_lower
+same_original_twenty_minutes,True,54.7,True
+arithmetic_55_but_integrated_energy_above_55,True,55.445105,False
+same_length_but_different_row_window,False,,False
+headset_abatement,False,,False

@@ -1,0 +1,15 @@
+profile,qualified_aircraft_pack_wh_per_kg_hypothesis,bus_usable_at_eol_kwh,still_air_range_after_model_reserves_nmi
+representative,293,2286.28,-263.36
+representative,462,3604.99,-166.94
+representative,639,4986.12,-65.95
+representative,750,5852.25,-2.62
+representative,1000,7803.0,140.01
+representative,1650,12874.95,510.87
+representative,2550,19897.65,1024.37
+favorable,293,2794.34,-81.55
+favorable,462,4406.09,97.77
+favorable,639,6094.14,285.58
+favorable,750,7152.75,403.36
+favorable,1000,9537.0,668.63
+favorable,1650,15736.05,1358.32
+favorable,2550,24319.35,2313.28

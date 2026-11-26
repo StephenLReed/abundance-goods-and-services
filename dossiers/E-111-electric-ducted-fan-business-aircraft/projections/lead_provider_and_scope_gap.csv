@@ -1,0 +1,10 @@
+case,source,in_scope_target_us,lead_qualified_us,remaining_us_national_capacity_gap
+base,strict_quiet_electric_turbogenerator,0,0,0
+base,strict_quiet_electric_fuel_cell,0,0,0
+base,strict_quiet_battery,0,0,0
+central,strict_quiet_electric_turbogenerator,0,0,0
+central,strict_quiet_electric_fuel_cell,0,0,0
+central,strict_quiet_battery,0,0,0
+series_high,strict_quiet_electric_turbogenerator,190,104,86
+series_high,strict_quiet_electric_fuel_cell,65,33,32
+series_high,strict_quiet_battery,5,4,1

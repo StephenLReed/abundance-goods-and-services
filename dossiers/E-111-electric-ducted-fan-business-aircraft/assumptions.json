@@ -1,0 +1,91 @@
+{
+  "base_year": 2027, "reference_year": 2036, "operating_years": 10, "discount_rate": 0.13,
+  "working_capital_fraction_of_revenue": 0.082,
+  "cases": {
+    "base": {"new_account_multiplier": 0.48, "price_multiplier": 0.98, "cost_multiplier": 1.11, "churn": 0.061, "yield_rate": 0.918, "robot_year": 2042},
+    "central": {"new_account_multiplier": 1.0, "price_multiplier": 1.0, "cost_multiplier": 1.0, "churn": 0.044, "yield_rate": 0.952, "robot_year": 2035},
+    "series_high": {"new_account_multiplier": 1.0, "price_multiplier": 0.95, "cost_multiplier": 0.85, "churn": 0.031, "yield_rate": 0.972, "robot_year": 2032},
+    "infrastructure_and_energy_downside": {"new_account_multiplier": 0.23, "price_multiplier": 0.88, "cost_multiplier": 1.27, "churn": 0.098, "yield_rate": 0.897, "robot_year": 2049},
+    "physical_automation_delayed": {"new_account_multiplier": 1.0, "price_multiplier": 1.0, "cost_multiplier": 1.0, "churn": 0.044, "yield_rate": 0.952, "robot_year": 2048}
+  },
+  "offers": {
+    "independently_measured_quiet_conventional_package": {
+      "unit": "large occupied conventional aircraft cabin/noise and conformity package",
+      "annual_us_tam": 440, "us_sam": 5500, "export_sam": 7800, "sale": 2950000, "annual_us_fee": 242000,
+      "initial_investment": 89000000, "materials": 580000, "manual_labor": 485000, "automated_labor": 313000,
+      "site_cost": 368000, "field_hours": 440, "field_hours_after_robotics": 375, "recurring_field_hours": 35,
+      "annual_warranty_cash": 31000, "manual_starts_and_hours": [167,87500], "verified_starts_and_hours": [530,257000],
+      "per_expanded_start_tooling": 56000, "support_source_type": "conventional",
+      "annual_account_cost": 92000, "acquisition_and_onboarding_cost": 68000, "first_year_fixed_opex": 11700000,
+      "fixed_opex_annual_growth": 0.052, "ongoing_capex_per_active_account": 14000,
+      "first_year_by_case": {"base":2030,"central":2029,"series_high":2028,"infrastructure_and_energy_downside":2032,"physical_automation_delayed":2029},
+      "high_paid_target": 690, "export_open_year": 3, "export_new_fraction_of_us": 0.48, "export_price_fraction": 0.94,
+      "central_us_new": [10,22,51,79,112,149,187,217,253,288]
+    },
+    "liquid_fuel_series_turbogenerator_aircraft": {
+      "unit": "authorized liquid-fuel series electric business aircraft",
+      "annual_us_tam": 185, "us_sam": 2550, "export_sam": 4420, "sale": 48600000, "annual_us_fee": 1620000,
+      "initial_investment": 2810000000, "materials": 23400000, "manual_labor": 7650000, "automated_labor": 4260000,
+      "site_cost": 2540000, "field_hours": 2490, "field_hours_after_robotics": 1980, "recurring_field_hours": 102,
+      "annual_warranty_cash": 242000, "manual_starts_and_hours": [31,71000], "verified_starts_and_hours": [120,264000],
+      "per_expanded_start_tooling": 1740000, "support_source_type": "series_liquid",
+      "annual_account_cost": 710000, "acquisition_and_onboarding_cost": 411000, "first_year_fixed_opex": 81000000,
+      "fixed_opex_annual_growth": 0.057, "ongoing_capex_per_active_account": 72000,
+      "first_year_by_case": {"base":2043,"central":2039,"series_high":2032,"infrastructure_and_energy_downside":2048,"physical_automation_delayed":2039},
+      "high_paid_target": 117, "export_open_year": 5, "export_new_fraction_of_us": 0.49, "export_price_fraction": 0.95,
+      "central_us_new": [5,13,27,49,71,102,133,165,203,240]
+    },
+    "cryogenic_hydrogen_fuel_cell_aircraft": {
+      "unit": "authorized large fuel-cell electric business aircraft",
+      "annual_us_tam": 95, "us_sam": 1240, "export_sam": 2880, "sale": 57800000, "annual_us_fee": 2130000,
+      "initial_investment": 3940000000, "materials": 28900000, "manual_labor": 8640000, "automated_labor": 5180000,
+      "site_cost": 4040000, "field_hours": 3020, "field_hours_after_robotics": 2510, "recurring_field_hours": 182,
+      "annual_warranty_cash": 375000, "manual_starts_and_hours": [19,62000], "verified_starts_and_hours": [76,223000],
+      "per_expanded_start_tooling": 2350000, "support_source_type": "hydrogen",
+      "annual_account_cost": 824000, "acquisition_and_onboarding_cost": 478000, "first_year_fixed_opex": 107000000,
+      "fixed_opex_annual_growth": 0.058, "ongoing_capex_per_active_account": 97000,
+      "first_year_by_case": {"base":2048,"central":2042,"series_high":2033,"infrastructure_and_energy_downside":2055,"physical_automation_delayed":2042},
+      "high_paid_target": 44, "export_open_year": 5, "export_new_fraction_of_us": 0.48, "export_price_fraction": 0.93,
+      "central_us_new": [3,8,15,29,43,62,80,104,129,150]
+    },
+    "battery_only_large_derivative": {
+      "unit": "authorized large battery-only aircraft conditional on qualified pack and hub breakthroughs",
+      "annual_us_tam": 76, "us_sam": 990, "export_sam": 2130, "sale": 60200000, "annual_us_fee": 1850000,
+      "initial_investment": 3150000000, "materials": 32900000, "manual_labor": 7900000, "automated_labor": 4600000,
+      "site_cost": 3080000, "field_hours": 2810, "field_hours_after_robotics": 2210, "recurring_field_hours": 151,
+      "annual_warranty_cash": 430000, "manual_starts_and_hours": [16,48000], "verified_starts_and_hours": [64,164000],
+      "per_expanded_start_tooling": 2100000, "support_source_type": "battery",
+      "annual_account_cost": 786000, "acquisition_and_onboarding_cost": 512000, "first_year_fixed_opex": 94000000,
+      "fixed_opex_annual_growth": 0.055, "ongoing_capex_per_active_account": 109000,
+      "first_year_by_case": {"base":2052,"central":2046,"series_high":2034,"infrastructure_and_energy_downside":2060,"physical_automation_delayed":2046},
+      "high_paid_target": 4, "export_open_year": 6, "export_new_fraction_of_us": 0.43, "export_price_fraction": 0.95,
+      "central_us_new": [2,4,8,17,27,43,60,82,109,141]
+    },
+    "aircraft_electrical_drive_and_acoustic_modules": {
+      "unit": "OEM payload-scaled powertrain, integration and quiet cabin equipment package",
+      "annual_us_tam": 280, "us_sam": 3100, "export_sam": 6250, "sale": 10400000, "annual_us_fee": 590000,
+      "initial_investment": 411000000, "materials": 3550000, "manual_labor": 1620000, "automated_labor": 760000,
+      "site_cost": 920000, "field_hours": 1110, "field_hours_after_robotics": 880, "recurring_field_hours": 73,
+      "annual_warranty_cash": 108000, "manual_starts_and_hours": [57,65000], "verified_starts_and_hours": [220,266000],
+      "per_expanded_start_tooling": 355000, "support_source_type": "mixed_components",
+      "annual_account_cost": 278000, "acquisition_and_onboarding_cost": 160000, "first_year_fixed_opex": 26500000,
+      "fixed_opex_annual_growth": 0.055, "ongoing_capex_per_active_account": 39000,
+      "first_year_by_case": {"base":2032,"central":2030,"series_high":2029,"infrastructure_and_energy_downside":2036,"physical_automation_delayed":2030},
+      "high_paid_target": 580, "export_open_year": 4, "export_new_fraction_of_us": 0.50, "export_price_fraction": 0.94,
+      "central_us_new": [5,12,22,37,57,84,120,154,190,230]
+    },
+    "qualified_airport_energy_interface": {
+      "unit": "site with approved energy handling, service, metering and availability program",
+      "annual_us_tam": 105, "us_sam": 1050, "export_sam": 2840, "sale": 8130000, "annual_us_fee": 980000,
+      "initial_investment": 204000000, "materials": 2700000, "manual_labor": 1720000, "automated_labor": 1020000,
+      "site_cost": 2030000, "field_hours": 2290, "field_hours_after_robotics": 1860, "recurring_field_hours": 210,
+      "annual_warranty_cash": 87000, "manual_starts_and_hours": [19,51000], "verified_starts_and_hours": [55,143000],
+      "per_expanded_start_tooling": 305000, "support_source_type": "site_integration",
+      "annual_account_cost": 514000, "acquisition_and_onboarding_cost": 185000, "first_year_fixed_opex": 23600000,
+      "fixed_opex_annual_growth": 0.049, "ongoing_capex_per_active_account": 41000,
+      "first_year_by_case": {"base":2032,"central":2030,"series_high":2028,"infrastructure_and_energy_downside":2036,"physical_automation_delayed":2030},
+      "high_paid_target": 101, "export_open_year": 4, "export_new_fraction_of_us": 0.42, "export_price_fraction": 0.93,
+      "central_us_new": [2,4,7,11,16,23,32,41,53,65]
+    }
+  }
+}

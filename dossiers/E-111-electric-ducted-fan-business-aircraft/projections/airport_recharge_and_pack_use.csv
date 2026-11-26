@@ -1,0 +1,10 @@
+case,destination_nmi,simultaneous_bays,assumed_trips_served_per_month,minutes_allowed,grid_kwh_delivered_to_replace_each_trip,average_kw_each_bay,aggregate_average_kw,energy_dollars_each_trip,demand_charge_assigned_each_trip,illustrative_pack_replacement_dollars_per_trip,power_energy_and_pack_dollars_each_trip_before_other_costs
+light_dedicated_ramp,500,1,125,90,8373.6,5582.4,5582.4,1339.78,714.55,3029.65,5083.97
+reference_four_simultaneous_bays,500,4,480,60,8373.6,8373.6,33494.4,1172.3,1535.16,2124.07,4831.53
+spread_dispatch_utilized,500,4,800,75,8373.6,6698.9,26795.5,921.1,468.92,1345.09,2735.1
+light_dedicated_ramp,1000,1,125,90,15648.2,10432.2,10432.2,2503.72,1335.32,4657.55,8496.58
+reference_four_simultaneous_bays,1000,4,480,60,15648.2,15648.2,62592.9,2190.75,2868.84,3265.38,8324.98
+spread_dispatch_utilized,1000,4,800,75,15648.2,12518.6,50074.3,1721.31,876.3,2067.83,4665.44
+light_dedicated_ramp,1500,1,125,90,22922.9,15281.9,15281.9,3667.66,1956.08,6285.46,11909.2
+reference_four_simultaneous_bays,1500,4,480,60,22922.9,22922.9,91691.4,3209.2,4202.52,4406.7,11818.42
+spread_dispatch_utilized,1500,4,800,75,22922.9,18338.3,73353.1,2521.51,1283.68,2790.58,6595.78

@@ -1,0 +1,13 @@
+source,destination_nmi,reserves_included_in_dispatch_fuel_kg,nominal_trip_fuel_burn_without_reserve_use_kg,dispatch_liquid_only_cubic_metres,filled_tank_assigned_kg,installed_power_plant_kg,modeled_buffer_kg,complete_source_kg_before_additional_margin,mass_limit_kg,preliminary_source_mass_pass,nominal_source_loss_power_mw
+liquid_hydrogen_rated_plant,500,771.69,477.29,10.9,2572.3,3229.13,1089.83,6891.26,10800,True,5.365
+liquid_hydrogen_heavier_plant,500,771.69,477.29,10.9,2572.3,5812.43,1089.83,9474.56,10800,True,5.365
+liquid_hydrogen_heavier_tank,500,771.69,477.29,10.9,3858.45,3229.13,1089.83,8177.41,10800,True,5.365
+liquid_fuel_series_turbogenerator,500,3093.19,1913.14,3.866,3436.88,1937.48,1089.83,6464.18,10800,True,10.333
+liquid_hydrogen_rated_plant,1000,1186.34,891.94,16.756,3954.46,3229.13,1089.83,8273.42,10800,True,5.365
+liquid_hydrogen_heavier_plant,1000,1186.34,891.94,16.756,3954.46,5812.43,1089.83,10856.72,10800,False,5.365
+liquid_hydrogen_heavier_tank,1000,1186.34,891.94,16.756,5931.69,3229.13,1089.83,10250.65,10800,True,5.365
+liquid_fuel_series_turbogenerator,1000,4755.24,3575.19,5.944,5283.6,1937.48,1089.83,8310.91,10800,True,10.333
+liquid_hydrogen_rated_plant,1500,1600.99,1306.59,22.613,5336.63,3229.13,1089.83,9655.58,10800,True,5.365
+liquid_hydrogen_heavier_plant,1500,1600.99,1306.59,22.613,5336.63,5812.43,1089.83,12238.88,10800,False,5.365
+liquid_hydrogen_heavier_tank,1500,1600.99,1306.59,22.613,8004.94,3229.13,1089.83,12323.89,10800,False,5.365
+liquid_fuel_series_turbogenerator,1500,6417.29,5237.24,8.022,7130.32,1937.48,1089.83,10157.63,10800,True,10.333

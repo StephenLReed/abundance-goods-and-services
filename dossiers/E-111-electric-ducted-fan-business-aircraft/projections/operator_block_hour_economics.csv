@@ -1,0 +1,9 @@
+scope,annual_block_hours,sold_hour_fraction,modeled_energy_and_pack_per_trip,annual_fixed_and_capital_cash,annual_flight_and_regular_crew_cost,break_even_per_sold_hour
+quiet_current_type,550,0.74,2450,4742000,3232026,19592.2
+quiet_current_type,850,0.79,2450,4742000,4634949,13964.18
+turbogenerator_conditioned_500_nm,550,0.74,2200.11,5582200,3431044,22145.56
+turbogenerator_conditioned_500_nm,850,0.79,2200.11,5582200,4942522,15673.45
+hydrogen_500_nm,550,0.74,4772.9,6695600,4585703,27718.19
+hydrogen_500_nm,850,0.79,4772.9,6695600,6726995,19988.97
+battery_at_500_nm_pack_threshold,550,0.74,4831.53,7010400,4343739,27897.15
+battery_at_500_nm_pack_threshold,850,0.79,4831.53,7010400,6353052,19900.9

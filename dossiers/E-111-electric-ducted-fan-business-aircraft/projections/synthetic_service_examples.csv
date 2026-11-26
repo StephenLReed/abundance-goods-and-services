@@ -1,0 +1,10 @@
+case,original_normal_dispatch_records,electric_service_500_before_acoustic_gate,verified_electric_500_and_quiet,verified_electric_1000_and_quiet,verified_electric_1500_and_quiet,verified_battery_500_and_quiet,verified_no_combustion_500_and_quiet,verified_same_e110_airframes_and_legs,matched_verified_conventional_quiet_aircraft
+series_generator_thrust_passes_but_source_combusts,55,True,True,True,False,False,False,True,False
+one_qualifying_phase_below_95pct,55,False,False,False,False,False,False,False,False
+routine_direct_turbine_thrust,55,False,False,False,False,False,False,False,False
+long_legs_with_undersized_original_payload,55,False,False,False,False,False,False,False,False
+aircraft_approved_without_exact_reserve_proof,0,False,False,False,False,False,False,False,False
+national_capabilities_on_different_original_aircraft,110,True,True,True,False,False,False,False,True
+same_propulsion_service_with_retained_onboard_controls,55,True,True,True,False,False,False,False,False
+verified_noncombusting_battery_claim,55,True,True,True,False,True,True,True,False
+quiet_airplane_with_conventional_thrust,55,False,False,False,False,False,False,False,True

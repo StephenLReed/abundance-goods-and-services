@@ -1,0 +1,7 @@
+offer,unit,annual_us_tam,us_sam,export_sam,sale,annual_us_fee,initial_investment,materials,manual_labor,automated_labor,site_cost,support_source_type,annual_us_first_year_list_tam
+independently_measured_quiet_conventional_package,large occupied conventional aircraft cabin/noise and conformity package,440,5500,7800,2950000,242000,89000000,580000,485000,313000,368000,conventional,1404480000
+liquid_fuel_series_turbogenerator_aircraft,authorized liquid-fuel series electric business aircraft,185,2550,4420,48600000,1620000,2810000000,23400000,7650000,4260000,2540000,series_liquid,9290700000
+cryogenic_hydrogen_fuel_cell_aircraft,authorized large fuel-cell electric business aircraft,95,1240,2880,57800000,2130000,3940000000,28900000,8640000,5180000,4040000,hydrogen,5693350000
+battery_only_large_derivative,authorized large battery-only aircraft conditional on qualified pack and hub breakthroughs,76,990,2130,60200000,1850000,3150000000,32900000,7900000,4600000,3080000,battery,4715800000
+aircraft_electrical_drive_and_acoustic_modules,"OEM payload-scaled powertrain, integration and quiet cabin equipment package",280,3100,6250,10400000,590000,411000000,3550000,1620000,760000,920000,mixed_components,3077200000
+qualified_airport_energy_interface,"site with approved energy handling, service, metering and availability program",105,1050,2840,8130000,980000,204000000,2700000,1720000,1020000,2030000,site_integration,956550000

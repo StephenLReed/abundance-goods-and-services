@@ -1,0 +1,4 @@
+case,representative,qualified_type_design,recurrent_electric_before_sound,quiet_500_nmi,quiet_1000_nmi,quiet_1500_nmi,generator,fuel_cell,battery,without_combustion,same_e110_airframes,conventional_ordered,remaining_ordered,quiet_electric_share_of_ordered_pair,early_e037,other_e037_timing,maximal_mode_overlap_lower,no_mode_overlap_upper
+slow,0.25530,0.04050,0.01160,0.00765,0.00386,0.00137,0.00444,0.00246,0.00081,0.00326,0.00030,0.83500,0.15740,0.00910,0.03900,0.00500,0.00440,0.00770
+central,0.40300,0.11470,0.04960,0.03902,0.02086,0.00790,0.02286,0.01281,0.00444,0.01710,0.00278,0.81600,0.14490,0.04560,0.12810,0.02140,0.02290,0.04010
+rapid,0.58400,0.26330,0.15390,0.13360,0.07620,0.03082,0.08122,0.04600,0.01680,0.06132,0.01456,0.74550,0.12090,0.15200,0.27360,0.06160,0.08120,0.14400
