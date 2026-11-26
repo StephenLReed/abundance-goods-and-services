@@ -1,0 +1,16 @@
+case,independent_warmth,original_cool_climate_comfort,original_paid_independent_recurrence,integrated_verified_heat,seat_and_back_independent_settings,combined_same_chair_e002_cooling,combined_same_chair_real_below_ambient_air,repeated_qualified_removable_alternative
+qualified_heat,True,True,True,True,True,False,False,False
+combined_same_item,True,True,True,True,True,True,False,False
+same_item_conditioned_air,True,True,True,True,True,True,True,False
+overlapping_calendar_windows_supported,True,True,True,True,True,True,True,False
+signed_drift_masks_separate_setting,True,True,True,True,False,False,False,False
+one_parent,True,True,False,False,False,False,False,False
+comfort_only_in_one_climate,True,False,True,False,False,False,False,False
+short_timer,False,True,True,False,False,False,False,False
+too_few_same_items,True,True,True,True,True,False,False,False
+overlap_with_new_configuration,True,True,True,True,True,False,False,False
+separate_cooling_offers,True,True,True,True,True,False,False,False
+replacement_cooling_serials,True,True,True,True,True,False,False,False
+after_cutoff,True,True,True,True,True,False,False,False
+chiller_misses_delivered_flow,True,True,True,True,True,True,False,False
+independent_removable_alternative,True,True,False,False,False,False,False,True

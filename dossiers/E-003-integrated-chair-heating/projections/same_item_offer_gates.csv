@@ -1,0 +1,12 @@
+case,original_items_drawn_offer_A,original_established_dual_items_offer_A,original_established_true_air_items_offer_A,original_items_drawn_offer_B,original_established_dual_items_offer_B,original_established_true_air_items_offer_B,at_least_five_original_items_for_dual_in_each_offer,at_least_five_original_items_for_true_air_in_each_offer
+integrated_heating_with_same_item_cooling,8,8,0,8,8,0,True,False
+same_item_heating_and_true_chilled_air,8,8,8,8,8,8,True,True
+replayed_configurations_differ,8,2,0,8,2,0,False,False
+same_brand_other_offers,8,8,0,8,2,0,False,False
+warm_and_cool_different_items,8,2,0,8,2,0,False,False
+only_four_original_matches,8,8,0,8,4,0,False,False
+overlapping_calendar_windows_supported,8,8,8,8,8,8,True,True
+chiller_has_inadequate_loaded_air,8,8,0,8,8,0,True,False
+cooling_evidence_after_cutoff,8,0,0,8,0,0,False,False
+same_parent_branding,8,8,0,8,8,0,True,False
+cold_at_one_offer,8,8,0,8,2,0,False,False

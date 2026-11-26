@@ -1,0 +1,11 @@
+case,room_c,original_consenting_adults,original_early_or_unobserved,comfort_gain_mean,one_sided_95_lower_on_comfort_gain,phase_passes
+controlled_both_climates,18,72,0,0.882035,0.828177,True
+controlled_both_climates,20,72,0,0.813164,0.751155,True
+point_above_half_bound_below_half,18,72,0,0.712772,0.654941,True
+point_above_half_bound_below_half,20,72,0,0.553901,0.488475,True
+20_degree_preference_fails,18,72,0,0.842404,0.786308,True
+20_degree_preference_fails,20,72,0,0.283533,0.21989,False
+distribution_uncertain_despite_positive_average,18,72,0,0.666667,-0.111111,False
+distribution_uncertain_despite_positive_average,20,72,0,0.666667,-0.111111,False
+early_ends_retained,18,72,12,-0.131353,-0.60036,False
+early_ends_retained,20,72,0,0.822611,0.763697,True

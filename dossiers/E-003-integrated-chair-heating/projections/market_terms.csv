@@ -1,0 +1,7 @@
+offer,unit,scope,us_tam,us_sam,export_sam,annual_us_fee,annual_account_cost,acquisition_and_onboarding_cost,first_delivered_us_price,annual_us_support_tam_at_list
+integrated_seat_and_back,finished chair with integrated warmth,heat,86400000,51200000,137000000,27,10,33,510,2332800000
+independent_seat_back_control,finished chair with 2 independently qualified controls,zoned,63400000,38000000,98900000,36,13,44,645,2282400000
+heated_chair_and_occupied_fan_pcm,finished heated and independently cooled fan/PCM chair,dual,59500000,34700000,96400000,47,17,55,795,2796500000
+integrated_heat_with_below_ambient,finished heated chair with true loaded below-ambient cooling,chilled,37600000,17600000,59700000,65,25,83,1250,2444000000
+removable_two_region_kit,matched removable seat and back heat kit,alternative,87400000,56900000,145000000,14,6,16,134,1223600000
+embedded_oem_heater_and_controls,OEM module per finished seat with independently verified configuration,embedded,61600000,36500000,131000000,15,5,13,163,924000000

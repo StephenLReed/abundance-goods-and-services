@@ -1,0 +1,15 @@
+product,basis_2026_dollars,included_annual_service,assumed_years,annual_real_discount_rate,energy_kwh,annualized_energy_and_ownership_equivalent
+integrated_heating,510,27,7,0.05,14.52,117.752
+integrated_heating,510,27,8,0.05,14.52,108.522
+independent_heat_controls,645,36,7,0.05,14.52,150.082
+independent_heat_controls,645,36,8,0.05,14.52,138.409
+heated_and_ventilated_with_storage,795,47,7,0.05,31.196,190.007
+heated_and_ventilated_with_storage,795,47,8,0.05,31.196,175.619
+heated_true_chilled_air,1250,65,7,0.05,77.22,294.924
+heated_true_chilled_air,1250,65,8,0.05,77.22,272.302
+removable_matched_both_zones_existing_seat,134,14,7,0.05,14.52,39.771
+removable_matched_both_zones_existing_seat,134,14,8,0.05,14.52,37.346
+removable_matched_both_zones_new_seat,454,14,7,0.05,14.52,95.074
+removable_matched_both_zones_new_seat,454,14,8,0.05,14.52,86.857
+incremental_powered_fit_add_on_example,200,18,7,0.05,14.52,55.178
+incremental_powered_fit_add_on_example,200,18,8,0.05,14.52,51.558

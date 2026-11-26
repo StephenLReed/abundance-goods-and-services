@@ -1,0 +1,6 @@
+case,both_cool_climate_comfort_gates_pass
+controlled_both_climates,True
+point_above_half_bound_below_half,True
+20_degree_preference_fails,False
+distribution_uncertain_despite_positive_average,False
+early_ends_retained,False

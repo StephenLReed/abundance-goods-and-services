@@ -1,0 +1,4 @@
+case,loaded_two_zone_heat,heat_and_comfort,integrated_heat_paid,independent_seat_and_back_controls,national_overlap_with_e002,same_paid_chair_heat_and_cool,same_paid_chair_heat_and_below_ambient,joint_same_heat_cool_lower_fixed_marginals,joint_same_heat_cool_upper_fixed_marginals,joint_same_heat_chilled_lower_fixed_marginals,joint_same_heat_chilled_upper_fixed_marginals,ordered_removable_alternative,integrated_share_ordered_pair
+restricted,0.9544,0.852392,0.69449456,0.439309526,0.312433728,0.226584758,0.049824755,0.102732045,0.314065562,0.00622158,0.066258935,0.27851089,0.713762251
+central,0.99134,0.9601529,0.904080793,0.741047616,0.74077427,0.639150466,0.301015996,0.618792377,0.697495587,0.255456142,0.322597837,0.091334869,0.908244493
+fast_manufacturing,0.99849,0.99344526,0.980187823,0.903853965,0.923393264,0.876236678,0.635898743,0.874102901,0.892266292,0.628833586,0.645792724,0.019436414,0.980556279

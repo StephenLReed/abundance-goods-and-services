@@ -1,0 +1,17 @@
+case,two_unrelated_controlling_operators,integrated_heat_repeatedly_paid_in_two_offers,removable_heat_repeatedly_paid_in_two_offers
+both_offers_prior_valid_heating,True,True,False
+integrated_heating_with_same_item_cooling,True,True,False
+same_item_heating_and_true_chilled_air,True,True,False
+same_parent_branding,False,False,False
+cold_at_one_offer,True,False,False
+limited_initial_burst,True,False,False
+maintenance_on_originals,True,True,False
+replacement_is_not_original,True,False,False
+replayed_configurations_differ,True,True,False
+same_brand_other_offers,True,True,False
+warm_and_cool_different_items,True,True,False
+only_four_original_matches,True,True,False
+overlapping_calendar_windows_supported,True,True,False
+chiller_has_inadequate_loaded_air,True,True,False
+cooling_evidence_after_cutoff,True,True,False
+qualified_removable_two_zone_alternative,True,False,True

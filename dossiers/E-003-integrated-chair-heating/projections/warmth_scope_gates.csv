@@ -1,0 +1,10 @@
+case,family_size,both_loaded_zones_and_whole_body_in_both_climates,separately_selectable_both_zones_both_climates
+verified_integrated_dual_zone,6,True,True
+single_back_zone,6,False,False
+short_timer_limits_original_mean,6,False,False
+overlooked_total_heat_path,6,False,False
+warm_20_degree_scope_only,6,False,False
+contact_fault_present,6,False,False
+invalid_off_mode_fit_comparison,6,False,False
+held_zone_drift_is_masked_by_signed_average,6,True,False
+one_selected_zone_changes_too_little,6,True,False
