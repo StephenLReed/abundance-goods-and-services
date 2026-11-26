@@ -1,0 +1,9 @@
+case,demand_gw,pv_gw_dc,pv_yield_multiplier,contracted_backup_gw,usable_storage_twh,minimum_ideal_cyclic_storage_twh,opening_energy_twh,unserved_energy_twh,unserved_hours,longest_unserved_run,worst_final_90_day_unserved_hours,curtailed_twh,served_fraction
+compact_solar,55,220,1.1,0,60.0,51.806,33.0512,0.0,0,0,0,79.66443,1.0
+local_mixed,55,220,1.0,25,4.0,3.1989,3.97,0.0,0,0,0,1864.63063,1.0
+distributed,55,100,1.0,40,2.5,1.8881,2.485,0.0,0,0,0,733.17272,1.0
+compact_tolerant_at_ordinary_yield,49.5,220,1.0,0,42.52,42.5193,18.8793,0.0,0,0,0,227.83626,1.0
+compact_literal_at_ordinary_yield,55,220,1.0,0,60.0,,0.4851,210.888138,4406,77,352,0.0,0.951395272
+compact_lower_efficiency,55,220,1.1,0,60.0,,4.1917,151.964057,3211,77,266,0.0,0.964975879
+local_winter_firm_outage,55,220,1.0,25,4.0,3.1989,3.97,0.0,0,0,0,1862.06081,1.0
+distributed_aggregate_winter_stress,55,100,1.0,40,2.5,1.8881,2.485,0.0,0,0,0,732.14447,1.0

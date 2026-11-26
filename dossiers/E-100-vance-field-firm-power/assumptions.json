@@ -1,0 +1,36 @@
+{
+  "term": {"first_year": 2028, "years": 10, "annual_hours": 8760, "discount_rate": 0.08, "asset_years": 25, "prepay_fraction": 0.30},
+  "target_year": 2036,
+  "frozen_source": {
+    "checkpoint": "checkpoints/2026-11-24-r2-vance-field-firm-power/snapshot",
+    "script": "analysis/vance-field-firm-power-dispatch.py",
+    "script_sha256": "cb7edbeb6981cc8ff112e4ab05b7eea3744830904f6690a5217d3da3f5f2ff58",
+    "weather": "sources/vance-field-firm-power/VP01-hourly-pv-2015-23-w-per-kwp.csv",
+    "weather_sha256": "0c29b391793b87166559e42c2eb9b8a3af9787150346b9e93d6bfe8b4c31f68e"
+  },
+  "inverter_loading": 1.30,
+  "pv_delivery_loss": 0.02,
+  "markets": {
+    "compact_solar": {"load_gw": 55, "pv_gw_dc": 220, "backup_gw": 0, "battery_gwh": 60000, "charge_gw": 120, "discharge_gw": 60, "rte": 0.90, "yield_multiplier": 1.10,
+      "pv_budget_per_w": 0.798, "energy_per_kwh": 82, "bidirectional_converter_per_kw": 480, "wires_and_controls_per_kw_load": 430, "realized_price_per_mwh": 165, "backup_price_per_mwh": 0,
+      "central_final_gw": 3, "base_final_gw": 0.75, "early_fixed_cost": 125000000, "first_year_opex": 55000000},
+    "local_mixed": {"load_gw": 55, "pv_gw_dc": 220, "backup_gw": 25, "battery_gwh": 4000, "charge_gw": 120, "discharge_gw": 55, "rte": 0.90, "yield_multiplier": 1.00,
+      "pv_budget_per_w": 0.798, "energy_per_kwh": 82, "bidirectional_converter_per_kw": 425, "wires_and_controls_per_kw_load": 530, "realized_price_per_mwh": 134, "backup_price_per_mwh": 79,
+      "central_final_gw": 10, "base_final_gw": 3, "early_fixed_cost": 85000000, "first_year_opex": 47000000},
+    "distributed": {"load_gw": 55, "pv_gw_dc": 100, "backup_gw": 40, "battery_gwh": 2500, "charge_gw": 60, "discharge_gw": 30, "rte": 0.90, "yield_multiplier": 1.00,
+      "pv_budget_per_w": 0.84, "energy_per_kwh": 88, "bidirectional_converter_per_kw": 420, "wires_and_controls_per_kw_load": 760, "realized_price_per_mwh": 127, "backup_price_per_mwh": 71,
+      "central_final_gw": 17, "base_final_gw": 6, "early_fixed_cost": 70000000, "first_year_opex": 40000000}
+  },
+  "distributed_region_loads_gw": [[10, 9, 8, 7], [6, 6, 5, 4]],
+  "expense": {"pv_opex_per_kw_year": 23, "storage_opex_fraction_of_storage_capital": 0.014, "working_capital_fraction_of_revenue": 0.05},
+  "ramp": [0.02, 0.04, 0.07, 0.09, 0.12, 0.13, 0.15, 0.18, 0.20, 0.00],
+  "case_modifiers": {
+    "base": {"installed_scale": 1.0, "capex": 1.55, "energy_price": 0.85, "contract_cost": 1.10, "field_opex": 1.08},
+    "central": {"installed_scale": 1.0, "capex": 1.29, "energy_price": 0.92, "contract_cost": 1.03, "field_opex": 1.05},
+    "depicted_high": {"installed_scale": 1.0, "capex": 1.0, "energy_price": 1.0, "contract_cost": 1.0, "field_opex": 1.0},
+    "downside": {"installed_scale": 0.55, "capex": 1.76, "energy_price": 0.80, "contract_cost": 1.19, "field_opex": 1.15},
+    "robotics_delay": {"installed_scale": 1.0, "capex": 1.29, "energy_price": 0.92, "contract_cost": 1.03, "field_opex": 1.10},
+    "depicted_robotics_delay": {"installed_scale": 1.0, "capex": 1.0, "energy_price": 1.0, "contract_cost": 1.0, "field_opex": 1.07}
+  },
+  "robotics_delay": {"first_year": 2032, "years": 3, "throughput": 0.74, "unit_capex_overhead": 0.08}
+}
