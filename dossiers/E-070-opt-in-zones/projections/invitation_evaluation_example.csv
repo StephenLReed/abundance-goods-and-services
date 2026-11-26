@@ -1,0 +1,3 @@
+scenario,original_invited,original_usual_access,confirmed_invited,confirmed_usual_access,missing_invited,missing_usual_access,confirmed_share_difference,illustrative_full_observation_nominal_95_lower,missingness_bound_lower,missingness_bound_upper
+each_arm_observed,800,800,260,177,0,0,0.10375,0.060382,0.10375,0.10375
+selective_under_observation,800,800,260,177,80,85,0.10375,,-0.0025,0.20375

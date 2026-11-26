@@ -1,0 +1,17 @@
+case,possible_full,full,strict_pilot_scale_documented,network_alternative,portable_expansion,sites_independent_and_full_outcomes,min_monthly_occupancy_strict_sites,min_monthly_occupancy_network_sites,all_sites_october_working_head_cohorts,all_sites_verified_households_maintaining_needs,ordered_outcome
+base_local,False,False,False,False,False,0,0,0,236,47,residual
+strict_pilot,False,False,True,False,False,0,0,0,344,107,strict_pilot
+central_residential_network,False,False,False,True,False,0,0,3180,2035,334,residential_network
+depicted_high,True,True,True,True,False,4,12000,12000,8279,4504,full
+one_site_fails_aggregate_looks_good,False,False,True,True,False,2,0,3180,2035,653,strict_pilot
+one_common_governor,False,False,True,False,False,1,0,0,8279,4504,strict_pilot
+initial_cohort_censored,True,False,False,True,False,0,0,3180,2035,386,full_unresolved
+one_site_closes_one_month,False,False,True,False,False,2,0,0,2035,753,strict_pilot
+work_required,False,False,False,True,False,0,0,12000,8279,4504,residential_network
+exit_penalty,False,False,False,True,False,0,0,12000,8279,4504,residential_network
+age_only_restricted_entry,False,False,False,True,False,0,0,12000,8279,4504,residential_network
+support_lost_without_earnings,False,False,False,True,False,0,0,12000,8279,4504,residential_network
+upfront_cost_without_waiver,False,False,False,True,False,0,0,12000,8279,4504,residential_network
+accessible_buyin_waiver,True,True,True,True,False,4,12000,12000,8279,4504,full
+continuing_authority_absent,False,False,False,False,False,0,0,0,8279,4504,residual
+portable_expansion,False,False,False,False,True,0,0,0,236,47,portable_expansion

@@ -1,0 +1,12 @@
+case,complete_observed_need_months,starting_accessible_assets,three_month_reserve,nine_month_permitted_draw,regular_nine_month_asset_draw,first_confirmed_window_start,original_household_qualifies
+steady_no_wage,12,40500,8250,725.62,0,2035-10,True
+lawful_small_draw,12,40500,8250,725.62,297,2035-10,True
+asset_reserve_breached,12,10000,8250,39.38,540,,False
+high_draw_exceeds_cap,12,40500,8250,725.62,1440,,False
+wages_break_every_window,11,40500,8250,725.62,0,,False
+credit_fills_persistent_gap,0,40500,8250,725.62,0,,False
+needs_unmet,0,40500,8250,725.62,0,,False
+initial_cohort_exits,6,40500,8250,725.62,0,,False
+incomplete_records,4,40500,8250,725.62,0,,False
+sale_of_primary_home,11,40500,8250,725.62,0,,False
+lawful_window_after_last_wages,9,40500,8250,725.62,0,2036-01,True

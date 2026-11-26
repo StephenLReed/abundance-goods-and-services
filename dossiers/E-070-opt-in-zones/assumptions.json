@@ -1,0 +1,51 @@
+{
+  "cases": {
+    "base_local": {"sites": [210, 160], "head_share": 0.64, "matched_five": 0.81, "matched_four": 0.90, "qualifying_profile_fraction": 0.17, "draw_profile_fraction": 0.03, "continuing": true},
+    "strict_pilot": {"sites": [360, 170], "head_share": 0.65, "matched_five": 0.89, "matched_four": 0.95, "qualifying_profile_fraction": 0.25, "draw_profile_fraction": 0.06, "continuing": true},
+    "central_residential_network": {"sites": [1180, 1010, 990], "head_share": 0.64, "matched_five": 0.83, "matched_four": 0.94, "qualifying_profile_fraction": 0.11, "draw_profile_fraction": 0.054, "continuing": true},
+    "depicted_high": {"sites": [3200, 2750, 3250, 2800], "head_share": 0.69, "matched_five": 0.93, "matched_four": 0.97, "qualifying_profile_fraction": 0.43, "draw_profile_fraction": 0.114, "continuing": true},
+    "one_site_fails_aggregate_looks_good": {"inherit": "central_residential_network", "qualifying_profile_fraction": 0.305, "draw_profile_fraction": 0.09, "site_affordability_multipliers": [1, 1, 0.40]},
+    "one_common_governor": {"inherit": "depicted_high", "common_control": true},
+    "initial_cohort_censored": {"inherit": "central_residential_network", "qualifying_profile_fraction": 0.16, "draw_profile_fraction": 0.03, "missing_profile_fraction": 0.13},
+    "one_site_closes_one_month": {"inherit": "central_residential_network", "qualifying_profile_fraction": 0.31, "draw_profile_fraction": 0.06, "site_dip": true},
+    "work_required": {"inherit": "depicted_high", "work_required": true},
+    "exit_penalty": {"inherit": "depicted_high", "exit_penalty": true},
+    "age_only_restricted_entry": {"inherit": "depicted_high", "age_only_entry": true},
+    "support_lost_without_earnings": {"inherit": "depicted_high", "verified_support_at_zero_earnings": false},
+    "upfront_cost_without_waiver": {"inherit": "depicted_high", "upfront_ratio": 1.25},
+    "accessible_buyin_waiver": {"inherit": "depicted_high", "upfront_ratio": 1.25, "waiver": true},
+    "continuing_authority_absent": {"inherit": "depicted_high", "continuing": false},
+    "portable_expansion": {"inherit": "base_local", "portable_additional": 30500, "portable_amount_real_2025": 310}
+  },
+  "fixture_basic_need_2026": 2750,
+  "cost": {
+    "first_year": 2032, "years": 10, "real_pv": 0.04, "reserve": 0.10, "price_bridge_2025_to_2026": 1.027,
+    "lease_unit_month": 1380, "owned_operate_month": 550, "owned_build": 182000,
+    "food_per_household_year": 3300, "clinic_per_household_year": 2350, "transport_per_household_year": 1160,
+    "activity_per_household_year": 780, "case_admin_per_household_year": 1180,
+    "manual_field_per_household_year": 480, "robot_field_per_household_year": 330,
+    "replacement_fraction_owned": 0.008, "construction_cost_if_manual": 1.05,
+    "plans": {
+      "small_base": {"case": "base_local", "target_households": 370, "owned_share": 0.12, "occupancy_target": 0.92, "initial": 4100000, "fixed": 980000, "funding_at_2036": 9600000, "robot_year": 2039, "household_bridge": 4200, "mode": "residential"},
+      "strict_pilot": {"case": "strict_pilot", "target_households": 530, "owned_share": 0.18, "occupancy_target": 0.91, "initial": 5700000, "fixed": 1350000, "funding_at_2036": 14000000, "robot_year": 2038, "household_bridge": 4800, "mode": "residential"},
+      "central_existing_stock_network": {"case": "central_residential_network", "target_households": 3180, "owned_share": 0.19, "occupancy_target": 0.92, "initial": 11900000, "fixed": 4100000, "funding_at_2036": 82400000, "robot_year": 2037, "household_bridge": 4600, "mode": "residential"},
+      "depicted_high": {"case": "depicted_high", "target_households": 12000, "owned_share": 0.32, "occupancy_target": 0.92, "initial": 33800000, "fixed": 11200000, "funding_at_2036": 353000000, "robot_year": 2036, "household_bridge": 6400, "mode": "residential", "opening_requirement_2035": true},
+      "depicted_high_robot_delay": {"inherit": "depicted_high", "robot_year": 2043},
+      "depicted_high_displacement_stress": {"inherit": "depicted_high", "lease_multiplier": 1.34, "construction_multiplier": 1.2, "funding_at_2036": 284000000},
+      "portable_expansion": {"case": "portable_expansion", "target_households": 30500, "owned_share": 0, "occupancy_target": 1.0, "initial": 7400000, "fixed": 2750000, "funding_at_2036": 105000000, "robot_year": 2038, "household_bridge": 0, "mode": "portable"}
+    }
+  },
+  "commissioning": {"years": [2032, 2033, 2034, 2035], "owned_delivery_each_year": [280, 520, 1020, 1750], "leases_ready_cumulative": [520, 2400, 4970, 8200]},
+  "vendor": {
+    "term": {"first_year": 2032, "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.10},
+    "offer": {"us_tam": 2800, "us_sam": 820, "export_sam": 3150, "annual_us_fee": 252000, "export_price_fraction": 0.83, "annual_account_cost": 89000, "acquisition_and_onboarding_cost": 128000, "first_year_fixed_opex": 4100000, "fixed_opex_annual_growth": 0.082, "initial_investment": 8100000, "ongoing_capex_per_active_account": 8250, "central_us_new": [8, 15, 28, 42, 61, 74, 89, 103, 119, 131], "export_open_year": 4, "export_new_fraction_of_us": 0.42, "robot_dependent_new_account_fraction": 0.075},
+    "high_target": 253,
+    "cases": {
+      "base": {"churn": 0.14, "price_multiplier": 0.91, "cost_multiplier": 1.09, "new_account_multiplier": 0.57},
+      "central": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.0, "new_account_multiplier": 1.0},
+      "depicted_high": {"churn": 0.075, "price_multiplier": 0.91, "cost_multiplier": 0.96, "new_account_multiplier": 1.0},
+      "downside": {"churn": 0.20, "price_multiplier": 0.80, "cost_multiplier": 1.23, "new_account_multiplier": 0.38},
+      "robotics_delay": {"churn": 0.10, "price_multiplier": 1.0, "cost_multiplier": 1.05, "new_account_multiplier": 1.0}
+    }
+  }
+}
