@@ -109,7 +109,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-070](../dossiers/E-070-opt-in-zones/README.md) | residential Opt-In Zones | B | Scaffolded |
 | [E-071](../dossiers/E-071-paid-work-financially-optional/README.md) | paid work financially optional | A | Scaffolded |
 | [E-072](../dossiers/E-072-widespread-automation-work-displacement/README.md) | widespread automation work displacement | A | Design complete |
-| [E-073](../dossiers/E-073-industrial-site-displacement/README.md) | large-campus displacement | A | Scaffolded |
+| [E-073](../dossiers/E-073-industrial-site-displacement/README.md) | large-campus displacement | A | Design complete |
 | [E-074](../dossiers/E-074-human-work-premium/README.md) | human-work premium | B | Scaffolded |
 | [E-075](../dossiers/E-075-fixed-debt-and-deflation/README.md) | fixed-debt deflation | B | Scaffolded |
 | [E-076](../dossiers/E-076-inequality-and-public-provision/README.md) | inequality and public provision | B | Scaffolded |

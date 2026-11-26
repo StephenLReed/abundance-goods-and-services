@@ -1,0 +1,52 @@
+{
+  "first_year": 2027,
+  "last_year": 2036,
+  "real_discount": 0.12,
+  "baseline_line_fte": 9000,
+  "baseline_monthly_good_units": 100000,
+  "sale_per_normalized_unit": 560,
+  "initial_nonlabor_cost_per_unit": 300,
+  "loaded_line_cost_per_fte": 24000,
+  "loaded_incremental_technical_cost_per_fte": 51000,
+  "worked_hours_per_fte_year": 2000,
+  "mexico_2025_ifr_installation_reference": 5173,
+  "partner_market_us_site_frame": 180,
+  "partner_market_mexico_other_site_frame": 120,
+  "cases": {
+    "base": {"delay": 4, "duration_mult": 1.2, "coverage": 0.91, "quality": 0.97, "cost": 1.10, "wage": 0.92},
+    "central": {"delay": 0, "duration_mult": 1, "coverage": 1, "quality": 1, "cost": 1, "wage": 1},
+    "depicted_high": {"delay": -5, "duration_mult": 0.72, "coverage": 1.025, "quality": 1, "cost": 1, "wage": 1, "prior_prepared": true},
+    "late_robotics": {"delay": 12, "duration_mult": 1.4, "coverage": 0.95, "quality": 0.98, "cost": 1.14, "wage": 1},
+    "downside": {"delay": 7, "duration_mult": 1.35, "coverage": 0.78, "quality": 0.93, "cost": 1.27, "wage": 0.82}
+  },
+  "offers": {
+    "staged_retrofit": {
+      "task_fraction": 0.55, "residual_manual": 0.015, "automated_avail": 0.965,
+      "site_fraction": 1, "output_ratio": 0.985, "transitional_output_loss": 0.09,
+      "start_offset": 2, "duration_months": 15, "capital": 205000000, "preparation_fraction": 0.22,
+      "extra_technical_fte": 450, "annual_tools_and_energy": 12300000, "annual_maintenance_capex": 7000000,
+      "direct_disposition_mix": [0.25, 0.37, 0.12, 0.26], "robot_equivalents_per_replaced_fte": 0.25
+    },
+    "parallel_same_site": {
+      "task_fraction": 0.969, "residual_manual": 0.012, "automated_avail": 0.978,
+      "site_fraction": 1, "output_ratio": 0.902, "transitional_output_loss": 0.075,
+      "start_offset": 5, "duration_months": 16, "capital": 645000000, "preparation_fraction": 0.38,
+      "extra_technical_fte": 1060, "annual_tools_and_energy": 25300000, "annual_maintenance_capex": 17000000,
+      "direct_disposition_mix": [0.46, 0.25, 0.12, 0.17], "robot_equivalents_per_replaced_fte": 0.28
+    },
+    "unattended_literal": {
+      "task_fraction": 0.985, "residual_manual": 0.007, "automated_avail": 0.98,
+      "site_fraction": 1, "output_ratio": 0.831, "transitional_output_loss": 0.125,
+      "start_offset": 6, "duration_months": 18, "capital": 910000000, "preparation_fraction": 0.48,
+      "extra_technical_fte": 1240, "annual_tools_and_energy": 33600000, "annual_maintenance_capex": 22500000,
+      "direct_disposition_mix": [0.55, 0.22, 0.10, 0.13], "robot_equivalents_per_replaced_fte": 0.36
+    },
+    "relocated_greenfield": {
+      "task_fraction": 0.76, "residual_manual": 0.08, "automated_avail": 0.96,
+      "site_fraction": 0.03, "output_ratio": 1.14, "transitional_output_loss": 0.18,
+      "start_offset": 4, "duration_months": 19, "capital": 555000000, "preparation_fraction": 0.31,
+      "extra_technical_fte": 750, "annual_tools_and_energy": 22100000, "annual_maintenance_capex": 12500000,
+      "direct_disposition_mix": [0.40, 0.20, 0.14, 0.26], "robot_equivalents_per_replaced_fte": 0.29
+    }
+  }
+}

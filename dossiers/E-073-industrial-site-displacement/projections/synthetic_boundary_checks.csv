@@ -1,0 +1,5 @@
+fixture,retained_local_hours_fte_equivalent,reassigned_or_outsourced_equivalent_fte,apparent_local_line_reduction,in_scope_line_reduction_before_cause_review,original_campus_output_m1,original_campus_output_m2,original_campus_output_m3,successor_output_ratio,both_arithmetic_thresholds
+severe_same_site,800,0,0.91111,0.91111,0.83,0.81,0.86,0,True
+offsite_hours_count,700,300,0.92222,0.88889,0.84,0.85,0.82,0,False
+one_bad_month,800,0,0.91111,0.91111,0.82,0.79,0.91,0,False
+new_campus_shipment,0,0,1.0,1.0,0.1,0.11,0.16,0.92,False

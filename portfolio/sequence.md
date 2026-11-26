@@ -37,4 +37,6 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 
 [E-072 widespread automation work displacement](../dossiers/E-072-widespread-automation-work-displacement/README.md) separates distinct losses, hours, exits and net search, and prices measurement and transition programs. Its 75% U-3 stress is distinct from the depicted high and from funded household access.
 
-Next design [E-073 industrial-site displacement](../dossiers/E-073-industrial-site-displacement/README.md) using E-072's worker accounting, E-224's demonstration and E-138's independent actuation safety. Local operating changes will supply observed inputs for later comparisons of real output and household resources. The [portfolio index](index.md) retains the full scope and progress.
+[E-073 industrial-site displacement](../dossiers/E-073-industrial-site-displacement/README.md) keeps original-campus labor and output separate from firm-wide totals and priced alternate facilities. Its private dated result depends on verified preparation and the fixed cutover dates.
+
+Next design [E-054 global real output acceleration](../dossiers/E-054-global-real-output-acceleration/README.md), building on E-037 capability, E-072/E-073 workforce and operating scope, and the terrestrial compute and power designs. Carry validated output, prices, sector coverage and independent revisions into [E-055 public economic dashboards](../dossiers/E-055-public-ai-growth-and-price-dashboards/README.md). The [portfolio index](index.md) retains the full scope and progress.
