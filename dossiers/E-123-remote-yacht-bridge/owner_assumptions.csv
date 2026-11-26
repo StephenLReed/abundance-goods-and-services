@@ -1,0 +1,5 @@
+case,target_active_hulls_at_2036,readiness_year,always_staffed_shore_core_seats,extra_surged_seats,uniform_integration_fee_per_hull,shared_centre_build_cost,per_approved_route_pair_review_cost,recurring_per_hull_interfaces_and_connectivity,annual_landed_cost_per_operator,other_annual_centre_support,robotics_ready
+base,0,2034,0,0,5500000,1800000,650000,950000,240000,1200000,2042
+central,1,2033,2,1,9200000,7500000,740000,1200000,248000,3650000,2035
+series_high,5,2034,4,2,11500000,18000000,850000,1800000,252000,8225000,2032
+series_high_robotics_delayed,5,2034,4,2,11500000,18000000,850000,1800000,252000,8225000,2042

@@ -1,0 +1,37 @@
+report_track,endpoint,original_probability
+constrained,qualified and available candidate,16.413
+constrained,ordinary U.S.-calling remote bridge permission,3.377
+constrained,main U.S.-calling repeated remote bridge,2.643
+constrained,"geography variant, with U.S. port optional",4.788
+constrained,fully empty bridge with no local navigational fallback,1.071
+constrained,two owners qualify under main protocol,0.728
+constrained,"only open-water remote qualifying, ordered",33.87
+constrained,"only routine onboard bridge with upgraded aids, ordered",52.382
+constrained,"other or insufficient evidence, ordered",11.105
+constrained,Main given verified E-037 before 2031,14.487
+constrained,Main without verified E-037 before 2031,1.623
+constrained,Fraction of main or port-retained ordered pair,7.238
+central,qualified and available candidate,28.409
+central,ordinary U.S.-calling remote bridge permission,9.112
+central,main U.S.-calling repeated remote bridge,7.263
+central,"geography variant, with U.S. port optional",12.071
+central,fully empty bridge with no local navigational fallback,3.106
+central,two owners qualify under main protocol,2.144
+central,"only open-water remote qualifying, ordered",42.492
+central,"only routine onboard bridge with upgraded aids, ordered",41.621
+central,"other or insufficient evidence, ordered",8.624
+central,Main given verified E-037 before 2031,22.872
+central,Main without verified E-037 before 2031,4.178
+central,Fraction of main or port-retained ordered pair,14.597
+expansion,qualified and available candidate,44.984
+expansion,ordinary U.S.-calling remote bridge permission,21.235
+expansion,main U.S.-calling repeated remote bridge,17.277
+expansion,"geography variant, with U.S. port optional",25.85
+expansion,fully empty bridge with no local navigational fallback,7.84
+expansion,two owners qualify under main protocol,5.515
+expansion,"only open-water remote qualifying, ordered",48.042
+expansion,"only routine onboard bridge with upgraded aids, ordered",28.908
+expansion,"other or insufficient evidence, ordered",5.774
+expansion,Main given verified E-037 before 2031,32.712
+expansion,Main without verified E-037 before 2031,9.336
+expansion,Fraction of main or port-retained ordered pair,26.45

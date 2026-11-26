@@ -1,0 +1,5 @@
+case,year,first_possible_operation,new_hulls,active_hulls_at_year_end,new_route_pair_reviews,permanent_centre_core_seats_active,peak_surge_seats_on_demand_active,compressed_paid_staffing_fte,owner_operations_outlays,centre_build,centre_retainer_in_approval_delay,system_integration_and_route_review,total_owner_bridge_disbursement,cumulative_owner_bridge_cash,pv_owner_bridge_2027,last_cash_year,horizon_end_pv_owner_bridge_2027
+base,2036,2034,0,0,0,0,0,0,0,0,0,0,0,1800000,1410665,2043,1410665
+central,2036,2033,0,1,0,2,1,12.554,7963342,0,0,0,7963342,49433370,28890018,2042,45337836
+series_high,2036,2034,2,5,4,4,2,25.108,21752115,0,0,26400000,48152115,141156346,75850339,2043,130427922
+series_high_robotics_delayed,2036,2044,0,0,0,0,0,0,0,0,2303000,0,2303000,24909000,17582631,2053,70856549

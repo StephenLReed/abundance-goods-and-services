@@ -1,0 +1,5 @@
+path_one_conditional_unavailable,path_two_conditional_unavailable,common_cause_fraction,joint_unavailable_pct,equivalent_h_per_year
+0.005,0.002,0,0.001,0.0876
+0.005,0.002,0.0005,0.050999,4.4676
+0.005,0.002,0.002,0.200998,17.6074
+0.005,0.002,0.01,1.00099,87.6867

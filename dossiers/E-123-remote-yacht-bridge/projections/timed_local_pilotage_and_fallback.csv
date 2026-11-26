@@ -1,0 +1,17 @@
+distance_nm,scenario,speed_assumption_knots,elapsed_release_to_secure_minutes_assumption,departure_local_port_minutes,arrival_local_port_minutes,additional_local_holding_minutes,incidental_entry_minutes,fallback_lost_credited_minutes,total_minutes_not_credited,maximum_5_percent_noncredited_minutes,credited_shore_pct,main_individual_passage,maximum_1_percent_noncredited_minutes
+50,local_pilot_required_each_end,16,187.5,23,23,0,0,5,51,9.375,72.8,False,1.875
+50,shore_command_in_port_only_brief_local_occupation,16,187.5,8,8,2,2,5,25,9.375,86.6667,False,1.875
+50,unoccupied_bridge_and_ends_procedures_remain_ashore,16,187.5,0,0,0,0,0,0,9.375,100.0,True,1.875
+50,outage_with_changed_authority_and_verified_local_occupation,16,187.5,8,8,2,2,24,44,9.375,76.5333,False,1.875
+90,local_pilot_required_each_end,16,337.5,23,23,0,0,5,51,16.875,84.8889,False,3.375
+90,shore_command_in_port_only_brief_local_occupation,16,337.5,8,8,2,2,5,25,16.875,92.5926,False,3.375
+90,unoccupied_bridge_and_ends_procedures_remain_ashore,16,337.5,0,0,0,0,0,0,16.875,100.0,True,3.375
+90,outage_with_changed_authority_and_verified_local_occupation,16,337.5,8,8,2,2,24,44,16.875,86.963,False,3.375
+150,local_pilot_required_each_end,16,562.5,23,23,0,0,5,51,28.125,90.9333,False,5.625
+150,shore_command_in_port_only_brief_local_occupation,16,562.5,8,8,2,2,5,25,28.125,95.5556,True,5.625
+150,unoccupied_bridge_and_ends_procedures_remain_ashore,16,562.5,0,0,0,0,0,0,28.125,100.0,True,5.625
+150,outage_with_changed_authority_and_verified_local_occupation,16,562.5,8,8,2,2,24,44,28.125,92.1778,False,5.625
+300,local_pilot_required_each_end,16,1125.0,23,23,0,0,5,51,56.25,95.4667,True,11.25
+300,shore_command_in_port_only_brief_local_occupation,16,1125.0,8,8,2,2,5,25,56.25,97.7778,True,11.25
+300,unoccupied_bridge_and_ends_procedures_remain_ashore,16,1125.0,0,0,0,0,0,0,56.25,100.0,True,11.25
+300,outage_with_changed_authority_and_verified_local_occupation,16,1125.0,8,8,2,2,24,44,56.25,96.0889,True,11.25

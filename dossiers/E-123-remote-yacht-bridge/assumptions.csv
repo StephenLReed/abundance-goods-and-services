@@ -1,0 +1,5 @@
+offer,primary_unit,installation_usd,annual_account_usd,installation_cost,annual_account_cost,initial_development,annual_program_opex,us_stock_ceiling,outside_us_stock_ceiling,us_base,us_central,us_high,foreign_base,foreign_central,foreign_high,base_first,central_first,high_first,robot_cost_fraction,technician_capacity_year
+onboard_watch_with_bridge_audit,installed_yacht_or_commercial_vessel,1650000,440000,995000,213000,8250000,2100000,235,940,14,38,82,22,69,217,2028,2028,2028,0.18,48
+open_water_watch_with_local_port_manning,one_vessel_with_paid_remote_watch,5600000,2430000,3590000,1420000,22400000,5300000,135,530,2,13,43,7,26,110,2031,2029,2029,0.18,25
+berth_to_berth_managed_remote_watch,one_vessel_with_ordinary_shore_watch_authority,11500000,3850000,7200000,2560000,54000000,10200000,58,255,0,5,19,0,10,64,2035,2032,2030,0.16,16
+strict_bridge_vacancy_and_system_integration,one_vessel_with_validated_no_onboard_navigation_fallback,18600000,5600000,12700000,3200000,75000000,12800000,19,108,0,0,7,0,2,31,2036,2034,2032,0.26,12
