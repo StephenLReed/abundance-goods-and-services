@@ -1,0 +1,277 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "real_discount": 0.08,
+    "loan_term_years": 15,
+    "real_loan_rate": 0.045,
+    "direct_staff_productive_hours": 1500
+  },
+  "source": {
+    "target_year": 2036,
+    "high_integrated_share": 0.9,
+    "reported_thresholds": [
+      0.01,
+      0.1,
+      0.5,
+      0.9,
+      0.99
+    ],
+    "integrated_min_eui_gain": 0.2,
+    "partial_min_eui_gain": 0.05,
+    "partial_min_access_gain": 0.2
+  },
+  "strata": {
+    "residential": {
+      "base_stock": 121000000,
+      "survival": 0.95,
+      "direct_labor_hour": 58,
+      "reference_kwh_equivalent_annual": 10000,
+      "energy_price_per_kwh_equivalent": 0.16
+    },
+    "nonresidential": {
+      "base_stock": 9000000,
+      "survival": 0.92,
+      "direct_labor_hour": 72,
+      "reference_kwh_equivalent_annual": 180000,
+      "energy_price_per_kwh_equivalent": 0.13
+    }
+  },
+  "program": {
+    "ai_native_from_first_year": true,
+    "robot_ops_year": 2032,
+    "delay_years": 3,
+    "lost_delivery_capacity_share": 0.31,
+    "pre_work_setup": 180000000,
+    "fixed_yearly_oversight": 81000000,
+    "owner_debt_fraction_of_project_after_grant": 0.55,
+    "oversight_per_attempt": 380,
+    "standard_audit_design_effect": 2.0,
+    "standard_audit_response_rate": 0.9,
+    "one_sided_z_95": 1.644854
+  },
+  "launch": {
+    "high": [
+      0.0025,
+      0.005,
+      0.0125,
+      0.03,
+      0.06,
+      0.105,
+      0.15,
+      0.18,
+      0.2,
+      0.205
+    ],
+    "integrated": [
+      0.0002,
+      0.00035,
+      0.00055,
+      0.0009,
+      0.00125,
+      0.00175,
+      0.0021,
+      0.00265,
+      0.0032,
+      0.004
+    ],
+    "partial": [
+      0.01,
+      0.012,
+      0.015,
+      0.018,
+      0.02,
+      0.023,
+      0.025,
+      0.03,
+      0.034,
+      0.036
+    ],
+    "efficiency": [
+      0.0007,
+      0.0012,
+      0.0017,
+      0.0025,
+      0.0031,
+      0.0042,
+      0.0053,
+      0.0063,
+      0.0075,
+      0.0081
+    ]
+  },
+  "cases": {
+    "base": {
+      "coverage_scale": 0.48,
+      "cost": 1.08,
+      "yield_add": -0.04,
+      "energy_add": -0.02,
+      "grant_add": -0.03
+    },
+    "central": {
+      "coverage_scale": 1.0,
+      "cost": 1.0,
+      "yield_add": 0.0,
+      "energy_add": 0.0,
+      "grant_add": 0.0
+    },
+    "depicted_high": {
+      "coverage_scale": 1.0,
+      "cost": 0.82,
+      "yield_add": 0.0,
+      "energy_add": 0.02,
+      "grant_add": 0.13
+    },
+    "downside": {
+      "coverage_scale": 0.3,
+      "cost": 1.24,
+      "yield_add": -0.1,
+      "energy_add": -0.045,
+      "grant_add": -0.1
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "cost": 1.06
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "cost": 0.94
+    }
+  },
+  "offers": {
+    "integrated": {
+      "residential": {
+        "invoice_nonlabor": 27900,
+        "staffed_hours": 96,
+        "robot_supported_hours": 46,
+        "staffed_verified_yield": 0.91,
+        "robot_verified_yield": 0.97,
+        "measured_energy_savings": 0.25,
+        "grant_share": 0.28,
+        "scope_multiplier": 1.0
+      },
+      "nonresidential": {
+        "invoice_nonlabor": 109000,
+        "staffed_hours": 260,
+        "robot_supported_hours": 115,
+        "staffed_verified_yield": 0.89,
+        "robot_verified_yield": 0.962,
+        "measured_energy_savings": 0.24,
+        "grant_share": 0.21,
+        "scope_multiplier": 0.86
+      }
+    },
+    "partial": {
+      "residential": {
+        "invoice_nonlabor": 6500,
+        "staffed_hours": 26,
+        "robot_supported_hours": 17,
+        "staffed_verified_yield": 0.94,
+        "robot_verified_yield": 0.98,
+        "measured_energy_savings": 0.11,
+        "grant_share": 0.2,
+        "scope_multiplier": 1.0
+      },
+      "nonresidential": {
+        "invoice_nonlabor": 24600,
+        "staffed_hours": 87,
+        "robot_supported_hours": 52,
+        "staffed_verified_yield": 0.92,
+        "robot_verified_yield": 0.976,
+        "measured_energy_savings": 0.1,
+        "grant_share": 0.14,
+        "scope_multiplier": 0.94
+      }
+    },
+    "efficiency": {
+      "residential": {
+        "invoice_nonlabor": 21750,
+        "staffed_hours": 79,
+        "robot_supported_hours": 53,
+        "staffed_verified_yield": 0.94,
+        "robot_verified_yield": 0.975,
+        "measured_energy_savings": 0.265,
+        "grant_share": 0.26,
+        "scope_multiplier": 1.0
+      },
+      "nonresidential": {
+        "invoice_nonlabor": 85200,
+        "staffed_hours": 216,
+        "robot_supported_hours": 132,
+        "staffed_verified_yield": 0.92,
+        "robot_verified_yield": 0.972,
+        "measured_energy_savings": 0.25,
+        "grant_share": 0.19,
+        "scope_multiplier": 0.92
+      }
+    }
+  },
+  "market": {
+    "annual_trigger_fraction_residential": 0.021,
+    "annual_trigger_fraction_nonresidential": 0.032,
+    "initial_eligible_financed_share": 0.18
+  },
+  "meter_fixture": [
+    {
+      "case": "qualified_integrated",
+      "pre_adjusted_kwh_eq": 10000,
+      "grid_delivered_kwh_eq": 5800,
+      "site_solar_generation": 2300,
+      "exports": 300,
+      "other_delivered_fuels": 0,
+      "net_storage_increase": 0,
+      "integrated_functions": 2,
+      "machine_access": true,
+      "comfort_work": true
+    },
+    {
+      "case": "solar_imports_fall_gross_demand_short",
+      "pre_adjusted_kwh_eq": 10500,
+      "grid_delivered_kwh_eq": 7000,
+      "site_solar_generation": 2000,
+      "exports": 500,
+      "other_delivered_fuels": 0,
+      "net_storage_increase": 0,
+      "integrated_functions": 2,
+      "machine_access": true,
+      "comfort_work": true
+    },
+    {
+      "case": "missing_adjusted_baseline",
+      "pre_adjusted_kwh_eq": null,
+      "grid_delivered_kwh_eq": 7000,
+      "site_solar_generation": 1000,
+      "exports": 300,
+      "other_delivered_fuels": 0,
+      "net_storage_increase": 0,
+      "integrated_functions": 2,
+      "machine_access": true,
+      "comfort_work": true
+    },
+    {
+      "case": "efficiency_without_machine_access",
+      "pre_adjusted_kwh_eq": 10000,
+      "grid_delivered_kwh_eq": 3500,
+      "site_solar_generation": 0,
+      "exports": 0,
+      "other_delivered_fuels": 3900,
+      "net_storage_increase": 0,
+      "integrated_functions": 2,
+      "machine_access": false,
+      "comfort_work": true
+    }
+  ],
+  "late_stock_complexity": {
+    "start_at_type_penetration": 0.6,
+    "nonlabor_maximum_premium": 0.45,
+    "direct_hours_maximum_premium": 0.35
+  },
+  "strict_variant": {
+    "residential_site_ready_share": 0.75,
+    "nonresidential_site_ready_share": 0.55,
+    "residential_extra_capex": 13000,
+    "nonresidential_extra_capex": 48000
+  }
+}

@@ -1,0 +1,5 @@
+case,pre_adjusted_kwh_eq,grid_delivered_kwh_eq,site_solar_generation,exports,other_delivered_fuels,net_storage_increase,integrated_functions,machine_access,comfort_work,adjusted_gross_kwh_eq,adjusted_eui_saving_fraction_same_area,integrated_measurement_outcome,data_kind
+qualified_integrated,10000,5800,2300,300,0,0,2,True,True,7800,0.22,pass,synthetic
+solar_imports_fall_gross_demand_short,10500,7000,2000,500,0,0,2,True,True,8500,0.190476,fail,synthetic
+missing_adjusted_baseline,,7000,1000,300,0,0,2,True,True,7700,,unresolved,synthetic
+efficiency_without_machine_access,10000,3500,0,0,3900,0,2,False,True,7400,0.26,fail,synthetic
