@@ -1,0 +1,17 @@
+case,scored_original_unique_paid_flights,eligible_paid_boardings_diagnostic,largest_operator_actual_flights,qualifying_pilotless_1000,no_routine_tactical_ground_control,independent_second_metro_100,qualifying_10000
+two_routes_tails_and_one_operator,1000,3000,1000,True,True,False,False
+2997_boardings_but_only_999_flights,999,2997,999,False,False,False,False
+below_100_on_second_route,1000,3000,1000,False,False,False,False
+reciprocal_directions_only_one_pair,1000,3000,1000,False,False,False,False
+two_programs_cannot_pool_their_500_flights,1000,3000,500,False,False,False,False
+routine_ground_pilot_main_pass_only,1000,3000,1000,True,False,False,False
+assigned_standby_pilot_aboard,0,0,0,False,False,False,False
+unpaid_trial_occupants,0,0,0,False,False,False,False
+all_legs_on_one_tail,1000,3000,1000,False,False,False,False
+no_ordinary_design_and_operator_authority,0,0,0,False,False,False,False
+substituted_original_routes,0,0,0,False,False,False,False
+actual_great_circle_route_over_60_even_if_market_claim_shorter,0,0,0,False,False,False,False
+qualifying_main_and_second_metro,1100,3300,1100,True,True,True,False
+network_total_1000_split_across_two_metros,1000,3000,1000,True,True,True,False
+one_leg_falls_outside_the_original_window,999,2997,999,False,False,False,False
+ten_thousand_unique_original_legs,10000,30000,10000,True,True,False,True

@@ -164,7 +164,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-110](../dossiers/E-110-cockpit-free-business-aircraft/README.md) | cockpit-free business aircraft | A | Design complete |
 | [E-111](../dossiers/E-111-electric-ducted-fan-business-aircraft/README.md) | electric ducted-fan aircraft | A | Design complete |
 | [E-112](../dossiers/E-112-aircraft-forward-cabin-and-fast-dispatch/README.md) | forward-view aircraft cabin and fast dispatch | B | Design complete |
-| [E-113](../dossiers/E-113-pilotless-passenger-air-taxi/README.md) | pilotless passenger air taxi | A | Scaffolded |
+| [E-113](../dossiers/E-113-pilotless-passenger-air-taxi/README.md) | pilotless passenger air taxi | A | Design complete |
 | [E-114](../dossiers/E-114-air-taxi-route-time-and-default-mode/README.md) | air-taxi route time and default mode | A | Scaffolded |
 | [E-115](../dossiers/E-115-rooftop-air-taxi-access/README.md) | rooftop air taxi | B | Scaffolded |
 | [E-116](../dossiers/E-116-automated-jetport-tower/README.md) | automated jetport tower | B | Scaffolded |

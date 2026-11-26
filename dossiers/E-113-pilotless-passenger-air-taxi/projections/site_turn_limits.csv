@@ -1,0 +1,9 @@
+site,restorative_charge_minutes,parallel_bays,utility_kw_limit,non_charging_site_kw,grid_feasible_simultaneous_charges,max_movements_per_hour,turns_per_hour_before_bunching,planning_turns_per_10_hour_day_at_70_percent
+starter,15,2,420,75,1,6,3.0,21
+starter,30,2,420,75,2,6,3.0,21
+grid_constrained,15,4,650,75,1,12,3.0,21
+grid_constrained,30,4,650,75,3,12,5.14,36
+mature,15,4,1425,75,4,12,6.0,42
+mature,30,4,1425,75,4,12,6.0,42
+community_curfew_and_peaks,15,4,1425,75,4,6,3.0,21
+community_curfew_and_peaks,30,4,1425,75,4,6,3.0,21

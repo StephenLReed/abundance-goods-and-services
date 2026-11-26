@@ -1,0 +1,5 @@
+case,us_pilotless_tails_end_2036,other_piloted_electric_tails_end_2036,markets_in_scope,sites_in_scope,site_and_market_scope,pilotless_tail_years_exposed_2036,underwritten_pilotless_occupied_legs_if_routes_qualify,payer_qualified_leg_proxy,all_pilotless_legs_including_reposition,underwritten_pilotless_boardings_2036
+base,0,32,5,17,piloted electric,0,0,0,0,0
+central,0,160,16,55,piloted electric,0,0,0,0,0
+central_conditional_on_ordinary_pilotless_authority,8,160,2,7,pilotless,5,7320,7320,9384,23422
+series_high,1200,550,72,260,pilotless,1050,2583958,904385,3076140,9689842

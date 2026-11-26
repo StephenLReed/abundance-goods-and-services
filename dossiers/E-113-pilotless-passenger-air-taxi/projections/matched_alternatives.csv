@@ -1,0 +1,15 @@
+example,mode,matched_air_stage_statute_miles,modeled_original_request_to_arrival_minutes,carrier_cost_per_rider_2026_usd,illustrative_customer_charge,generalized_cost_at_60_per_hour,starts_per_aircraft_year,fraction_of_offered_seats_sold_on_paid_legs
+strong_connection,piloted_battery,40,52,363.12,236,288,1877,0.64
+strong_connection,dedicated_remote_battery,40,52,352.45,236,288,1877,0.64
+strong_connection,shared_remote_battery,40,52,248.87,195,247,1877,0.64
+strong_connection,piloted_hybrid,40,52,435.79,265,317,1877,0.64
+strong_connection,piloted_helicopter,40,55,490.45,285,340,1877,0.64
+strong_connection,surface_car,,105,,95,200,,
+strong_connection,surface_rail,,85,,18,103,,
+good_surface_or_remote_pads,piloted_battery,40,80,363.12,236,316,1877,0.64
+good_surface_or_remote_pads,dedicated_remote_battery,40,80,352.45,236,316,1877,0.64
+good_surface_or_remote_pads,shared_remote_battery,40,80,248.87,195,275,1877,0.64
+good_surface_or_remote_pads,piloted_hybrid,40,80,435.79,265,345,1877,0.64
+good_surface_or_remote_pads,piloted_helicopter,40,83,490.45,285,368,1877,0.64
+good_surface_or_remote_pads,surface_car,,72,,95,167,,
+good_surface_or_remote_pads,surface_rail,,64,,18,82,,

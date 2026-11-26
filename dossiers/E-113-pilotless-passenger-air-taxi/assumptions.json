@@ -1,0 +1,95 @@
+{
+  "report_year": 2036,
+  "program_start": 2027,
+  "operating_years": 10,
+  "discount_rate": 0.12,
+  "working_capital_fraction_of_revenue": 0.07,
+  "cases": {
+    "base": {"new_account_multiplier": 0.52, "churn": 0.075, "price_multiplier": 0.98, "cost_multiplier": 1.10, "yield": 0.91, "robot_year": 2042},
+    "central": {"new_account_multiplier": 1.0, "churn": 0.048, "price_multiplier": 1.0, "cost_multiplier": 1.0, "yield": 0.949, "robot_year": 2035},
+    "series_high": {"new_account_multiplier": 1.0, "churn": 0.036, "price_multiplier": 0.91, "cost_multiplier": 0.86, "yield": 0.973, "robot_year": 2031},
+    "late_authority_and_weak_orders": {"new_account_multiplier": 0.27, "churn": 0.11, "price_multiplier": 0.89, "cost_multiplier": 1.23, "yield": 0.885, "robot_year": 2047},
+    "physical_automation_delayed": {"new_account_multiplier": 1.0, "churn": 0.048, "price_multiplier": 1.0, "cost_multiplier": 1.0, "yield": 0.949, "robot_year": 2047},
+    "series_demand_automation_delayed": {"new_account_multiplier": 1.0, "churn": 0.036, "price_multiplier": 0.91, "cost_multiplier": 0.86, "yield": 0.949, "robot_year": 2047}
+  },
+  "offers": {
+    "linked_reservation_settlement_and_evidence": {
+      "unit": "paying carrier, airport or multimodal hub program",
+      "annual_us_tam": 58, "us_sam": 210, "export_sam": 360,
+      "price": 145000, "annual_us_fee": 158000, "materials": 8100, "manual_assembly": 29500,
+      "qualified_assembly": 23700, "site_delivery": 18000, "initial_investment": 8300000,
+      "manual_capacity": [33, 24500], "qualified_capacity": [75, 51000],
+      "hours_new": 390, "robot_hours_new": 290, "hours_retained": 36, "extra_slot_cost": 18500,
+      "annual_account_cost": 49000, "acquisition_and_onboarding_cost": 20000, "first_year_fixed_opex": 2120000,
+      "fixed_opex_annual_growth": 0.05, "ongoing_capex_per_active_account": 4600,
+      "first_by_case": {"base": 2029, "central": 2028, "series_high": 2028, "late_authority_and_weak_orders": 2030, "physical_automation_delayed": 2028, "series_demand_automation_delayed": 2028}, "series_target": 180,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.31, "export_price_fraction": 0.94,
+      "central_us_new": [4, 8, 12, 16, 21, 25, 27, 28, 32, 33]
+    },
+    "qualified_charging_and_site_integration": {
+      "unit": "site fit-out, zero civil land purchases or major structural works included",
+      "annual_us_tam": 92, "us_sam": 340, "export_sam": 640,
+      "price": 1650000, "annual_us_fee": 184000, "materials": 617000, "manual_assembly": 238000,
+      "qualified_assembly": 143000, "site_delivery": 232000, "initial_investment": 26700000,
+      "manual_capacity": [29, 44500], "qualified_capacity": [105, 152000],
+      "hours_new": 1150, "robot_hours_new": 830, "hours_retained": 82, "extra_slot_cost": 97000,
+      "annual_account_cost": 82000, "acquisition_and_onboarding_cost": 41000, "first_year_fixed_opex": 5200000,
+      "fixed_opex_annual_growth": 0.05, "ongoing_capex_per_active_account": 11000,
+      "first_by_case": {"base": 2030, "central": 2029, "series_high": 2028, "late_authority_and_weak_orders": 2032, "physical_automation_delayed": 2029, "series_demand_automation_delayed": 2028}, "series_target": 140,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.32, "export_price_fraction": 0.94,
+      "central_us_new": [3, 6, 10, 14, 20, 28, 34, 40, 46, 54]
+    },
+    "partner_existing_helicopter_refit": {
+      "unit": "approved partner aircraft equipment fit and service, donor aircraft excluded",
+      "annual_us_tam": 135, "us_sam": 760, "export_sam": 1140,
+      "price": 555000, "annual_us_fee": 122000, "materials": 161000, "manual_assembly": 115000,
+      "qualified_assembly": 81000, "site_delivery": 63000, "initial_investment": 27000000,
+      "manual_capacity": [49, 38000], "qualified_capacity": [122, 92000],
+      "hours_new": 680, "robot_hours_new": 520, "hours_retained": 46, "extra_slot_cost": 37000,
+      "annual_account_cost": 53000, "acquisition_and_onboarding_cost": 24000, "first_year_fixed_opex": 3700000,
+      "fixed_opex_annual_growth": 0.042, "ongoing_capex_per_active_account": 4700,
+      "first_by_case": {"base": 2030, "central": 2029, "series_high": 2028, "late_authority_and_weak_orders": 2031, "physical_automation_delayed": 2029, "series_demand_automation_delayed": 2028}, "series_target": 165,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.35, "export_price_fraction": 0.95,
+      "central_us_new": [4, 9, 14, 19, 25, 30, 36, 43, 49, 55]
+    },
+    "partner_piloted_battery_aircraft": {
+      "unit": "serial piloted battery VTOL sold through type partner with support",
+      "annual_us_tam": 240, "us_sam": 1620, "export_sam": 2450,
+      "price": 2450000, "annual_us_fee": 161000, "materials": 1020000, "manual_assembly": 475000,
+      "qualified_assembly": 235000, "site_delivery": 154000, "initial_investment": 280000000,
+      "manual_capacity": [65, 76000], "qualified_capacity": [245, 320000],
+      "hours_new": 970, "robot_hours_new": 790, "hours_retained": 65, "extra_slot_cost": 135000,
+      "annual_account_cost": 62000, "acquisition_and_onboarding_cost": 49000, "first_year_fixed_opex": 17500000,
+      "fixed_opex_annual_growth": 0.064, "ongoing_capex_per_active_account": 14500,
+      "first_by_case": {"base": 2033, "central": 2031, "series_high": 2030, "late_authority_and_weak_orders": 2037, "physical_automation_delayed": 2031, "series_demand_automation_delayed": 2030}, "series_target": 260,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.37, "export_price_fraction": 0.92,
+      "central_us_new": [4, 9, 15, 23, 32, 45, 61, 73, 83, 96]
+    },
+    "partner_piloted_hybrid_aircraft": {
+      "unit": "serial piloted hybrid VTOL sold through type partner with support",
+      "annual_us_tam": 105, "us_sam": 740, "export_sam": 1190,
+      "price": 3280000, "annual_us_fee": 195000, "materials": 1360000, "manual_assembly": 590000,
+      "qualified_assembly": 302000, "site_delivery": 187000, "initial_investment": 415000000,
+      "manual_capacity": [46, 63000], "qualified_capacity": [146, 218000],
+      "hours_new": 1260, "robot_hours_new": 1025, "hours_retained": 74, "extra_slot_cost": 194000,
+      "annual_account_cost": 81000, "acquisition_and_onboarding_cost": 60000, "first_year_fixed_opex": 21300000,
+      "fixed_opex_annual_growth": 0.055, "ongoing_capex_per_active_account": 19000,
+      "first_by_case": {"base": 2040, "central": 2036, "series_high": 2032, "late_authority_and_weak_orders": 2044, "physical_automation_delayed": 2036, "series_demand_automation_delayed": 2032}, "series_target": 120,
+      "export_open_year": 5, "export_new_fraction_of_us": 0.34, "export_price_fraction": 0.94,
+      "central_us_new": [3, 8, 14, 21, 28, 37, 47, 55, 65, 73]
+    },
+    "partner_pilotless_airframe_and_continued_airworthiness": {
+      "unit": "serial pilotless VTOL purchased by authorized operator including contracted product support",
+      "annual_us_tam": 420, "us_sam": 1620, "export_sam": 2800,
+      "price": 2890000, "annual_us_fee": 205000, "materials": 1090000, "manual_assembly": 575000,
+      "qualified_assembly": 295000, "site_delivery": 192000, "initial_investment": 780000000,
+      "manual_capacity": [49, 61500], "qualified_capacity": [280, 400000],
+      "hours_new": 1230, "robot_hours_new": 940, "hours_retained": 74, "extra_slot_cost": 233000,
+      "annual_account_cost": 89000, "acquisition_and_onboarding_cost": 66000, "first_year_fixed_opex": 28500000,
+      "fixed_opex_annual_growth": 0.054, "ongoing_capex_per_active_account": 21500,
+      "first_by_case": {"base": 2045, "central": 2040, "series_high": 2030, "late_authority_and_weak_orders": 2050, "physical_automation_delayed": 2040, "series_demand_automation_delayed": 2030}, "series_target": 440,
+      "export_open_year": 5, "export_new_fraction_of_us": 0.41, "export_price_fraction": 0.92,
+      "central_us_new": [4, 9, 18, 32, 49, 74, 99, 121, 148, 166]
+    }
+  }
+}

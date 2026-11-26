@@ -1,0 +1,9 @@
+year,end_us_pilotless_tails,independently_authorized_aircraft_at_end,equivalent_tail_years,qualified_independent_metros,qualified_sites,minimum_gross_us_inputs_with_four_percent_attrition_and_955_yield,dispatched_legs_in_scope,conditional_underwritten_unique_legs,proxy_legs_with_unaffiliated_passenger_payment,conditional_boardings_on_paid_legs,all_site_movements_including_empty,movements_per_active_site_per_open_hour_mean,funded_baseline_fraction_of_boardings,funding_if_no_rider_charge_at_180_per_funded_boarding
+2029,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2030,12,12,5,2,8,13,14648,12305,11074,46142,29297,0.97,0.1,830558
+2031,35,35,22,5,18,25,64452,54140,45478,203025,128905,1.89,0.16,5847128
+2032,105,105,65,11,39,75,190428,159959,119969,599847,380855,2.58,0.25,26993132
+2033,240,240,165,20,73,146,483393,406051,263933,1522689,966787,3.5,0.35,95929438
+2034,460,460,345,33,122,241,1010732,849015,466958,3183805,2021464,4.38,0.45,257888228
+2035,850,850,630,52,188,428,1845684,1550375,697669,5813905,3691368,5.19,0.55,575576626
+2036,1200,1200,1050,72,260,403,3076140,2583958,904385,9689842,6152281,6.26,0.65,1133711535

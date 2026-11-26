@@ -1,0 +1,17 @@
+utilization,crew,available_seats,all_legs_per_tail,paid_legs_per_tail,riders_per_tail,annual_lifecycle_cost,breakeven_per_rider,to_break_even_paid_leg_seat_fill_at_195,two_tail_paid_legs,minimum_tails_for_1000,minimum_tails_for_10000
+low,piloted,4,619,433,780,1100841,1410.99,3.256,867,3,24
+low,remote_dedicated,4,619,433,780,1060841,1359.72,3.138,867,3,24
+low,remote_shared_4_seats,4,619,433,780,905841,1161.05,2.679,867,3,24
+low,remote_shared_5_seats,5,619,433,975,905841,928.84,2.143,867,3,24
+mature_reference,piloted,4,1877,1464,3748,1360827,363.12,1.192,2928,2,7
+mature_reference,remote_dedicated,4,1877,1464,3748,1320827,352.45,1.157,2928,2,7
+mature_reference,remote_shared_4_seats,4,1877,1464,3748,1165827,311.09,1.021,2928,2,7
+mature_reference,remote_shared_5_seats,5,1877,1464,4684,1165827,248.87,0.817,2928,2,7
+report_high,piloted,4,3320,2822,8465,1659117,195.99,0.754,5643,2,4
+report_high,remote_dedicated,4,3320,2822,8465,1619117,191.27,0.736,5643,2,4
+report_high,remote_shared_4_seats,4,3320,2822,8465,1464117,172.96,0.665,5643,2,4
+report_high,remote_shared_5_seats,5,3320,2822,10581,1464117,138.37,0.532,5643,2,4
+series_network,piloted,4,2930,2461,7383,1578486,213.81,0.822,4922,2,5
+series_network,remote_dedicated,4,2930,2461,7383,1538486,208.39,0.801,4922,2,5
+series_network,remote_shared_4_seats,4,2930,2461,7383,1383486,187.39,0.721,4922,2,5
+series_network,remote_shared_5_seats,5,2930,2461,9228,1383486,149.92,0.577,4922,2,5
