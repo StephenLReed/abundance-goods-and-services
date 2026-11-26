@@ -1,0 +1,28 @@
+{
+  "term": {"first_year": 2027, "years": 10, "target_year": 2036, "inflation": 0.02, "real_discount": 0.08, "minimum_dscr": 1.25, "advance_runoff_years": 5},
+  "source_test": {"assets_nom_bn": 100, "compute_nom_bn": 10, "power_nom_bn": 10, "secured_nom_bn": 50, "long_offtake_backed_nom_bn": 25, "of_tenor_remaining_years": 5, "unused_customer_cash_nom_bn": 5, "equipment_nom_bn": 1},
+  "depiction": {"target_assets_nom_bn": 1400, "target_claims_nom_bn": 900, "institutional_bonds_nom_bn": 700, "minimum_bond_original_tenor": 10, "customer_claims_nom_bn": 150, "external_orbital_claims_nom_bn": 40, "other_terrestrial_claims_nom_bn": 10, "target_receipts_nom_bn": 260, "tolerant_assets_nom_bn": 1260, "tolerant_claims_nom_bn": 810, "tolerant_orbital_claims_nom_bn": 36},
+  "asset_class": {"shell": {"share": 0.38, "life": 25}, "compute_equipment": {"share": 0.27, "life": 5}, "power": {"share": 0.28, "life": 25}, "other_physical": {"share": 0.07, "life": 20}},
+  "financing": {
+    "bond": {"coupon": 0.06581, "tenor": 25, "offtake_term": 15},
+    "customer_loan": {"coupon": 0.080, "tenor": 12, "offtake_term": 10},
+    "equipment": {"coupon": 0.085, "tenor": 6, "offtake_term": 0},
+    "corporate": {"coupon": 0.082, "tenor": 12, "offtake_term": 0}
+  },
+  "offers": {
+    "project_secured": {"controlled_share": 1.0, "cash_rent_on_external_assets": 0.0, "bond": 0.40, "customer_loan": 0.03, "equipment": 0.03, "corporate": 0, "advance": 0.035, "named_offtake_share": 0.78, "foundation_cost": 0.230},
+    "corporate_balance_sheet": {"controlled_share": 1.0, "cash_rent_on_external_assets": 0.0, "bond": 0.16, "customer_loan": 0.015, "equipment": 0.014, "corporate": 0.31, "advance": 0.022, "named_offtake_share": 0.65, "foundation_cost": 0.165},
+    "institutional_lease": {"controlled_share": 0.37, "cash_rent_on_external_assets": 0.091, "bond": 0.26, "customer_loan": 0.01, "equipment": 0.024, "corporate": 0.16, "advance": 0.034, "named_offtake_share": 0.69, "foundation_cost": 0.175}
+  },
+  "cases": {
+    "base": {"terminal_asset_nom_bn": 65, "curve": [0.025,0.05,0.09,0.15,0.23,0.34,0.49,0.66,0.82,1], "cash_yield": 0.155, "opex_ratio": 0.46, "reserve_ratio": 0.023, "spread": 0.008, "receivables_share": 0.075},
+    "central": {"terminal_asset_nom_bn": 110, "curve": [0.025,0.055,0.11,0.19,0.30,0.44,0.59,0.73,0.87,1], "cash_yield": 0.177, "opex_ratio": 0.43, "reserve_ratio": 0.025, "spread": 0, "receivables_share": 0.07},
+    "depicted_high": {"terminal_asset_nom_bn": 1400, "curve": [0.007,0.014,0.03,0.064,0.13,0.23,0.39,0.59,0.81,1], "cash_yield": 0.185714285714, "opex_ratio": 0.40, "reserve_ratio": 0.025, "spread": 0, "receivables_share": 0.065},
+    "downside": {"terminal_asset_nom_bn": 39, "curve": [0.025,0.05,0.09,0.15,0.23,0.34,0.49,0.66,0.82,1], "cash_yield": 0.111, "opex_ratio": 0.53, "reserve_ratio": 0.027, "spread": 0.029, "receivables_share": 0.11},
+    "robotics_delay": {"inherit": "central", "delay": true, "opex_ratio": 0.47, "spread": 0.006},
+    "depicted_robotics_delay": {"inherit": "depicted_high", "delay": true, "opex_ratio": 0.44, "spread": 0.006}
+  },
+  "delay": {"first_year": 2031, "years": 3, "remaining_increment": 0.68},
+  "stress": {"compute_price_cut": 0.40, "repriced_receipt_share": 0.40, "anchor_loss_share": 0.25, "anchor_replaced_share": 0.50, "asset_haircut": 0.35, "refi_spread": 0.03, "term_years": 10, "repair_cost_real_bn": 2, "interruption_receipt_share": 0.05},
+  "market": {"us_2030_reference_twh": 649, "load_fraction": 0.75, "financed_shell_asset_nom_bn_per_gw": 7, "regional_serviceable_gw": 2, "close_fee_fraction": 0.006, "eligible_debt_fraction": 0.55}
+}
