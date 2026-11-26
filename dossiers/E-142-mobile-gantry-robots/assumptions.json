@@ -1,0 +1,299 @@
+{
+  "term": {
+    "first_year": 2027,
+    "years": 10,
+    "real_discount": 0.08,
+    "working_capital_fraction": 0.12
+  },
+  "source": {
+    "year": 2036,
+    "window_days": 90,
+    "working_days_in_window": 62,
+    "scheduled_moves": 50,
+    "minimum_success": 0.85,
+    "minimum_tonne": 1,
+    "minimum_span_m": 2,
+    "minimum_loaded_travel_m": 2,
+    "independent_plan_sites": 2
+  },
+  "operations": {
+    "minutes_per_shift": 480,
+    "workdays_per_year": 250,
+    "staff_hours_per_fte": 1600,
+    "loaded_hourly_technical": 110,
+    "ready_robot_year": 2032,
+    "delay_years": 3,
+    "late_installation_share": 0.72,
+    "asset_economic_life_years": 12
+  },
+  "segments": {
+    "factory": {
+      "tonnes": 3.5,
+      "span_m": 4.0,
+      "loaded_distance_m": 14.0,
+      "moves_per_day": 18,
+      "cycle_minutes": 12,
+      "availability": 0.95,
+      "successful_per_attempt": 0.93,
+      "labor_and_time_savings_each": 63,
+      "site_work_capex": 98000,
+      "customer_annual_offset_cost": 17000,
+      "price_factor": 1.0,
+      "delivery_cost_factor": 1.0,
+      "central_new": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        11,
+        15,
+        19,
+        24
+      ],
+      "high_new": [
+        1,
+        3,
+        7,
+        14,
+        25,
+        42,
+        63,
+        86,
+        115,
+        152
+      ]
+    },
+    "construction": {
+      "tonnes": 4.2,
+      "span_m": 5.1,
+      "loaded_distance_m": 8.0,
+      "moves_per_day": 10,
+      "cycle_minutes": 18,
+      "availability": 0.9,
+      "successful_per_attempt": 0.91,
+      "labor_and_time_savings_each": 107,
+      "site_work_capex": 142000,
+      "customer_annual_offset_cost": 32500,
+      "price_factor": 1.22,
+      "delivery_cost_factor": 1.25,
+      "central_new": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "high_new": [
+        0,
+        0,
+        1,
+        2,
+        5,
+        9,
+        15,
+        23,
+        35,
+        48
+      ]
+    },
+    "farm": {
+      "tonnes": 1.4,
+      "span_m": 2.6,
+      "loaded_distance_m": 6.0,
+      "moves_per_day": 3,
+      "cycle_minutes": 24,
+      "availability": 0.88,
+      "successful_per_attempt": 0.89,
+      "labor_and_time_savings_each": 66,
+      "site_work_capex": 87000,
+      "customer_annual_offset_cost": 29000,
+      "price_factor": 0.89,
+      "delivery_cost_factor": 1.01,
+      "central_new": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "high_new": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "iso_container": {
+      "tonnes": 14.0,
+      "span_m": 6.0,
+      "loaded_distance_m": 25.0,
+      "moves_per_day": 31,
+      "cycle_minutes": 10,
+      "availability": 0.95,
+      "successful_per_attempt": 0.95,
+      "labor_and_time_savings_each": 70,
+      "site_work_capex": 235000,
+      "customer_annual_offset_cost": 41000,
+      "price_factor": 1.4,
+      "delivery_cost_factor": 1.42,
+      "central_new": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "high_new": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        11,
+        14
+      ]
+    }
+  },
+  "offers": {
+    "rail_module_system": {
+      "automated": true,
+      "vehicle_and_controls_price": 380000,
+      "purchase_and_fab_cost": 243000,
+      "annual_support_price": 32500,
+      "annual_support_cost": 14200,
+      "site_labor_hours_staffed": 284,
+      "site_labor_hours_assisted": 195,
+      "capital": 1850000,
+      "base_opex": 840000,
+      "availability_add": 0,
+      "success_add": 0,
+      "cycle_multiplier": 1.0
+    },
+    "relocatable_portal": {
+      "automated": true,
+      "vehicle_and_controls_price": 435000,
+      "purchase_and_fab_cost": 279000,
+      "annual_support_price": 42000,
+      "annual_support_cost": 19700,
+      "site_labor_hours_staffed": 335,
+      "site_labor_hours_assisted": 244,
+      "capital": 2100000,
+      "base_opex": 920000,
+      "availability_add": -0.015,
+      "success_add": 0.01,
+      "cycle_multiplier": 1.14
+    },
+    "attended_guided_gantry": {
+      "automated": false,
+      "vehicle_and_controls_price": 238000,
+      "purchase_and_fab_cost": 149000,
+      "annual_support_price": 24500,
+      "annual_support_cost": 11200,
+      "site_labor_hours_staffed": 210,
+      "site_labor_hours_assisted": 171,
+      "capital": 970000,
+      "base_opex": 580000,
+      "availability_add": 0.01,
+      "success_add": 0.03,
+      "cycle_multiplier": 1.2,
+      "savings_fraction": 0.58
+    }
+  },
+  "cases": {
+    "base": {
+      "starts_scale": 0.53,
+      "price": 0.97,
+      "cost": 1.1,
+      "renewal": 0.82,
+      "availability_add": -0.022,
+      "success_add": -0.023,
+      "demand_fraction": 0.71
+    },
+    "central": {
+      "starts_scale": 1.0,
+      "price": 1.0,
+      "cost": 1.0,
+      "renewal": 0.9,
+      "availability_add": 0,
+      "success_add": 0,
+      "demand_fraction": 1.0
+    },
+    "depicted_high": {
+      "starts_scale": 1.0,
+      "price": 0.95,
+      "cost": 0.91,
+      "renewal": 0.94,
+      "availability_add": 0.048,
+      "success_add": 0.053,
+      "demand_fraction": 1.25
+    },
+    "downside": {
+      "starts_scale": 0.29,
+      "price": 0.87,
+      "cost": 1.22,
+      "renewal": 0.72,
+      "availability_add": -0.09,
+      "success_add": -0.065,
+      "demand_fraction": 0.44
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "delay": true,
+      "cost": 1.08
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "delay": true,
+      "cost": 1.01
+    }
+  },
+  "market": {
+    "factory": {
+      "pool": 402106,
+      "eligibility": 0.004,
+      "initial_reachable_share": 0.28
+    },
+    "construction": {
+      "pool": 9134,
+      "eligibility": 0.035,
+      "initial_reachable_share": 0.25
+    },
+    "farm": {
+      "pool": 27000,
+      "eligibility": 0.003,
+      "initial_reachable_share": 0.2
+    },
+    "iso_container": {
+      "pool": 25,
+      "eligibility": 0.72,
+      "initial_reachable_share": 0.33,
+      "lanes_per_eligible_site": 3
+    }
+  }
+}

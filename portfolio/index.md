@@ -198,7 +198,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-139](../dossiers/E-139-machine-state-and-manual-stop-conventions/README.md) | machine stop and state conventions | B | Design complete |
 | [E-140](../dossiers/E-140-emergency-delegation-of-private-robots/README.md) | authorized private robot emergency support | A | Scaffolded |
 | [E-141](../dossiers/E-141-ceiling-rail-manipulators/README.md) | overhead rail manipulators | B | Scaffolded |
-| [E-142](../dossiers/E-142-mobile-gantry-robots/README.md) | traveling industrial gantries | B | Scaffolded |
+| [E-142](../dossiers/E-142-mobile-gantry-robots/README.md) | traveling industrial gantries | B | Design complete |
 | [E-143](../dossiers/E-143-cabless-wheel-legged-electric-crane/README.md) | cabless electric crane | B | Scaffolded |
 | [E-144](../dossiers/E-144-sensor-masts-and-inspection-crawlers/README.md) | mobile inspection masts and crawlers | B | Design complete |
 | [E-145](../dossiers/E-145-coordinated-drone-swarms/README.md) | coordinated drone services | B | Scaffolded |
