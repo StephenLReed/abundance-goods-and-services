@@ -1,0 +1,6 @@
+case,approved_berth_and_original_50_legs,clear_area_m2,total_left_clear_azimuth,total_right_clear_azimuth,approved_literal_forward_package,contiguous_window_scope
+qualified_segmented_conjunction,True,1.18,34,36,True,False
+area_and_angle_with_single_panel,True,1.15,33,34,True,True
+centerline_blocked,True,1.18,34,36,False,False
+both_sides_required,True,1.15,29,49,False,False
+count_overlapping_azimuth_only_once,True,1.2,26,36,False,False

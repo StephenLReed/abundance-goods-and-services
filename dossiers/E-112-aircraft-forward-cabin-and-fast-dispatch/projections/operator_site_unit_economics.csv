@@ -1,0 +1,5 @@
+case,annual_eligible_bookings,paid_on_verified_success_bookings,paid_success_premium_per_flight,incremental_operating_cost_all_bookings,break_even_charge_per_success,incremental_cash_after_capital_annualization
+thin_airport_route,1120,806,315,377419,468.26,-123529
+prepared_midsize_fbo,1730,1401,315,425509,303.72,15806
+high_volume_ordinary_service,2450,2156,300,461439,214.03,185361
+weather_and_released_slot_stress,1730,1124,315,469079,417.33,-115019

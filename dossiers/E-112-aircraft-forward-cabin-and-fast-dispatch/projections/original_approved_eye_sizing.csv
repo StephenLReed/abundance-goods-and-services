@@ -1,0 +1,10 @@
+approved_eye_to_flat_aperture_m,required_clear_span_for_60_deg_m,illustrative_opaque_loss_as_fraction_gross,minimum_gross_width_if_horizontal_only_and_properly_positioned_m,minimum_aggregate_gross_area_for_1m2_clear_at_same_loss
+1,1.1547,0,1.1547,1.0
+1,1.1547,0.12,1.3122,1.1364
+1,1.1547,0.26,1.5604,1.3514
+1.5,1.7321,0,1.7321,1.0
+1.5,1.7321,0.12,1.9682,1.1364
+1.5,1.7321,0.26,2.3406,1.3514
+2,2.3094,0,2.3094,1.0
+2,2.3094,0.12,2.6243,1.1364
+2,2.3094,0.26,3.1208,1.3514

@@ -1,0 +1,5 @@
+case,parallel_passenger_min,parallel_equipment_readiness_min,parallel_lawful_processing_min,cabin_closure_min,taxi_min,additional_release_delay_after_other_work_min,door_to_wheels_off_min
+dedicated_ready_ramp,3,4,2,2,6,0,12
+busy_airport_ready,5,6,3,3,10,0,19
+busy_airport_with_release_wait,5,6,3,3,10,14,33
+on_demand_servicing,5,28,8,4,9,7,48

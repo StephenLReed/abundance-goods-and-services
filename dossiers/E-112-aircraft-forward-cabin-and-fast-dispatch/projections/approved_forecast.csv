@@ -1,0 +1,4 @@
+case,platform_and_cabin_fit,approved_cabin,original_recurrent_cabin_berth,independent_fast_private_service,same_cabin_and_20min,same_cabin_and_10min,contiguous_joint,ordered_forward_display,ordered_plain_window_service,literal_share_of_qualified_ordered_routes
+slow,0.13000,0.04680,0.02390,0.79000,0.01313,0.00197,0.00368,0.20980,0.56710,0.01660
+central,0.27000,0.13500,0.09180,0.90000,0.06885,0.01859,0.02616,0.41560,0.41560,0.07650
+rapid,0.50000,0.31500,0.24890,0.96000,0.21899,0.09854,0.12044,0.51870,0.22230,0.22810

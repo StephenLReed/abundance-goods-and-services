@@ -1,0 +1,5 @@
+case,estimated_addressable_us_cabin_aircraft,operating_approved_berth_any_view,with_passenger_forward_video_and_berth,recurrent_original_forward_glazing_and_berth,joint_same_cabin_and_20_minute_program,continuous_panel_joint_subset,ten_minute_joint_subset,cabin_tails_also_meeting_joint_e110_e111,independently_prepared_fast_airports_all_eligible_cabins,modeled_eligible_bookings_each_fbo,network_observed_20_minute_share_assumption,network_eligible_annual_bookings,independently_eligible_20_minute_departures
+base,4700,380,90,0,0,0,0,0,40,1120,0.72,44800,32256
+central,6100,1150,315,0,0,0,0,0,155,1730,0.81,268150,217202
+central_conditional_on_early_certification,6100,1150,315,28,16,0,0,0,155,1730,0.81,268150,217202
+series_high,7500,2900,1500,180,133,44,48,76,565,2450,0.88,1384250,1218140

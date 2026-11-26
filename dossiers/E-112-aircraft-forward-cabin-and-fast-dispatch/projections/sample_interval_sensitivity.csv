@@ -1,0 +1,5 @@
+original_bookings,on_time,observed_pass_80_percent,illustrative_wilson_lower_independent,illustrative_wilson_upper_independent
+50,39,False,0.647582,0.872462
+50,40,True,0.669626,0.887564
+50,45,True,0.786395,0.956525
+50,47,True,0.837827,0.979385

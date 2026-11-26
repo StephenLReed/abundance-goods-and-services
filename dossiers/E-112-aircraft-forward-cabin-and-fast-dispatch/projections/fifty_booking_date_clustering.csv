@@ -1,0 +1,5 @@
+case,assigned_original_bookings,arrival_and_booking_stays_active_probability,expected_qualifying_original,within_airport_correlation_assumption,probability_40_or_more_independent,probability_40_or_more_with_site_clustering
+ordinary_base,50,0.92,31.865,0.12,0.009389,0.088142
+prepared_central,50,0.96,41.265,0.08,0.753082,0.693801
+series_high_coordinated,50,0.98,45.974,0.04,0.998248,0.986234
+stress_shared_release_and_weather,50,0.93,32.802,0.18,0.017789,0.151851

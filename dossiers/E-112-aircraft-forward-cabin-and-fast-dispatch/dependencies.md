@@ -1,0 +1,12 @@
+# Dependencies and owners
+
+| Dependency | Responsible gate and interim service |
+|---|---|
+| Applicable aircraft approval and pressurization authority | OEM, aviation engineers, independently responsible test organizations and aviation authority prepare the design, physical proof, pressure and fit procedures and continued conditions. Ship approved existing pressure-vessel alternatives until physical zone approval is documented. |
+| Pilot and passenger viewing arrangements | Maintain authorized pilot view and station where applicable. [E-110 crew accommodation](../E-110-cockpit-free-business-aircraft/README.md) provides a conditional architecture with independently approved pilotless configuration. Select display-only and conventional views during separate approval. |
+| Energy supply and route | [E-111 source and mission](../E-111-electric-ducted-fan-business-aircraft/README.md) provides separate acceptance for source and associated ground service. Prepare conventional airports with actual lawful on-time outcomes as a viable alternative. |
+| Contained cabin, berth and accessibility | OEM and approved completion specialists independently qualify window, frame, seat, restraint, berth and phase limitations. Verify certified as-built install, parts traceability and the actual forward eye and view. Preserve separately approved and practical seating, procedures and continued service. |
+| Private airport support and original timing | Independently operated FBOs and operators agree on defined originals, collect synchronized events and preserve applicable owner/charter authorities and clearances. Coordinate lawful preparations while preserving unscheduled and disrupted evidence. No projected workflow can grant a flight clearance. |
+| Qualified knowledge and physical work | [E-224 task assurance](../E-224-robot-job-training-by-demonstration/README.md) provides a pattern for independently validated physical work. Begin with capable human fabrication, inspection, airport operations and route support. Verify actual time, delivered aircraft and field upkeep before applying automation savings. |
+
+Sources, airframes, processes and credentials transfer only when the receiving scope qualifies. The broader markets include digital departure operations, completed-aircraft cabin packages, passenger display and existing operator suites, combined conformity and time measurement for other private routes, and qualified charter service support.

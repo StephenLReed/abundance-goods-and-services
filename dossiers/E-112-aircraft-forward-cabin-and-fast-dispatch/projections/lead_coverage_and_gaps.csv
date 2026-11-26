@@ -1,0 +1,10 @@
+case,scope,independent_scope_market_target,lead_available_actual_scope,remaining_provider_gap
+base,unique_qualified_fast_airports,40,36,4
+base,physical_full_forward_cabins,0,0,0
+base,actual_same_cabin_fast_service,0,0,0
+central,unique_qualified_fast_airports,155,133,22
+central,physical_full_forward_cabins,0,0,0
+central,actual_same_cabin_fast_service,0,0,0
+series_high,unique_qualified_fast_airports,565,266,299
+series_high,physical_full_forward_cabins,180,130,50
+series_high,actual_same_cabin_fast_service,133,99,34

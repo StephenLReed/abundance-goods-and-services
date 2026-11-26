@@ -1,0 +1,6 @@
+case,original_assigned,three_airport_scope,original_clock_started,original_bookings_le_20_min,original_bookings_le_10_min,fair_weather_and_ready_complete_clock_count,fair_weather_and_ready_median_seconds,fair_weather_and_ready_p90_seconds,original_airport_counts,owner_original_bookings,owner_within_20_minutes,charter_original_bookings,charter_within_20_minutes,joint_20_min,joint_10_min,joint_contiguous_20_min
+forty_of_fifty_counted,50,True,46,40,30,29,600,1250,A=17|B=17|C=16,25,20,25,20,True,False,False
+same_measured_result_with_single_panel,50,True,46,40,30,29,600,1250,A=17|B=17|C=16,25,20,25,20,True,False,True
+forty_fast_departures_on_wrong_aircraft,50,True,46,0,0,0,,,A=17|B=17|C=16,25,0,25,0,False,False,False
+late_success_cannot_replace_an_original_booking,50,True,46,39,29,29,600,1250,A=17|B=17|C=16,25,20,25,19,False,False,False
+one_declared_airport_absent,50,False,46,40,30,29,600,1250,A=17|B=33|C=0,25,20,25,20,False,False,False
