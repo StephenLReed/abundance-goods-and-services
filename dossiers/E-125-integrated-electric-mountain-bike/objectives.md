@@ -1,0 +1,12 @@
+# E-125 Consullo Seed objectives
+
+| Stage | Deliverable | Passing evidence |
+|---|---|---|
+| Core and serviceable production baseline | Qualify an integrated frame battery, sealed motor and gearbox mid-drive, belt and no derailleur on a finished full-suspension eMTB. | Supplier evidence, independent finished-configuration tests, released manufacturing and service documents, and signed sale and delivery. |
+| Understated equipped cockpit | Ship a stock padded replaceable saddle, hand brakes, no standalone cockpit display, no visible external mechanical lines and internal brake hose routing. | Evidence from the actual production configuration. Document every visible display and hose endpoint. |
+| Qualify stock rear-lift behavior | Establish factory default intervention on unintentional rear lift while rider braking, with independent controls and brake usability after failure. | Closed or bench testing that distinguishes front-wheel lock control, with competent comparable geometry, speed, surface and default mode evidence. Test race-mode exceptions independently. |
+| Prove default descent behavior | Test ordinary startup below maximum assist speed with pedal input, matched cadence and rider torque and brakes released at least five seconds on a sustained decline of at least 4% and on a matched level profile. | Directly measured drive output shows positive motor assistance on level ground and no more than 5 W on the qualifying descent with adequate measurement confidence. Test selectable mode as a separate outcome. |
+| Score the exact 2036 market | Release at least two distinct production bike lines and document at least 500 calendar-2036 new U.S. deliveries combined with at least 50 on each counted line. | Serial receipts and shipping version linked to same scope. Score core, clean cockpit, rear lift, default, selectable, literal no display, literal hidden hoses and the joint result separately. Resolve through September 2038. |
+| Deploy the series cohort | Scale the fully concealed and display-free configuration to a credible broad premium cohort. | Validate all seven modeled independently traded lines or quantitatively replace missing capacity. Target 35,300 eligible annual U.S. deliveries and compare actual service and warranty incidents using complete cohort counts. |
+
+Use evidence from a matched sold configuration and approved testing. Keep ride competition, accessible UI and operation policies separate. Audit software-version changes and exact market denominators without adding counts across variants.

@@ -1,0 +1,13 @@
+offer,case,year,possible_release_gate,active_commercial_year,us_active_accounts,export_active_accounts,revenue,outlay_pre_working_capital,net_cash,cumulative_npv_at_2027,peak_external_cash,ten_commercial_year_npv_2027,ten_year_peak_external_cash
+trail_fleet_maintenance_and_inspection,base,2036,2028,9,83,37,2594165,3099088,-526491,-10190936,13354374,-10324231,13768368
+trail_fleet_maintenance_and_inspection,central,2036,2028,9,160,72,5267400,3970254,1252236,-5750624,7597338,-5246234,7597338
+trail_fleet_maintenance_and_inspection,series_high,2036,2028,9,435,196,14050652,7804727,6126689,6342600,4881810,8596726,4881810
+trail_fleet_maintenance_and_inspection,weak_demand_and_long_qualification,2036,2030,7,86,39,2413332,3443503,-1057562,-10492951,15465454,-11252696,18075833
+trail_fleet_maintenance_and_inspection,central_physical_automation_delayed,2036,2028,9,160,72,5267400,4398576,823914,-6672050,8215218,-6319553,8215218
+trail_fleet_maintenance_and_inspection,series_high_physical_automation_delayed,2036,2028,9,435,196,14050652,9464567,4466849,1695047,5885945,3360041,5885945
+oem_integration_retention_and_release_assurance,base,2036,2029,8,12,7,5426400,5145890,217263,-11341519,14031840,-10842555,14031840
+oem_integration_retention_and_release_assurance,central,2036,2029,8,23,14,11280000,6926790,4234074,-2240129,8441000,1044612,8441000
+oem_integration_retention_and_release_assurance,series_high,2036,2029,8,77,48,36973440,17180062,19462005,32131538,6331440,46407743,6331440
+oem_integration_retention_and_release_assurance,weak_demand_and_long_qualification,2036,2031,6,12,7,4912320,5617990,-759912,-12781133,18298589,-13060983,19300731
+oem_integration_retention_and_release_assurance,central_physical_automation_delayed,2036,2029,8,23,14,11280000,7715760,3445104,-3667721,8952280,-948936,8952280
+oem_integration_retention_and_release_assurance,series_high_physical_automation_delayed,2036,2029,8,77,48,36973440,20937840,15704227,23312906,7088460,34886333,7088460

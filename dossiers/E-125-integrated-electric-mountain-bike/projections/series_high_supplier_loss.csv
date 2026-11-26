@@ -1,0 +1,4 @@
+series_stress,qualifying_lines,annual_us_units,units_below_full_series_target,still_clears_original_market_floor
+planned_production,7,35300,0,True
+loss_of_one_major_released_line,6,25900,9400,True
+loss_of_two_major_lines,5,17700,17600,True

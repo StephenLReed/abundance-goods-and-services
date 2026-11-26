@@ -1,0 +1,28 @@
+track,endpoint,probability_pct
+slow,core drivetrain,56.0
+slow,clean cockpit and trail saddle,30.8
+slow,factory anti-lift,8.93
+slow,full factory default bundle,2.144
+slow,selectable or default cutoff,6.556
+slow,full with hidden brake hoses,0.386
+slow,full with no visible display,0.75
+slow,"other ordinary stock configurations, ordered",94.921
+slow,residual,2.936
+central,core drivetrain,83.0
+central,clean cockpit and trail saddle,63.08
+central,factory anti-lift,35.32
+central,full factory default bundle,12.01
+central,selectable or default cutoff,30.196
+central,full with hidden brake hoses,3.243
+central,full with no visible display,6.606
+central,"other ordinary stock configurations, ordered",86.67
+central,residual,1.32
+rapid,core drivetrain,96.0
+rapid,clean cockpit and trail saddle,87.36
+rapid,factory anti-lift,69.01
+rapid,full factory default bundle,37.268
+rapid,selectable or default cutoff,65.522
+rapid,full with hidden brake hoses,17.143
+rapid,full with no visible display,26.833
+rapid,"other ordinary stock configurations, ordered",62.419
+rapid,residual,0.314
