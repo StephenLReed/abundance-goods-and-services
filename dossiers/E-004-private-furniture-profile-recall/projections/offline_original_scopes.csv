@@ -1,0 +1,10 @@
+case,continuous_original_wan_loss_s,independent_wan_loss_witnessed,cold_reboot_during_interrupt,verified_authorized_local_fit_and_thermal_after_restart,prior_scope_expires_s_since_outage,origin_only_revocation_issued_s,worst_case_preexisting_scope_exposure_s_without_local_delivery,separate_local_revocation_first_receipt_s,actual_local_denial_s_after_receipt,actual_original_revocation_durable_across_restart,original_stale_grant_denies_after_expiry,fresh_locally_allowed_holder_request_at_s,actual_later_authorized_support_still_available,confirmed_consent_on_reconnection_comes_before_any_resume,independently_held_private_state_remains_protected,ordinary_passive_manual_fallback_remains_available,qualified_offline_scope
+authorized_cold_start_local_scope,86400,True,True,True,960,,,240,3,True,True,43200,True,True,True,True,True
+origin_revocation_not_yet_received,86400,True,True,True,960,180,780,240,4,True,True,43200,True,True,True,True,True
+stale_unverifiable_scope_stays_dormant,86400,True,True,True,960,180,780,240,2,True,True,43200,True,True,True,True,True
+late_local_deny_reaches_actuator,86400,True,True,True,960,180,780,240,7,True,True,43200,True,True,True,True,False
+empty_permanent_profile_on_restart,86400,True,False,False,960,,,240,3,True,True,43200,False,True,True,True,False
+revocation_forgotten_across_restart,86400,True,True,True,960,180,780,240,2,False,False,43200,False,True,True,True,False
+restored_wan_but_action_precedes_consent,86400,True,True,True,960,180,780,240,3,True,True,43200,True,False,True,True,False
+administrator_reads_offline_retained_state,86400,True,True,True,960,,,240,3,True,True,43200,False,True,False,True,False
+whole_fixture_depends_on_wan,86400,False,True,False,960,,,240,3,True,True,43200,False,True,True,True,False

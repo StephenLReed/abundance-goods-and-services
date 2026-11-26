@@ -1,0 +1,10 @@
+case,original_serials_in_both_qualified_offers,chilled_serials,continuous_fit_serials,verified_home_recall,holder_private,portable,portable_through_wan_interruption,learned_two_year_benefit,private_below_ambient,private_below_ambient_and_continuous_fit
+all_scopes_same_items,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,True,True,True,True,True,True
+host_receipts_retain_usable_settings,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,False,False,False,False,False,False
+fit_target_wrong_at_second_site,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,True,False,False,True,True,True
+local_revocation_runs_late,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,True,True,False,True,True,True
+learning_cohort_unstable,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,True,True,True,False,True,True
+active_cooling_without_below_ambient_air,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,True,True,True,True,False,False
+strong_cooling_on_another_serial,original-maker-A-003 | original-maker-B-004,other-A-031 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,True,True,True,True,False,False
+loaded_three_zone_fit_on_different_serial,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | other-B-041,True,True,True,True,True,True,False
+fit_hardware_lacks_comparative_comfort,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,original-maker-A-003 | original-maker-B-004,True,True,True,True,True,True,False

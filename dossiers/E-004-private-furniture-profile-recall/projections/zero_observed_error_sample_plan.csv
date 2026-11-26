@@ -1,0 +1,13 @@
+target_one_sided_95_upper_after_zero_errors,original_effective_independent_zero_event_trials,illustrative_design_effect_for_correlation,approximate_needed_original_draws_if_given_design_effect
+0.01,299,1.0,299
+0.01,299,1.8,539
+0.01,299,3.1,927
+0.005,598,1.0,598
+0.005,598,1.8,1077
+0.005,598,3.1,1854
+0.001,2995,1.0,2995
+0.001,2995,1.8,5391
+0.001,2995,3.1,9285
+0.0001,29956,1.0,29956
+0.0001,29956,1.8,53921
+0.0001,29956,3.1,92864

@@ -1,0 +1,13 @@
+physical_source_goal_mm,receiver,receiver_min_loaded_mm,receiver_max_loaded_mm,source_fraction_supported,source_normalized_setting,measured_if_copy_same_fraction_mm,measured_physical_setting_if_receiver_locally_allows_mm,unaltered_target_supported,source_preset_qualified_at_receipt_within_5_mm,revised_value_requires_separate_user_confirmation
+436.0,source,430,470,True,0.15,436.0,436.0,True,True,False
+436.0,second_manufacturer,420,500,True,0.15,432.0,436.0,True,True,False
+436.0,shorter_second_manufacturer,410,455,True,0.15,416.75,436.0,True,True,False
+460.0,source,430,470,True,0.75,460.0,460.0,True,True,False
+460.0,second_manufacturer,420,500,True,0.75,480.0,460.0,True,True,False
+460.0,shorter_second_manufacturer,410,455,True,0.75,443.75,455,False,False,True
+468.0,source,430,470,True,0.95,468.0,468.0,True,True,False
+468.0,second_manufacturer,420,500,True,0.95,496.0,468.0,True,True,False
+468.0,shorter_second_manufacturer,410,455,True,0.95,452.75,455,False,False,True
+480.0,source,430,470,False,,,470,False,False,True
+480.0,second_manufacturer,420,500,False,,,480.0,True,True,False
+480.0,shorter_second_manufacturer,410,455,False,,,455,False,False,True

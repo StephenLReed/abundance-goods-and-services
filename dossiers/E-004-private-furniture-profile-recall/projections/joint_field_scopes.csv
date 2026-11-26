@@ -1,0 +1,16 @@
+case,test_is_portability_extension,two_independent_control_entities,has_home_recall,has_owner_private_qualified_recall,has_independent_portability_with_prerequisite_home_scope
+owned_home_operates,False,True,True,True,False
+delayed_physical_results,False,True,False,False,False
+less_than_five_qualified_items,False,True,False,False,False
+hardware_without_same_item_thermal_evidence,False,True,False,False,False
+two_brands_one_manufacturer,False,False,False,False,False
+correct_recall_but_usable_host_copy,False,True,True,False,False
+correct_recall_but_holder_cannot_restore,False,True,True,False,False
+one_actuation_for_wrong_person,False,True,False,False,False
+chair_unavailable_in_original_schedule,False,True,False,False,False
+same_two_offers_privately_portable,True,True,False,False,True
+normalized_copy_changes_physical_result,True,True,False,False,False
+two_chairs_same_venue_operator,True,True,False,False,False
+same_vendor_credential_required,True,True,False,False,False
+manual_transcription,True,True,False,False,False
+portable_bad_unsupported_feedback,True,True,False,False,False

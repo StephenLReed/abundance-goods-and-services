@@ -15,7 +15,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-001](../dossiers/E-001-continuously-adaptive-fit-chair/README.md) | continuously adaptive Fit Chair | A | Design complete |
 | [E-002](../dossiers/E-002-active-personal-chair-cooling/README.md) | active chair cooling and below-ambient air | A | Design complete |
 | [E-003](../dossiers/E-003-integrated-chair-heating/README.md) | integrated chair back and seat heating | B | Design complete |
-| [E-004](../dossiers/E-004-private-furniture-profile-recall/README.md) | private furniture profile recall | A | Scaffolded |
+| [E-004](../dossiers/E-004-private-furniture-profile-recall/README.md) | private furniture profile recall | A | Design complete |
 | [E-005](../dossiers/E-005-temporary-guest-furniture-settings/README.md) | guest furniture settings and departure erasure | B | Scaffolded |
 | [E-006](../dossiers/E-006-adaptive-furniture-beyond-chairs/README.md) | fit, heat and cooling beyond chairs | B | Scaffolded |
 | [E-007](../dossiers/E-007-adaptive-chair-income-diffusion/README.md) | adaptive chairs across household incomes | A | Scaffolded |
