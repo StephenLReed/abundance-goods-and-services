@@ -1,0 +1,16 @@
+case,offer,scope,paid_active_items_or_accounts,verified_recurring_fraction,paid_unit_multiplicity_in_verified_denominator,qualified_home_or_bench_units_from_lead_offer,all_us_qualified_home_or_bench_units
+base,paired_domestic_bed,bed,1407500,0.68,1.06,902924,1761672
+central,paired_domestic_bed,bed,3461597,0.77,1.06,2514556,10813221
+series_high,paired_domestic_bed,bed,10600003,0.83,1.06,8300002,85405627
+base,paired_sofa,sofa,686811,0.38,1.16,224989,244637
+central,paired_sofa,sofa,1534341,0.68,1.16,899441,2721400
+series_high,paired_sofa,sofa,6900004,0.82,1.16,4877589,70930097
+base,single_recliner,recliner,890991,0.59,1.21,434450,952490
+central,single_recliner,recliner,2163918,0.71,1.21,1269737,4197904
+series_high,single_recliner,recliner,5900004,0.8,1.21,3900829,63692332
+base,two_place_bench,bench,21370,0.6,1,12822,14000
+central,two_place_bench,bench,46833,0.71,1,33251,95000
+series_high,two_place_bench,bench,125003,0.81,1,101252,640000
+base,private_cross_class_profile,private_across_two,2119572,0.01,1.45,14617,17950
+central,private_cross_class_profile,private_across_two,4395464,0.2,1.45,606270,625343
+series_high,private_cross_class_profile,private_across_two,17000004,0.73,1.45,8558622,60290582

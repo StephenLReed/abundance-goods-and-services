@@ -1,0 +1,10 @@
+case,paid_scope_flights_in_24_months,verified_actual_paid_passenger_uses,completed_paid_missions_per_external_cabin_24_months,flight_and_vehicle_supply_are_external_to_this_offer,fully_equipped_cabins_needed,minimum_seat_modules_per_cabin_at_full_use,approved_active_modules,reserve_modules,equipment_cash_at_list_excluding_launch_cabin_and_approval_real_2026
+base,1,4,2,True,1,4,4,1,990000
+base,1,4,4,True,1,4,4,1,990000
+base,1,4,8,True,1,4,4,1,990000
+central,4,24,2,True,2,6,12,3,2970000
+central,4,24,4,True,1,6,6,2,1584000
+central,4,24,8,True,1,6,6,2,1584000
+series_high,16,128,2,True,8,8,64,16,15840000
+series_high,16,128,4,True,4,8,32,8,7920000
+series_high,16,128,8,True,2,8,16,4,3960000

@@ -1,0 +1,13 @@
+case,bed,sofa,recliner,bench,road,airline,orbital,all_seven_settings,qualified_domestic_class_count,private_profile_in_two_qualified_classes
+all_original_classes_valid,True,True,True,True,True,True,True,True,3,True
+same_domestic_oem_governs_both,False,True,True,True,True,True,True,False,2,True
+sofa_twenty_original_and_seventeen_passes,True,False,True,True,True,True,True,False,2,True
+recliner_moved_without_better_occupied_support,True,True,False,True,True,True,True,False,2,True
+bench_replacing_nine_original_failed_sessions,True,True,True,False,True,True,True,False,3,True
+bench_missing_approved_power_loss_and_transfer,True,True,True,False,True,True,True,False,3,True
+road_new_sales_reach_target_but_stock_misses,True,True,True,True,False,True,True,False,3,True
+road_thermal_and_loaded_fit_on_different_trim,True,True,True,True,False,True,True,False,3,True
+airline_one_operator_under_paid_minimum,True,True,True,True,True,False,True,False,3,True
+airline_one_approved_phase_misses_loaded_fit,True,True,True,True,True,False,True,False,3,True
+orbit_only_two_completed_flights,True,True,True,True,True,True,False,False,3,True
+profile_transfers_values_with_wrong_support,True,True,True,True,True,True,True,True,3,False

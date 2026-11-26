@@ -1,0 +1,4 @@
+case,independently_eligible_active_bench_pairs,eligible_paired_visits_each_service_day,verified_open_days,us_bench_paired_visits_annual,u_s_linked_airline_networks_with_service,u_s_linked_annual_paid_journeys_with_actual_qualified_use,completed_qualifying_orbital_passenger_flights_24_months,verified_paid_passenger_by_flight_uses_24_months
+base,14000,1.2,210,3528000,1,14000,1,4
+central,95000,2.8,265,70490000,3,280000,4,24
+series_high,640000,4.2,280,752640000,14,22000000,16,128

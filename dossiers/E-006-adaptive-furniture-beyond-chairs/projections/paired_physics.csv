@@ -1,0 +1,11 @@
+case,setting,two_original_places_on_same_frame,one_sided_95_weakest_original_heat_transfer_lower_w,one_sided_95_weakest_original_stiffness_gain_lower_pct,one_sided_95_worst_adjacent_microclimate_upper_c,one_sided_95_worst_adjacent_stiffness_upper_pct,minimum_simultaneous_opposing_thermal_delivery,loaded_independent_tangent_stiffness,occupied_separation,independently_measured_paired_bench_or_domestic_function,paired_function_plus_actual_two_degree_below_ambient_cooling
+bed_qualified,bed,True,11.000925,17.376619,0.377384,4.186922,True,True,True,True,False
+paired_sofa_with_below_ambient,sofa,True,11.000925,17.376619,0.377384,4.186922,True,True,True,True,True
+bench_shared_heater_leakage,bench,True,11.000925,17.376619,0.527384,4.186922,True,True,False,False,False
+bench_shared_frame_redistributes_load,bench,True,11.000925,17.376619,0.377384,5.086922,True,True,False,False,False
+same_label_but_wrong_heat_flow,bed,True,-5.199075,17.376619,0.377384,4.186922,False,True,True,False,False
+mean_delivers_ten_but_bound_misses,bed,True,9.800925,17.376619,0.377384,4.186922,False,True,True,False,False
+safety_fallback_unavailable,bed,True,11.000925,17.376619,0.377384,4.186922,True,True,True,False,False
+matched_profiles_but_separate_items,bed,False,11.000925,17.376619,0.377384,4.186922,False,False,True,False,False
+same_place_reported_twice,bed,False,11.000925,17.376619,0.377384,4.186922,False,False,True,False,False
+no_paired_reversal,bed,True,11.000925,17.376619,0.377384,4.186922,True,True,True,False,False
