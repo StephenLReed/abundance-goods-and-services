@@ -1,0 +1,10 @@
+case,domain,adult_denominator,credible_channel_coverage,repeated_eligible_use_given_coverage,observed_cadence_and_task_success_given_use,national_planning_share,projected_people
+base,home,280000000,0.72,0.72,0.68,0.352512,98703360
+base,work,162000000,0.75,0.78,0.705,0.412425,66812850
+base,public,280000000,0.5,0.65,0.466,0.15145,42406000
+central,home,283000000,0.84,0.815,0.805,0.551103,155962149
+central,work,166000000,0.892,0.825,0.781,0.5747379,95406491
+central,public,283000000,0.653,0.693,0.586,0.265182,75046504
+high,home,288000000,0.965,0.94,0.942,0.8544882,246092602
+high,work,168000000,0.955,0.932,0.912,0.8117347,136371433
+high,public,288000000,0.9,0.885,0.829,0.6602985,190165968

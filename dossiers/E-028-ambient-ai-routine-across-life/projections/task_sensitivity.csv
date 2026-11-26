@@ -1,0 +1,9 @@
+metric,first_input,second_input,third_input,computed_share
+coverage_times_verified_use,0.75,0.75,,0.5625
+coverage_times_verified_use,0.6,0.75,,0.45
+coverage_times_verified_use,0.9,0.8,,0.72
+context_usefulness_and_confirmed_result,0.94,0.92,0.96,0.830208
+context_usefulness_and_confirmed_result,0.88,0.92,0.9,0.72864
+context_usefulness_and_confirmed_result,0.99,0.93,0.97,0.893079
+precision_for_rare_optional_cue,0.03,0.9,0.01,0.7356948
+precision_for_rare_optional_cue,0.03,0.9,0.003,0.9027081

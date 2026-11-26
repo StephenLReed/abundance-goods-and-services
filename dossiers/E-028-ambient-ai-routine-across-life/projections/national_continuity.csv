@@ -1,0 +1,4 @@
+case,employed_denominator,work_home_public_joint_overlap,lowest_compatible_overlap,highest_compatible_overlap,consented_handoff_given_joint_cadence,same_approved_field_useful_given_handoff,continuity_share,employed_people_with_verified_continuity
+base,162000000,0.1,0,0.183,0.51,0.69,0.03519,5700780
+central,166000000,0.251,0,0.32,0.56,0.72,0.1012032,16799731
+high,168000000,0.61,0.3817347,0.7,0.89,0.861,0.4674369,78529399

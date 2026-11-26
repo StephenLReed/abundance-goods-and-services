@@ -1,0 +1,77 @@
+{
+  "target_year":2036,
+  "term":{"operating_years":10,"discount_rate":0.12,"working_capital_fraction_of_revenue":0.053,"prelaunch_fixed_fraction":0.43,"post_ramp_growth":0.065},
+  "cases":{
+    "base":{"churn":0.25,"price_multiplier":0.93,"cost_multiplier":1.12,"new_account_multiplier":0.48,"qualified_physical":2039},
+    "central":{"churn":0.145,"price_multiplier":1,"cost_multiplier":1,"new_account_multiplier":1,"qualified_physical":2034},
+    "high":{"churn":0.098,"price_multiplier":0.93,"cost_multiplier":0.94,"new_account_multiplier":1.52,"qualified_physical":2032},
+    "rights_and_conversion_downside":{"churn":0.31,"price_multiplier":0.82,"cost_multiplier":1.23,"new_account_multiplier":0.37,"qualified_physical":2039},
+    "robotics_delay":{"churn":0.16,"price_multiplier":1,"cost_multiplier":1.045,"new_account_multiplier":1,"qualified_physical":2039}
+  },
+  "public_coverage_scenarios":{
+    "base":{"adults":280000000,"employed_adults":162000000,"home":[0.72,0.72,0.68],"work":[0.75,0.78,0.705],"public":[0.50,0.65,0.466],
+      "employed_home":0.39,"employed_public":0.183,"all_three_employed":0.10,"grant_across_contexts":0.51,"useful_after_grant":0.69},
+    "central":{"adults":283000000,"employed_adults":166000000,"home":[0.84,0.815,0.805],"work":[0.892,0.825,0.781],"public":[0.653,0.693,0.586],
+      "employed_home":0.58,"employed_public":0.32,"all_three_employed":0.251,"grant_across_contexts":0.56,"useful_after_grant":0.72},
+    "high":{"adults":288000000,"employed_adults":168000000,"home":[0.965,0.94,0.942],"work":[0.955,0.932,0.912],"public":[0.90,0.885,0.829],
+      "employed_home":0.87,"employed_public":0.70,"all_three_employed":0.61,"grant_across_contexts":0.89,"useful_after_grant":0.861}
+  },
+  "offers":{
+    "local_home_assistant":{
+      "unit":"funded adult account with private home service","start":2028,"us_tam":217000000,"us_sam":91500000,"export_sam":203000000,
+      "annual_us_fee":58,"export_price_fraction":0.83,"annual_account_cost":14,"acquisition_and_onboarding_cost":19,
+      "initial_investment":61200000,"first_year_fixed_opex":33200000,"fixed_opex_annual_growth":0.123,"ongoing_capex_per_active_account":1.35,
+      "central_us_new":[160000,300000,495000,740000,1010000,1330000,1590000,1860000,2100000,2320000],
+      "export_open_year":3,"export_new_fraction_of_us":0.38,"robot_dependent_new_account_fraction":0.19,"high_target":24500000,
+      "release":{"base":2028,"central":2028,"high":2028,"rights_and_conversion_downside":2028,"robotics_delay":2028},
+      "new_global_capacity_manual":4500000,"new_global_capacity_automated":13800000,"service_saving":0.075,"install_saving":0.095
+    },
+    "authorized_work_assistant":{
+      "unit":"funded enabling employee or independent worker seat","start":2028,"us_tam":151000000,"us_sam":66800000,"export_sam":155000000,
+      "annual_us_fee":132,"export_price_fraction":0.88,"annual_account_cost":34,"acquisition_and_onboarding_cost":34,
+      "initial_investment":84000000,"first_year_fixed_opex":41600000,"fixed_opex_annual_growth":0.125,"ongoing_capex_per_active_account":3.8,
+      "central_us_new":[130000,260000,460000,670000,925000,1220000,1510000,1820000,2140000,2450000],
+      "export_open_year":3,"export_new_fraction_of_us":0.46,"robot_dependent_new_account_fraction":0.064,"high_target":26000000,
+      "release":{"base":2028,"central":2028,"high":2028,"rights_and_conversion_downside":2028,"robotics_delay":2028},
+      "new_global_capacity_manual":6900000,"new_global_capacity_automated":16300000,"service_saving":0.038,"install_saving":0.056
+    },
+    "public_service_connector":{
+      "unit":"funded civic or public-serving institutional deployment","start":2028,"us_tam":42000,"us_sam":14300,"export_sam":33700,
+      "annual_us_fee":63800,"export_price_fraction":0.83,"annual_account_cost":28300,"acquisition_and_onboarding_cost":25400,
+      "initial_investment":13700000,"first_year_fixed_opex":12300000,"fixed_opex_annual_growth":0.108,"ongoing_capex_per_active_account":2650,
+      "central_us_new":[53,100,170,243,315,421,550,674,780,888],
+      "export_open_year":4,"export_new_fraction_of_us":0.36,"robot_dependent_new_account_fraction":0.12,"high_target":7200,
+      "release":{"base":2028,"central":2028,"high":2028,"rights_and_conversion_downside":2028,"robotics_delay":2028},
+      "new_global_capacity_manual":1420,"new_global_capacity_automated":4600,"service_saving":0.057,"install_saving":0.105
+    },
+    "consented_continuity":{
+      "unit":"adult add-on with eligible trusted home, work, and public fields","start":2031,"us_tam":117000000,"us_sam":46700000,"export_sam":98600000,
+      "annual_us_fee":79,"export_price_fraction":0.86,"annual_account_cost":25,"acquisition_and_onboarding_cost":31,
+      "initial_investment":34600000,"first_year_fixed_opex":19400000,"fixed_opex_annual_growth":0.113,"ongoing_capex_per_active_account":3.4,
+      "central_us_new":[155000,269000,449000,670000,893000,1160000,1430000,1670000,1900000,2130000],
+      "export_open_year":3,"export_new_fraction_of_us":0.31,"robot_dependent_new_account_fraction":0.15,"high_target":11200000,
+      "release":{"base":2035,"central":2033,"high":2032,"rights_and_conversion_downside":2035,"robotics_delay":2035},
+      "new_global_capacity_manual":4000000,"new_global_capacity_automated":16600000,"service_saving":0.052,"install_saving":0.087,
+      "parent_home_and_work_fraction":{"base":0.45,"central":0.65,"high":0.78,"rights_and_conversion_downside":0.41,"robotics_delay":0.61},
+      "public_effectively_reachable_workers_per_site":{"base":570,"central":1390,"high":3100,"rights_and_conversion_downside":490,"robotics_delay":1150}
+    },
+    "explicit_prompt_and_rules":{
+      "unit":"paid or funded individual account","start":2028,"us_tam":233000000,"us_sam":99200000,"export_sam":231000000,
+      "annual_us_fee":37,"export_price_fraction":0.82,"annual_account_cost":8,"acquisition_and_onboarding_cost":12,
+      "initial_investment":33200000,"first_year_fixed_opex":19400000,"fixed_opex_annual_growth":0.105,"ongoing_capex_per_active_account":0.86,
+      "central_us_new":[230000,415000,635000,805000,1020000,1230000,1410000,1550000,1780000,2000000],
+      "export_open_year":3,"export_new_fraction_of_us":0.44,"robot_dependent_new_account_fraction":0.005,"high_target":17700000,
+      "release":{"base":2028,"central":2028,"high":2028,"rights_and_conversion_downside":2028,"robotics_delay":2028},
+      "new_global_capacity_manual":8950000,"new_global_capacity_automated":14400000,"service_saving":0.008,"install_saving":0.016
+    },
+    "interoperability_and_outcome_audit":{
+      "unit":"supported platform partner or recurring institutional workflow program","start":2028,"us_tam":17900,"us_sam":7100,"export_sam":19400,
+      "annual_us_fee":78400,"export_price_fraction":0.87,"annual_account_cost":28100,"acquisition_and_onboarding_cost":20500,
+      "initial_investment":17900000,"first_year_fixed_opex":9080000,"fixed_opex_annual_growth":0.109,"ongoing_capex_per_active_account":3500,
+      "central_us_new":[38,75,125,185,242,317,410,515,628,765],
+      "export_open_year":4,"export_new_fraction_of_us":0.39,"robot_dependent_new_account_fraction":0.075,"high_target":4800,
+      "release":{"base":2028,"central":2028,"high":2028,"rights_and_conversion_downside":2028,"robotics_delay":2028},
+      "new_global_capacity_manual":1550,"new_global_capacity_automated":4430,"service_saving":0.038,"install_saving":0.062
+    }
+  }
+}

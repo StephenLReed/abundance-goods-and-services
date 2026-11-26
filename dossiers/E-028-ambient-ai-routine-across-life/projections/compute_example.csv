@@ -1,0 +1,4 @@
+paid_accounts,useful_or_failed_attempted_episodes_per_week,effective_tokens_per_attempt,daily_tokens,hypothetical_cost_at_1_real_dollar_per_million_per_year,hypothetical_cost_per_account_at_same_price
+1000000,6,1250,1071428571,391071,0.3911
+10000000,12,2000,34285714286,12514286,1.2514
+24000000,16,2400,131657142857,48054857,2.0023
