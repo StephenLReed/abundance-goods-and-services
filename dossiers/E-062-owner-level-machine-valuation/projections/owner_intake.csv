@@ -1,0 +1,13 @@
+case,source_year,us_frame_planning,outreach_target_2036,modeled_authorized_owners,owner_coverage,modeled_unique_reference_assets,passes_size_test_if_verified
+base,2035,900,100,55,0.061111,96250000000,False
+base,2036,900,100,65,0.072222,113750000000,True
+central,2035,900,335,180,0.2,324000000000,True
+central,2036,900,335,260,0.288889,468000000000,True
+depicted_high,2035,900,882,855,0.95,1838250000000,True
+depicted_high,2036,900,882,855,0.95,1838250000000,True
+downside,2035,900,335,99,0.11,178200000000,True
+downside,2036,900,335,143,0.158889,257400000000,True
+robotics_delay,2035,900,335,180,0.2,324000000000,True
+robotics_delay,2036,900,335,260,0.288889,468000000000,True
+appeal_wave,2035,900,882,855,0.95,1838250000000,True
+appeal_wave,2036,900,882,855,0.95,1838250000000,True

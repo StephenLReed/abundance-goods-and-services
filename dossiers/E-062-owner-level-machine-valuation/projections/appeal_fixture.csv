@@ -1,0 +1,265 @@
+case,year,review,kind,blind_independent_estimator,human_panel_can_correct,reasoned_human_decision,opened,closed,initial_assessed,separate_review_estimate,final_assessed,reason
+complete,2035,complete-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+complete,2035,complete-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+complete,2035,complete-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+complete,2035,complete-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+complete,2035,complete-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+complete,2035,complete-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+complete,2035,complete-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+complete,2035,complete-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+complete,2035,complete-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+complete,2035,complete-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+complete,2035,complete-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+complete,2035,complete-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+complete,2036,complete-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+complete,2036,complete-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+complete,2036,complete-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+complete,2036,complete-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+complete,2036,complete-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+complete,2036,complete-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+complete,2036,complete-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+complete,2036,complete-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+complete,2036,complete-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+complete,2036,complete-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+complete,2036,complete-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+complete,2036,complete-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+compact_wealth_route,2035,compact_wealth_route-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+compact_wealth_route,2035,compact_wealth_route-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+compact_wealth_route,2035,compact_wealth_route-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+compact_wealth_route,2035,compact_wealth_route-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+compact_wealth_route,2035,compact_wealth_route-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+compact_wealth_route,2036,compact_wealth_route-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+compact_wealth_route,2036,compact_wealth_route-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+compact_wealth_route,2036,compact_wealth_route-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+compact_wealth_route,2036,compact_wealth_route-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+compact_wealth_route,2036,compact_wealth_route-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+private_error,2035,private_error-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+private_error,2035,private_error-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+private_error,2035,private_error-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+private_error,2035,private_error-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+private_error,2035,private_error-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+private_error,2035,private_error-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+private_error,2035,private_error-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+private_error,2035,private_error-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+private_error,2035,private_error-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+private_error,2035,private_error-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+private_error,2035,private_error-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+private_error,2035,private_error-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+private_error,2036,private_error-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+private_error,2036,private_error-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+private_error,2036,private_error-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+private_error,2036,private_error-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+private_error,2036,private_error-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+private_error,2036,private_error-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+private_error,2036,private_error-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+private_error,2036,private_error-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+private_error,2036,private_error-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+private_error,2036,private_error-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+private_error,2036,private_error-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+private_error,2036,private_error-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+blocked_references,2035,blocked_references-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+blocked_references,2035,blocked_references-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+blocked_references,2035,blocked_references-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+blocked_references,2035,blocked_references-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+blocked_references,2035,blocked_references-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+blocked_references,2036,blocked_references-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+blocked_references,2036,blocked_references-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+blocked_references,2036,blocked_references-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+blocked_references,2036,blocked_references-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+blocked_references,2036,blocked_references-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+owner_duplicate,2035,owner_duplicate-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+owner_duplicate,2035,owner_duplicate-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+owner_duplicate,2035,owner_duplicate-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+owner_duplicate,2035,owner_duplicate-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+owner_duplicate,2035,owner_duplicate-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+owner_duplicate,2036,owner_duplicate-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+owner_duplicate,2036,owner_duplicate-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+owner_duplicate,2036,owner_duplicate-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+owner_duplicate,2036,owner_duplicate-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+owner_duplicate,2036,owner_duplicate-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+owner_unverified,2035,owner_unverified-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+owner_unverified,2035,owner_unverified-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+owner_unverified,2035,owner_unverified-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+owner_unverified,2035,owner_unverified-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+owner_unverified,2035,owner_unverified-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+owner_unverified,2036,owner_unverified-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+owner_unverified,2036,owner_unverified-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+owner_unverified,2036,owner_unverified-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+owner_unverified,2036,owner_unverified-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+owner_unverified,2036,owner_unverified-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-01,taxpayer,False,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+shared_reviewer,2035,shared_reviewer-2035-review-02,taxpayer,False,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-03,taxpayer,False,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-04,authorized_QA,False,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+shared_reviewer,2035,shared_reviewer-2035-review-05,authorized_QA,False,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-06,authorized_QA,False,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-07,authorized_QA,False,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+shared_reviewer,2035,shared_reviewer-2035-review-08,authorized_QA,False,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-09,authorized_QA,False,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-10,authorized_QA,False,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+shared_reviewer,2035,shared_reviewer-2035-review-11,authorized_QA,False,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+shared_reviewer,2035,shared_reviewer-2035-review-12,authorized_QA,False,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-01,taxpayer,False,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+shared_reviewer,2036,shared_reviewer-2036-review-02,taxpayer,False,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-03,taxpayer,False,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-04,authorized_QA,False,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+shared_reviewer,2036,shared_reviewer-2036-review-05,authorized_QA,False,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-06,authorized_QA,False,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-07,authorized_QA,False,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+shared_reviewer,2036,shared_reviewer-2036-review-08,authorized_QA,False,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-09,authorized_QA,False,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-10,authorized_QA,False,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+shared_reviewer,2036,shared_reviewer-2036-review-11,authorized_QA,False,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+shared_reviewer,2036,shared_reviewer-2036-review-12,authorized_QA,False,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-01,authorized_QA,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+qa_without_appeals,2035,qa_without_appeals-2035-review-02,authorized_QA,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-03,authorized_QA,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+qa_without_appeals,2035,qa_without_appeals-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+qa_without_appeals,2035,qa_without_appeals-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+qa_without_appeals,2035,qa_without_appeals-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+qa_without_appeals,2035,qa_without_appeals-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-01,authorized_QA,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+qa_without_appeals,2036,qa_without_appeals-2036-review-02,authorized_QA,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-03,authorized_QA,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+qa_without_appeals,2036,qa_without_appeals-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+qa_without_appeals,2036,qa_without_appeals-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+qa_without_appeals,2036,qa_without_appeals-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+qa_without_appeals,2036,qa_without_appeals-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+second_cycle_late,2035,second_cycle_late-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+second_cycle_late,2035,second_cycle_late-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+second_cycle_late,2035,second_cycle_late-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+second_cycle_late,2035,second_cycle_late-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+second_cycle_late,2035,second_cycle_late-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+second_cycle_late,2036,second_cycle_late-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+second_cycle_late,2036,second_cycle_late-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+second_cycle_late,2036,second_cycle_late-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+second_cycle_late,2036,second_cycle_late-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+second_cycle_late,2036,second_cycle_late-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+nonbinding,2035,nonbinding-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+nonbinding,2035,nonbinding-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+nonbinding,2035,nonbinding-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+nonbinding,2035,nonbinding-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+nonbinding,2035,nonbinding-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+nonbinding,2036,nonbinding-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+nonbinding,2036,nonbinding-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+nonbinding,2036,nonbinding-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+nonbinding,2036,nonbinding-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+nonbinding,2036,nonbinding-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-01,taxpayer,True,True,True,2035-10-09,2035-12-16,80000000,75000000,75000000,correct disputed rights tier
+disclosure_failure,2035,disclosure_failure-2035-review-02,taxpayer,True,True,True,2035-10-10,2035-12-17,81000000,80000000,81000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-03,taxpayer,True,True,True,2035-10-11,2035-12-18,82000000,81000000,82000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-04,authorized_QA,True,True,True,2035-10-12,2035-12-19,83000000,78000000,78000000,correct disputed rights tier
+disclosure_failure,2035,disclosure_failure-2035-review-05,authorized_QA,True,True,True,2035-10-13,2035-12-20,84000000,83000000,84000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-06,authorized_QA,True,True,True,2035-10-14,2035-12-21,85000000,84000000,85000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-07,authorized_QA,True,True,True,2035-10-15,2035-12-22,86000000,81000000,81000000,correct disputed rights tier
+disclosure_failure,2035,disclosure_failure-2035-review-08,authorized_QA,True,True,True,2035-10-16,2035-12-23,87000000,86000000,87000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-09,authorized_QA,True,True,True,2035-10-17,2035-12-24,88000000,87000000,88000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-10,authorized_QA,True,True,True,2035-10-18,2035-12-25,89000000,84000000,84000000,correct disputed rights tier
+disclosure_failure,2035,disclosure_failure-2035-review-11,authorized_QA,True,True,True,2035-10-19,2035-12-26,90000000,89000000,90000000,documented rights sustained
+disclosure_failure,2035,disclosure_failure-2035-review-12,authorized_QA,True,True,True,2035-10-20,2035-12-27,91000000,90000000,91000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-01,taxpayer,True,True,True,2036-10-09,2036-12-16,80000000,75000000,75000000,correct disputed rights tier
+disclosure_failure,2036,disclosure_failure-2036-review-02,taxpayer,True,True,True,2036-10-10,2036-12-17,81000000,80000000,81000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-03,taxpayer,True,True,True,2036-10-11,2036-12-18,82000000,81000000,82000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-04,authorized_QA,True,True,True,2036-10-12,2036-12-19,83000000,78000000,78000000,correct disputed rights tier
+disclosure_failure,2036,disclosure_failure-2036-review-05,authorized_QA,True,True,True,2036-10-13,2036-12-20,84000000,83000000,84000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-06,authorized_QA,True,True,True,2036-10-14,2036-12-21,85000000,84000000,85000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-07,authorized_QA,True,True,True,2036-10-15,2036-12-22,86000000,81000000,81000000,correct disputed rights tier
+disclosure_failure,2036,disclosure_failure-2036-review-08,authorized_QA,True,True,True,2036-10-16,2036-12-23,87000000,86000000,87000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-09,authorized_QA,True,True,True,2036-10-17,2036-12-24,88000000,87000000,88000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-10,authorized_QA,True,True,True,2036-10-18,2036-12-25,89000000,84000000,84000000,correct disputed rights tier
+disclosure_failure,2036,disclosure_failure-2036-review-11,authorized_QA,True,True,True,2036-10-19,2036-12-26,90000000,89000000,90000000,documented rights sustained
+disclosure_failure,2036,disclosure_failure-2036-review-12,authorized_QA,True,True,True,2036-10-20,2036-12-27,91000000,90000000,91000000,documented rights sustained

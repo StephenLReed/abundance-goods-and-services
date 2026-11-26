@@ -1,0 +1,12 @@
+case,october_2035_passed,october_2036_passed,both_original_cycles_passed
+complete,True,True,True
+compact_wealth_route,True,True,True
+private_error,False,False,False
+blocked_references,False,False,False
+owner_duplicate,False,False,False
+owner_unverified,False,False,False
+shared_reviewer,False,False,False
+qa_without_appeals,False,False,False
+second_cycle_late,True,False,False
+nonbinding,False,False,False
+disclosure_failure,False,False,False
