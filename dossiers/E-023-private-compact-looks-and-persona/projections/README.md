@@ -1,0 +1,13 @@
+# Reproduce E-023
+
+From this dossier run `PYTHONDONTWRITEBYTECODE=1 python model.py`. The Python standard library reads the checked-in E-020 synthetic household and offer gates and the separate E-020 commercial capacity projections. All CSV outputs receive deterministic identifiers. [Assumptions](../assumptions.json), [Runner](../model.py), [Qualification](../qualification.py), [Custody](../custody.py), [Shared account model](../../../portfolio/contract_model.py), [E-020 replay](../../E-020-compact-whole-face-makeup/projections/README.md)
+
+| Output | Scope |
+|---|---|
+| [Advice originals](advice_originals.csv), [Ambiguous originals](ambiguous_originals.csv), [Recall originals](recall_originals.csv) | Full high and local panels with sampled comparison and failure envelopes. All eligible original homes contribute to scores. |
+| [Home gates](home_gates.csv), [Offer gates](offer_gates.csv), [Qualification](qualification.csv) | Denominators, clustered paired contrast, independent operators, actual application, scoped digital recall, exact physical recall, linked outcomes and ordered local selection. |
+| [Custody originals](custody_originals.csv), [Custody gates](custody_gates.csv), [Authority boundaries](authority_boundaries.csv) | Correct retained and negative original assignments, scope, local clocks, separately approved action and holder recovery. Raw receipts cover the full high fixture and representative homes in each control. |
+| [Sizing](sizing.csv), [Worlds](worlds.csv) | Effective pairs, confidence bounds and separately reported technical-report event forecasts. |
+| [Annual](annual.csv), [Summary](summary.csv), [Markets](markets.csv), [Parent capacity](parent_capacity.csv) | Annual cohorts, 2036 economics, long-run unit bounds, calendar supply limits, loss of requested new accounts, real NPV and peak cumulative funding. |
+
+The replay is an illustrative acceptance simulation with deterministic preferences, placement witnesses and receiver outcomes. Paid results require independent participants, operators and actual signed evidence. Original field clusters should support an analysis fitting the preregistered paired comparison and sampled populations. The financial model limits admissions using the lesser of long-run market scope and repeat domestic or raw installed foreign exact-device stock multiplied by eligibility. The foreign multiplier discounts the absence of a separately reported repeat-use cohort. If an upstream schedule ends before the modeling window, the last reported stock is held as a planning ceiling. Unit purchases, account approvals, active year-end accounts, billable account-years, physically applied looks and probability of a milestone use their own denominators.

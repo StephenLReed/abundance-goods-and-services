@@ -1,0 +1,7 @@
+source_event,central_percent,scenario_low_percent,scenario_high_percent,scope
+independent_digital,87.7,70.05,97.51,"Two independently funded digital tools, separate from a device"
+exact_compact,2.3,0.06,25.47,Any verified exact E-020 launch
+same_paid_saved_physical,2.13,0.04,24.99,Original approved look physically retained
+same_paid_physical_and_persona,1.66,0.02,23.32,Original retained physical and helpful paired recommendation
+same_paid_physical_persona_and_custody,1.3,0.01,21.81,Additional independent holder-control gate
+ordered_local_alternative,0.45,0.014,1.63,Same physical fallback only where persona gate fails

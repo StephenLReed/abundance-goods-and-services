@@ -1,0 +1,10 @@
+case,disconnected_age_s,authorized_offline_life_s,explicit_local_actuation_scope,live_revocation_observed,trusted_monotonic_time,usable_profile,actuation_permitted,manual_override_remains_available
+early_offline_explicitly_approved,894,900,True,False,True,True,True,False
+too_late_to_finish_full_action,899,900,True,False,True,True,False,True
+exact_expiry,900,900,True,False,True,False,False,True
+past_expiry,901,900,True,False,True,False,False,True
+read_only_no_approval,0,900,False,False,True,True,False,True
+revoked_even_while_clock_window_valid,234,900,True,True,True,False,False,True
+time_not_trusted,0,900,True,False,False,False,False,True
+replaced_version_disallowed,0,900,True,False,True,False,False,True
+wrong_receiver_scope,0,900,True,False,True,False,False,True

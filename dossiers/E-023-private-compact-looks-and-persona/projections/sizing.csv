@@ -1,0 +1,10 @@
+kind,input,output,unit,assumption
+preference_effective_pairs,0.15,110,independent pairs,"10-point effect, 80% power, two-sided 5%, per contrast"
+preference_effective_pairs,0.25,189,independent pairs,"10-point effect, 80% power, two-sided 5%, per contrast"
+preference_effective_pairs,0.4,307,independent pairs,"10-point effect, 80% power, two-sided 5%, per contrast"
+zero_wrong_identity_events,120,2.4655,upper percent,"one-sided 95%, mutually independent original attempts"
+zero_wrong_identity_events,300,0.9936,upper percent,"one-sided 95%, mutually independent original attempts"
+zero_wrong_identity_events,600,0.498,upper percent,"one-sided 95%, mutually independent original attempts"
+effective_12_homes_24_contexts,0.05,133.95,effective pairs,"equal home sizes, single ICC illustration"
+effective_12_homes_24_contexts,0.1,87.27,effective pairs,"equal home sizes, single ICC illustration"
+effective_12_homes_24_contexts,0.2,51.43,effective pairs,"equal home sizes, single ICC illustration"

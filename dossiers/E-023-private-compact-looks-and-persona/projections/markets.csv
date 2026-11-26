@@ -1,0 +1,7 @@
+offer,account_unit,broad_us_tam,long_run_us_sam,foreign_sam,mechanical_us_tam_at_central_fee,mechanical_us_sam_at_central_fee,central_annual_us_receipt,annual_direct_cost,new_account_onboarding,requires_exact_e020
+digital_catalog,paid or retailer-funded adult account,33000000,10700000,22600000,1386000000,449400000,42,10,19,False
+digital_holder_controlled,paid adult account,24200000,5600000,12400000,1573000000,364000000,65,15,28,False
+exact_local_selector,paid household convenience account,20800000,9600000,18300000,728000000,336000000,35,7.5,14,True
+exact_paired_persona,paid household account,19500000,8400000,16100000,1150500000,495600000,59,14,22,True
+exact_strict_holder,paid household account,18300000,6900000,13400000,1445700000,545100000,79,23,31,True
+embedded_profile_integration,contracted product team or deployment family,4200,1580,4400,218400000,82160000,52000,18900,19500,False

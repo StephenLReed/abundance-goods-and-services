@@ -44,7 +44,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-020](../dossiers/E-020-compact-whole-face-makeup/README.md) | Compact five-second whole-face makeup | A | Design complete |
 | [E-021](../dossiers/E-021-compact-one-pass-look-change/README.md) | Compact one-pass look change | B | Design complete |
 | [E-022](../dossiers/E-022-compact-complete-makeup-removal/README.md) | Compact removes makeup and cares for bare skin | B | Design complete |
-| [E-023](../dossiers/E-023-private-compact-looks-and-persona/README.md) | Compact private saved look and contextual persona | C | Scaffolded |
+| [E-023](../dossiers/E-023-private-compact-looks-and-persona/README.md) | Compact private saved look and contextual persona | C | Design complete |
 | [E-024](../dossiers/E-024-compact-cart-and-drone-delivery/README.md) | Compact delivery by cart or drone | C | Scaffolded |
 
 ## Humanoid basketball jump shots
