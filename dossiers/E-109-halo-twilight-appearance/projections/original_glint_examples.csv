@@ -1,0 +1,4 @@
+case,original_tracks,calibrated_valid_tracks,visible_qualifying_glints,observed_fraction,observed_low_glint,observed_frequent_glint,illustrative_independent_one_sided_95pct_upper_if_zero
+zero_visible_flashes_in_100,100,100,0,0.0,True,False,0.029513049607039932
+five_original_valid_visible_flashes,100,100,5,0.05,False,True,
+target_and_comparison_stars_vary,100,100,0,0.0,True,False,0.029513049607039932

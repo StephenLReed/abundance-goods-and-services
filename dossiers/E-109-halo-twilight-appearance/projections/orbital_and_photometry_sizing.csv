@@ -1,0 +1,6 @@
+elevation_deg,slant_km,circular_speed_km_s,mean_slot_distance_km,slot_period_seconds,upper_transverse_projected_spacing_deg,angular_rate_upper_deg_s_without_ground_rotation,magnitude_range_and_illustrative_extinction_penalty,visual_m_if_zenith_reference_1,visual_m_if_zenith_reference_4,visual_m_if_zenith_reference_6_5,iau_reference_normalized_to_800_km
+10,2366.083,7.45554,32.7685,4.39519,0.7935,0.1805,3.3065,4.3065,7.3065,9.8065,7.4068
+20,1768.354,7.45554,32.7685,4.39519,1.0617,0.2416,2.1072,3.1072,6.1072,8.6072,7.4068
+45,1074.308,7.45554,32.7685,4.39519,1.7475,0.3976,0.723,1.723,4.723,7.223,7.4068
+50,1006.175,7.45554,32.7685,4.39519,1.8658,0.4245,0.559,1.559,4.559,7.059,7.4068
+90,800.0,7.45554,32.7685,4.39519,2.3465,0.534,0.0,1.0,4.0,6.5,7.4068

@@ -1,0 +1,5 @@
+case,passed
+ten_clear_nights_across_two_windows,True
+ten_images_but_nine_unique_nights,False
+ten_original_nights_but_only_one_window,False
+two_alternating_sites_each_missing_a_window,False

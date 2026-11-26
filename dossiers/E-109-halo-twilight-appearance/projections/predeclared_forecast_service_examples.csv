@@ -1,0 +1,5 @@
+case,original_assigned,verified_and_timestamped,adequately_observed_fraction,alerts_issued_at_0_65_threshold,timely_alert_precision,timely_alert_recall,candidate_brier,ordinary_model_brier,illustrative_public_forecast_gate
+reference_held_out,100,100,1.0,36,0.833333,0.833333,0.048016,0.172676,True
+wrong_early_predictions_are_retained,100,100,1.0,100,0.34,0.944444,0.4705,0.172676,False
+critical_original_labels_absent,100,82,0.82,18,0.777778,0.777778,0.056361,0.144178,False
+post_event_edits_cannot_recover_coverage,100,85,0.85,21,0.809524,0.809524,0.054725,0.149766,False

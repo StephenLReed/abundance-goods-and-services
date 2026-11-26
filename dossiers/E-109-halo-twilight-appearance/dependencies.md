@@ -1,0 +1,12 @@
+# Dependencies and responsible owners
+
+| Dependency | Measured release and alternatives |
+|---|---|
+| Externally supplied fleet and ephemerides | The E-008 and E-009 scope is external. An identified commissioned fleet and original versioned ephemerides are needed only for the exact scene. Learn on unrelated cooperating objects and ordinary public observations with explicit scope. [External fleet scope](../E-008-halo-fleet-deployment/README.md) · [External geometry](../E-009-halo-orbits-and-illumination/README.md) |
+| Optical references and site calibration | Partner observatories document time, orientation, actual photometric response, horizon, background and local reference stars. Claim unaided visibility only with measured observer or validated contrast control. Continue instrumental products independently where observability is low. |
+| Clear original view and public venue access | Site stewards preserve a usable 31–33° N registered location and provide ground access, weather and original scheduling evidence. Replicate across distinct independent sites and retain site identity within each matched seasonal campaign. Provide assistive access and licensed simulations where appropriate. |
+| Public and research governance | A scientific authority separate from operator and venue sales owns approved methods, prospective outcomes, weak-evidence labels and raw retention. Funding terms preserve disclosure and data rights. Community site partners manage permission and accessibility. |
+| Documentation and automation | [E-224 physical task assurance](../E-224-robot-job-training-by-demonstration/README.md) supports independently verified physical device and calibration tasks. Use conventional fabrication, installed field staff and remote human scientific review until correct outcomes are demonstrated. |
+| Broad markets | Current constellations, public ephemerides, astronomy networks and park hosts support general products prior to exact E-109 optical proof. Media and public buyers need labeled source/license terms and correctly scoped instrument limitations. |
+
+Independent scene qualification has its own temporal and geometry boundary. Reuse the same ground architecture for satellite brightness campaigns, observatory streak avoidance and assignment, shared site assessment, media production or separate E-187 community programming. [E-187 source](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-187-halo-public-sky-shows.md)

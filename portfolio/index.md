@@ -155,7 +155,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-106](../dossiers/E-106-vance-field-three-phase-build/README.md) | Vance Field three-phase build | A | Design complete |
 | [E-107](../dossiers/E-107-vance-field-colocated-power-margin/README.md) | Colocated power margins | B | Design complete |
 | [E-108](../dossiers/E-108-vance-field-infrastructure-finance/README.md) | Contract-backed infrastructure finance | B | Design complete |
-| [E-109](../dossiers/E-109-halo-twilight-appearance/README.md) | Halo twilight appearance | B | Scaffolded |
+| [E-109](../dossiers/E-109-halo-twilight-appearance/README.md) | Halo twilight appearance | B | Design complete |
 
 ## Aerial, ground, marine and orbital mobility
 

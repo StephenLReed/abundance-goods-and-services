@@ -1,0 +1,5 @@
+case,original_scheduled_nights_per_window,clear_share,instrument_and_controls_ready_given_scheduled,physical_match_and_unaided_visibility_given_clear_and_ready,illustrative_within_window_correlation,expected_success_nights_two_windows,success_10_unique_with_both_windows_independent,success_with_exchangeable_within_window_correlation
+low_usable_weather,18,0.53,0.91,0.44,0.14,7.64,0.219088,0.29383
+balanced_assigned_nights,24,0.68,0.96,0.66,0.08,20.681,0.999658,0.976794
+snow_and_horizon_interruptions,29,0.48,0.92,0.55,0.14,14.087,0.924529,0.6737
+extra_good_nights_and_redundancy,32,0.71,0.98,0.66,0.04,29.391,1.0,0.999839

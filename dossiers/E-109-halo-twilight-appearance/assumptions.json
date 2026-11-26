@@ -1,0 +1,56 @@
+{
+  "operating_years": 10, "discount_rate": 0.12, "working_capital_fraction_of_revenue": 0.06, "reference_year": 2036,
+  "cases": {
+    "base": {"new_account_multiplier": 0.43, "churn": 0.21, "price_multiplier": 0.97, "cost_multiplier": 1.10, "delay": 1, "robot_year": 2039},
+    "central": {"new_account_multiplier": 1.0, "churn": 0.155, "price_multiplier": 1.0, "cost_multiplier": 1.0, "delay": 0, "robot_year": 2034},
+    "series_high": {"new_account_multiplier": 1.0, "churn": 0.12, "price_multiplier": 0.89, "cost_multiplier": 0.88, "delay": 0, "robot_year": 2032},
+    "poor_weather_and_weak_paid_use": {"new_account_multiplier": 0.25, "churn": 0.29, "price_multiplier": 0.88, "cost_multiplier": 1.23, "delay": 2, "robot_year": 2041},
+    "physical_automation_delayed": {"new_account_multiplier": 1.0, "churn": 0.155, "price_multiplier": 1.0, "cost_multiplier": 1.0, "delay": 0, "robot_year": 2042}
+  },
+  "offers": {
+    "local_unaided_visibility_membership": {
+      "unit": "recurring paid person", "first_year": 2028, "annual_us_tam": 460000, "us_sam": 8400000,
+      "export_sam": 27800000, "initial_payment": 0, "annual_us_fee": 26,
+      "support_hours_new": 0.035, "support_hours_retained": 0.022, "human_hour_cost": 47, "deploy_hardware_cash": 0,
+      "automated_prep_per_new": 0, "conventional_account_additions_limit": 250000, "automated_account_additions_limit": 250000,
+      "conventional_paid_hours": 45000, "automated_paid_hours": 45000, "incremental_tool_capex_per_unit": 0,
+      "annual_account_cost": 4.8, "acquisition_and_onboarding_cost": 8.5, "first_year_fixed_opex": 181000,
+      "fixed_opex_annual_growth": 0.075, "ongoing_capex_per_active_account": 0.65, "initial_investment": 610000,
+      "series_high_target": 437000, "export_open_year": 3, "export_new_fraction_of_us": 0.43, "export_price_fraction": 0.77,
+      "central_us_new": [1300,2700,4900,7400,10200,13900,17400,21800,26500,31300]
+    },
+    "accessible_hosting_and_program_license": {
+      "unit": "authorized park, astronomy venue or institutional program", "first_year": 2028, "annual_us_tam": 690, "us_sam": 3100,
+      "export_sam": 11300, "initial_payment": 5600, "annual_us_fee": 7100,
+      "support_hours_new": 38, "support_hours_retained": 22, "human_hour_cost": 60, "deploy_hardware_cash": 2500,
+      "automated_prep_per_new": 9, "conventional_account_additions_limit": 72, "automated_account_additions_limit": 340,
+      "conventional_paid_hours": 4100, "automated_paid_hours": 14600, "incremental_tool_capex_per_unit": 450,
+      "annual_account_cost": 1750, "acquisition_and_onboarding_cost": 670, "first_year_fixed_opex": 154000,
+      "fixed_opex_annual_growth": 0.057, "ongoing_capex_per_active_account": 170, "initial_investment": 424000,
+      "series_high_target": 500, "export_open_year": 4, "export_new_fraction_of_us": 0.28, "export_price_fraction": 0.88,
+      "central_us_new": [3,7,11,16,21,25,29,37,44,53]
+    },
+    "independent_observatory_monitoring_and_assurance": {
+      "unit": "observatory, research facility or institutional monitoring client", "first_year": 2028, "annual_us_tam": 165,
+      "us_sam": 690, "export_sam": 2570, "initial_payment": 21400, "annual_us_fee": 45800,
+      "support_hours_new": 162, "support_hours_retained": 89, "human_hour_cost": 104, "deploy_hardware_cash": 11200,
+      "automated_prep_per_new": 40, "conventional_account_additions_limit": 36, "automated_account_additions_limit": 145,
+      "conventional_paid_hours": 8000, "automated_paid_hours": 29000, "incremental_tool_capex_per_unit": 2350,
+      "annual_account_cost": 10400, "acquisition_and_onboarding_cost": 2200, "first_year_fixed_opex": 418000,
+      "fixed_opex_annual_growth": 0.057, "ongoing_capex_per_active_account": 1050, "initial_investment": 1200000,
+      "series_high_target": 206, "export_open_year": 3, "export_new_fraction_of_us": 0.50, "export_price_fraction": 0.91,
+      "central_us_new": [3,4,7,11,14,17,21,25,30,36]
+    },
+    "labeled_educational_and_media_ephemeris_assets": {
+      "unit": "production, publisher, curriculum provider or planetarium account", "first_year": 2028,
+      "annual_us_tam": 3700, "us_sam": 15600, "export_sam": 52000, "initial_payment": 2300, "annual_us_fee": 5600,
+      "support_hours_new": 8.5, "support_hours_retained": 5.8, "human_hour_cost": 57, "deploy_hardware_cash": 0,
+      "automated_prep_per_new": 0, "conventional_account_additions_limit": 2600, "automated_account_additions_limit": 2600,
+      "conventional_paid_hours": 26000, "automated_paid_hours": 26000, "incremental_tool_capex_per_unit": 0,
+      "annual_account_cost": 1150, "acquisition_and_onboarding_cost": 690, "first_year_fixed_opex": 212000,
+      "fixed_opex_annual_growth": 0.063, "ongoing_capex_per_active_account": 125, "initial_investment": 476000,
+      "series_high_target": 1900, "export_open_year": 3, "export_new_fraction_of_us": 0.52, "export_price_fraction": 0.78,
+      "central_us_new": [10,22,39,65,92,130,158,205,250,307]
+    }
+  }
+}

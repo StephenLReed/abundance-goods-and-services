@@ -1,0 +1,6 @@
+case,matched_instrumental_geometry,qualifying_unaided_scene,qualifying_all_eight
+six_real_visible_arcs,True,True,False
+sensitive_imaging_without_comparable_visual_control,True,False,False
+projected_length_14_45_degrees,False,False,False
+visible_extremum_above_allowed_band,True,False,False
+externally_deployed_fleet_identity_missing,False,False,False

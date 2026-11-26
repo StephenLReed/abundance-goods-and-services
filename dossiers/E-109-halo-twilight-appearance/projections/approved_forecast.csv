@@ -1,0 +1,4 @@
+case,main_bright_seasonal_scene,main_low_glint,main_flash_rich,same_geometry_dim_or_fewer,other_or_optically_unverified_fleet,no_qualifying_fleet,active_fleet,eight_planes,bright_scene_given_eight_planes,bright_share_of_main_and_dim,early_e037,otherwise
+slow,0.00097,0.00054,0.00024,0.02635,0.06046,0.91223,0.08780,0.03200,0.03030,0.03550,0.00410,0.00070
+central,0.00725,0.00409,0.00178,0.07797,0.11573,0.79904,0.20100,0.09830,0.07380,0.08510,0.02160,0.00440
+rapid,0.03290,0.01890,0.00803,0.16425,0.15966,0.64319,0.35680,0.22380,0.14700,0.16690,0.06470,0.01660
