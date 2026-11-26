@@ -1,0 +1,286 @@
+{
+  "term": {
+    "start": "2027-01",
+    "years": 10,
+    "score_quarter": "2036-10",
+    "real_discount": 0.08,
+    "days_per_year": 365,
+    "operating_hours": 2160
+  },
+  "gates": {
+    "minimum_land_acres": 1000,
+    "strict_land_year": 2026,
+    "relaxed_land_year": 2028,
+    "minimum_oil_mw": 50,
+    "minimum_oil_term": 5,
+    "minimum_phase_fraction": 0.1,
+    "maximum_gap_months": 24,
+    "minimum_pv_gw": 198,
+    "minimum_sites": 63,
+    "minimum_facility_gw": 63,
+    "minimum_average_draw_gw": 47.25,
+    "minimum_usable_gwh": 126,
+    "minimum_battery_gw": 31.5,
+    "maximum_footprint_square_miles": 2750,
+    "depicted_pv_gw": 220,
+    "depicted_facility_gw": 70,
+    "depicted_square_miles": 2500,
+    "small_pv_gw": 5,
+    "small_facility_gw": 1,
+    "small_usable_gwh": 2,
+    "small_battery_gw": 0.5,
+    "alternative_projects": 4,
+    "alternative_balancing_regions": 3,
+    "alternative_supply_twh": 336
+  },
+  "unit_economics": {
+    "pv_bn_per_gw": 1.14,
+    "shell_bn_per_gw": 10.77,
+    "battery_bn_per_usable_gwh": 0.275,
+    "tenant_hardware_bn_per_gw": 9.5,
+    "pv_opex_m_per_gw": 21,
+    "shell_opex_m_per_gw": 140,
+    "storage_opex_m_per_gwh": 6,
+    "net_pv_cf_dc": 0.203,
+    "pv_energy_concurrent_fraction": 0.64,
+    "storage_round_trip": 0.87,
+    "storage_cycles_per_year": 240,
+    "shell_rent_per_committed_kw_month": 105,
+    "net_external_firm_per_mwh": 68,
+    "power_pass_through_per_mwh": 68,
+    "peak_reservation_per_kw_month": 8.5,
+    "pv_export_price_per_mwh": 48,
+    "oil_purchased_shaped_per_mwh": 61,
+    "usable_battery_fraction": 0.8,
+    "firm_contingency_fraction": 0.15,
+    "panel_w": 600,
+    "field_minutes_per_panel": 5,
+    "field_hours_per_fte": 2000
+  },
+  "oil": {
+    "land_acres": 1260,
+    "base_contract_mw": 50,
+    "central_contract_mw": 109,
+    "terminal_contract_mw": 1000,
+    "term": 12,
+    "delivery_fraction": 0.3,
+    "price_per_mwh": 45,
+    "cash_available_share": 0.45,
+    "debt_coverage": 1.3,
+    "loan_rate": 0.08,
+    "assumed_advance": 0
+  },
+  "offers": {
+    "oilfield_first": {
+      "oil_commit": "2027-09",
+      "compact_square_miles": 2480,
+      "projects": 1,
+      "regions": 1,
+      "segments": [
+        "2028-01",
+        "2030-01",
+        "2032-01"
+      ],
+      "pv_done": [
+        "2031-09",
+        "2034-01",
+        "2036-08"
+      ],
+      "battery_done": [
+        "2031-10",
+        "2034-03",
+        "2036-07"
+      ],
+      "campus_done": [
+        "2031-11",
+        "2034-04",
+        "2036-06"
+      ],
+      "shell_factor": 1.0,
+      "firm_cost_factor": 1.0,
+      "setup_m": 180,
+      "internal_energy_match_factor": 1.0
+    },
+    "compute_first": {
+      "oil_commit": "2031-01",
+      "compact_square_miles": 2480,
+      "projects": 1,
+      "regions": 1,
+      "segments": [
+        "2028-01",
+        "2030-01",
+        "2032-01"
+      ],
+      "pv_done": [
+        "2032-04",
+        "2034-07",
+        "2036-08"
+      ],
+      "battery_done": [
+        "2032-01",
+        "2034-05",
+        "2036-07"
+      ],
+      "campus_done": [
+        "2030-09",
+        "2033-05",
+        "2036-06"
+      ],
+      "shell_factor": 0.95,
+      "firm_cost_factor": 1.08,
+      "setup_m": 165,
+      "internal_energy_match_factor": 0.98
+    },
+    "distributed": {
+      "oil_commit": "2032-01",
+      "compact_square_miles": null,
+      "projects": 4,
+      "regions": 3,
+      "segments": [
+        "2028-01",
+        "2030-01",
+        "2032-01"
+      ],
+      "pv_done": [
+        "2031-12",
+        "2034-03",
+        "2036-08"
+      ],
+      "battery_done": [
+        "2031-12",
+        "2034-06",
+        "2036-08"
+      ],
+      "campus_done": [
+        "2030-12",
+        "2033-05",
+        "2036-06"
+      ],
+      "shell_factor": 0.94,
+      "firm_cost_factor": 0.94,
+      "setup_m": 205,
+      "internal_energy_match_factor": 0.91
+    }
+  },
+  "cases": {
+    "base": {
+      "pv": [
+        0.18,
+        0.52,
+        1.3
+      ],
+      "battery": [
+        0.07,
+        0.16,
+        0.27
+      ],
+      "sites": [
+        1,
+        1,
+        1
+      ],
+      "site_gw": 0.1,
+      "oil_mw": 50,
+      "draw": 0.64,
+      "paid_share": 0.65,
+      "cost": 1.12,
+      "price": 0.91,
+      "delay": 0,
+      "land_signed_assumption": "2028-01"
+    },
+    "central": {
+      "pv": [
+        0.57,
+        1.65,
+        3.38
+      ],
+      "battery": [
+        0.22,
+        0.66,
+        1.32
+      ],
+      "sites": [
+        1,
+        2,
+        2
+      ],
+      "site_gw": 0.22,
+      "oil_mw": 109,
+      "draw": 0.75,
+      "paid_share": 0.82,
+      "cost": 1.0,
+      "price": 1.0,
+      "delay": 0,
+      "land_signed_assumption": "2028-01"
+    },
+    "depicted_high": {
+      "pv": [
+        33,
+        77,
+        110
+      ],
+      "battery": [
+        21,
+        49,
+        70
+      ],
+      "sites": [
+        11,
+        24,
+        35
+      ],
+      "site_gw": 1.0,
+      "oil_mw": 1000,
+      "draw": 0.76,
+      "paid_share": 0.94,
+      "cost": 0.72,
+      "price": 1.05,
+      "delay": 0,
+      "land_signed_assumption": "2026-10"
+    },
+    "downside": {
+      "pv": [
+        0.11,
+        0.32,
+        0.67
+      ],
+      "battery": [
+        0.045,
+        0.13,
+        0.225
+      ],
+      "sites": [
+        1,
+        1,
+        1
+      ],
+      "site_gw": 0.06,
+      "oil_mw": 50,
+      "draw": 0.56,
+      "paid_share": 0.56,
+      "cost": 1.2,
+      "price": 0.8,
+      "delay": 8,
+      "land_signed_assumption": "2029-02"
+    },
+    "robotics_delay": {
+      "inherit": "central",
+      "cost": 1.08,
+      "delay": 7
+    },
+    "depicted_robotics_delay": {
+      "inherit": "depicted_high",
+      "cost": 0.81,
+      "delay": 7
+    }
+  },
+  "market": {
+    "permian_peak_2030_gw": 12,
+    "oil_sam_fraction": 0.07,
+    "compute_reference_us_2028_low_twh": 325,
+    "compute_reference_us_2028_high_twh": 580,
+    "compute_initial_sam_gw": 2,
+    "contract_draw_fraction": 0.75,
+    "compute_reference_us_2030_twh": 649
+  }
+}
