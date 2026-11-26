@@ -1,0 +1,5 @@
+case,per_water_episode_assumption,per_humid_request_assumption,one_home_18_of_20_probability,one_home_9_of_10_probability,both_home_counts_if_independent,both_home_counts_fixed_margin_lower,both_home_counts_fixed_margin_upper,per_handover_assumption,one_offer_90pct_of_96_original_physical_transitions,illustrative_two_offers_10_of_12_homes_each
+closely monitored beta,0.94,0.93,0.885028,0.84827,0.750742,0.733298,0.84827,0.96,0.994855,0.154432
+initial paid service,0.91,0.91,0.73343,0.774553,0.56808,0.507983,0.73343,0.91,0.637099,0.002974
+reliable units and local service,0.98,0.97,0.992931,0.965493,0.958669,0.958425,0.965493,0.99,1.0,0.976679
+poor shared plumbing condition,0.85,0.89,0.404896,0.697209,0.282297,0.102106,0.404896,0.88,0.271007,0.0

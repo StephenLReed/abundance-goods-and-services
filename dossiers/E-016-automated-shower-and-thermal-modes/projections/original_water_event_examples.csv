@@ -1,0 +1,10 @@
+case,automatic_water,one_deliberate_start_water,real_trigger_and_departure
+real_readiness_early_departure,True,False,True
+timer_alone,True,False,False
+same_physics_deliberate_start,False,True,False
+wrong_profile_with_accurate_temperature,False,False,False
+unapproved_body_facing_prewarm,False,False,False
+reported_target_with_out_of_range_actual_water,False,False,False
+outlet_sample_missing_for_original_occupied_time,False,False,False
+late_supplied_flow_followed_by_drips,False,False,False
+reported_setting_without_outlet_measurement,False,False,False

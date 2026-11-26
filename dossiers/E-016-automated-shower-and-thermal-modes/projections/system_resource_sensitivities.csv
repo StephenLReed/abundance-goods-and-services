@@ -1,0 +1,4 @@
+use_case,humid_sessions_per_active_home_year,metered_energy_assumption_kwh_per_session,steam_and_recovery_annual_kwh_home,steam_and_recovery_annual_home_cost_at_0_18_dollars_kwh,series_high_incremental_load_twh,generator_nameplate_kw,illustrative_water_delivered_kw_at_20k_and_2_gpm,potential_unmanaged_coincident_input_kw_at_one_to_one_water_heating,approx_purge_liters,ideal_purge_seconds,liters_each_extra_10_seconds_flow,original_qualified_resident_profiles
+light,52,1.25,65.0,11.7,5.814,6,10.564,16.564,1.9,15.06,1.262,2
+reference,104,1.9,197.6,35.57,17.673,6,10.564,16.564,1.9,15.06,1.262,2
+frequent,208,3.2,665.6,119.81,59.531,9,10.564,19.564,1.9,15.06,1.262,2

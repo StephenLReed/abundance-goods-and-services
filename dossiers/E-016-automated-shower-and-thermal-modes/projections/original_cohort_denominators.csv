@@ -1,0 +1,25 @@
+offer,independent_control,original_enrolled_home,physical_enclosure_identity,registered_fixture_configuration,common_followup_days,original_water_count,original_steam_count,water_1_30,water_31_60,water_61_90,first_authorized_profile_events,second_authorized_profile_events,steam_1_30,steam_31_60,steam_61_90,original_ineligible_count,correct_nonstarts,ordinary_automatic_and_humid,actual_readiness_and_departure,automatic_humid_and_dry,matched_deliberate_and_humid,scheduled_handover_count,physical_handover_count
+A,Independent maker A,original-home-A:0,A:0,A:0:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:1,A:1,A:1:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:2,A:2,A:2:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:3,A:3,A:3:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:4,A:4,A:4:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:5,A:5,A:5:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:6,A:6,A:6:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:7,A:7,A:7:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:8,A:8,A:8:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:9,A:9,A:9:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:10,A:10,A:10:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+A,Independent maker A,original-home-A:11,A:11,A:11:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:0,B:0,B:0:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:1,B:1,B:1:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:2,B:2,B:2:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:3,B:3,B:3:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:4,B:4,B:4:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:5,B:5,B:5:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:6,B:6,B:6:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:7,B:7,B:7:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:8,B:8,B:8:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:9,B:9,B:9:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:10,B:10,B:10:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8
+B,Independent maker B,original-home-B:11,B:11,B:11:registered-valve-and-thermal-components,90,20,10,7,7,6,10,10,3,3,4,20,20,True,True,False,False,8,8

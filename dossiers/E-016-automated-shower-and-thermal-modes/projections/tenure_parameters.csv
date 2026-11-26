@@ -1,0 +1,7 @@
+case,tenure,occupied_homes,legal_and_physical_eligibility,paid_or_sponsored_activation_given_eligible,routine_use_given_activation,active_full_qualified_homes
+base,owner,94090946,0.09,0.05,0.6,254046
+base,renter,50664355,0.03,0.025,0.6,22799
+central,owner,94090946,0.2,0.16,0.78,2348510
+central,renter,50664355,0.105,0.09,0.7,335145
+series_high,owner,94090946,0.82,0.94,0.89,64547518
+series_high,renter,50664355,0.68,0.85,0.85,24891398

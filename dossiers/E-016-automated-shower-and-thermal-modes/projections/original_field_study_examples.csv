@@ -1,0 +1,11 @@
+case,original_independence_and_sample,local_same_original_qualification,national_water_and_humid_by_september,scored_december_same_original,scored_real_readiness_and_departure,scored_automatic_humid_and_dry,ordered_deliberate_only
+automatic_and_sensed_scopes_in_same_original_window,True,True,True,True,True,False,False
+local_match_but_national_water_missed_cutoff,True,True,False,False,False,False,False
+two_brands_one_owner,False,False,True,False,False,False,False
+automated_timer_without_actual_readiness_or_departure,True,True,True,True,False,False,False
+separately_counted_one_deliberate_start,True,False,False,False,False,False,True
+both_directions_of_dry_switch_and_same_shell,True,True,True,True,True,True,False
+original_safe_denial_counts_as_physical_miss,True,False,True,False,False,False,False
+missing_recovery_concentrated_in_one_offer,True,False,True,False,False,False,False
+water_cases_on_substituted_valve,True,False,True,False,False,False,False
+one_original_unsafe_handover_with_other_homes_passing,True,False,True,False,False,False,False

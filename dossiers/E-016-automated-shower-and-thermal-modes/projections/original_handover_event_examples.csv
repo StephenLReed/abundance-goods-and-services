@@ -1,0 +1,5 @@
+case,passed
+safe_measured_handover,True
+safe_denial_is_a_physical_miss,False
+ready_status_with_unverified_recovery,False
+recovery_after_frozen_deadline,False

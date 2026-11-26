@@ -1,0 +1,87 @@
+{
+  "operating_years": 10,
+  "discount_rate": 0.12,
+  "working_capital_fraction_of_revenue": 0.075,
+  "reference_year": 2036,
+  "cases": {
+    "base": {"new_account_multiplier": 0.42, "churn": 0.088, "price_multiplier": 0.99, "cost_multiplier": 1.08, "yield_rate": 0.925, "delay": 1, "robot_year": 2039},
+    "central": {"new_account_multiplier": 1, "churn": 0.062, "price_multiplier": 1, "cost_multiplier": 1, "yield_rate": 0.951, "delay": 0, "robot_year": 2034},
+    "series_high": {"new_account_multiplier": 1, "churn": 0.047, "price_multiplier": 0.84, "cost_multiplier": 0.82, "yield_rate": 0.968, "delay": 0, "robot_year": 2032},
+    "weak_fit_and_demand": {"new_account_multiplier": 0.23, "churn": 0.124, "price_multiplier": 0.90, "cost_multiplier": 1.21, "yield_rate": 0.895, "delay": 2, "robot_year": 2041},
+    "physical_automation_delayed": {"new_account_multiplier": 1, "churn": 0.062, "price_multiplier": 1, "cost_multiplier": 1, "yield_rate": 0.951, "delay": 0, "robot_year": 2042}
+  },
+  "offers": {
+    "water_controller_and_valve": {
+      "unit": "active water controller and commissioned valve",
+      "opening": 2028, "annual_us_tam": 7100000, "us_sam": 76000000, "export_sam": 190000000,
+      "sale": 475, "annual_us_fee": 35, "materials": 96, "factory_manual_labor": 61, "factory_robot_labor": 24, "freight": 34,
+      "field_person_hours": 2.3, "field_manual_hour_cost": 69, "field_robot_supported_hours_saved": 0.45,
+      "factory_manual_starts": 510000, "factory_robot_starts": 3800000, "field_manual_site_hours": 1100000, "field_scaled_site_hours": 6100000,
+      "warranty_unit_rate": 0.013, "capex_per_incremental_line_slot": 22, "annual_account_cost": 18,
+      "acquisition_and_onboarding_cost": 21, "first_year_fixed_opex": 10200000, "fixed_opex_annual_growth": 0.055,
+      "ongoing_capex_per_active_account": 3, "initial_investment": 27000000, "target_high_us": 12300000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.38, "export_price_fraction": 0.86,
+      "central_us_new": [12500, 35000, 73000, 135000, 240000, 390000, 570000, 730000, 890000, 1060000]
+    },
+    "deliberate_start_and_humid_conversion": {
+      "unit": "managed compatible enclosure with deliberate water start and humid mode",
+      "opening": 2029, "annual_us_tam": 1320000, "us_sam": 24000000, "export_sam": 62000000,
+      "sale": 1850, "annual_us_fee": 90, "materials": 475, "factory_manual_labor": 172, "factory_robot_labor": 76, "freight": 131,
+      "field_person_hours": 9.5, "field_manual_hour_cost": 67, "field_robot_supported_hours_saved": 1.1,
+      "factory_manual_starts": 165000, "factory_robot_starts": 1260000, "field_manual_site_hours": 1460000, "field_scaled_site_hours": 8700000,
+      "warranty_unit_rate": 0.015, "capex_per_incremental_line_slot": 64, "annual_account_cost": 42,
+      "acquisition_and_onboarding_cost": 75, "first_year_fixed_opex": 13700000, "fixed_opex_annual_growth": 0.06,
+      "ongoing_capex_per_active_account": 8, "initial_investment": 33500000, "target_high_us": 5250000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.34, "export_price_fraction": 0.90,
+      "central_us_new": [6700, 16000, 31000, 52000, 81000, 121000, 163000, 220000, 285000, 350000]
+    },
+    "automatic_water_and_humid_retrofit": {
+      "unit": "certified retained-shell automatic water and steam conversion",
+      "opening": 2030, "annual_us_tam": 1740000, "us_sam": 32000000, "export_sam": 78000000,
+      "sale": 2860, "annual_us_fee": 115, "materials": 635, "factory_manual_labor": 223, "factory_robot_labor": 90, "freight": 165,
+      "field_person_hours": 11.5, "field_manual_hour_cost": 73, "field_robot_supported_hours_saved": 2.8,
+      "factory_manual_starts": 206000, "factory_robot_starts": 3870000, "field_manual_site_hours": 1820000, "field_scaled_site_hours": 24200000,
+      "warranty_unit_rate": 0.019, "capex_per_incremental_line_slot": 75, "annual_account_cost": 59,
+      "acquisition_and_onboarding_cost": 94, "first_year_fixed_opex": 18500000, "fixed_opex_annual_growth": 0.066,
+      "ongoing_capex_per_active_account": 10, "initial_investment": 42000000, "target_high_us": 14750000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.26, "export_price_fraction": 0.90,
+      "central_us_new": [6800, 17800, 42000, 82000, 145000, 230000, 340000, 460000, 590000, 750000]
+    },
+    "integrated_manufactured_wet_pod": {
+      "unit": "manufactured shower enclosure with commissioned automatic water and humid air",
+      "opening": 2030, "annual_us_tam": 980000, "us_sam": 21000000, "export_sam": 61000000,
+      "sale": 5650, "annual_us_fee": 156, "materials": 1460, "factory_manual_labor": 510, "factory_robot_labor": 187, "freight": 370,
+      "field_person_hours": 23, "field_manual_hour_cost": 78, "field_robot_supported_hours_saved": 6,
+      "factory_manual_starts": 116000, "factory_robot_starts": 1860000, "field_manual_site_hours": 1830000, "field_scaled_site_hours": 16200000,
+      "warranty_unit_rate": 0.013, "capex_per_incremental_line_slot": 147, "annual_account_cost": 88,
+      "acquisition_and_onboarding_cost": 175, "first_year_fixed_opex": 21000000, "fixed_opex_annual_growth": 0.05,
+      "ongoing_capex_per_active_account": 16, "initial_investment": 72000000, "target_high_us": 8100000,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.31, "export_price_fraction": 0.94,
+      "central_us_new": [5500, 12500, 25800, 49000, 87000, 141000, 210000, 294000, 376000, 465000]
+    },
+    "same_shell_automatic_humid_and_dry": {
+      "unit": "same-shell commissioned automatic water plus independent humid and dry modes",
+      "opening": 2031, "annual_us_tam": 420000, "us_sam": 11000000, "export_sam": 31900000,
+      "sale": 9900, "annual_us_fee": 225, "materials": 2840, "factory_manual_labor": 940, "factory_robot_labor": 390, "freight": 540,
+      "field_person_hours": 33, "field_manual_hour_cost": 85, "field_robot_supported_hours_saved": 8,
+      "factory_manual_starts": 42000, "factory_robot_starts": 640000, "field_manual_site_hours": 1060000, "field_scaled_site_hours": 6700000,
+      "warranty_unit_rate": 0.019, "capex_per_incremental_line_slot": 198, "annual_account_cost": 135,
+      "acquisition_and_onboarding_cost": 261, "first_year_fixed_opex": 22800000, "fixed_opex_annual_growth": 0.052,
+      "ongoing_capex_per_active_account": 25, "initial_investment": 89000000, "target_high_us": 2700000,
+      "export_open_year": 4, "export_new_fraction_of_us": 0.30, "export_price_fraction": 0.94,
+      "central_us_new": [2300, 5500, 11500, 22000, 36700, 58000, 87000, 119000, 157000, 201000]
+    },
+    "separate_steam_or_sauna_room": {
+      "unit": "separate dedicated thermal room with continuing ordinary shower access",
+      "opening": 2028, "annual_us_tam": 365000, "us_sam": 8500000, "export_sam": 30500000,
+      "sale": 7900, "annual_us_fee": 182, "materials": 2180, "factory_manual_labor": 790, "factory_robot_labor": 360, "freight": 490,
+      "field_person_hours": 32, "field_manual_hour_cost": 80, "field_robot_supported_hours_saved": 7,
+      "factory_manual_starts": 38000, "factory_robot_starts": 265000, "field_manual_site_hours": 865000, "field_scaled_site_hours": 6250000,
+      "warranty_unit_rate": 0.011, "capex_per_incremental_line_slot": 165, "annual_account_cost": 99,
+      "acquisition_and_onboarding_cost": 235, "first_year_fixed_opex": 14300000, "fixed_opex_annual_growth": 0.05,
+      "ongoing_capex_per_active_account": 19, "initial_investment": 49000000, "target_high_us": 1040000,
+      "export_open_year": 3, "export_new_fraction_of_us": 0.29, "export_price_fraction": 0.95,
+      "central_us_new": [3200, 7000, 12600, 20500, 32000, 45000, 62700, 80500, 97000, 119000]
+    }
+  }
+}

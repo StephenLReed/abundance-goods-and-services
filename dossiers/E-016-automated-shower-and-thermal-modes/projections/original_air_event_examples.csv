@@ -1,0 +1,7 @@
+case,passed
+continuous_humid_reference,True
+identical_duration_but_measurement_gap,False
+warm_air_with_inadequate_humidity,False
+humid_goal_met_with_unverified_containment,False
+same_original_shell_with_valid_dry_reference,True
+valid_dry_reference_in_other_shell,False
