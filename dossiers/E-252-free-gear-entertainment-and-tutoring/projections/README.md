@@ -1,0 +1,3 @@
+# Projection replay
+
+Run `python model.py` here or pass an output directory. The files reproduce linked division and territory reach, qualification hypotheses, annual public delivery and funding, and two commercial vendor paths for 2028–37. [Region weights](../regions.csv), [public service assumptions](../cases.csv), [vendor adoption](../vendor_cases.csv) and [vendor terms](../offers.csv) are explicit inputs. Dollar outputs are in real 2026 terms with stated funding, current staffing and delayed physical automation. The independent household panel has to replace the fixture bounds and hypothetical quality gates before qualification.

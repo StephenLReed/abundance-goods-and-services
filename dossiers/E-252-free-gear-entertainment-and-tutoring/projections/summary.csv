@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,library_inventory_and_fulfillment,False,538200000,1638585000,70,4086225,-3900626,6001350
+base,library_inventory_and_fulfillment,True,538200000,1638585000,70,4086225,-3900626,6001350
+central,library_inventory_and_fulfillment,False,538200000,1638585000,415,25038000,12366074,3949002
+central,library_inventory_and_fulfillment,True,538200000,1638585000,415,25038000,12366074,3949002
+high,library_inventory_and_fulfillment,False,538200000,1638585000,1370,82698525,58394291,3308140
+high,library_inventory_and_fulfillment,True,538200000,1638585000,1370,82698525,56233129,3308140
+base,licensed_session_and_equity_evidence,False,124800000,602160000,16,1726400,-4115592,5636807
+base,licensed_session_and_equity_evidence,True,124800000,602160000,16,1726400,-4115592,5636807
+central,licensed_session_and_equity_evidence,False,124800000,602160000,93,10155600,2967513,3402917
+central,licensed_session_and_equity_evidence,True,124800000,602160000,93,10155600,2967513,3402917
+high,licensed_session_and_equity_evidence,False,124800000,602160000,305,33337200,22367385,2645180
+high,licensed_session_and_equity_evidence,True,124800000,602160000,305,33337200,22192497,2645180

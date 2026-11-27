@@ -310,12 +310,12 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-236](../dossiers/E-236-prolonged-immersive-session/README.md) | prolonged immersive session | B | Design complete |
 | [E-237](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) | private early pregnancy disclosure | B | Design complete |
 | [E-238](../dossiers/E-238-manual-heritage-road-vehicles/README.md) | manual heritage vehicles | C | Design complete |
-| [E-239](../dossiers/E-239-on-location-human-reporting/README.md) | on-location human reporting | C | Scaffolded |
+| [E-239](../dossiers/E-239-on-location-human-reporting/README.md) | on-location human reporting | C | Design complete |
 | [E-240](../dossiers/E-240-ridge-soaring-recreation/README.md) | ridge-soaring recreation | C | Design complete |
 | [E-241](../dossiers/E-241-autonomous-regional-day-trip/README.md) | autonomous regional day trip | C | Design complete |
 | [E-242](../dossiers/E-242-tiered-shower-settings/README.md) | tiered shower settings | C | Design complete |
 | [E-243](../dossiers/E-243-ordinary-adaptive-home-routines/README.md) | ordinary adaptive home routines | C | Design complete |
-| [E-244](../dossiers/E-244-private-guest-entertainment/README.md) | private guest entertainment | B | In progress |
+| [E-244](../dossiers/E-244-private-guest-entertainment/README.md) | private guest entertainment | B | Design complete |
 
 ## Separate resolution events for compound claims
 
@@ -328,9 +328,9 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-249](../dossiers/E-249-universal-in-kind-housing/README.md) | universal in-kind housing | A | Scaffolded |
 | [E-250](../dossiers/E-250-universal-local-air-taxi/README.md) | free local air taxi | A | Scaffolded |
 | [E-251](../dossiers/E-251-free-machine-primary-care/README.md) | free machine primary care | A | Design complete |
-| [E-252](../dossiers/E-252-free-gear-entertainment-and-tutoring/README.md) | free gear, entertainment and tutoring | B | Scaffolded |
+| [E-252](../dossiers/E-252-free-gear-entertainment-and-tutoring/README.md) | free gear, entertainment and tutoring | B | Design complete |
 | [E-253](../dossiers/E-253-share-real-purchasing-power/README.md) | real Share gains | A | Scaffolded |
-| [E-254](../dossiers/E-254-machine-capital-phase-costs/README.md) | later phase capital costs | B | Scaffolded |
+| [E-254](../dossiers/E-254-machine-capital-phase-costs/README.md) | later phase capital costs | B | In progress |
 | [E-255](../dossiers/E-255-balance-safe-robot-dressing/README.md) | balance-safe dressing | B | Design complete |
 | [E-256](../dossiers/E-256-bathroom-mirror-vision/README.md) | bathroom mirror acuity | B | Design complete |
 | [E-257](../dossiers/E-257-bathroom-mirror-hearing/README.md) | bathroom mirror hearing | B | Design complete |
@@ -348,7 +348,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-269](../dossiers/E-269-kitchen-machine-oversized-produce/README.md) | machine preparation of oversized produce | C | Scaffolded |
 | [E-270](../dossiers/E-270-rewilding-viable-populations/README.md) | viable rewilding of formerly absent populations | C | Scaffolded |
 | [E-271](../dossiers/E-271-household-errands-and-appointments/README.md) | fewer household errands and appointments | B | Design complete |
-| [E-272](../dossiers/E-272-automated-physical-skills-instruction/README.md) | automated physical skills instruction | C | Scaffolded |
+| [E-272](../dossiers/E-272-automated-physical-skills-instruction/README.md) | automated physical skills instruction | C | Design complete |
 | [E-273](../dossiers/E-273-selective-home-preference-controls/README.md) | selective home preference controls | C | Design complete |
 
 ## Follow-up claims from the independent recall pass

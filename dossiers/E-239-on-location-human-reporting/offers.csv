@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+assignment_and_provenance_service,dispatch_contracts,1950,4650,107000,38200,22500,3100000,925000,.38,.11,500
+managed_field_capture_and_availability,field_capture_contracts,1530,3100,158000,82500,36000,4200000,1110000,.28,.11,9700
+independent_editorial_evidence,independent_review_contracts,1150,3250,83000,31800,16000,1360000,607000,.35,.10,200

@@ -464,3 +464,9 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-238 heritage road vehicles](../dossiers/E-238-manual-heritage-road-vehicles/README.md) joins E-118 ordinary autonomous transport with a lawful public manual cohort. [E-241 regional day trips](../dossiers/E-241-autonomous-regional-day-trip/README.md) combines the earlier air-taxi and surface dependencies to verify an entire paid leisure itinerary across seasons.
 
 [E-241 regional day trips](../dossiers/E-241-autonomous-regional-day-trip/README.md) separates transport fulfillment and social or leisure participation. [E-244 guest entertainment](../dossiers/E-244-private-guest-entertainment/README.md) follows completed private-setting work in E-273 and applies it to accessible invited participation.
+
+[E-244 private guest entertainment](../dossiers/E-244-private-guest-entertainment/README.md) gives independent deployment and effect tests for a licensed domestic experience. [E-272 automated physical instruction](../dossiers/E-272-automated-physical-skills-instruction/README.md) adds retained learning, transfer and safety evidence. [E-252 linked free gear, media and tutoring](../dossiers/E-252-free-gear-entertainment-and-tutoring/README.md) joins household access, equipment fulfillment and private and useful digital provision on a funded household denominator.
+
+[E-239 field reporting](../dossiers/E-239-on-location-human-reporting/README.md) applies earlier provenance scope and separate evidence and perception tests to human-led video reporting.
+
+[E-254 phased construction costs](../dossiers/E-254-machine-capital-phase-costs/README.md) follows E-099, E-102, E-106 and E-108 with matched installed costs and observed machinery-price attribution. That separation supports interpreting phased investment and later resource affordability without assuming price declines for every good.

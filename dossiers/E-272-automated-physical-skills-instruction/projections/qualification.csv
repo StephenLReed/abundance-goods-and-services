@@ -1,0 +1,4 @@
+case,both_domains_confirmed,with_projected_room,with_repeat_paid,supervised_simulation,served_sports_sites,served_inert_assembly_sites,paid_projected_site_contracts
+base,False,False,False,False,130,80,14
+central,True,False,True,False,460,360,62
+high,True,True,True,True,1770,1450,690

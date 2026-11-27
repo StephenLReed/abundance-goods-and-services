@@ -1,0 +1,4 @@
+case,independently_verified_field_signal,independently_verified_ordered_remote,at_least_15pt_routine_drop,at_least_quarter_routine_automation_displacement,eligible_us_desks,modeled_us_field_signal_desks,modeled_us_remote_priority_desks
+base,False,False,False,False,93,12,22
+central,False,True,False,False,320,55,157
+high,True,False,True,True,764,330,310

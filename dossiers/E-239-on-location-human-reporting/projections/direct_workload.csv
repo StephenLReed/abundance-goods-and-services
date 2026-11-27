@@ -1,0 +1,9 @@
+events,field_events,labor_mode,total_labor_hours,loaded_hourly_rate,estimated_direct_labor
+100,0,staffed,200,58,11600
+100,0,qualified_equipment,200.0,58,11600
+100,35,staffed,305.0,58,17690
+100,35,qualified_equipment,273.5,58,15863
+100,60,staffed,380.0,58,22040
+100,60,qualified_equipment,326.0,58,18908
+100,100,staffed,500,58,29000
+100,100,qualified_equipment,410.0,58,23780

@@ -1,0 +1,4 @@
+case,native_monthly_households,neutral_monthly_households,monthly_guest_opportunities_per_native_home,native_reported_participation_lift,native_cluster_lower,neutral_lift,neutral_cluster_lower,native_privacy,neutral_privacy,included_for_both,appearance_lift,appearance_lower,native_paid_endpoint_equivalents,neutral_paid_endpoint_equivalents,platform_audits
+base,300000,520000,1.15,.04,-.02,.095,.025,0,1,0,.02,-.03,85000,110000,13
+central,4200000,2150000,1.50,.083,.017,.122,.043,1,1,0,.049,-.01,1200000,780000,40
+high,42000000,8200000,1.90,.148,.066,.126,.056,1,1,1,.104,.020,6850000,2400000,122

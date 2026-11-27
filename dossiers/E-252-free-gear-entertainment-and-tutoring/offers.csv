@@ -1,0 +1,3 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+library_inventory_and_fulfillment,library_contracts,9200,20900,58500,24000,12600,2400000,724000,.25,.08,1400
+licensed_session_and_equity_evidence,evidence_contracts,1200,5100,104000,38800,20000,1690000,595000,.28,.12,500

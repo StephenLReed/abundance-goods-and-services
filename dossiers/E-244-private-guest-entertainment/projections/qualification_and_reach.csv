@@ -1,0 +1,4 @@
+case,documented_native_participation,ordered_separate_controller,native_with_included_normal_visit,native_with_appearance_only_effect,native_deployed_monthly_households,separate_deployed_monthly_households,annualized_native_guest_opportunities
+base,False,False,False,False,300000,520000,4140000
+central,False,True,False,False,4200000,2150000,75600000
+high,True,False,True,True,42000000,8200000,957600000

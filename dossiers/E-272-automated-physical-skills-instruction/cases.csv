@@ -1,0 +1,4 @@
+case,verified_candidate_sports_sites,verified_candidate_training_sites,basketball_retention,assembly_retention,assembly_transfer,cues_each_site,safety_upper,projected_understood,repeat_visits,stop_class_observations,benign_observations,sports_contracts,assembly_contracts,projected_contracts
+base,130,80,.31,.20,.11,172,.034,167,19,90,35,100,62,14
+central,460,360,.37,.33,.23,184,.026,174,26,210,65,355,280,62
+high,1770,1450,.52,.46,.32,194,.015,189,39,320,100,1500,1210,690

@@ -1,0 +1,7 @@
+# Dependencies and channels
+
+- [E-164](../E-164-broad-household-expert-tutoring/README.md) supplies instructional and independent learning evidence. [E-272](../E-272-automated-physical-skills-instruction/README.md) adds task-specific experiential modules. Purchase qualified human coverage where affordable until comparable retention and safe scope are observed.
+- [E-244](../E-244-private-guest-entertainment/README.md) supplies separately scoped temporary media participation. Procurement still needs enforceable playback rights, suitable devices and ordinary user timing.
+- [E-037](../E-037-broad-superintelligence/README.md) may accelerate individualized tutoring and purchasing. Confirm lawful publisher access, human learner escalation and independently assessed learning.
+- [E-133](../E-133-household-robot-form/README.md) can extend equipment self-service and sourcing once safe. Use staffed repair, loan, delivery and inventory while validated physical robotics are unavailable. Automate supplier coordination, scheduling, reconciliation and multilingual help early.
+- Library, school and state cooperative coverage, council appropriations, accessibility providers, local transportation and neutral evaluation remain operational dependencies. Inventory, eligibility and audit software also sells to equipment rental, education, parks and rehabilitation programs. Procurement revenues may already be a cost inside the public program.

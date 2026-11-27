@@ -1,0 +1,4 @@
+case,eligible_desks,field_signal_desks,remote_priority_desks,high_field_count,routine_field_count,high_remote_count,routine_remote_count,field_cue_gain,field_lower,explicit_cue_gain,explicit_lower,field_fact_count,remote_fact_count,unresolved_field_error,baseline_routine_field_rate,baseline_matched_and_independent,routine_automated_substitutions,dispatch_contracts,field_capture_contracts,independent_review_contracts
+base,93,12,22,22,17,24,17,.06,-.02,.081,.023,278,260,1,.51,0,7,34,16,6
+central,320,55,157,25,15,29,10,.092,.011,.136,.057,279,271,0,.54,1,9,130,58,29
+high,764,330,310,31,10,26,11,.144,.031,.158,.062,287,281,0,.57,1,17,370,272,100

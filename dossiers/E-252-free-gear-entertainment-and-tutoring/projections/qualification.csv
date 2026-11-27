@@ -1,0 +1,4 @@
+case,total_original_households,linked_households,national_joint_point,national_joint_lower,minimum_division_lower,qualification,universal,qualified_and_room_playback,qualified_and_unified_controller,qualified_and_retained_tutoring
+base,135000000,17077500,0.1265,0.1095,0.04,False,False,False,False,False
+central,135000000,46056000,0.341156,0.324156,0.21,False,False,False,False,False
+high,135000000,118497000,0.877756,0.860756,0.8,True,True,True,True,True

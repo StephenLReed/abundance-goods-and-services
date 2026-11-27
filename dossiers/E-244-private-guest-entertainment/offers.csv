@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+native_host_platform_license,native_paid_endpoint_equivalents,45000000,115000000,3.40,.69,.65,4750000,2470000,.52,.12,0
+neutral_controller_bundle,neutral_paid_endpoint_equivalents,16000000,62000000,5.70,1.72,1.15,2400000,1200000,.48,.17,.18
+independent_privacy_and_accessibility_lab,platform_audits,260,770,64000,23000,15000,935000,610000,.44,.12,1000

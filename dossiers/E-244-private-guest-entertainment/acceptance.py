@@ -57,3 +57,28 @@ class Trial:
                 and self.matched_randomized_with_independent_cluster_adjustment
                 and isfinite(self.difference) and isfinite(self.lower_95_bound)
                 and .10 <= self.difference <= 1 and 0 < self.lower_95_bound <= self.difference)
+
+
+@dataclass(frozen=True)
+class PrivacyAudit:
+    offering: str
+    independent_synthetic_households_tested: bool
+    membership_billing_and_controls_scoped: bool
+    both_directions_history_and_inference_examined: bool
+    linked_apps_shared_screens_and_transitions_examined: bool
+    expiry_revocation_and_no_persistent_link_verified: bool
+    no_unresolved_relevant_exposure: bool
+    included_in_normal_visit_price: bool
+
+    def qualifies(self):
+        return (self.independent_synthetic_households_tested and self.membership_billing_and_controls_scoped
+                and self.both_directions_history_and_inference_examined
+                and self.linked_apps_shared_screens_and_transitions_examined
+                and self.expiry_revocation_and_no_persistent_link_verified
+                and self.no_unresolved_relevant_exposure)
+
+
+def qualifies(sessions, offerings, activities, audits, trial, *, included=False):
+    return (len(audits) == len(offerings) and {a.offering for a in audits} == offerings
+            and all(a.qualifies() and (not included or a.included_in_normal_visit_price) for a in audits)
+            and use_qualifies(sessions, offerings, activities) and trial.qualifies())
