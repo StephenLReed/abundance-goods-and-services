@@ -1,0 +1,5 @@
+case,annual_distinct_venues_audited,annual_continuing_service_residents_observed,training_positions_2036,annual_public_funding,sponsor_and_operator_funding,annual_data_and_admin,capital_preparation,net_field_cost_per_venue,participant_panel_cost_per_resident,cost_per_funded_training_position,robotic_sampling_ready
+base_hybrid,1000,17500,260,4800000,3300000,2090000,3200000,910,58,10700,2045
+central_mixed,3400,55000,1300,10300000,19400000,4750000,6650000,870,67,11400,2035
+depicted_high_venue_contraction,6800,138000,5500,58000000,49000000,8900000,15500000,910,76,13600,2033
+high_unmet_needs,5400,105000,4300,35000000,35500000,9500000,14100000,1060,93,15100,2045

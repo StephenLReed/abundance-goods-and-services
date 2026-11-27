@@ -1,0 +1,5 @@
+case,sharp_lanes_national,all_four_sharp_numeric,four_equivalent_paid_human_losses_numeric,near_all_four_numeric,ordered_metro_numeric,ordered_hybrid_numeric
+base_hybrid,0,False,False,False,False,True
+central_mixed,1,False,False,False,True,True
+depicted_high_venue_contraction,4,True,False,False,False,False
+high_unmet_needs,1,False,False,False,False,False
