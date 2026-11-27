@@ -1,0 +1,9 @@
+# Evidence and transfer
+
+| Primary evidence | Relevance and limits |
+|---|---|
+| HKRITA documents staged sanitization, opening, cleaning, carding, spinning and knitting at dedicated garment-to-garment scale. Its published route includes additional fiber where needed. | Useful recovered material and new clothing are distinct endpoints. This operating precedent supplies no occupied-home 12-hour original material-use denominator. [HKRITA](https://www.hkrita.com/en/garment2garment) · [H&M Foundation](https://hmfoundation.com/project/recycling-garment-to-garment/) |
+| A controlled study of prepared cotton-rich and cotton/polyester garments documented recovered fractions, with pretreatment and downstream separation and drying. | Acquisition, conversion step and usable assessed feedstock carry separate clocks and mass balances. Recovery includes undesignated or recovered material that may still lack sufficient structure. [Primary material study](https://www.mdpi.com/2673-7248/6/3/112) |
+| EPA reports 17 million tons of textiles generated and 2.5 million tons recycled in its dated 2018 US municipal baseline. It includes more textile products than clothing. GAO examines national recovery challenges. | Use the historical figures as scale context. Original accepted unwanted garments, residential use and actual routed value require a new denominator. [EPA material data](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/textiles-material-specific-data) · [GAO report](https://files.gao.gov/reports/GAO-25-107165/index.html) |
+
+An overnight handoff provides no proof that the original textile mass was converted on the property. Separate garment weight, traceable eligible dry textile, accepted inputs, derived usable output and added material. Verify a random sample of actual use before crediting ordinary recovery.
