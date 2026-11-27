@@ -268,12 +268,12 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
 | [E-201](../dossiers/E-201-two-foot-sweet-seedless-banana/README.md) | two-foot sweet seedless banana | B | Design complete |
-| [E-202](../dossiers/E-202-multigrafted-stone-fruit-landscapes/README.md) | multigrafted stone fruit | C | In progress |
+| [E-202](../dossiers/E-202-multigrafted-stone-fruit-landscapes/README.md) | multigrafted stone fruit | C | Design complete |
 | [E-203](../dossiers/E-203-crop-nitrogen-drought-and-blight/README.md) | crop nitrogen, drought and blight | B | Design complete |
-| [E-204](../dossiers/E-204-texas-grown-coffee-and-cacao/README.md) | Texas-grown coffee and cacao | B | Scaffolded |
-| [E-205](../dossiers/E-205-cultivated-meat-and-premium-pasture-beef/README.md) | ordinary cultivated meat and premium pasture beef | A | Scaffolded |
-| [E-206](../dossiers/E-206-heirloom-produce-as-luxury/README.md) | heirloom produce as a premium offering | C | Scaffolded |
-| [E-207](../dossiers/E-207-bioluminescent-garden-wayfinding/README.md) | bioluminescent garden wayfinding | B | Scaffolded |
+| [E-204](../dossiers/E-204-texas-grown-coffee-and-cacao/README.md) | Texas-grown coffee and cacao | B | Design complete |
+| [E-205](../dossiers/E-205-cultivated-meat-and-premium-pasture-beef/README.md) | ordinary cultivated meat and premium pasture beef | A | Design complete |
+| [E-206](../dossiers/E-206-heirloom-produce-as-luxury/README.md) | heirloom produce as a premium offering | C | Design complete |
+| [E-207](../dossiers/E-207-bioluminescent-garden-wayfinding/README.md) | bioluminescent garden wayfinding | B | Design complete |
 | [E-208](../dossiers/E-208-slow-growing-low-mow-turf/README.md) | slow-growing low-mow turf | C | Scaffolded |
 | [E-209](../dossiers/E-209-low-pollen-landscaping-and-seasonal-allergies/README.md) | low-pollen landscapes and seasonal allergy | B | Scaffolded |
 | [E-210](../dossiers/E-210-texas-prairie-species-restoration/README.md) | Texas prairie species restoration | B | Scaffolded |

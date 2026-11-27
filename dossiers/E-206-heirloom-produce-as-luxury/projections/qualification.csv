@@ -1,0 +1,10 @@
+case,crop,recurring_heritage_premium,lower_national_share_2035,lower_national_share_2036,heritage_one_percent,all_crops_premium,all_crops_one_percent,ordered_modern_replacement
+base,tomato,False,0.00067,0.00076,False,False,False,True
+base,true_yam,False,0.00119,0.00134,False,False,False,True
+base,rice,True,0.00031,0.00035,False,False,False,True
+central,tomato,True,0.00207,0.00233,False,False,False,True
+central,true_yam,False,0.00422,0.00475,False,False,False,True
+central,rice,True,0.00082,0.00092,False,False,False,True
+high,tomato,True,0.00557,0.00627,False,True,False,False
+high,true_yam,True,0.01841,0.02071,True,True,False,False
+high,rice,True,0.00283,0.00319,False,True,False,False

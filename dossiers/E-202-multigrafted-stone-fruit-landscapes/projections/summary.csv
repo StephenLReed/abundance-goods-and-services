@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,orchard_installation_and_seasonal_care,False,204850000,651664000,32,1583370,-5339356,7355807
+base,orchard_installation_and_seasonal_care,True,204850000,651664000,32,1583370,-5339356,7355807
+central,orchard_installation_and_seasonal_care,False,204850000,651664000,112,5743030,-2381501,5105358
+central,orchard_installation_and_seasonal_care,True,204850000,651664000,112,5743030,-2381501,5105358
+high,orchard_installation_and_seasonal_care,False,204850000,651664000,427,21897260,10278170,3688526
+high,orchard_installation_and_seasonal_care,True,204850000,651664000,427,21897260,8962117,3688526
+base,independent_nursery_provenance_and_outcomes,False,118104000,379176000,23,1238020,-4168194,5736913
+base,independent_nursery_provenance_and_outcomes,True,118104000,379176000,23,1238020,-4168194,5736913
+central,independent_nursery_provenance_and_outcomes,False,118104000,379176000,68,3846150,-1770362,4139812
+central,independent_nursery_provenance_and_outcomes,True,118104000,379176000,68,3846150,-1770362,4139812
+high,independent_nursery_provenance_and_outcomes,False,118104000,379176000,290,16586360,10209902,2851192
+high,independent_nursery_provenance_and_outcomes,True,118104000,379176000,290,16586360,10066015,2851192

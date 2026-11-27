@@ -1,0 +1,4 @@
+case,cell_dry_share,cell_protein_share,category_sold_kg_2036,market_count,price_ratio,repeat_n,repeat_x,pasture_markets,pasture_at_premium,hybrid_kg,venture_sold_kg,venture_price_kg,venture_cost_kg,venture_investment,pasture_chain_accounts,ingredient_accounts
+base,.54,.57,84000,4,3.2,180,48,25,21,48000,54000,27,25,7900000,48,6
+central,.57,.60,17300000,23,1.48,1000,325,32,25,2700000,1350000,12.60,10.50,48000000,154,36
+high,.64,.70,217000000,35,1.19,2600,950,39,30,36000000,14600000,5.98,4.72,280000000,510,135

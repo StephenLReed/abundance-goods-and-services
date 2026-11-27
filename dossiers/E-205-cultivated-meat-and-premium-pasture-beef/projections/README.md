@@ -1,0 +1,3 @@
+# Reproduction
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` from the dossier directory or pass a different output directory. `qualification.csv` evaluates conditional 2035–2036 category and pasture panels. Holdout volume allowances and modeled metro and buyer cohorts are synthetic. Field use requires a clustered, representative design. `cultivated_cash.csv` gives ten-year paid volume, investment, staffed and downside costs with 12% real discounting and zero terminal value. `capacity_and_retail_price.csv` models the network count and retail-to-plant price. `pasture_unit_economics.csv` gives cut receipts and producer margin. Shared offers span the pasture and hybrid services.

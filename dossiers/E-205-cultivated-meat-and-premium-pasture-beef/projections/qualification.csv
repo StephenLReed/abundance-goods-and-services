@@ -1,0 +1,4 @@
+case,same_species_legal_specialty,lower_share_2035,lower_share_2036,repeat_lower_bound,ordinary,ordinary_parity,ordinary_at_ten_percent,premium_pasture,joint,joint_local_overlap,ordered_hybrid,ordered_genuine_niche
+base,False,4e-06,5e-06,0.2162,False,False,False,True,False,False,False,True
+central,True,0.00083,0.000932,0.30114,False,False,False,True,False,False,True,False
+high,True,0.010407,0.011693,0.35,True,False,False,True,True,True,False,False

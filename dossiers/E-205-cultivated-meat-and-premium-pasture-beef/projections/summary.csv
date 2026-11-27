@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,pasture_trace_and_lot_fulfillment,False,112860000,368334000,48,1698030,-5767742,8034228
+base,pasture_trace_and_lot_fulfillment,True,112860000,368334000,48,1698030,-5767742,8034228
+central,pasture_trace_and_lot_fulfillment,False,112860000,368334000,154,5418990,-3444940,5786940
+central,pasture_trace_and_lot_fulfillment,True,112860000,368334000,154,5418990,-3444940,5786940
+high,pasture_trace_and_lot_fulfillment,False,112860000,368334000,510,18001170,5009782,4477283
+high,pasture_trace_and_lot_fulfillment,True,112860000,368334000,510,18001170,4241138,4477283
+base,verified_hybrid_ingredient_supply_services,False,85120000,372400000,6,752400,-17169364,25279354
+base,verified_hybrid_ingredient_supply_services,True,85120000,372400000,6,752400,-17169364,25279354
+central,verified_hybrid_ingredient_supply_services,False,85120000,372400000,36,5586000,-13960269,18452744
+central,verified_hybrid_ingredient_supply_services,True,85120000,372400000,36,5586000,-13960269,18452744
+high,verified_hybrid_ingredient_supply_services,False,85120000,372400000,135,21622000,-1225158,13122032
+high,verified_hybrid_ingredient_supply_services,True,85120000,372400000,135,21622000,-1908338,13122032

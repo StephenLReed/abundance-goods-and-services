@@ -1,0 +1,4 @@
+case,coffee_verified_food_grade,cacao_verified_food_grade,coffee_repeat,cacao_repeat,both_repeat,both_colocated,coffee_repeat_after_freeze,cacao_repeat_after_freeze,both_repeat_after_qualifying_freeze,both_5000kg_each_year,both_full_cost_positive_at_scale,ordered_sourced_processing
+base,True,True,False,False,False,False,False,False,False,False,False,True
+central,True,True,True,False,False,False,False,False,False,False,False,True
+high,True,True,True,True,True,True,True,False,False,True,False,False

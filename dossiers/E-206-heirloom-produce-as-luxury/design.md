@@ -1,0 +1,10 @@
+# Paid specialty crop channels
+
+| Embodiment | Build, supply and maintain | Distribution and quality hook |
+|---|---|---|
+| Verified heirloom collective | Establish provenance using dated accessions, records and independently confirmed lot identity. Agree volume, quality grades, harvest timing and price floors with farms. Run separate fresh tomato, true yam and milled rice channels. | Restaurant and direct orders provide repeat, realized price and crop acceptance. |
+| Licensed regional distributors | Offer a shared seasonal catalog and intake contract to independent sellers. Reconcile lot identity, benchmark class, receipt, shrink and paid customer records with a third-party sample. | Regional stock and reliable replenishment across multiple unrelated sellers permit matched comparisons. |
+| Modern specialty substitution | Use separately verified newer flavor or storage cultivars with the same commercial performance and price audit. Track where buyers spend premiums on use, flavor, cultivar name or convenience. | Enables quality differentiation when a historic lineage lacks comparable supply or margins. |
+| Shared varietal provenance | Link breeders, seed banks, growers and independent identity labs. Keep rights, evidence, reproduction and release permissions separate for each accession. | Buyers obtain confidence in origin and continuity across many products. |
+
+Start with purchase intent from separate rice and tomato buyers, then bring in verifiable edible Dioscorea true yam only when botanical identity and comparable type have independently passed. Retain producers' customary claims as distinct metadata with corroboration. No family or hometown lineage is assumed for the scene without the creator's specific identification. Each new area earns expansion based on retailer renewal, actual waste and credible match quality. AI handles reconciliation, demand and packing schedules, forecast error and traceability alerts. Staff agronomy, cultivation and independent inspections; audit optional robotics on saleable output, traceability and crop damage for each crop before including labor reductions.

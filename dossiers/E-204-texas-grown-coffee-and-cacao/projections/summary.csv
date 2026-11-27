@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,traceable_roast_and_chocolate_manufacturing,False,28080000,97578000,4,159300,-3800394,5950450
+base,traceable_roast_and_chocolate_manufacturing,True,28080000,97578000,4,159300,-3800394,5950450
+central,traceable_roast_and_chocolate_manufacturing,False,28080000,97578000,18,953100,-3333577,4718443
+central,traceable_roast_and_chocolate_manufacturing,True,28080000,97578000,18,953100,-3333577,4718443
+high,traceable_roast_and_chocolate_manufacturing,False,28080000,97578000,62,3302100,-1611345,3250474
+high,traceable_roast_and_chocolate_manufacturing,True,28080000,97578000,62,3302100,-1776969,3250474
+base,supplier_origin_and_lot_verification,False,47040000,208446000,6,145530,-2622644,4147111
+base,supplier_origin_and_lot_verification,True,47040000,208446000,6,145530,-2622644,4147111
+central,supplier_origin_and_lot_verification,False,47040000,208446000,23,705600,-2194086,3104569
+central,supplier_origin_and_lot_verification,True,47040000,208446000,23,705600,-2194086,3104569
+high,supplier_origin_and_lot_verification,False,47040000,208446000,85,2678340,-608357,2019952
+high,supplier_origin_and_lot_verification,True,47040000,208446000,85,2678340,-673068,2019952

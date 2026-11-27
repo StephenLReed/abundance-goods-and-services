@@ -1,0 +1,4 @@
+case,verified_gardens,marker_improvement,plant_mean_lux,plant_min_lux,plant_vertical_lux,plant_reliability,tree_share,paid_glow_accounts,paid_hybrid_accounts,paid_optics_accounts,paid_plant_only_research_contracts
+base,3,.07,.00004,.00001,.00001,.18,0,220,51,5,0
+central,3,.19,.0007,.00015,.0002,.45,0,1200,390,21,0
+high,5,.28,1.12,.26,.12,.956,.22,7600,2450,90,5

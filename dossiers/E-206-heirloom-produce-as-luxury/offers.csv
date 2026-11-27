@@ -1,0 +1,3 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+provenance_and_net_price_audit,provenance_accounts,2900,7300,26500,9700,9200,1360000,620000,.26,.13,800
+seed_bank_identity_and_maintenance,seed_network_accounts,1400,6600,29700,11000,10400,1540000,610000,.34,.13,740

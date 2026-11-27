@@ -1,0 +1,10 @@
+case,crop,qualifying_same_metros,matched_same_premium_metros,clustered_lower_ratio,national_sold_lb,assumed_class_paid_lb,portfolio_sold_lb,price_per_lb,direct_cost_per_lb,pre_yield_loss,independent_growers,provenance_accounts,seed_network_accounts
+base,tomato,8,7,1.16,2900000,3100000000,71000,3.25,1.99,.20,7,21,12
+base,true_yam,4,3,1.14,220000,133000000,17000,3.20,1.98,.19,3,21,12
+base,rice,10,8,1.27,1600000,3710000000,92000,4.30,2.35,.10,5,21,12
+central,tomato,12,10,1.34,8900000,3100000000,340000,3.42,1.92,.17,21,87,53
+central,true_yam,8,7,1.23,780000,133000000,77000,3.52,2.12,.16,9,87,53
+central,rice,14,11,1.49,4200000,3710000000,245000,4.74,2.37,.09,11,87,53
+high,tomato,24,20,1.39,24000000,3100000000,1210000,3.58,1.81,.14,85,336,245
+high,true_yam,16,13,1.32,3400000,133000000,390000,3.64,2.02,.13,38,336,245
+high,rice,27,23,1.61,14600000,3710000000,1030000,4.60,2.17,.07,54,336,245

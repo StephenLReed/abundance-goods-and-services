@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,provenance_and_net_price_audit,False,76850000,250955000,21,557825,-4795173,7272714
+base,provenance_and_net_price_audit,True,76850000,250955000,21,557825,-4795173,7272714
+central,provenance_and_net_price_audit,False,76850000,250955000,87,2395600,-3417385,4859671
+central,provenance_and_net_price_audit,True,76850000,250955000,87,2395600,-3417385,4859671
+high,provenance_and_net_price_audit,False,76850000,250955000,336,9296200,1833769,3439769
+high,provenance_and_net_price_audit,True,76850000,250955000,336,9296200,1527864,3439769
+base,seed_bank_identity_and_maintenance,False,41580000,217998000,12,389070,-5028800,7636194
+base,seed_bank_identity_and_maintenance,True,41580000,217998000,12,389070,-5028800,7636194
+central,seed_bank_identity_and_maintenance,False,41580000,217998000,53,1725570,-4132370,5639839
+central,seed_bank_identity_and_maintenance,True,41580000,217998000,53,1725570,-4132370,5639839
+high,seed_bank_identity_and_maintenance,False,41580000,217998000,245,7977420,532226,3719507
+high,seed_bank_identity_and_maintenance,True,41580000,217998000,245,7977420,314527,3719507

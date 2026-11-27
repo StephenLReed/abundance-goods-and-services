@@ -1,0 +1,4 @@
+case,coffee_green_kg,cacao_dry_kg,coffee_reference_yield_kg_ha,cacao_reference_yield_kg_ha,coffee_price,cacao_price,coffee_variable_cost,cacao_variable_cost,grower_fixed_per_ha,build_per_ha,year35_local_ratio,freeze_coffee_survival,freeze_cacao_survival,processing_accounts,provenance_accounts,coffee_field_kg,cacao_field_kg
+base,82,18,500,1050,78,125,25,35,49000,270000,.6,.59,.03,4,6,0,0
+central,510,78,550,1280,96,145,21,35,56000,345000,.76,.62,.08,18,23,85,0
+high,6400,5500,850,1700,109,155,19,29,63000,430000,.94,.78,.19,62,85,590,0

@@ -1,0 +1,12 @@
+# Design and verification
+
+| Embodiment | Build, deliver and improve |
+|---|---|
+| Tagged compatible nursery profile | Offer known locally compatible cultivars on a matched stock. Check receipt and first growth under existing nursery programs. Preserve exact parent, lot, scion variety and replacements. Sell all-three viability only if the trees actually arrive and persist. |
+| Regional supported landscape | Work with local qualified growers and landscapers, water and maintenance partners. Retain branch identities, pollinator and growth context, actual ripe dates and ongoing care. Improve verified output and safety from local results. |
+| Compact three-tree alternative | Compare separate small trees within matched age, mature canopy area, accepted landscape footprint and actual annual output. Retain independent planting and cost, ownership and labor records. |
+| Rare cultivar garden and cultural site | Contract archival and educational landscapes as separate services. Transfer traceability and local maintenance methods to ordinary growers and exclude purpose-built demonstration plots from ordinary adoption denominators. |
+
+Verify ≥20 ordinary viable stock sales in each of two independent U.S. channels in 2035–36. Confirm all three named scions at receipt and one initial growing interval. On one mature matching tree verify attachment and harvest of ≥3 ripe peach, plum and apricot fruit on the same living root system in one crop year. Score the long-term test independently. Freeze ≥40 original planted trees at ≥4 independent sites, ≥3 climate regimes and ≥8 per site before known maturity and survival. Require at least half of the original trees at each site to give those three fruits with ≥3 specimens each in both 2035 and 2036. Keep failed and replaced trees in the original record.
+
+Ordinary deployment uses ≥100 original trees at ≥50 ordinary properties in three regions across at least two independent delivery pathways. Require ≥75% of original properties to retain qualifying same-tree fruit in both seasons. For broad reach independently probability-sample ≥500 eligible properties per region and require ≥5% as a joint one-sided design-adjusted lower bound in each region. Prespecify parcel size, residence and public-property strata, climate and irrigable scope before sampling. A ripe shared week needs ≥20% of the original trees in both seasons at each of at least two independent sites. Same day and prepared fruit are separate observations. Resolve through September 2038.
