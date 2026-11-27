@@ -25,13 +25,15 @@ class Case:
     concealed_isolated_scope: bool = False
     self_propelled_success_and_recovery: bool = False
     full_transit_mm: float = 0
+    original_service_clock_met: bool = True
 
     def passes(self, subtype):
         if (not self.original_id or not self.confirmed_occupied_and_pre_outage
                 or not self.execution_day or self.execution_day < self.eligible_at.date()
                 or not self.independently_approved_scope_and_parts or not self.approved_physical_correction
+                or not self.original_service_clock_met
                 or not self.return_to_service_verified or not self.retained_verified
-                or not self.recheck_day or self.recheck_day < self.execution_day+timedelta(days=30)):
+                or not self.recheck_day or self.recheck_day != self.execution_day+timedelta(days=30)):
             return False
         if subtype == "onsite_professional":
             return self.human_physical_takeover and not self.machine_principal_correction
@@ -69,9 +71,12 @@ class Operator:
         ordered = sorted(self.repairs, key=lambda r:(r.eligible_at,r.original_id))
         if not all(0 <= (r.eligible_at.date()-self.start).days < 90 for r in ordered):
             return False
-        first = [r for r in ordered[:30] if r.passes(subtype)]
-        working_blocks = {(r.execution_day-self.start).days//30 for r in first}
-        return len(first) >= 26 and {0,1,2}.issubset(working_blocks)
+        first = ordered[:30]
+        worked = [r for r in first if r.execution_day and r.independently_approved_scope_and_parts
+                  and (r.human_physical_takeover if subtype == "onsite_professional"
+                       else r.machine_principal_correction and not r.human_physical_takeover)]
+        working_blocks = {(r.execution_day-self.start).days//30 for r in worked}
+        return sum(r.passes(subtype) for r in first) >= 26 and {0,1,2}.issubset(working_blocks)
 
 
 def pairs(programs, trade, subtype="trade"):
@@ -84,7 +89,7 @@ def pairs(programs, trade, subtype="trade"):
                  and {r.original_id for r in a.repairs}.isdisjoint(r.original_id for r in b.repairs))
 
 
-def fixture(n, trade="plumbing", accepted=27, guided=True, full_dimension=0, professional=False):
+def fixture(n, trade="plumbing", accepted=27, guided=True, full_dimension=0, professional=False, mains=False):
     start = date(2036,4,1)
     repairs = []
     for i in range(30):
@@ -93,7 +98,7 @@ def fixture(n, trade="plumbing", accepted=27, guided=True, full_dimension=0, pro
         success = i < accepted
         repairs.append(Case(f"fault-{n}-{i}",eligible,True,day if success else None,True,not professional,success,
                             professional,guided,success,day+timedelta(days=30) if success else None,success,
-                            trade=="electrical",full_dimension>0,full_dimension>0,full_dimension))
+                            mains,full_dimension>0,full_dimension>0,full_dimension))
     return Operator(f"program-{n}",f"operator-{n}",trade,start,True,tuple(repairs))
 
 

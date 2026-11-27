@@ -1,0 +1,4 @@
+case,eligible_assets,annual_eligible_rate,machine_share,staff_share,plumbing_1,plumbing_2,appliance_1,appliance_2,electrical_1,electrical_2,autonomous,mains,concealed_1,concealed_2,crawler_mm,professional_1,professional_2
+base,1750000,.015,.13,.55,24,21,25,24,18,16,0,0,11,8,60,28,27
+central,8200000,.025,.29,.53,27,25,28,26,24,20,0,0,24,22,51,29,28
+high,46500000,.032,.62,.27,29,28,30,29,29,27,1,1,29,27,47,29,29

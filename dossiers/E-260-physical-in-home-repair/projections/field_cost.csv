@@ -1,0 +1,5 @@
+service,retained_work_price,part_per_attempt,hardware_per_attempt,staff_per_attempt,logistics_and_recheck_per_attempt,retained_yield,cost_per_original_attempt,cost_per_retained_repair,retained_repair_contribution
+professional_visit,295,55,0,59,39,0.91,153,168.13,126.87
+guided_module,230,55,36,27,24,0.87,142,163.22,66.78
+qualified_autonomous_module,195,55,27,19,19,0.94,120,127.66,67.34
+concealed_lab_transfer,440,95,66,73,83,0.78,317,406.41,33.59

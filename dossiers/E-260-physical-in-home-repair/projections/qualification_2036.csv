@@ -1,0 +1,4 @@
+case,plumbing,appliance,electrical,at_least_one,at_least_two,all_three,autonomous_any,mains,concealed,incumbent,ordered,least_appliance_completed,least_plumbing_completed,least_electrical_completed,original_faults_per_operator
+base,False,False,False,False,False,False,False,False,False,True,professional,24,21,16,30
+central,False,True,False,True,False,False,False,False,False,True,machine,26,25,20,30
+high,True,True,True,True,True,True,True,True,True,True,machine,29,28,27,30

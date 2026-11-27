@@ -1,0 +1,10 @@
+annual_eligible_incidence,retained_job_yield,assets_for_30_eligibles_expectation,assets_for_30_retained_expectation
+0.01,0.5,12167,24334
+0.01,0.6,12167,20278
+0.01,0.85,12167,14314
+0.025,0.5,4867,9734
+0.025,0.6,4867,8112
+0.025,0.85,4867,5726
+0.04,0.5,3042,6084
+0.04,0.6,3042,5070
+0.04,0.85,3042,3579

@@ -1,0 +1,4 @@
+case,calendar_year,us_monitored_eligible_assets,modeled_independently_eligible_faults,retained_machine_physical_repairs,retained_onsite_professional_repairs,monitored_without_verified_retained_physical_repair
+base,2036,1750000,26250,3412,14438,8400
+central,2036,8200000,205000,59450,108650,36900
+high,2036,46500000,1488000,922560,401760,163680

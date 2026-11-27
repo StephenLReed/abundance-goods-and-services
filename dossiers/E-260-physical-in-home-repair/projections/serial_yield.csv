@@ -1,0 +1,4 @@
+case,localization,access_and_parts,physical,safe_return,retention,field_yield,pass_one_operator_independent,pass_both_independent
+constrained,0.93,0.92,0.89,0.97,0.97,0.71648,0.04551,0.00207
+central,0.96,0.96,0.94,0.98,0.99,0.84049,0.46641,0.21753
+high,0.99,0.985,0.98,0.995,0.995,0.94611,0.97905,0.95854
