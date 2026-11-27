@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+records_and_maintenance_membership,service_members,370000,560000,240,82,59,740000,522000,.39,.17,6
+annualized_preservation_and_repair_slot,restoration_slots,14500,21500,6400,3950,450,325000,292000,.19,.45,450
+club_and_route_support,route_partners,340,510,22800,8500,6200,185000,117000,.23,.10,250

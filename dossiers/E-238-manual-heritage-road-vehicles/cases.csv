@@ -1,0 +1,4 @@
+case,overlap_metros,active_50_year_originals,miles_per_original,shared_launch_metro_rides_month,fixture_originals,days_per_original,fixture_1978_pickup,service_members,restoration_slots,route_partners
+base,8,56000,420,240,10,3,0,2600,80,8
+central,28,185000,650,2100,18,4,1,11000,280,28
+high,62,430000,950,7800,35,6,1,26500,710,62

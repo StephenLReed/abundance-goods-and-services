@@ -1,0 +1,4 @@
+case,cleared_sites,active_sites,caprock_authorized,clock_pass,control_interventions,low_dependable_days,high_dependable_days,launches_per_day,site_contracts,coaching_members,active_partnerships
+base,12,0,0,16,0,22,35,7,8,210,0
+central,28,0,0,17,0,38,65,9,19,560,0
+high,60,12,1,18,16,55,92,10,41,1690,12

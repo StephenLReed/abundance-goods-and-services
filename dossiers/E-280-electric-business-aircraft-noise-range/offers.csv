@@ -1,0 +1,4 @@
+offer,us_tam,export_tam,price,export_multiplier,bom,assembly,delivery,support,initial_capex,fixed_opex,market_share,export_ratio,robot_assembly_reduction
+series_aircraft,460,540,41000000,.96,22800000,5700000,2400000,1900000,480000000,38000000,.46,.55,.35
+conventional_quiet_retrofit,1250,1850,842000,.92,246000,128000,70000,68000,11000000,3300000,.44,.42,.21
+fleet_noise_measurement_contract,1350,2350,187000,.88,22000,36000,29000,24000,2400000,1370000,.38,.44,.10

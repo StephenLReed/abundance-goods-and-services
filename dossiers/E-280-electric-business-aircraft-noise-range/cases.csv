@@ -1,0 +1,4 @@
+case,market_qualified_candidate_tails,electric_500_active,electric_1000_active,electric_1500_active,cockpitfree_active,quiet_conventional_active,legs,loaded_500,loaded_1000,loaded_1500,cabin_dba,exterior_LAmax,exterior_SEL,absolute_cap_dba,absolute_independent_observations,crewless
+base,40,0,0,0,0,0,31,5,0,0,58,3.4,3.8,70,19,0
+central,145,0,0,0,0,92,76,24,8,0,54.8,5.2,4.6,68,28,0
+high,235,165,96,0,42,120,107,38,16,3,54.4,5.5,5.3,64.9,34,1

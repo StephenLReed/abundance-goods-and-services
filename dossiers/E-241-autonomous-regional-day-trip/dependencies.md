@@ -1,0 +1,7 @@
+# Dependencies and sequence
+
+- [E-114 route-time](../E-114-air-taxi-route-time-and-default-mode/README.md) and [E-118 ground transport](../E-118-driverless-ground-transport-and-driving-instruction/README.md) supply matched surface availability and travel clocks. Start with road service to acquire customer and destination data.
+- [E-113](../E-113-pilotless-passenger-air-taxi/README.md) supplies onboard tactical architecture and validation. Separately obtain authority and payload evidence beyond that dossier's original distance window. [E-278 propulsion](../E-278-low-noise-air-taxi-propulsion/README.md) and [E-279 turns](../E-279-air-taxi-cabin-loading/README.md) inform neighborhood limits, gear, turnaround and arrival safety.
+- [E-037](../E-037-broad-superintelligence/README.md) can accelerate test planning, telemetry review and independent simulation assessment. Crew, ground staff, maintenance operators, pilots or the authorized accountable automation remain separately scoped.
+- Automate dispatch, request screening, price, manifests, records and service recovery suggestions. After physically validated robots, reduce repeat equipment and turn labor. Conventional vendors in the stress replay supply continuity as needed.
+- A common rail or road transfer, fare and delay system supports park access, intercity transfers, regional health appointments and worker routes. Evaluate separately with relevant scheduling and eligibility contracts.

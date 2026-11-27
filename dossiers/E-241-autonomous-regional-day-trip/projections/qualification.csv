@@ -1,0 +1,4 @@
+case,piloted_route_fixture,automatic_route_fixture,automatic_pad_25,one_way_airborne_typical_minutes,one_way_door_to_trail_minutes,accepted_day_of_share,day_of_itinerary_share
+base,False,False,False,29.0,103.0,0.35,0.762
+central,True,False,False,24.0,79.0,0.644,0.931
+high,True,True,False,22.0,53.0,0.776,0.889

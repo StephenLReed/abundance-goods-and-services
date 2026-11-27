@@ -1,7 +1,7 @@
 """Replay annual paid customer cohorts for digital services and funded delivery."""
 
 import csv
-from math import ceil
+from math import ceil, floor
 from pathlib import Path
 
 
@@ -14,7 +14,7 @@ def write_rows(path, rows):
         writer.writerows(rows)
 
 
-def plan_account_sales(offer, case, target_year, *, active_target=None, robotics_delay=False):
+def plan_account_sales(offer, case, target_year, *, active_target=None, robotics_delay=False, active_target_rounding=ceil):
     """Translate a central ramp or a target-date active account requirement into sales."""
     plan = offer["central_us_new"]
     if active_target is None:
@@ -25,7 +25,7 @@ def plan_account_sales(offer, case, target_year, *, active_target=None, robotics
             for year, n in enumerate(plan[:target_year], 1)
         )
         multiplier = active_target / survivors
-        us_new = [ceil(n * multiplier) for n in plan]
+        us_new = [active_target_rounding(n * multiplier) for n in plan]
     if robotics_delay:
         for year in range(target_year, min(target_year + 3, len(us_new) + 1)):
             retained_demand = 1 - offer["robot_dependent_new_account_fraction"]
@@ -62,8 +62,11 @@ def simulate(term, offer, case, us_new, export_new):
         billable_us, billable_export = ((a + b) / 2 for a, b in ((start_us, active_us), (start_export, active_export)))
         active_account_years = billable_us + billable_export
         revenue = us_fee * billable_us + export_fee * billable_export
+        cost_per_account = offer["annual_account_cost"]
+        if yr >= offer.get("fulfilment_savings_start_year", years + 1):
+            cost_per_account -= offer["robot_cost_saving_per_account"]
         variable_cost = cost_weight * (
-            offer["annual_account_cost"] * active_account_years
+            cost_per_account * active_account_years
             + offer["acquisition_and_onboarding_cost"] * (accepted_us + accepted_export)
         )
         fixed_cost = cost_weight * offer["first_year_fixed_opex"] * (
@@ -95,3 +98,44 @@ def simulate(term, offer, case, us_new, export_new):
             "peak_cash_deficit": round(peak_deficit),
             "npv_including_year_zero": round(npv),
         }
+
+
+def replay_annual_service_offers(offers, cases, output_dir):
+    """Use calibrated 2036 active-contract targets with the standard account cash model."""
+    term = dict(operating_years=10, first_year=2028, working_capital_fraction_of_revenue=.08, discount_rate=.12)
+    ramp = (1, 2, 4, 7, 10, 13, 16, 20, 25, 27)
+    summaries = []
+    annual = []
+    for offer in offers:
+        market = offer | dict(central_us_new=ramp, export_open_year=6,
+                              first_year_fixed_opex=offer["fixed_opex"], fixed_opex_annual_growth=.02,
+                              ongoing_capex_per_active_account=offer["annual_fee"] * .025,
+                              annual_us_fee=offer["annual_fee"], acquisition_and_onboarding_cost=offer["onboarding_cost"],
+                              export_new_fraction_of_us=offer["foreign_ratio"], export_price_fraction=.9)
+        for case in cases:
+            accounts = case[offer["target_column"]]
+            scenario = dict(churn=offer["churn"], price_multiplier=1, cost_multiplier=1)
+            for delay in (False, True):
+                if not 0 <= accounts <= market["us_sam"]:
+                    raise ValueError("The active target must lie within the addressable market.")
+                domestic, foreign = plan_account_sales(market, scenario, 9, active_target=accounts, active_target_rounding=floor)
+                retained = 0
+                for n in domestic[:8]:
+                    retained = min(market["us_sam"], round(retained * (1 - offer["churn"])) + n)
+                domestic[8] = max(0, round(accounts - round(retained * (1 - offer["churn"]))))
+                foreign[8] = round(domestic[8] * offer["foreign_ratio"])
+                market_case = market.copy()
+                if case["case"] == "high" and not delay:
+                    market_case["fulfilment_savings_start_year"] = 8
+                rows = list(simulate(term, market_case, scenario, domestic, foreign))
+                for row in rows:
+                    annual.append(dict(case=case["case"], offer=offer["offer"], robotics_delay=delay, **row))
+                year = rows[8]
+                last = rows[-1]
+                summaries.append(dict(case=case["case"], offer=offer["offer"], robotics_delay=delay,
+                                      us_tam=round(offer["us_sam"] * offer["annual_fee"]),
+                                      global_tam=round((offer["us_sam"] + .9 * offer["export_sam"]) * offer["annual_fee"]),
+                                      us_active_2036=year["us_active_end"], global_receipts_2036=year["revenue_us"] + year["revenue_non_us"],
+                                      npv_2028_37=last["npv_including_year_zero"], peak_cash=last["peak_cash_deficit"]))
+    write_rows(output_dir / "annual.csv", annual)
+    write_rows(output_dir / "summary.csv", summaries)

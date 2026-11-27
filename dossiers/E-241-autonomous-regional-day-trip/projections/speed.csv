@@ -1,0 +1,4 @@
+nominal_km,flown_km,lost_minutes,cruise_ground_speed_kmh
+100,100,0,240.0
+100,105,3,286.4
+100,110,5,330.0

@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+corridor_dispatch_operations,contracts,420,1020,192000,72300,50400,2600000,670000,.45,.11,6100
+trail_transfer_and_ground_coordination,transfer_accounts,700,1410,39000,14100,9200,625000,195000,.33,.20,1250
+insurer_and_operator_evidence,evidence_accounts,520,1800,66500,20500,11500,625000,280000,.29,.15,1300

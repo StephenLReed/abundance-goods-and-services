@@ -1,0 +1,3 @@
+# Projection replay
+
+Run `python model.py` from the dossier, optionally with an output directory. Inputs are [scenario assumptions](../cases.csv), [offer assumptions](../offers.csv) and the E-111 [mission sizing](../../E-111-electric-ducted-fan-business-aircraft/mission.py). The replay emits mission and acoustic sensitivity, acceptance contract fixtures, active fleet cohorts, global market bounds and real 2026 dollar annual cash for 2028–37, including a three-year physical automation delay. Fixtures exercise scoring and convey what evidence would count. Use authentic manifests and third-party matched measurements for any observed qualification.

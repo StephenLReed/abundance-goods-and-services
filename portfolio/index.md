@@ -309,13 +309,13 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-235](../dossiers/E-235-household-acute-stabilization/README.md) | household acute stabilization | B | Design complete |
 | [E-236](../dossiers/E-236-prolonged-immersive-session/README.md) | prolonged immersive session | B | Design complete |
 | [E-237](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) | private early pregnancy disclosure | B | Design complete |
-| [E-238](../dossiers/E-238-manual-heritage-road-vehicles/README.md) | manual heritage vehicles | C | Scaffolded |
+| [E-238](../dossiers/E-238-manual-heritage-road-vehicles/README.md) | manual heritage vehicles | C | Design complete |
 | [E-239](../dossiers/E-239-on-location-human-reporting/README.md) | on-location human reporting | C | Scaffolded |
-| [E-240](../dossiers/E-240-ridge-soaring-recreation/README.md) | ridge-soaring recreation | C | Scaffolded |
-| [E-241](../dossiers/E-241-autonomous-regional-day-trip/README.md) | autonomous regional day trip | C | Scaffolded |
+| [E-240](../dossiers/E-240-ridge-soaring-recreation/README.md) | ridge-soaring recreation | C | Design complete |
+| [E-241](../dossiers/E-241-autonomous-regional-day-trip/README.md) | autonomous regional day trip | C | Design complete |
 | [E-242](../dossiers/E-242-tiered-shower-settings/README.md) | tiered shower settings | C | Design complete |
 | [E-243](../dossiers/E-243-ordinary-adaptive-home-routines/README.md) | ordinary adaptive home routines | C | Design complete |
-| [E-244](../dossiers/E-244-private-guest-entertainment/README.md) | private guest entertainment | B | Scaffolded |
+| [E-244](../dossiers/E-244-private-guest-entertainment/README.md) | private guest entertainment | B | In progress |
 
 ## Separate resolution events for compound claims
 
@@ -361,7 +361,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-277](../dossiers/E-277-fit-chair-power-and-fallback/README.md) | Fit Chair power route and passive fallback | B | Design complete |
 | [E-278](../dossiers/E-278-low-noise-air-taxi-propulsion/README.md) | low-noise air-taxi propulsion | A | Design complete |
 | [E-279](../dossiers/E-279-air-taxi-cabin-loading/README.md) | air-taxi seating, loading and turns | B | Design complete |
-| [E-280](../dossiers/E-280-electric-business-aircraft-noise-range/README.md) | quiet electric business aircraft and loaded range | B | In progress |
+| [E-280](../dossiers/E-280-electric-business-aircraft-noise-range/README.md) | quiet electric business aircraft and loaded range | B | Design complete |
 | [E-281](../dossiers/E-281-canopy-and-mist-exposure/README.md) | canopy and mist exposure | B | Design complete |
 | [E-282](../dossiers/E-282-active-pavement-cooling/README.md) | active pavement cooling | C | Design complete |
 | [E-283](../dossiers/E-283-regional-weather-control-absence/README.md) | absence of routine regional weather control | C | Design complete |

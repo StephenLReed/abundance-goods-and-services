@@ -1,0 +1,4 @@
+case,autonomous_corridors,piloted_corridors,surface_corridors,days_year,daily_bookings,cabin_seats,load_factor,round_trip_party_fare,origin_surface_mins,destination_surface_mins,waiting_handling_mins,base_airborne_mins,late_airborne_mins,pad_increment_min,eligible_day_of_season,accepted_day_of_season,valid_itinerary_season,auto_authorized,contracts,transfer_accounts,evidence_accounts
+base,0,1,24,138,4,4,.40,780,17,24,33,29,36,8,60,21,16,0,1,10,3
+central,0,9,75,205,11,5,.60,659,12,18,25,24,30,7,45,29,27,0,9,36,15
+high,32,20,135,260,21,5,.77,515,8,10,13,22,28,5,58,45,40,1,43,97,42

@@ -1,0 +1,4 @@
+case,cabin_loaded_500,combined_500,combined_1000,combined_1500,absolute_cap,cockpit_free,ordered_conventional
+base,False,False,False,False,False,False,False
+central,True,False,False,False,False,False,True
+high,True,True,True,False,True,True,False

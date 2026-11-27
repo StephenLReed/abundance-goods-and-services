@@ -1,0 +1,4 @@
+case,conventional_fixture,active_fixture,same_caprock_active,cleared_sites,active_sites_after_proof,clear_window_departures_low,clear_window_departures_high
+base,True,False,False,12,0,1848,2940
+central,True,False,False,28,0,9576,16380
+high,True,True,True,60,12,33000,55200

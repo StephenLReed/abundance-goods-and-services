@@ -1,0 +1,4 @@
+case,ordinary_public_coexistence,repeated_1978_pickup,modeled_coexistence_metros,modeled_active_original_us_vehicles,heritage_miles,heritage_pct_fhwa_2024_light_duty_miles,launch_metro_annual_completed_paid_rides
+base,True,False,8,56000,23520000,0.000804,2880
+central,True,True,28,185000,120250000,0.004112,25200
+high,True,True,62,430000,408500000,0.01397,93600

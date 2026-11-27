@@ -1,0 +1,4 @@
+updraft_metres_sec,glider_sink_metres_sec,ten_minute_height_change_m,ten_minute_0_1_mps_bias_m
+0.4,0.75,-210,60
+0.75,0.75,0,60
+1.1,0.75,210,60
