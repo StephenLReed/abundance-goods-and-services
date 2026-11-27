@@ -1,0 +1,6 @@
+no_false_start_original_negative_windows,one_sided95_upper_bound,count_allowed_at_1pct
+100,0.029513,1
+200,0.014867,2
+299,0.009969,2
+600,0.00498,6
+1200,0.002493,12

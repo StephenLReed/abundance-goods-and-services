@@ -1,0 +1,3 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+maintenance_without_refill_lockin,2028,4800000,17700000,39,.84,15,8,950000,1,1880000,.42,4,.08,2100|3500|5700|9000|13600|19600|27600|37800|50600|66300,3700|6200|10200|16200|24400|35100|49000|67000|90000|119000,7400|11900|19800|31800|48700|72200|103000|144000|202000|279000
+commercial_accessibility_and_assurance,2028,7100,26400,18500,.82,8900,3400,1150000,1100,2200000,.36,4,.044,6|10|16|24|35|50|68|89|118|152,10|18|29|44|64|88|117|154|204|264,17|28|46|72|107|153|211|287|379|501

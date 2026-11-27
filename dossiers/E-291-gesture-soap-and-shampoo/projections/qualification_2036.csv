@@ -1,0 +1,4 @@
+case,dual_pair,hybrid_pair,ordered,minimum_original_positive,minimum_correct,original_negatives_each,highest_false_starts
+base,False,True,hybrid,200,173,600,9
+central,False,True,hybrid,200,189,600,7
+high,True,True,dual,200,195,600,5
