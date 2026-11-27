@@ -1,0 +1,4 @@
+case,eligible_multiple_deficits,authorized_access,accepts_given_access,sustained_initial_success,offer_activated,high_service_target,queue_fraction,local_hits,joint_hits,quartile_hits,control_hits
+base,4600000,.00014,.50,.48,0,0,.23,96,34,12,50
+central,8200000,.00027,.55,.55,0,0,.30,130,56,25,61
+high,11500000,.00029,.62,.62,1,1900,.35,150,126,108,49

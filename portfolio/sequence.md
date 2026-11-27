@@ -440,3 +440,5 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-228 corrective eyewear](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) qualifies selected sensory interventions independently of national adoption. [E-192 jet-lag patch and circadian shift](../dossiers/E-192-jet-lag-patch-and-circadian-shift/README.md) follows with a timed traveler cohort and a distinct biological outcome.
 
 [E-192 jet-lag patch](../dossiers/E-192-jet-lag-patch-and-circadian-shift/README.md) adds product-specific phase evidence, observed travel recovery and paid use. [E-229 young-adult function after reversal](../dossiers/E-229-young-adult-function-after-reversal/README.md) follows E-080 with separate measures of actual multisystem function and durable clinical benefit.
+
+[E-229 young-adult function](../dossiers/E-229-young-adult-function-after-reversal/README.md) separately evaluates matched recovery, genuine durability and actual funded access. [E-289 accelerated bone and tendon repair](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) follows with independent injury-specific recovery and safety comparisons.

@@ -1,0 +1,4 @@
+case,replicated_three_system,independent_three_year_e080,delivery_and_three_system,young_quartile_three_years,mechanism_specifically_verified,local_recovery_replication,ordered_local,main_effect_lower,young_quartile_effect_lower
+base,False,False,False,False,False,True,True,-0.0646864936757918,-0.09472301204156194
+central,False,False,False,False,False,True,True,-0.016494518783980186,-0.09702067325455305
+high,True,True,True,True,False,True,False,0.4171929031809949,0.3936280544955738

@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` here. [Cases](../cases.csv), [offers](../offers.csv) and [qualification](qualification.csv) separate same-person cohorts, younger-quartile durability and delivery. [Adoption](adoption.csv), [payer and clinical funding](delivery_funding.csv) and [trial resource sensitivity](trial_resource.csv) quantify course flows, alternative costs and different observed joint contrasts. [Approved forecasts](approved_forecast.csv) reproduce the report. [TAM](market.csv), [annual economics](commercial_cash.csv), [2036](commercial_2036.csv) and [ten-year results](commercial_year_10.csv) are projections in 2026 dollars for overlapping offers.
