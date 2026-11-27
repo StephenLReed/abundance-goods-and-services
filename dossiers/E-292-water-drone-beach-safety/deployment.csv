@@ -1,0 +1,7 @@
+case,opening,prep,sites,independent_operators,paid_hours_per_site,per_site_readiness,fee_per_actual_paid_hour,hourly_supervised_cost,equipment_and_maintenance_per_site,installation_cash,overhead,qualified_robotics_year,safe_launch_fraction,expected_capped_baseline_ack,expected_capped_drone_ack,expected_lower_gain_seconds,planned_pairs_per_operator_period,qualified_parent_scope,aid_extension_cost_per_site
+base_fixed_and_supervised_sample,2029,2200000,12,3,760,59000,54,81,29300,83000,1280000,2045,.73,82,71,-4,40,0,0
+central_supervised_drone_handoff,2029,5900000,46,7,1060,81100,62,70,41400,120000,2340000,2035,.83,87,69,4,65,1,0
+depicted_high_continuous_coverage,2029,11100000,78,11,1450,96200,68,58,45300,148000,3650000,2033,.92,90,57,16,110,1,0
+high_with_qualified_ground_aid_extension,2029,13900000,78,11,1420,104200,74,65,46900,163000,4070000,2033,.90,90,56,16,110,1,17300
+high_slow_physical_automation,2029,12300000,78,11,1380,96200,68,83,55800,168000,4060000,2045,.91,90,57,16,110,1,0
+high_weather_and_false_alert_load,2029,11300000,78,11,1160,96200,68,77,51600,154000,3970000,2035,.70,90,74,0,110,1,0

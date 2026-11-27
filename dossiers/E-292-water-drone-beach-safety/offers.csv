@@ -1,0 +1,3 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+supervised_outdoor_dispatch_and_acknowledgment,2028,680,1250,112000,.80,47400,11000,2870000,4400,3520000,.36,4,.07,3|5|8|11|15|21|27|35|44|54,5|8|13|18|26|35|46|60|75|92,8|13|20|28|40|55|73|92|117|142
+independent_safety_drill_and_field_evidence,2028,530,940,97000,.79,39700,8400,2300000,3800,3020000,.37,4,.04,2|4|6|8|12|16|23|30|39|48,4|7|11|16|23|31|42|53|69|83,6|10|15|22|31|44|59|75|93|112

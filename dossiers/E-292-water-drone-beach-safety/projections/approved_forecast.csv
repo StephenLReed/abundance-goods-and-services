@@ -1,0 +1,4 @@
+approved_case,e193_patrol,qualified_handoff,qualified_handoff_and_earlier_aid,qualified_independent_detection,ordered_lifeguard_and_fixed_view
+low,0.5618,0.123596,0.01977536,0.0705,0.77123552
+central,0.8344,0.383824,0.14201488,0.303856,0.54223488
+high,0.9701,0.756678,0.49940748,0.646662,0.21412336
