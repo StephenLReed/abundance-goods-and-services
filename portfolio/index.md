@@ -380,7 +380,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-296](../dossiers/E-296-machine-freight-labor-reallocation/README.md) | machine freight labor reallocation | B | Scaffolded |
 | [E-297](../dossiers/E-297-degraded-local-warning-and-referral/README.md) | degraded local warning and referral | B | Scaffolded |
 | [E-298](../dossiers/E-298-rare-disease-research-incentives/README.md) | rare disease research funding and compute | B | Design complete |
-| [E-299](../dossiers/E-299-free-care-and-human-waits/README.md) | free routine care and human queues | B | Scaffolded |
+| [E-299](../dossiers/E-299-free-care-and-human-waits/README.md) | free routine care and human queues | B | Design complete |
 
 ## R2 additions from bible v0.222 and creator steering
 
