@@ -1,0 +1,5 @@
+case,image_q2,image_q4,touch_q2,touch_q4,joint_q2,joint_q4,depth_q2,depth_q4,depth_joint_q2,depth_joint_q4,min_provider_homes,providers,original_joint_first,max_video_p95,max_cue_p95,min_alignment,min_room_viewing,min_cue_cell,synchronized_share,unauthorized_activation,stable_multiview,multi_view_share,communication_gain,comm_gain_lower,occupied_us_homes,representative
+base_shared_screen_and_removable,182000,253000,41000,64000,870,1540,1700,2300,0,0,9700,5,.878,204,237,.916,.912,.903,.921,0,0,.824,.034,-.02,141000000,0
+central_shared_planar_and_furniture,563000,741000,295000,423000,149000,226000,45000,64000,440,670,28000,9,.921,228,238,.947,.929,.923,.961,0,1,.909,.072,.018,143000000,0
+depicted_high_shared_rooms_and_contact,3170000,3980000,2550000,3280000,1690000,2180000,882000,1160000,477000,610000,161000,19,.968,188,194,.976,.968,.959,.986,0,1,.956,.143,.079,146000000,1
+high_room_network_or_revocation_stress,1850000,2310000,1120000,1500000,888000,1010000,310000,486000,218000,311000,87000,13,.890,269,261,.941,.921,.923,.922,1,1,.875,.118,.050,146000000,0

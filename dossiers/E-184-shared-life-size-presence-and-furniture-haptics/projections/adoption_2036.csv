@@ -1,0 +1,5 @@
+case,calendar_year,paid_image_candidates_q4,paid_touch_candidates_q4,paid_joint_candidates_q4,paid_joint_depth_candidates_q4,image,touch,joint,depth,joint_depth,verified_cue_benefit,reach
+base_shared_screen_and_removable,2036,253000,64000,1540,0,True,False,False,False,False,False,False
+central_shared_planar_and_furniture,2036,741000,423000,226000,670,True,True,True,True,False,False,False
+depicted_high_shared_rooms_and_contact,2036,3980000,3280000,2180000,610000,True,True,True,True,True,True,True
+high_room_network_or_revocation_stress,2036,2310000,1500000,1010000,311000,False,False,False,False,False,False,False
