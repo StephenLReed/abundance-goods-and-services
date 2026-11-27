@@ -1,0 +1,4 @@
+single_endpoint_effect_sd,proposed_site_design_count,evaluable_per_arm_floor,planned_per_arm_with_loss,total_original_two_trials,clinical_field_budget,planning_and_preflight_lab_budget,manufacturing_qc_and_process_budget,independent_review_and_submission_budget,total_eastbound_validation_budget,separate_westbound_budget_if_same_scope
+0.35,9,172,221,884,5039480,4800000,6700000,4200000,20739480,11339480
+0.5,6,85,102,408,2639760,4800000,6700000,4200000,18339760,8939760
+0.62,5,70,80,320,2120400,4800000,6700000,4200000,17820400,8420400

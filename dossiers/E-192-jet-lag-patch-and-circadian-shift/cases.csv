@@ -1,0 +1,4 @@
+case,qualifying_eastbound_trips,predeparture_channel_access,chooses_patch_if_authorized,verified_use,qualified_target_high,phase_a,phase_b,reported_a,reported_b,daytime_a,daytime_b,authorized,paid_pass_a,paid_pass_b,westbound_pass,individual_adjustment_verified,q2_share_lower,q4_share_lower
+base,17500000,.11,.06,.67,0,.91,.74,.30,.28,.19,.14,0,164,170,0,0,.0007,.0006
+central,21000000,.24,.14,.74,0,1.18,1.12,.55,.45,.37,.25,0,183,185,0,0,.0037,.004
+high,28500000,.68,.43,.82,6500000,1.64,1.46,.70,.66,.51,.43,1,193,188,1,0,.036,.042

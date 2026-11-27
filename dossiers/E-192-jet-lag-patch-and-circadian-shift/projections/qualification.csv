@@ -1,0 +1,4 @@
+case,replicated_phase,replicated_eastbound,paid_patch,both_directions,individualized,verified_reach,alternative_paid_timing_light,alternative_paid_oral,preferred
+base,False,False,False,False,False,False,True,False,timing_light
+central,True,False,False,False,False,False,True,False,timing_light
+high,True,True,True,True,False,True,True,False,patch

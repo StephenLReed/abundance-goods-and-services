@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` here. [Cases](../cases.csv) and [offers](../offers.csv) are planning assumptions. [Qualification](qualification.csv) independently tests synthetic trials and original paid delivery. [Adoption](adoption.csv) distinguishes interest given hypothetical access from scoped qualified use. [Trial cost](trial_cost.csv) shows a starting single-endpoint power and resource illustration. [Approved forecast](approved_forecast.csv) preserves report probabilities. [TAM](market.csv), [annual vendor cash](commercial_cash.csv), [2036](commercial_2036.csv) and [ten-year economics](commercial_year_10.csv) model distinct revenue and costs in constant 2026 dollars.
