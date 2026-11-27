@@ -1,0 +1,4 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+integrated_signal_site,2028,5800,17100,92000,.80,41800,19400,1800000,4200,2800000,.41,4,.22,3|6|10|15|21|29|38|50|65|82,7|12|20|29|43|58|76|98|127|167,13|24|40|62|90|122|165|213|275|350
+separate_robot_and_area_cues,2028,11900,32000,54500,.81,23500,7900,1350000,1700,1900000,.42,4,.13,9|17|29|44|64|86|113|145|181|224,17|32|54|82|116|155|200|255|316|388,31|58|94|143|203|270|347|447|568|707
+independent_accessibility_acceptance,2029,3500,10200,76000,.83,38900,9700,1300000,1250,1600000,.39,4,.08,3|6|10|15|23|32|43|55|70|89,6|12|20|31|45|62|82|105|135|174,12|22|35|54|78|111|149|196|253|321

@@ -1,0 +1,4 @@
+case,integrated,app_free,exact_mapping,wearable,separate_presentation,ordered_separate,weaker_core_first_decisions,original_decisions_per_site,robot_timely_minimum,area_timely_minimum,original_transitions_per_family
+base,False,False,False,False,True,True,127,144,29,28,30
+central,False,False,False,False,True,True,133,144,30,28,30
+high,True,True,True,True,True,False,138,144,30,29,30

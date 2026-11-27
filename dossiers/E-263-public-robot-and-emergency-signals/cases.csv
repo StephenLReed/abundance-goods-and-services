@@ -1,0 +1,4 @@
+case,linked_sites,separate_sites,app_free_sites,exact_sites,robot_1,area_1,robot_2,area_2,robot_render,area_render_1,area_render_2,receiver_free,exact,wearable,matched_robot,matched_area
+base,290,1100,25,0,65,64,64,63,29,29,28,60,0,0,66,66
+central,850,2800,145,0,68,67,67,66,30,29,28,64,0,0,67,67
+high,3100,5500,1700,75,71,69,69,69,30,29,29,67,1,1,69,68
