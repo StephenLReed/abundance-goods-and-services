@@ -308,7 +308,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-234](../dossiers/E-234-interim-corporate-control-and-key-custody/README.md) | interim corporate authority | B | Scaffolded |
 | [E-235](../dossiers/E-235-household-acute-stabilization/README.md) | household acute stabilization | B | Design complete |
 | [E-236](../dossiers/E-236-prolonged-immersive-session/README.md) | prolonged immersive session | B | Design complete |
-| [E-237](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) | private early pregnancy disclosure | B | Scaffolded |
+| [E-237](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) | private early pregnancy disclosure | B | In progress |
 | [E-238](../dossiers/E-238-manual-heritage-road-vehicles/README.md) | manual heritage vehicles | C | Scaffolded |
 | [E-239](../dossiers/E-239-on-location-human-reporting/README.md) | on-location human reporting | C | Scaffolded |
 | [E-240](../dossiers/E-240-ridge-soaring-recreation/README.md) | ridge-soaring recreation | C | Scaffolded |
