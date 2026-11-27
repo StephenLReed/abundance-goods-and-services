@@ -1,0 +1,9 @@
+case,year,quarter,active_paid_seats,eligible_repeat_named_seats,eligible_named_active_authority_seats,organizations,recognized_commitments_planning,first_usable_brief_rate,observer_numeric,active_numeric,formal_numeric,total_human_time_numeric,rare_and_short_numeric
+base_host_recaps,2036,2,1806000,577920,26006,33,7,0.891,False,False,False,False,False
+base_host_recaps,2036,4,2100000,672000,30240,38,8,0.891,False,False,False,False,False
+central_disclosed_observer,2036,2,6916000,3665480,513167,232,14,0.933,True,True,False,False,False
+central_disclosed_observer,2036,4,7600000,4028000,563920,255,15,0.933,True,True,False,False,False
+depicted_high,2036,2,16732000,12381680,6438474,1156,75,0.973,True,True,True,True,True
+depicted_high,2036,4,17800000,13172000,6849440,1230,80,0.973,True,True,True,True,True
+high_policy_and_rework,2036,2,10527000,5895120,1886438,531,36,0.908,False,False,False,False,False
+high_policy_and_rework,2036,4,12100000,6776000,2168320,610,41,0.908,False,False,False,False,False

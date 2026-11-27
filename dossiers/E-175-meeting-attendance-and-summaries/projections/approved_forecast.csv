@@ -1,0 +1,4 @@
+case,software_available,reliable_absent_user,active_input,formal_commitment,total_human_work_reduction,rare_short,ordered_host,ordered_human
+restricted,0.78,0.24898,0.05477,0.00603,0.05477,0.01369,0.57078,0.1496
+central,0.96,0.6528,0.31987,0.06078,0.30029,0.12012,0.31942,0.02528
+fast_transfer,0.995,0.90724,0.6895,0.28959,0.63507,0.36199,0.08998,0.00267
