@@ -1,0 +1,4 @@
+case,annual_heart,annual_cancer,annual_injury,annual_stroke,annual_other,high_covered_target,eligible_program_people,contract_access,accept,actual_continuity,direct_cash_per_active,capex_at_scale
+base,.007,.010,.007,.004,.001,0,47000000,.31,.47,.72,405,340000000
+central,.017,.015,.019,.012,.008,0,67000000,.54,.65,.80,355,890000000
+high,.153,.026,.081,.069,.020,37000000,85000000,.72,.73,.87,302,2400000000

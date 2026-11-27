@@ -444,3 +444,5 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-229 young-adult function](../dossiers/E-229-young-adult-function-after-reversal/README.md) separately evaluates matched recovery, genuine durability and actual funded access. [E-289 accelerated bone and tendon repair](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) follows with independent injury-specific recovery and safety comparisons.
 
 [E-289 accelerated repair](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) provides separate clinical, functional, causal and National uptake records for injuries. [E-288 major causes of death](../dossiers/E-288-major-causes-of-death/README.md) closes the clinical population comparison at the broader mortality scale.
+
+[E-288 major mortality causes](../dossiers/E-288-major-causes-of-death/README.md) separates service uptake from population-level reductions and funding. [E-277 Fit Chair local power and fallback](../dossiers/E-277-fit-chair-power-and-fallback/README.md) follows the prior furniture interfaces to establish available support and power continuity before health-focused extensions.

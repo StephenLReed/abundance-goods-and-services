@@ -1,0 +1,4 @@
+case,scenario,valid,heart,cancer,injury,stroke,all_cause,qualifying_cause_count,all_cause_gate,two_and_all_cause,main,ordered_moderate,ordered_concentrated
+base,case,True,146.9285867625923,124.62728651033567,53.1277592422761,36.97810563441574,696.8630961243841,0,False,False,False,False,False
+central,case,True,130.12801775687558,117.28230340203953,45.91725349354311,33.56780724959564,634.9753243811348,0,False,False,False,True,False
+high,case,True,21.867984590375993,102.50156055839199,20.994290313886857,16.462861896447595,428.0554279451982,3,True,True,True,False,False
