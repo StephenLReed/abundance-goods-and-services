@@ -1,0 +1,4 @@
+case,eye,hearing,dental,joint,reach,same_households,fixtures,therapies,ordered_clinician,ordered_attended,core_among_core_or_clinician,dependence_lower,dependence_upper
+constrained,0.5709,0.7998,0.4444,0.23101,0.03234,0.00647,0.0104,0.01848,0.59212,0.14857,0.28065,0.0365,0.4444
+central,0.801,0.918,0.723,0.54882,0.17013,0.04665,0.07135,0.12623,0.39253,0.05396,0.58302,0.477,0.723
+fast_transfer,0.9425,0.9855,0.911,0.85024,0.49314,0.20406,0.28908,0.37411,0.14078,0.00863,0.85795,0.839,0.911

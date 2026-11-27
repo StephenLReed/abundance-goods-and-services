@@ -1,0 +1,6 @@
+case,eye_q2,eye_q4,hearing_q2,hearing_q4,dental_q2,dental_q4,eye_scope,hearing_scope,dental_scope,pop_eye,pop_hearing,pop_dental,occupied_us_homes,qualifying_annual_shared_homes,minimum_fitted_domain_quarter,minimum_treated_domain_quarter,verified_matched_fixtures,independent_therapy_all_domains
+base_hearing_and_eye,22000,32000,79000,98000,9100,14000,1,1,1,4800000,10200000,7800000,139000000,18000,0,0,0,0
+central_narrow_home_episodes,140000,182000,385000,492000,83000,119000,1,1,1,4800000,10200000,7800000,139000000,83100,3900,3200,0,0
+depicted_high_household_fixtures,1520000,1840000,2090000,2380000,1390000,1620000,1,1,1,4800000,10200000,7800000,139000000,1520000,27700,7600,1,0
+high_independently_qualified_therapies,1660000,2010000,2280000,2630000,1520000,1870000,1,1,1,4800000,10200000,7800000,139000000,1670000,34400,13100,1,1
+high_referral_and_validation_stress,828000,1003000,1070000,1280000,793000,970000,1,1,0,4800000,10200000,7800000,139000000,812000,15900,4300,0,0
