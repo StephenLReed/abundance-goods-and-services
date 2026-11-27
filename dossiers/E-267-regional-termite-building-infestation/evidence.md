@@ -1,0 +1,5 @@
+# Evidence and forecast
+
+- A French Quarter historical program measured area control of Formosan termites under documented coordinated funding. Its later alate program measures activity distinct from whole-building infestation. [LSU program record](https://www.lsuagcenter.com/portals/communications/publications/agmag/archive/2010/fall/managementoftheinvasiveformosansubterraneantermite-intheneworleansfrenchquarter), [long follow-up](https://doi.org/10.1093/jee/toae297)
+- Texas structural inspection materials and Texas species surveys support varied physical access and independently identifiable active organism reporting. [Texas inspection form](https://texasagriculture.gov/Portals/0/forms/PEST/Structural/T5_WDI_report.pdf), [Texas survey](https://urbanentomology.tamu.edu/wp-content/uploads/sites/19/2013/12/viewpdf_144.pdf)
+- The approved forecasts are 47.33% for regional structural rarity, 24.67% for rarity across all material high-risk strata too, and 5.71% for structural and wild change together. [Approved dossier](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-267-regional-termite-building-infestation.md)

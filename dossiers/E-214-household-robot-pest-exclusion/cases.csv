@@ -1,0 +1,4 @@
+case,homes_in_trials,metros,episodes_per_taxon,bounded_detection,bounded_precision,cap_false_alerts,availability,robot_exclusion,incursion_fall,robot_physical_success,humane_completion,harm_upper,recurrence_upper,both_years_qualified_homes,no_handoff_homes,typical_qualifying_lower,eligible_pest_household_share,domestic_robot_households,nonlethal_selection_share,monitoring_accounts,service_accounts,protected_accounts,protected_audited_both_years,protected_evidence_scope_verified
+base,175,3,132,.901,.81,.91,.93,.81,.55,.63,.68,.036,.17,420,0,.03,.23,320000,.06,2100,420,5800,4300,0
+central,720,5,311,.938,.87,.72,.96,.926,.725,.869,.871,.016,.12,6500,100,.19,.27,1050000,.06,28700,6500,42000,14000,1
+high,2050,9,713,.969,.93,.49,.985,.966,.81,.946,.936,.0076,.078,18400,13300,.57,.30,100300000,.06,326000,18400,460000,39200,1

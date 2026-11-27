@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,cross_pest_public_accountability,False,115290000,357399000,5,722850,-5835787,8904274
+base,cross_pest_public_accountability,True,115290000,357399000,5,722850,-5835787,8904274
+central,cross_pest_public_accountability,False,115290000,357399000,19,3486150,-4291627,6223123
+central,cross_pest_public_accountability,True,115290000,357399000,19,3486150,-4291627,6223123
+high,cross_pest_public_accountability,False,115290000,357399000,57,10952550,945503,4484894
+high,cross_pest_public_accountability,True,115290000,357399000,57,10952550,620494,4484894
+base,independently_verified_protected_properties,False,90472000,318650800,53,293771,-6591753,10218337
+base,independently_verified_protected_properties,True,90472000,318650800,53,293771,-6591753,10218337
+central,independently_verified_protected_properties,False,90472000,318650800,390,2211304,-5607280,7744658
+central,independently_verified_protected_properties,True,90472000,318650800,390,2211304,-5607280,7744658
+high,independently_verified_protected_properties,False,90472000,318650800,1600,9100852,-1417774,5472723
+high,independently_verified_protected_properties,True,90472000,318650800,1600,9100852,-2070719,5472723

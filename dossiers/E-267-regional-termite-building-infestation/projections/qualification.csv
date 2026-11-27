@@ -1,0 +1,4 @@
+case,whole_structure_active_rarity,all_material_risk_strata,three_year_regional_rarity,biological_wild_extent,ordered_protected_building_service,observed_whole_building_frame
+base,False,False,False,False,True,46000
+central,True,False,False,False,False,51500
+high,True,True,True,False,False,68600

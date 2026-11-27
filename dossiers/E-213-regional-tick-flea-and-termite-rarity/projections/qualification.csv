@@ -1,0 +1,4 @@
+case,tick_human_and_pet,both_flea_windows,termites,joint_same_area_both_years,joint_three_years,joint_wild_90,ordered_protected_services
+base,False,False,False,False,False,False,False
+central,False,True,True,False,False,False,True
+high,True,True,True,True,True,False,False

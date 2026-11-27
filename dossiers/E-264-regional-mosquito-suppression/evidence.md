@@ -1,0 +1,5 @@
+# Evidence and forecast
+
+- CDC's integrated management framework covers independent monitoring and source reduction, local involvement, operation and evaluation. Harris County's surveillance establishes a real multi-season service context. [CDC toolkit](https://www.cdc.gov/mosquitoes/php/toolkit/integrated-mosquito-management-1.html), [Harris County](https://publichealth.harriscountytx.gov/About/Divisions/Mosquito-Vector-Control-Division/Surveillance)
+- The Fresno study measured a 95.5% peak adult female *Aedes aegypti* point reduction in 2.93 km², with uncertainty spanning the 95% threshold. It supports bounded species-specific evidence. [Crawford et al.](https://pubmed.ncbi.nlm.nih.gov/32265562/)
+- The approved forecast gives 27.6% broad 90%, 15.69% broad 95% and 13.86% broad 90% plus low observed contacts. The high fixture conditions on performance, funding and full-area monitoring. [Approved dossier](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-264-regional-mosquito-suppression.md)

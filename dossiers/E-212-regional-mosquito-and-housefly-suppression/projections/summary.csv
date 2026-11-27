@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,independent_multitaxon_area_service_evaluation,False,88160000,436856000,4,684400,-7361114,11288727
+base,independent_multitaxon_area_service_evaluation,True,88160000,436856000,4,684400,-7361114,11288727
+central,independent_multitaxon_area_service_evaluation,False,88160000,436856000,15,3619200,-5747332,8111968
+central,independent_multitaxon_area_service_evaluation,True,88160000,436856000,15,3619200,-5747332,8111968
+high,independent_multitaxon_area_service_evaluation,False,88160000,436856000,31,7284800,-3343744,6805519
+high,independent_multitaxon_area_service_evaluation,True,88160000,436856000,31,7284800,-3618320,6805519
+base,managed_protected_social_venues,False,109340000,402002000,26,381980,-5418313,8290281
+base,managed_protected_social_venues,True,109340000,402002000,26,381980,-5418313,8290281
+central,managed_protected_social_venues,False,109340000,402002000,156,2367140,-4126520,5630249
+central,managed_protected_social_venues,True,109340000,402002000,156,2367140,-4126520,5630249
+high,managed_protected_social_venues,False,109340000,402002000,620,9474240,988017,3908786
+high,managed_protected_social_venues,True,109340000,402002000,620,9474240,430033,3908786

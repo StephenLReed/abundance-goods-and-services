@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,district_detection_and_program_evaluation,False,49920000,220272000,6,462800,-5004808,7758889
+base,district_detection_and_program_evaluation,True,49920000,220272000,6,462800,-5004808,7758889
+central,district_detection_and_program_evaluation,False,49920000,220272000,19,1981200,-4163784,5915520
+central,district_detection_and_program_evaluation,True,49920000,220272000,19,1981200,-4163784,5915520
+high,district_detection_and_program_evaluation,False,49920000,220272000,52,5610800,-1623788,4282991
+high,district_detection_and_program_evaluation,True,49920000,220272000,52,5610800,-1902150,4282991
+base,protected_outdoor_settings_service,False,63240000,197268000,43,303280,-6009675,9275453
+base,protected_outdoor_settings_service,True,63240000,197268000,43,303280,-6009675,9275453
+central,protected_outdoor_settings_service,False,63240000,197268000,198,1446020,-5261437,7371760
+central,protected_outdoor_settings_service,True,63240000,197268000,198,1446020,-5261437,7371760
+high,protected_outdoor_settings_service,False,63240000,197268000,780,5715060,-2107699,5057397
+high,protected_outdoor_settings_service,True,63240000,197268000,780,5715060,-2457076,5057397

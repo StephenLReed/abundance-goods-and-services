@@ -1,0 +1,4 @@
+case,regional_population,operating_cost_per_resident,secured_budget_fraction,capital_rate,min_protected_access_share,min_protected_use_share,confirmed_protected_endpoints,wild_tick_reduction_lower,wild_flea_reduction_lower,wild_termite_reduction_lower,support_network_accounts,protected_portfolio_accounts
+base,104000,15,.76,10,.78,.43,0,.36,.42,.27,5,53
+central,118000,27,.85,16,.88,.56,1,.56,.64,.43,19,390
+high,158000,43,.92,25,.94,.70,1,.83,.77,.71,57,1600

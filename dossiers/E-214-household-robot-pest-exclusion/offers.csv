@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+local_robot_detection_and_exclusion,monitoring_accounts,13500000,29700000,139,54,38,1640000,850000,.24,.15,12
+paid_nonlethal_robot_and_operator_network,service_accounts,1750000,4200000,319,166,88,2190000,960000,.26,.16,32
+fixed_monitoring_and_qualified_property_support,protected_accounts,10700000,24800000,255,130,57,2470000,1500000,.29,.15,21

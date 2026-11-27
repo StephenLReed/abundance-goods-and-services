@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,occupied_structure_inspection_plan,False,291500000,964070000,2550,717700,-4296466,6397269
+base,occupied_structure_inspection_plan,True,291500000,964070000,2550,717700,-4296466,6397269
+central,occupied_structure_inspection_plan,False,291500000,964070000,12900,3632262,-2355726,4000404
+central,occupied_structure_inspection_plan,True,291500000,964070000,12900,3632262,-2355726,4000404
+high,occupied_structure_inspection_plan,False,291500000,964070000,44700,12586957,4851753,2923479
+high,occupied_structure_inspection_plan,True,291500000,964070000,44700,12586957,3606470,2923479
+base,managed_moisture_and_remediation_network,False,76121000,265676300,43,212952,-5360952,8320750
+base,managed_moisture_and_remediation_network,True,76121000,265676300,43,212952,-5360952,8320750
+central,managed_moisture_and_remediation_network,False,76121000,265676300,235,1183144,-5048339,7491718
+central,managed_moisture_and_remediation_network,True,76121000,265676300,235,1183144,-5048339,7491718
+high,managed_moisture_and_remediation_network,False,76121000,265676300,880,4441637,-3695426,5555544
+high,managed_moisture_and_remediation_network,True,76121000,265676300,880,4441637,-3997169,5607830

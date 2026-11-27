@@ -7,7 +7,7 @@ Designs and business models for technology, services and institutions that could
 - [Markets beyond the depicted uses](portfolio/broader-opportunities.md) identifies opportunities to validate.
 - [E-133 household hand](dossiers/E-133-household-robot-form/README.md) is the first complete design pilot.
 
-The source register has 303 dossiers. Four folders record externally supplied Halo GPU infrastructure. The creator approved the revised E-133 pilot on November 25, 2026. The remaining 298 in-scope items follow the [dependency sequence](portfolio/sequence.md). Every folder retains the source identity. Technical feasibility, business viability and the probability of broad adoption are separate judgments.
+The source register has 303 dossiers. Four folders record externally supplied Halo GPU infrastructure. The creator approved the revised E-133 pilot on November 25, 2026. All 299 in-scope designs are complete, including the approved pilot and 298 follow-on dossiers. The [dependency sequence](portfolio/sequence.md) records their order. Every folder retains the source identity. Technical feasibility, business viability and the probability of broad adoption are separate judgments.
 
 ## Standard for dossier design
 

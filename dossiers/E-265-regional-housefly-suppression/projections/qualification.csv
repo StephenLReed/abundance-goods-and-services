@@ -1,0 +1,4 @@
+case,housefly_90_reduction,housefly_95_reduction,housefly_90_and_ordinary_contact,housefly_95_and_ordinary_contact,low_contacts_and_no_substitution,another_independent_district,season_2037_after_lapse,facility_network,ordered_protected_space,ordered_facility_only
+base,False,False,False,False,False,False,False,False,True,False
+central,True,False,False,False,False,False,False,True,True,False
+high,True,True,True,True,True,False,False,True,False,False

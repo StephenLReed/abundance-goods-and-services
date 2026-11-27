@@ -1,0 +1,6 @@
+# Dependency and legal readiness
+
+- [E-133 household hand](../E-133-household-robot-form/README.md), [E-155 skills](../E-155-validated-household-robot-skills/README.md) and [E-300 dexterity](../E-300-three-digit-household-robot-dexterity/README.md) provide mobile vision, verified behavior and task manipulation only after their applicable gates. Bridge with fixed cameras and authorized human operations.
+- [E-213](../E-213-regional-tick-flea-and-termite-rarity/README.md) and [E-267](../E-267-regional-termite-building-infestation/README.md) provide actual inspection and service control. These are legal service boundaries and outcome logs, not claims of local animal expertise.
+- Verify continuing household and property consent, legal operator roles, responsible and authorized destinations, exposure sensors and incident reporting. Separate local device state, named resident policy and original welfare observation. [Texas licensing](https://texasagriculture.gov/Regulatory-Programs/Pesticides/Structural-Pest-Control-Service/Structural-Pest-Control-Licensing)
+- Tested low-false-incident sensing, local permission enforcement and partner handover also apply to routine domestic maintenance, animal safety and occupied-building inspection.

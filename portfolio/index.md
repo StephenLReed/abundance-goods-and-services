@@ -6,7 +6,7 @@ relative to that directory and the hash of that source. Tier is the source repor
 
 Register SHA-256 `366ca9a86b5dc0971faf69f45dcb4a2f5f1f303fd9d3ee77e2fd1238ee0277fe`. Inventory SHA-256 `315204c49e2150123a68f1bafe208123088dbc07aedff12668c7585a3af09e35`.
 
-The creator approved the revised E-133 design pilot on November 25, 2026. The remaining in-scope designs follow the [dependency sequence](sequence.md). Four source entries remain recorded as external scope. The creator assigns Halo orbiting GPU infrastructure to SpaceX as a planning premise. E-011 and E-012 retain generic inspection and servicing. Halo optical and appearance outcomes remain observable consequences of an external fleet.
+The creator approved the revised E-133 design pilot on November 25, 2026. The 299 in-scope designs are complete. The [dependency sequence](sequence.md) records their order. Four source entries remain recorded as external scope. The creator assigns Halo orbiting GPU infrastructure to SpaceX as a planning premise. E-011 and E-012 retain generic inspection and servicing. Halo optical and appearance outcomes remain observable consequences of an external fleet.
 
 ## Adaptive furniture
 
@@ -278,9 +278,9 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-209](../dossiers/E-209-low-pollen-landscaping-and-seasonal-allergies/README.md) | low-pollen landscapes and seasonal allergy | B | Design complete |
 | [E-210](../dossiers/E-210-texas-prairie-species-restoration/README.md) | Texas prairie species restoration | B | Design complete |
 | [E-211](../dossiers/E-211-outdoor-heat-mitigation-and-usable-public-space/README.md) | outdoor heat and usable public space | B | Design complete |
-| [E-212](../dossiers/E-212-regional-mosquito-and-housefly-suppression/README.md) | regional mosquito and housefly near absence | A | Scaffolded |
-| [E-213](../dossiers/E-213-regional-tick-flea-and-termite-rarity/README.md) | regional tick, flea and termite rarity | B | Scaffolded |
-| [E-214](../dossiers/E-214-household-robot-pest-exclusion/README.md) | household robot pest exclusion | B | Scaffolded |
+| [E-212](../dossiers/E-212-regional-mosquito-and-housefly-suppression/README.md) | regional mosquito and housefly near absence | A | Design complete |
+| [E-213](../dossiers/E-213-regional-tick-flea-and-termite-rarity/README.md) | regional tick, flea and termite rarity | B | Design complete |
+| [E-214](../dossiers/E-214-household-robot-pest-exclusion/README.md) | household robot pest exclusion | B | Design complete |
 | [E-215](../dossiers/E-215-regional-birdsong-and-learned-motifs/README.md) | regional birdsong and learned motifs | C | Design complete |
 | [E-216](../dossiers/E-216-long-lived-functional-dogs/README.md) | long-lived functional dogs | B | Design complete |
 | [E-217](../dossiers/E-217-working-horse-health-and-long-service/README.md) | working horse health and long service | B | Design complete |
@@ -340,10 +340,10 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-261](../dossiers/E-261-rare-fatal-disease-functional-treatment/README.md) | rare disease functional treatment | B | Design complete |
 | [E-262](../dossiers/E-262-routine-orbital-companion-animal-travel/README.md) | routine orbital dog carriage | B | Design complete |
 | [E-263](../dossiers/E-263-public-robot-and-emergency-signals/README.md) | public robot and emergency cues | B | Design complete |
-| [E-264](../dossiers/E-264-regional-mosquito-suppression/README.md) | repeated regional mosquito suppression | B | Scaffolded |
-| [E-265](../dossiers/E-265-regional-housefly-suppression/README.md) | repeated regional housefly suppression | B | Scaffolded |
-| [E-266](../dossiers/E-266-regional-tick-and-flea-exposure/README.md) | regional tick and flea exposure | B | Scaffolded |
-| [E-267](../dossiers/E-267-regional-termite-building-infestation/README.md) | regional termite building infestation | B | Scaffolded |
+| [E-264](../dossiers/E-264-regional-mosquito-suppression/README.md) | repeated regional mosquito suppression | B | Design complete |
+| [E-265](../dossiers/E-265-regional-housefly-suppression/README.md) | repeated regional housefly suppression | B | Design complete |
+| [E-266](../dossiers/E-266-regional-tick-and-flea-exposure/README.md) | regional tick and flea exposure | B | Design complete |
+| [E-267](../dossiers/E-267-regional-termite-building-infestation/README.md) | regional termite building infestation | B | Design complete |
 | [E-268](../dossiers/E-268-commercial-crop-trait-markets/README.md) | commercial crop trait markets | B | Design complete |
 | [E-269](../dossiers/E-269-kitchen-machine-oversized-produce/README.md) | machine preparation of oversized produce | C | Design complete |
 | [E-270](../dossiers/E-270-rewilding-viable-populations/README.md) | viable rewilding of formerly absent populations | C | Design complete |

@@ -1,0 +1,4 @@
+case,human_tick,outdoor_companion_tick,joint_tick,household_fleas_both_windows,simultaneous_regional_tick_and_flea,also_rare_human_flea,three_year_extension,ordered_protected_sites_and_homes
+base,False,False,False,False,False,False,False,False
+central,True,False,False,True,False,False,False,True
+high,True,True,True,True,True,True,True,False

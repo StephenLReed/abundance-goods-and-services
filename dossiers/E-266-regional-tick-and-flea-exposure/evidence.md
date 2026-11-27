@@ -1,0 +1,5 @@
+# Evidence and forecast
+
+- The 2,727-household trial observed 63% fewer questing ticks at treated properties without an observed difference in human-tick encounters. The 24-neighborhood Tick Project similarly distinguished counts, self reports and disease evidence. [Hinckley et al.](https://academic.oup.com/jid/article/214/2/182/2572107), [Keesing et al.](https://wwwnc.cdc.gov/eid/article/28/5/21-1146_article)
+- Selected Florida pet households achieved marked reductions under veterinary management. Regional sustained access, cost and outdoor reacquisition require independent evidence. [Sutherland et al.](https://doi.org/10.1186/s13071-025-06888-8)
+- The approved forecast is 39.09% for ordinary tick encounters, 46.98% for active flea infestation and 24.29% for both on the same original region and dates. These are estimates of events, separate from annual paid volumes. [Approved dossier](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-266-regional-tick-and-flea-exposure.md)

@@ -1,0 +1,13 @@
+# Households, fees and service depth
+
+Buyers include household robot integrators, property managers and residents. At scenario serviceable volumes, 13.5M U.S. detection and exclusion subscriptions at $139/year imply $1.88B annual potential, 1.75M advanced authorized nonlethal accounts at $319 imply $558M and 10.7M fixed monitored provider accounts at $255 imply $2.73B. The foreign candidate pools are 29.7M, 4.2M and 24.8M respectively. Building permissions, robot ownership, case frequency, affordable providers and qualified use narrow the number of active households. Do not sum overlapping buyers. The venture target is much smaller than the technology-wide reachable market.
+
+| 2036 case | U.S. commercial detection accounts | Paid advanced service accounts | Same-household fully qualifying accounts | Advanced service receipts including exports |
+|---|---:|---:|---:|---:|
+| Base | 2,100 | 420 | 0 | $0.14M |
+| Central | 28,700 | 6,500 | 0 at the full robotic feature gate | $2.19M |
+| High | 326,000 | 18,400 | 18,400 | $6.20M |
+
+The canon high case uses E-133's 70% active household target to motivate about 100.3M robot households across providers. It assumes 30% have independently sampled, eligible pest episodes and a 57% lower bound on qualifying typical use within that subset. The implied conditional lower count is 17.15M eligible ordinary users. Six percent selection of a nonlethal mode illustrates about 1.03M such users across providers. These assumed shares beyond E-133 describe a conditional technology-wide market and need their own field evidence. The Natarajan household's rigorously supported choice can remain a minority practice. The single venture models an available differentiated service in 18,400 of the same paying homes twice, and sustained autonomous qualification in 13,300 within the audit. The central case supports durable detection and exclusion plus contracted services while the full robotics outcome remains below threshold.
+
+At a low 0.05% per-home-hour event rate, 95% sensitivity and 0.1% false alert probability per empty hour give about 32% precision. A low absolute alert burden can coexist with frequent incorrect alerts relative to true alerts. The cost model has fees plus human time, with $231–486 per home-year under its test assumptions, excluding general robot and building repairs. Full service economics in the high modeled venture yield a ten-year NPV of −$4.20M. Retain partner networks through fees tied to actual verified work and measured clinic or provider availability. Independently validate four-stage original-case success and harm before promising delivery at new scale.

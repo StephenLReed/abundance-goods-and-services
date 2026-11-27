@@ -1,0 +1,4 @@
+case,regional_population,operating_cost_per_resident,secured_budget_fraction,capital_rate,pooled_upper,pooled_reduction_lower,max_risk_upper,min_risk_reduction_lower,measured_wild_reduction_lower,protected_access_share,protected_upper,protected_reduction_lower,building_count_2036,inspection_accounts,moisture_remediation_accounts
+base,104000,10,.74,6,.014,.35,.027,.24,.27,.83,.0096,.51,46000,2550,43
+central,118000,15,.83,10,.0094,.54,.014,.43,.43,.87,.0085,.57,51500,12900,235
+high,158000,22,.92,14,.0064,.68,.0097,.56,.71,.93,.0064,.64,68600,44700,880

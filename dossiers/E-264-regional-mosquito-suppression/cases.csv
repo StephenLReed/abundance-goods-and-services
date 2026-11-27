@@ -1,0 +1,4 @@
+case,regional_population,operating_cost_per_resident,secured_budget_fraction,capital_rate,regional_upper,area_coverage,resident_coverage,ordinary_zero_contact_lower,protected_zero_lower,protected_access_share,focused_ratio,max_subgroup_ratio,subgroups_individually_suppressed,second_region_upper,lapse_2037_ratio,district_accounts,protected_network_accounts
+base,104000,15,.78,11,.161,.87,.89,.79,.918,.81,.129,.99,0,.181,.25,6,43
+central,118000,27,.86,18,.09,.93,.924,.884,.934,.85,.078,1.04,1,.147,.17,19,198
+high,158000,40,.93,26,.044,.962,.949,.931,.961,.94,.040,.95,3,.057,.062,52,780

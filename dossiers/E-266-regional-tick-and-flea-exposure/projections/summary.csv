@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,regional_peer_monitored_exposure_service,False,118570000,381595000,6,743150,-6024919,9122607
+base,regional_peer_monitored_exposure_service,True,118570000,381595000,6,743150,-6024919,9122607
+central,regional_peer_monitored_exposure_service,False,118570000,381595000,19,3181350,-4530014,6488827
+central,regional_peer_monitored_exposure_service,True,118570000,381595000,19,3181350,-4530014,6488827
+high,regional_peer_monitored_exposure_service,False,118570000,381595000,61,10579450,1064745,4500472
+high,regional_peer_monitored_exposure_service,True,118570000,381595000,61,10579450,721282,4500472
+base,served_home_and_companion_care,False,133200000,418320000,905,350352,-5498834,8501307
+base,served_home_and_companion_care,True,133200000,418320000,905,350352,-5498834,8501307
+central,served_home_and_companion_care,False,133200000,418320000,5200,2017170,-4527271,6194101
+central,served_home_and_companion_care,True,133200000,418320000,5200,2017170,-4527271,6194101
+high,served_home_and_companion_care,False,133200000,418320000,27800,10786284,1562753,3968007
+high,served_home_and_companion_care,True,133200000,418320000,27800,10786284,581047,3968007

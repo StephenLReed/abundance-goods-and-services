@@ -1,0 +1,4 @@
+case,regional_population,operating_cost_per_resident,secured_budget_fraction,capital_rate,human_tick_upper,pet_tick_upper,tick_reduction_lower,flea_home_upper,flea_reduction_lower,human_flea_upper,human_flea_reduction_lower,protected_service_access,protected_confirmed,health_program_accounts,household_accounts
+base,104000,11,.78,8,.010,.009,.31,.023,.27,.018,.20,.77,0,6,905
+central,118000,18,.85,12,.0049,.0054,.51,.0093,.57,.008,.43,.84,1,19,5200
+high,158000,26,.92,19,.0038,.0042,.63,.0078,.67,.0044,.55,.93,1,61,27800

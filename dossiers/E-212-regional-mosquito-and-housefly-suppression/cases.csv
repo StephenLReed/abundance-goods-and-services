@@ -1,0 +1,4 @@
+case,regional_population,operating_cost_per_resident,secured_budget_fraction,capital_rate,joint_ordinary_zero_lower,joint_protected_zero_lower,protected_access_share,district_accounts,protected_hub_accounts
+base,104000,22,.79,13,.76,.925,.81,4,26
+central,118000,39,.87,22,.86,.951,.87,15,156
+high,158000,64,.93,35,.915,.979,.96,31,620

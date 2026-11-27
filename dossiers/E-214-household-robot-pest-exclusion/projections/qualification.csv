@@ -1,0 +1,4 @@
+case,all_taxa_detected,exclusion,physical,full_humane_option,paid_retained_full_10k,qualified_paying_retainers,no_handoff_full_10k,typical_use,ordered_protected_provider,modeled_category_eligible,modeled_category_typical_use_lower_households,illustrative_nonlethal_choosers_if_lower_use
+base,True,False,False,False,False,0,False,False,False,73600,2208,132
+central,True,True,False,False,False,0,False,False,True,283500,53865,3232
+high,True,True,True,True,True,18400,True,True,False,30090000,17151300,1029078

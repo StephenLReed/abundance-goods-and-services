@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,facility_source_and_abundance_assurance,False,134320000,386032000,29,540960,-4540887,6782169
+base,facility_source_and_abundance_assurance,True,134320000,386032000,29,540960,-4540887,6782169
+central,facility_source_and_abundance_assurance,False,134320000,386032000,162,3158360,-2668744,4194806
+central,facility_source_and_abundance_assurance,True,134320000,386032000,162,3158360,-2668744,4194806
+high,facility_source_and_abundance_assurance,False,134320000,386032000,546,10687640,3091273,3098427
+high,facility_source_and_abundance_assurance,True,134320000,386032000,546,10687640,2678655,3098427
+base,outdoor_setting_inspection_and_service,False,146510000,463463000,43,410865,-5110292,7904086
+base,outdoor_setting_inspection_and_service,True,146510000,463463000,43,410865,-5110292,7904086
+central,outdoor_setting_inspection_and_service,False,146510000,463463000,211,2040220,-4065205,5564063
+central,outdoor_setting_inspection_and_service,True,146510000,463463000,211,2040220,-4065205,5564063
+high,outdoor_setting_inspection_and_service,False,146510000,463463000,845,8213660,644733,3726178
+high,outdoor_setting_inspection_and_service,True,146510000,463463000,845,8213660,-45672,3726178
