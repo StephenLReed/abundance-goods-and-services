@@ -1,0 +1,4 @@
+case,quiet,robust,quiet_both_earpieces,wide,offline_both_earpieces,robust_adult_reach_1pct,ordered_phone,ordered_human
+restricted,0.7095,0.23298,0.25988,0.05735,0.00479,0.02796,0.721,0.04004
+central,0.9569,0.67835,0.73124,0.41133,0.11547,0.28491,0.31522,0.00605
+fast_transfer,0.99692,0.93649,0.95937,0.82216,0.51749,0.71173,0.06319,0.00031

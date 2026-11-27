@@ -1,0 +1,9 @@
+case,year,quarter,paid_active_adults,quiet_repeat_eligible_users,robust_repeat_eligible_users,illustrative_adult_repeat_share_haircut,quiet_numeric,robust_numeric,wider_pairs_numeric,private_offline_numeric,reach_numeric
+base_paired,2036,2,1247000,648440,286810,0.0009869,True,False,False,False,False
+base_paired,2036,4,1450000,754000,333500,0.0011475,True,False,False,False,False
+central_stream,2036,2,5607000,3252060,2018520,0.0069454,True,True,False,False,False
+central_stream,2036,4,6300000,3654000,2268000,0.0078039,True,True,False,False,False
+depicted_high,2036,2,15456000,11592000,9737280,0.0335046,True,True,True,True,True
+depicted_high,2036,4,16800000,12600000,10584000,0.0364181,True,True,True,True,True
+high_unseen_acoustics,2036,2,9095000,6184600,4183700,0.0143955,False,False,False,False,False
+high_unseen_acoustics,2036,4,10700000,7276000,4922000,0.0169359,False,False,False,False,False
