@@ -1,0 +1,5 @@
+case,year,full_workflow_paid_households,partial_paid_households,annual_intended_full_loads,independently_sampled_site_positions,weakest_original_site_planning_pass,typical_active_minutes,median_original_elapsed_hours,independent_core_numeric_target,wide_mix_numeric_target,stain_numeric_target,mending_numeric_target
+base,2036,36000,1480000,4752000,5,0.81,14.1,5.6,False,False,False,False
+central,2036,460000,4210000,66240000,12,0.916,7.5,4.6,True,False,False,False
+depicted_high,2036,6900000,12600000,993600000,30,0.951,4.9,3.7,True,True,True,False
+high_delayed_robotics_or_storage_error,2036,2350000,8900000,338400000,16,0.864,12.5,6.1,False,False,False,False

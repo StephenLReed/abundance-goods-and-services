@@ -233,7 +233,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-169](../dossiers/E-169-patch-directed-meals-and-dosing/README.md) | patch-directed meals and dosing | B | Scaffolded |
 | [E-170](../dossiers/E-170-gesture-shower-and-dressing-assistance/README.md) | gesture shower and dressing help | C | Scaffolded |
 | [E-171](../dossiers/E-171-pocketless-daily-transactions/README.md) | pocketless daily transactions | B | Scaffolded |
-| [E-172](../dossiers/E-172-home-laundry-workflow/README.md) | household laundry workflow | B | Scaffolded |
+| [E-172](../dossiers/E-172-home-laundry-workflow/README.md) | household laundry workflow | B | Design complete |
 | [E-173](../dossiers/E-173-night-cleaning-and-window-crawlers/README.md) | night cleaning and window crawlers | B | Scaffolded |
 | [E-174](../dossiers/E-174-grocery-auto-replenishment-and-fulfillment/README.md) | automatic grocery replenishment | B | Scaffolded |
 | [E-175](../dossiers/E-175-meeting-attendance-and-summaries/README.md) | persona meeting attendance and summaries | B | Scaffolded |

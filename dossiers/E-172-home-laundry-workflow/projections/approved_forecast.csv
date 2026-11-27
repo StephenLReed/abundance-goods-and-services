@@ -1,0 +1,4 @@
+case,verified_wash_dry,verified_fold,complete,wide_mixed,early_stain,mending,ordered_appliance_manual,ordered_staffed_wash_storage
+restricted,0.8071,0.3626,0.07657,0.01608,0.01531,0.00995,0.72951,0.16289
+central,0.956,0.6936,0.32813,0.14109,0.14438,0.09188,0.6114,0.05442
+fast_transfer,0.9929,0.9344,0.72406,0.51408,0.4996,0.36203,0.2649,0.0106
