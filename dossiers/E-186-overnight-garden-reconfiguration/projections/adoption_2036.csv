@@ -1,0 +1,6 @@
+case,calendar_year,paid_broad_q4,paid_in_ground_q4,paid_autonomous_q4,paid_exact_both_q4,core,in_ground,autonomous,both_same_nights,woody,reach
+base_pregrown_swaps,2036,254000,13600,3040,0,True,False,False,False,False,False
+central_worked_beds,2036,685000,73800,13500,3090,True,True,False,False,False,False
+depicted_high_overnight_transformation,2036,2640000,957000,581000,271000,True,True,True,True,False,True
+woody_next_season_stretch,2036,3370000,1460000,882000,475000,True,True,True,True,True,True
+high_weather_and_followup_stress,2036,1550000,366000,214000,79000,False,False,False,False,False,False

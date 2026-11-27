@@ -1,0 +1,4 @@
+case,core,in_ground,autonomous,same_nights,woody,reach,ordered_earlier,ordered_fixed,ordered_staffed_overnight,overnight_among_pair
+restricted,0.532,0.14616,0.09884,0.03241,0.01071,0.04256,0.40248,0.06355,0.43316,0.5693
+central,0.8046,0.44976,0.36968,0.22135,0.08686,0.1931,0.18368,0.01149,0.43492,0.81415
+fast_transfer,0.95925,0.79664,0.76882,0.64507,0.37761,0.59473,0.03994,0.00081,0.19043,0.96003

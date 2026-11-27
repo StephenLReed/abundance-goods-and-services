@@ -1,0 +1,6 @@
+case,broad_q2,broad_q4,min_provider_homes,provider_count,first_seasonal,first_gathering,min_health,matched_health_lower95,scope_and_safety,in_ground_q2,in_ground_q4,in_ground_min_original,auto_q2,auto_q4,auto_min_original,auto_min_nonteleop,auto_max_min,both_q2,both_q4,both_min_original,woody_q2,woody_q4,woody_min_original,genuine_woody_later_followup,rep_households_q2,rep_households_q4,occupied_us_homes
+base_pregrown_swaps,175000,254000,21400,6,.924,.907,.921,-.032,1,9020,13600,.861,1530,3040,.832,.841,29,0,0,0,0,0,0,0,0,0,141000000
+central_worked_beds,463000,685000,57000,11,.959,.936,.936,-.024,1,44000,73800,.923,8030,13500,.917,.904,20,1730,3090,.879,350,604,.881,0,0,0,143000000
+depicted_high_overnight_transformation,2030000,2640000,188000,20,.982,.964,.972,-.013,1,731000,957000,.945,430000,581000,.946,.957,13,183000,271000,.929,780,1280,.918,0,1730000,2250000,146000000
+woody_next_season_stretch,2580000,3370000,241000,23,.987,.974,.981,-.009,1,1110000,1460000,.958,695000,882000,.960,.971,11,359000,475000,.951,13300,18500,.927,1,2170000,2880000,146000000
+high_weather_and_followup_stress,1190000,1550000,104000,15,.942,.882,.886,-.053,1,282000,366000,.847,155000,214000,.89,.921,18,56000,79000,.832,2850,3900,.841,0,0,0,146000000
