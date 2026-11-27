@@ -1,0 +1,4 @@
+case,machine_homes,delivery_homes,service_homes,goods_2035,services_2035,goods_2036,services_2036,decline_se,machine_share,staff_share,home_goods,home_services,social,completion,excess
+base,4100000,23400000,13600000,.145,.085,.177,.123,.024,.16,.60,.51,.35,.53,.993,.35
+central,15600000,43500000,28700000,.306,.238,.333,.275,.025,.28,.65,.68,.55,.67,.984,.53
+high,88300000,110000000,97800000,.605,.572,.641,.621,.029,.65,.23,.941,.928,.936,.994,.30

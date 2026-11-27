@@ -347,7 +347,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-268](../dossiers/E-268-commercial-crop-trait-markets/README.md) | commercial crop trait markets | B | Scaffolded |
 | [E-269](../dossiers/E-269-kitchen-machine-oversized-produce/README.md) | machine preparation of oversized produce | C | Scaffolded |
 | [E-270](../dossiers/E-270-rewilding-viable-populations/README.md) | viable rewilding of formerly absent populations | C | Scaffolded |
-| [E-271](../dossiers/E-271-household-errands-and-appointments/README.md) | fewer household errands and appointments | B | Scaffolded |
+| [E-271](../dossiers/E-271-household-errands-and-appointments/README.md) | fewer household errands and appointments | B | Design complete |
 | [E-272](../dossiers/E-272-automated-physical-skills-instruction/README.md) | automated physical skills instruction | C | Scaffolded |
 | [E-273](../dossiers/E-273-selective-home-preference-controls/README.md) | selective home preference controls | C | Design complete |
 

@@ -1,0 +1,4 @@
+case,goods_stops_avoided,service_stops_avoided,new_elective_tours,resident_minutes_net_from_removed_stops,resident_minutes_after_added_social_travel,attributable_provider_trips
+base,2,1,1,74,39,3
+central,6,4,2,252,182,8
+high,9,6,4,378,238,12

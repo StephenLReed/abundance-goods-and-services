@@ -1,0 +1,7 @@
+case,calendar_year,needs,goods_25,services_25,joint_25,joint_50,machine,staffed_ordered,near_literal,goods_baseline,goods_after,goods_reduction_lower95,services_baseline,services_after,services_reduction_lower95,weakest_completion_lower95,worst_excess_upper95,one_sided_machine_share_lower95,one_sided_staff_share_lower95,social_tour_share
+base,2035,True,False,False,False,False,False,False,False,281,240.255,0.105524,62,56.73,0.045524,0.972486,0.663831,0.110654,0.550654,0.53
+base,2036,True,False,False,False,False,False,False,False,281,231.263,0.137524,62,54.374,0.083524,0.972486,0.663831,0.110654,0.550654,0.53
+central,2035,True,True,False,False,False,False,False,False,281,195.014,0.264879,62,47.244,0.196879,0.963486,0.843831,0.230654,0.600654,0.67
+central,2036,True,True,False,False,False,False,False,False,281,187.427,0.291879,62,44.95,0.233879,0.963486,0.843831,0.230654,0.600654,0.67
+high,2035,True,True,True,True,True,True,False,True,281,110.995,0.557299,62,26.536,0.524299,0.973486,0.613831,0.600654,0.180654,0.936
+high,2036,True,True,True,True,True,True,False,True,281,100.879,0.593299,62,23.498,0.573299,0.973486,0.613831,0.600654,0.180654,0.936
