@@ -45,6 +45,7 @@ class Job:
     site: str
     class_name: str
     verified_correct_original_result: bool
+    original_assigned_to_independent_rail_motion: bool=False
 
 
 @dataclass(frozen=True)
@@ -88,6 +89,14 @@ class Audit:
             return True
         return len(self.jobs)>=100 and proportion(sum(j.verified_correct_original_result for j in self.jobs),len(self.jobs))
 
+    def facade_building(self,site):
+        rows=[j for j in self.jobs if j.site==site]
+        return len(rows)>=20 and proportion(sum(j.verified_correct_original_result for j in rows),len(rows))
+
+    def rail(self):
+        rows=[j for j in self.jobs if j.original_assigned_to_independent_rail_motion]
+        return len(rows)>=100 and proportion(sum(j.verified_correct_original_result for j in rows),len(rows))
+
     def negotiation(self):
         return (self.family=="wall" and self.independent_registered_conflicts>=100
                 and proportion(self.original_conflicts_accepted_by_all,self.independent_registered_conflicts,3,4)
@@ -120,11 +129,13 @@ def score(sites,audits,districts=(),*,matched_curation=False,matched_static=Fals
                for f in ("wall","sculpture","facade")} for q in QUARTERS}
     wall=all(grouped(earned[q]["wall"],100,1000) for q in QUARTERS)
     sculpture=all(grouped(earned[q]["sculpture"],3,10) for q in QUARTERS)
+    for q in QUARTERS:
+        earned[q]["facade"]=[s for s in earned[q]["facade"] if valid["facade",s.provider,q].facade_building(s.key)]
     facade=all(grouped(earned[q]["facade"],3,6) for q in QUARTERS)
     private=wall and all(grouped((s for s in earned[q]["wall"] if s.approved_private_episodes>=3),100,1000) for q in QUARTERS)
     shared=wall and all(grouped((s for s in earned[q]["wall"] if s.approved_shared_episodes>=3
                                   and valid["wall",s.provider,q].negotiation()),100,1000) for q in QUARTERS)
-    rail=sculpture and all(grouped((s for s in earned[q]["sculpture"] if s.rail_motion_separately_qualified),3,10) for q in QUARTERS)
+    rail=sculpture and all(grouped((s for s in earned[q]["sculpture"] if s.rail_motion_separately_qualified and valid["sculpture",s.provider,q].rail()),3,10) for q in QUARTERS)
     district_qualified=[]
     for district in districts:
         denominator=district.frozen_eligible_building_ids

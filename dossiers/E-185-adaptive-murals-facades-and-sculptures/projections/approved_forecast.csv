@@ -1,0 +1,4 @@
+case,wall,sculpture,facade,three,joint_lower,joint_upper,private,shared,rail,district,all_and_shared,detailed,ordered_curated_detailed_rival,ordered_curated,ordered_static,three_among_pair
+restricted,0.5076,0.2776,0.2004,0.0515,0.0,0.2004,0.31196,0.12579,0.03921,0.02441,0.00513,0.00012,0.91989,0.87262,0.07436,0.05572
+central,0.8372,0.6136,0.5152,0.31081,0.1872,0.5152,0.67813,0.43935,0.22968,0.16162,0.13055,0.01773,0.94298,0.66162,0.02715,0.31962
+fast_transfer,0.9656,0.8985,0.8358,0.74253,0.7098,0.8358,0.92778,0.76369,0.64662,0.58722,0.58177,0.3055,0.68061,0.25232,0.0051,0.74637

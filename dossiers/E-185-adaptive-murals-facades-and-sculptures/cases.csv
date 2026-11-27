@@ -1,0 +1,5 @@
+case,wall_q2,wall_q4,wall_min_provider,wall_worst_first,wall_controls,private_q2,private_q4,shared_q2,shared_q4,negotiation_pass,matched_gain,lower_gain,veto_failure,sculpture_q2,sculpture_q4,sculpture_worst_jobs,rail_q2,rail_q4,rail_first,facade_q2,facade_q4,facade_first,district_programs,eligible_each_district,smallest_district_eligible_pass_q2,smallest_district_eligible_pass_q4,long_running_scope,independent_programs
+base_domestic_curation,187000,230000,13700,.915,.933,20100,27800,430,730,.69,.07,.012,0,27,38,.876,3,4,.843,16,24,.882,1,44,2,3,1,4
+central_wall_and_curated_rotation,749000,963000,58000,.944,.956,138000,181000,1880,3440,.794,.128,.047,0,64,91,.929,7,9,.919,42,67,.922,2,68,4,6,1,9
+depicted_high_named_districts,3520000,4610000,287000,.973,.987,1230000,1740000,896000,1280000,.876,.214,.119,0,340,480,.965,34,52,.944,198,274,.962,4,92,16,24,1,16
+optics_and_shared_veto_stress,2240000,2860000,210000,.928,.886,481000,663000,213000,291000,.824,.198,.082,1,180,234,.885,27,36,.881,144,192,.891,3,83,6,8,1,13

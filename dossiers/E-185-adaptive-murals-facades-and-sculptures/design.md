@@ -1,0 +1,14 @@
+# Adaptive artwork and site delivery
+
+A curator, artist or paying site approves a finite range of settings and their intended conditions. Record commissioned rights, actual state, valid context, intentional unchanged windows, observer position and fallback mode. Local authority can halt a change and preserve neutral, permitted art. Credit a real moved component only when the physical output independently matches the designated composition.
+
+| Embodiment | Install and operate | What to verify |
+|---|---|---|
+| Contextual wall installation | Use installed lighting, display or projection in a specific occupied location. Choose from licensed states with registered daylight, permitted user prompt or weather inputs and distinct schedule control. | Real supported use, readability, legitimate varying input, clocked changes, absence of changes during designated holds and original failures. |
+| Private and shared curation | Accept explicit occupant choices, shared-approved presets or private views. A registered veto or accessibility constraint takes precedence. A neutral or static state can be an approved fallback. | Compare actual conflicting outcomes with host-only control. Measure fully accepted original selections, independent veto preservation and local halt. Keep private preferences within consented scope. |
+| Physical sculpture | Use inspected installed components, scoped motion, traceable maintenance and containment. Begin with commissioned module or pin movements. | Register original forms and independently observe physical change, completion, eligible occupied workspace and downtime. |
+| Rail-arm sculpture | Use a separately commissioned rail or supervised architectural movement system to place modules. | Independent position/mass, gate, routing, stopping and venue evidence under actual versions. Optical motion remains a separate effect. |
+| Regular adaptive façade program | Require property and public authority, good visibility from frozen vantage points and authorized nighttime use. Coordinate artwork, scheduled operations, serviceability and safe permitted shutdown. | Actual regular operation and distinct installed states. A two-district program independently accounts for every eligible façade. |
+| Curated scheduled and static alternatives | Commission ordinary art, long-run projections, events and physically staffed rotation. | Match audiences, original periods, cost, actual physical movement when applicable and staff time. |
+
+AI-native delivery manages documented licensing, scene scheduling, opt-in choice, condition metadata, fault response, renewed commissioning and independent outcome reporting. Conventional installation, technicians, curators and independent adjudication operate first. Verified physical robotics can later take routine module handling, cleaning and safe return to approved arrangements. Measure acceptance and equipment wear before reducing staff or expanding scope.
