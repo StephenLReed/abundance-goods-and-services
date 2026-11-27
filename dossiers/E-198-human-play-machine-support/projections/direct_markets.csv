@@ -1,0 +1,13 @@
+sport,tier,modeled_addressable_US,modeled_addressable_world,us_annual_TAM,global_annual_TAM
+tennis,professional,250,1130,9750000,37549200
+tennis,ncaa,950,1860,28310000,50275580
+tennis,ordinary_adult,4900,15600,78890000,218428700
+baseball,professional,210,580,9870000,23955900
+baseball,ncaa,920,1260,28612000,37176940
+baseball,ordinary_adult,3300,8400,58080000,130785600
+football,professional,410,2560,19598000,102841700
+football,ncaa,1280,3680,44800000,112840000
+football,ordinary_adult,5600,19700,103040000,313186400
+basketball,professional,380,1230,19076000,53638700
+basketball,ncaa,1320,3420,47124000,107849700
+basketball,ordinary_adult,6200,18800,120900000,319917000

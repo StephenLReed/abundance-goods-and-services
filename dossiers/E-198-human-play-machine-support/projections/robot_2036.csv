@@ -1,0 +1,5 @@
+case,year,operating_year,independent_circuits,standings_dates_each,paid_admissions_all,us_viewer_hours,annual_audience_and_schedule_targets,receipts,production_and_field_staff,venue_and_broadcast,central_annual_admin,startup,expense,free_cash,discounted_cash,peak_financing
+robot_base_technical_events,2036,7,1,4,1000,6000,False,334000,350000,174000,520000,0,1044000,-710000,-3240570,5350000
+robot_central_separate_standings,2036,7,3,8,15120,67200,True,4038840,2450880,1596000,835000,0,4881880,-843040,-7123002,10674559
+robot_adjacent_high_scaled_support,2036,7,7,11,96250,728000,True,20711250,9280040,6737500,1890000,0,17907540,2803710,-5568054,11214249
+robot_admission_and_rights_shortfall,2036,7,3,8,3360,17100,False,1965720,2712000,1536000,884000,0,5132000,-3166280,-13584274,23099399

@@ -1,0 +1,5 @@
+case,target_independent_circuits,dates_per_circuit,admissions_per_date,ticket_usd,viewer_hours_per_circuit,rights_and_sponsor_per_circuit,team_retention,physical_and_field_per_date,venue_and_broadcast_per_date,full_time_central,ramp_capital,qualified_automation_year
+robot_base_technical_events,1,4,250,24,6000,310000,.36,87500,43500,520000,1800000,2045
+robot_central_separate_standings,3,8,630,32,22400,1185000,.62,111000,66500,835000,4150000,2035
+robot_adjacent_high_scaled_support,7,11,1250,37,104000,2450000,.72,131000,87500,1890000,9100000,2033
+robot_admission_and_rights_shortfall,3,8,140,27,5700,625000,.47,113000,64000,884000,5500000,2045

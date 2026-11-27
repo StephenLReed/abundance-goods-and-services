@@ -1,0 +1,7 @@
+case,year,operating_year,venue_cell_positions,original_paid_fixture_scope,same_event_qualified_count_target,minimum_same_event_on_frozen_six,frozen_six_point_targets,all_twelve_half_point_targets,receipts,expense,free_cash,discounted_cash,sum_financed_peaks
+base_selective,2038,10,394,21137,1977,0.07,False,False,10769235,18156469,-7404437,-41740416,76429676
+central_linked_coaching_and_calls,2038,10,2307,122710,32063,0.235,True,False,63344774,41631880,21607213,-3861105,32033875
+depicted_high_same_event,2038,10,9043,471514,289811,0.57,True,True,259529167,124214827,134881623,152007185,19166573
+high_staffed_physical,2038,10,9043,471514,289811,0.57,True,True,259529167,151931196,107165254,92809087,23466251
+high_vendor_and_permission_loss,2038,10,9043,471514,217359,0.4275,True,False,219342624,137882497,81094392,51089187,31653239
+central_linkage_downtime,2038,10,2307,122710,20840,0.15275,False,False,56143117,48501664,7547702,-29966155,55279916
