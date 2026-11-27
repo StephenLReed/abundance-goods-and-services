@@ -1,0 +1,4 @@
+case,core_given_early_ai,core_given_without,suppliers,core,style,three_bodies,five_years,cross_supplier,ordered_curated
+constrained,0.2145,0.07644,0.4108,0.08748,0.04987,0.01662,0.00299,0.00525,0.21662
+central,0.45816,0.26208,0.6755,0.29541,0.22451,0.10635,0.03403,0.04136,0.31167
+fast,0.74214,0.50155,0.8508,0.58335,0.51918,0.33251,0.17291,0.18084,0.2514

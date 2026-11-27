@@ -1,0 +1,5 @@
+case,year,us_paid_enabled_homes,independent_programme_positions,minimum_passes_per_original_eight,actual_history_years_planned,primary_numeric,style_numeric,three_bodies_numeric,five_years_numeric,cross_supplier_numeric,ordered_curated_numeric
+base_curated_profile,2036,17900,2,3,2,False,False,False,False,False,True
+central_same_supplier,2036,96000,4,5,3.6,True,True,True,False,False,False
+depicted_high_thaddeus,2036,282000,6,7,7,True,True,True,True,True,False
+high_repairs_with_permission_collision,2036,134000,4,5,4,False,False,False,False,False,False
