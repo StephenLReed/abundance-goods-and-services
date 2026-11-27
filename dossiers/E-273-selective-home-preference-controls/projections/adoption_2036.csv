@@ -1,0 +1,5 @@
+case,year,paid_active_households,households_with_both_learned_categories,original_audit_places_by_offering,confirmed_policy_minutes,retained_task_lower,core_numeric,offline_numeric,portable_numeric,erasure_numeric
+base_device_settings,2036,780000,140400,15,18,-0.072,False,False,False,False
+central_local_policy,2036,3280000,1738400,34,4.62,-0.022,True,True,False,False
+depicted_high,2036,9460000,7189600,88,3.29,-0.009,True,True,True,True
+high_restored_stale_policy,2036,6800000,4692000,60,4.23,-0.019,True,False,False,False
