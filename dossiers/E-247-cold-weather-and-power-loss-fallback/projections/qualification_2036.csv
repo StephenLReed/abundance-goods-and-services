@@ -1,0 +1,4 @@
+case,coincident_cold_24h,indoor_heat,measured_72h,direct_and_staffed_24h,ordered,lowest_weighted_main_coverage,lowest_weighted_heat_coverage,lowest_actual_refuge_before_two_hours,original_attempts_per_hub,active_enrollment_each,hubs_each
+base,False,False,False,False,none,0.75,0.44,17,20,3400,4
+central,False,False,False,True,direct_staffed,0.88,0.81,18,20,6200,6
+high,True,True,True,True,automatic,0.96,0.92,19,20,8500,7

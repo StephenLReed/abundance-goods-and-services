@@ -1,0 +1,4 @@
+case,basic_homes,auto_homes,heat_homes,long_homes,hubs,basic_1,basic_2,auto_1,auto_2,heat_1,heat_2,long_1,long_2,help_1,help_2,ack_1,ack_2,tested_enrolled_per_territory,tested_hubs_per_territory
+base,1950000,170000,15000,11000,640,92,90,81,75,55,44,51,42,18,17,20,19,3400,4
+central,6900000,940000,175000,98000,2150,97,94,93,88,86,81,70,65,19,18,19,19,6200,6
+high,18800000,10500000,4200000,3300000,9100,98,98,97,96,94,92,94,91,20,19,20,20,8500,7

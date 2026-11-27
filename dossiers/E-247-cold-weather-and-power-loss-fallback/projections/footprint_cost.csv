@@ -1,0 +1,13 @@
+scope,initial_installed_cost,annual_readiness_opex,illustrative_capacity_replacement_reserve_within_initial,service_years,annual_equivalent_at_5pct
+mechanical_and_local,525,62,150,8,143.23
+mechanical_and_local,525,62,150,12,121.23
+mechanical_and_local,525,62,150,15,112.58
+local_automation_and_reused_storage,1360,118,240,8,328.42
+local_automation_and_reused_storage,1360,118,240,12,271.44
+local_automation_and_reused_storage,1360,118,240,15,249.03
+new_storage_plus_basic_bundle,9350,240,1720,8,1686.65
+new_storage_plus_basic_bundle,9350,240,1720,12,1294.92
+new_storage_plus_basic_bundle,9350,240,1720,15,1140.8
+expanded_heat_combinations,18400,480,4300,8,3326.88
+expanded_heat_combinations,18400,480,4300,12,2555.99
+expanded_heat_combinations,18400,480,4300,15,2252.7

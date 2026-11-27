@@ -1,0 +1,4 @@
+case,calendar_year,us_homes_basic_local,us_homes_24h_local_automatic,us_homes_24h_room_heat,us_homes_72h_bundle,independently_operated_hubs
+base,2036,1950000,170000,15000,11000,640
+central,2036,6900000,940000,175000,98000,2150
+high,2036,18800000,10500000,4200000,3300000,9100

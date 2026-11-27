@@ -323,7 +323,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 |---|---|---|---|
 | [E-245](../dossiers/E-245-automatic-personal-shower/README.md) | automatic personal shower | B | Design complete |
 | [E-246](../dossiers/E-246-shower-enclosure-steam-and-sauna/README.md) | shower enclosure steam and sauna | C | Scaffolded |
-| [E-247](../dossiers/E-247-cold-weather-and-power-loss-fallback/README.md) | cold-weather and power-loss fallback | B | Scaffolded |
+| [E-247](../dossiers/E-247-cold-weather-and-power-loss-fallback/README.md) | cold-weather and power-loss fallback | B | Design complete |
 | [E-248](../dossiers/E-248-universal-in-kind-food/README.md) | universal in-kind food | A | Scaffolded |
 | [E-249](../dossiers/E-249-universal-in-kind-housing/README.md) | universal in-kind housing | A | Scaffolded |
 | [E-250](../dossiers/E-250-universal-local-air-taxi/README.md) | free local air taxi | A | Scaffolded |
