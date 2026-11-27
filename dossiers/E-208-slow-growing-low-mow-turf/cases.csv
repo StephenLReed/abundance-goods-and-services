@@ -1,0 +1,4 @@
+case,cool_cuts,warm_cuts,cool_reduction_lower,warm_reduction_lower,cool_reach_lower,warm_reach_lower,cool_labor_lower,warm_labor_lower,qualified_cool_share,qualified_warm_share,low_mow_accounts,redesign_accounts,robot_accounts,trial_accounts,robot_cool_human_hours_lower,robot_warm_human_hours_lower
+base,11,14,.51,.43,.011,.006,.31,.21,.019,.012,3200,2700,4900,15,.37,.31
+central,2,9,.79,.54,.038,.032,.52,.41,.046,.041,17400,11600,20500,48,.58,.51
+high,0,2,.97,.84,.073,.061,.62,.57,.086,.075,75000,35300,62800,159,.71,.65

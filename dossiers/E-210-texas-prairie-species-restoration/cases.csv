@@ -1,0 +1,4 @@
+case,legacy_bison,legacy_attwater,new_bison,new_attwater,single_new_site,shared_eligible_acres,bison_recruits,attwater_recruits,post_2031_additions,net_replacement_verified,managed_acres_2036,major_funder_fraction,range_contracts,monitoring_contracts,alternative_grazing_acres,matched_mosaic_verified
+base,53,24,21,13,0,0,3,4,8,0,5500,.62,5,12,0,0
+central,76,40,32,26,0,0,6,7,6,0,14500,.74,31,55,5500,1
+high,104,57,51,39,1,7200,9,14,0,1,29700,.89,68,139,9100,1

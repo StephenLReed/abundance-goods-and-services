@@ -1,0 +1,10 @@
+# Short useful lawns with fewer visits
+
+| Embodiment | Build and deliver | Operations and customer result |
+|---|---|---|
+| Region-specific slow grass | Qualify cold-season fine fescues and warm-season slow turf or other locally appropriate ranges independently. Obtain release and planting rights, trial cultivar and installation profiles, then offer verified planting material and contracted care. | Lower cutting frequency while retaining living cover, safe surface and the look and use required by the customer. |
+| Whole-yard lower-care redesign | Target lawn proper to useful living space, then choose lawful lower-maintenance surrounding groundcover and passive erosion control. Price planting, care and replacement on original usable yard area. | Fewer area-equivalent cuts with retained play and social functions when a species-only yard cannot meet its climate or cost. |
+| Robot-assisted conventional landscape | Install suitable supervised or bounded mowing and mapping hardware with injury and interference controls. Assign a provider to edge work, patching, drainage and exception recovery. | Less human upkeep with quantified machine passes and actual cover and usage. |
+| Independent regional trial and monitoring | Operate matched replication cohorts, calibrated cover and height checks and terrain and weather logs. Audit complete cutting and labor across vendors and homeowners. | Buyers can compare candidate systems by matched quality, region, real persistence and actual workload. |
+
+Start with independent seasonal trials and two small installer partnerships. Contract crews through field qualification. Use AI for regional selection triage, field records, season and parcel scheduling and inventory. Physical robotics earn a reduction only after matched usable days, corrected safety behavior, task completion and upkeep minutes are verified. Redo under drought, wet weather, heavy traffic and edge exposure. Keep original 2034 established cohorts, including lawns that fail under adverse conditions.

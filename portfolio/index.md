@@ -274,9 +274,9 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-205](../dossiers/E-205-cultivated-meat-and-premium-pasture-beef/README.md) | ordinary cultivated meat and premium pasture beef | A | Design complete |
 | [E-206](../dossiers/E-206-heirloom-produce-as-luxury/README.md) | heirloom produce as a premium offering | C | Design complete |
 | [E-207](../dossiers/E-207-bioluminescent-garden-wayfinding/README.md) | bioluminescent garden wayfinding | B | Design complete |
-| [E-208](../dossiers/E-208-slow-growing-low-mow-turf/README.md) | slow-growing low-mow turf | C | Scaffolded |
-| [E-209](../dossiers/E-209-low-pollen-landscaping-and-seasonal-allergies/README.md) | low-pollen landscapes and seasonal allergy | B | Scaffolded |
-| [E-210](../dossiers/E-210-texas-prairie-species-restoration/README.md) | Texas prairie species restoration | B | Scaffolded |
+| [E-208](../dossiers/E-208-slow-growing-low-mow-turf/README.md) | slow-growing low-mow turf | C | Design complete |
+| [E-209](../dossiers/E-209-low-pollen-landscaping-and-seasonal-allergies/README.md) | low-pollen landscapes and seasonal allergy | B | Design complete |
+| [E-210](../dossiers/E-210-texas-prairie-species-restoration/README.md) | Texas prairie species restoration | B | Design complete |
 | [E-211](../dossiers/E-211-outdoor-heat-mitigation-and-usable-public-space/README.md) | outdoor heat and usable public space | B | Design complete |
 | [E-212](../dossiers/E-212-regional-mosquito-and-housefly-suppression/README.md) | regional mosquito and housefly near absence | A | Scaffolded |
 | [E-213](../dossiers/E-213-regional-tick-flea-and-termite-rarity/README.md) | regional tick, flea and termite rarity | B | Scaffolded |
@@ -346,7 +346,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-267](../dossiers/E-267-regional-termite-building-infestation/README.md) | regional termite building infestation | B | Scaffolded |
 | [E-268](../dossiers/E-268-commercial-crop-trait-markets/README.md) | commercial crop trait markets | B | Design complete |
 | [E-269](../dossiers/E-269-kitchen-machine-oversized-produce/README.md) | machine preparation of oversized produce | C | Design complete |
-| [E-270](../dossiers/E-270-rewilding-viable-populations/README.md) | viable rewilding of formerly absent populations | C | Scaffolded |
+| [E-270](../dossiers/E-270-rewilding-viable-populations/README.md) | viable rewilding of formerly absent populations | C | Design complete |
 | [E-271](../dossiers/E-271-household-errands-and-appointments/README.md) | fewer household errands and appointments | B | Design complete |
 | [E-272](../dossiers/E-272-automated-physical-skills-instruction/README.md) | automated physical skills instruction | C | Design complete |
 | [E-273](../dossiers/E-273-selective-home-preference-controls/README.md) | selective home preference controls | C | Design complete |

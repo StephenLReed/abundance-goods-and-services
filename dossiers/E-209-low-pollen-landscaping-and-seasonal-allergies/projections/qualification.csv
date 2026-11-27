@@ -1,0 +1,4 @@
+case,paid_low_emitting,local_exposure,local_causal,mature_area_and_metro_scale,national_clinical,national_with_metro_network,nhis_parallel,ordered_personal_exposure_alternative,planned_annual_normal_retirement_share,normal_retirement_tenth_year_mature_share
+base,True,False,False,False,False,False,False,False,0.025,0.14617
+central,True,True,False,False,False,False,False,True,0.046,0.25274
+high,True,True,True,True,True,True,False,False,0.12,0.53219

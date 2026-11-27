@@ -1,0 +1,13 @@
+# Funded conservation and transferable services
+
+The beneficiaries are participating lands, wildlife, local communities, Tribes and program visitors. Funders can include eligible authorities, conservation NGOs, local landholders, restricted grants and philanthropy. Preserve conditional awards and maintenance liabilities. The directly serviceable U.S. monitoring segment assumes 3,200 audits at $64,900 per year, with about $208M annual potential and a further modeled foreign pool of 8,800 localized sites. The U.S. management service assumes 1,470 potential contracts at $114,000, about $168M, with a 4,120-site foreign equivalent pool. These services apply to other species and landscapes with compatible protocols. Validated procurement and land rights constrain reachable customers. They are alternatives or vendors in the broader budget, so avoid booking the same funding as new impact.
+
+| 2036 planned case | Managed acres including continuing units | Direct program outlay including new habitat work | Principal funding | Other receipts or funding gap |
+|---|---:|---:|---:|---:|
+| Base | 5,500 | $0.98M | $0.60M | $0.34M gap after small ancillary receipts |
+| Central | 14,500 | $1.67M | $1.24M | $0.35M gap |
+| High | 29,700 | $2.67M | $2.38M | $0.14M gap |
+
+The high case returns both species to one new 7,200-acre connected prairie. It tracks at least nine qualifying bison and fourteen qualifying bird recruits in each required birth cohort, plus five witnessed seasons of stable on-site replacement. The overall operating budget spans legacy sites, alternative habitat and backup corridors too. Establishment by the end of 2031 makes early land, permission, water, reliable payment and confirmed surveys critical. The comparable two-region central case qualifies both returns but in separate sites, with matched grazing on a 5,500-acre project.
+
+The managed area model deducts a maximum $150,000 in ancillary receipts against verified outlay. In the high case the approximate ten-year discount-adjusted uncovered funding is $0.91M. Capex follows $230 per additional managed acre with easements or shared rights priced as assumptions. Commission land purchase and foregone use separately when full land acquisition is required. Include $59/acre ongoing spending before qualified high-case remote monitoring and mechanization savings. Staff and downside tables preserve higher cost and lower awards. A site with 3,750 usable bison acres and 60 acres/head supports about 62 on illustrative area arithmetic before drought, predator, range connection and population health constraints. Sensitive carrying capacity and animal care require site-specific permitted adjudication.

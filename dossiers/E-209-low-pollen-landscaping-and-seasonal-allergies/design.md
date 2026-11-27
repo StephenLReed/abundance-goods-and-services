@@ -1,0 +1,10 @@
+# Low-allergen landscape and causal monitoring
+
+| Embodiment | Build and operate | Delivery evidence |
+|---|---|---|
+| Low-emission landscape procurement | Qualify plant material on jointly measured pollen and allergen panels while retaining shading, storm resilience, local habitat and maintained area. Contract nursery capacity, grow out, staged replacement and restoration. | A parks, commercial or campus buyer receives an independently documented low-emission replacement plant group without losing required functions. |
+| Aerobiological exposure network | Install calibrated fixed and breathing-zone monitoring with declared taxon and source classification, traces for upwind air, health-independent operators, and repeated paired deployment rules. | Quantifies when a specific local source alters actual resident exposure across the complete risk window. |
+| Independent outcome and symptom network | Use consenting clinical and community partners. Predeclare periods, validated symptom records, dependencies, fallback access, environmental and medication covariates and independent interpretation. | Customers and funders can distinguish effective targeted source control from changed diagnosis, medication or reporting. |
+| Exposure control at existing buildings | Contract assessment and independently tested ingress controls, ventilation filtration and exposure management. Validate operation and outcomes at normal use and maintain informed clinical care pathways. | Relieves measurable risk in participating sites with separate evidence of equivalent symptom outcome. |
+
+Start by pairing already scheduled replacement work with local monitored contrasts. Maintain ordinary resilience and prospective comparison groups. AI supports sourcing, calendar and field work coordination, airborne source integration and data QA. Independent human personnel validate safety, lot calibration, maintenance, data stewardship and causal findings. Bounded equipment can take on installation and sampling after proving injury, damage and detection limits. Secure construction and external clinician or payer contracts before intensive response expansion.

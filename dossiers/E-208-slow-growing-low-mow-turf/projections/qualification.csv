@@ -1,0 +1,4 @@
+case,one_region,half_mowing_both,at_most_two,strict_no_cuts,two_regions_five_percent,two_regions_half_labor,ordered_redesign,conventional_turf_robot_half_labor,modeled_eligible_cool_properties,modeled_eligible_warm_properties
+base,True,False,False,False,False,False,False,False,31350,28800
+central,True,True,True,False,False,False,True,True,75900,98400
+high,True,True,True,True,True,True,False,True,141900,180000

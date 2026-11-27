@@ -1,0 +1,4 @@
+case,single_eligible_region_native_taxa,two_native_taxa,two_five_year_self_replacing,palmyra_sihek,native_guam_sihek,ordered_matched_function_habitat,global_extinct_identity_observed
+base,0,False,False,False,False,False,False
+central,1,False,False,True,False,True,False
+high,2,True,True,True,True,False,False

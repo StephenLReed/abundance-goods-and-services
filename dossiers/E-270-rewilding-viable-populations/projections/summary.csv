@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,regional_conservation_data_and_accountability,False,234900000,1000350000,18,1571400,-4747162,6738070
+base,regional_conservation_data_and_accountability,True,234900000,1000350000,18,1571400,-4747162,6738070
+central,regional_conservation_data_and_accountability,False,234900000,1000350000,74,6642000,-1597596,4436886
+central,regional_conservation_data_and_accountability,True,234900000,1000350000,74,6642000,-1597596,4436886
+high,regional_conservation_data_and_accountability,False,234900000,1000350000,322,29443500,13668914,2939058
+high,regional_conservation_data_and_accountability,True,234900000,1000350000,322,29443500,12822414,2939058
+base,habitat_function_and_management,False,310500000,1440720000,12,1807800,-11551822,17666743
+base,habitat_function_and_management,True,310500000,1440720000,12,1807800,-11551822,17666743
+central,habitat_function_and_management,False,310500000,1440720000,60,8838900,-7525907,11548447
+central,habitat_function_and_management,True,310500000,1440720000,60,8838900,-7525907,11548447
+high,habitat_function_and_management,False,310500000,1440720000,269,41020500,13843551,7325977
+high,habitat_function_and_management,True,310500000,1440720000,269,41020500,11928177,7325977

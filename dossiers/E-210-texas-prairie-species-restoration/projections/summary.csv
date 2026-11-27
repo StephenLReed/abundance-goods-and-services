@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,sponsored_prairie_range_and_operations,False,167580000,590292000,5,450300,-6368267,9782396
+base,sponsored_prairie_range_and_operations,True,167580000,590292000,5,450300,-6368267,9782396
+central,sponsored_prairie_range_and_operations,False,167580000,590292000,31,3528300,-4546027,6495742
+central,sponsored_prairie_range_and_operations,True,167580000,590292000,31,3528300,-4546027,6495742
+high,sponsored_prairie_range_and_operations,False,167580000,590292000,68,7848900,-1268699,5191444
+high,sponsored_prairie_range_and_operations,True,167580000,590292000,68,7848900,-1756312,5191444
+base,independent_wildlife_population_monitoring,False,207680000,721688000,12,791780,-4927670,7543445
+base,independent_wildlife_population_monitoring,True,207680000,721688000,12,791780,-4927670,7543445
+central,independent_wildlife_population_monitoring,False,207680000,721688000,55,3777180,-3143854,4989237
+central,independent_wildlife_population_monitoring,True,207680000,721688000,55,3777180,-3143854,4989237
+high,independent_wildlife_population_monitoring,False,207680000,721688000,139,9718775,1037858,3747594
+high,independent_wildlife_population_monitoring,True,207680000,721688000,139,9718775,606658,3747594

@@ -1,0 +1,4 @@
+case,metros,source_lower,exposure_lower,symptom_lower,mature_area,adult_scope_per_metro,seasonal_active_burden,seasonal_burden_upper,national_attributed_lower,nhis_upper,used_regional_site_accounts,pollen_monitor_accounts,cohort_accounts,personal_control_accounts,annual_turnover,personal_symptom_lower
+base,3,.82,.14,.07,.061,.018,.175,.185,.02,.268,25,11,4,93,.025,.12
+central,4,.86,.33,.15,.139,.020,.158,.168,.12,.242,128,62,20,680,.046,.24
+high,8,.92,.61,.39,.31,.021,.042,.048,.56,.051,540,288,101,4050,.12,.33

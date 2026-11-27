@@ -1,0 +1,5 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+low_growth_conversion_and_care,low_mow_accounts,450000,710000,480,208,315,1970000,880000,.28,.10,42
+yard_service_redesign,redesign_accounts,295000,870000,675,301,975,2230000,930000,.34,.12,59
+robot_assisted_mowing_service,robot_accounts,610000,1280000,590,283,490,3430000,1080000,.38,.14,89
+regional_comparative_landscape_monitoring,trial_accounts,2430,6900,19500,8300,7100,650000,490000,.30,.13,325
