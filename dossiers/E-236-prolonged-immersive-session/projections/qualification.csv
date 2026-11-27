@@ -1,0 +1,4 @@
+case,once,main,near_continuous,protected_rest,after_threshold_acute_subcase,validated_national_reach
+base,False,False,False,True,False,False
+central,True,False,False,True,False,False
+high,True,True,False,True,False,False

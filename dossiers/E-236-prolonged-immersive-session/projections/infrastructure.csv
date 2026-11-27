@@ -1,0 +1,10 @@
+case,path,peak_participants,engineered_peak_35_pct_reserve,peak_watts,peak_network_gbps,annual_support_hours,powered_30_hour_kwh
+base,portable_local_state,25133,33930,644661,10.179,22689,0.57
+base,rendered_cloud,25133,33930,2442928,610.732,22689,2.16
+base,professional_simulation,25133,33930,3562603,1085.746,79413,3.15
+central,portable_local_state,109670,148054,2813036,44.416,99008,0.57
+central,rendered_cloud,109670,148054,10659924,2664.981,99008,2.16
+central,professional_simulation,109670,148054,15545722,4737.744,346528,3.15
+high,portable_local_state,651168,879077,16702459,263.723,587860,0.57
+high,rendered_cloud,651168,879077,63293530,15823.382,587860,2.16
+high,professional_simulation,651168,879077,92303064,28130.458,2057510,3.15

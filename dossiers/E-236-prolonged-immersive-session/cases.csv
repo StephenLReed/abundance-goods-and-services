@@ -1,0 +1,4 @@
+case,us_adults,reachable_adults,annual_active_share,persistent_activity_share,natural_main_rate,corroborated_share,long_observed_fixture,high_target_protected,multi_session_opt_in
+base,268000000,21000000,.17,.22,.000006,.12,0,0,.24
+central,268000000,42000000,.24,.34,.000008,.18,1,0,.43
+high,268000000,105000000,.38,.51,.000015,.23,3,14000000,.69
