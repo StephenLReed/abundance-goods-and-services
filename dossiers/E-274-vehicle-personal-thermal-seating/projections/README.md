@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py`. [Cases](../cases.csv) and [offers](../offers.csv) are assumptions. [Qualification](qualification.csv) uses independent operator, fleet and segment fixtures. [Adoption](adoption.csv) separates stocks, new units and travel markets. [Power and rejection](power_and_rejection.csv) separates input from transferred heat. [Market](market.csv), [cash](annual_cash.csv), [2036](commercial_2036.csv) and [year ten](commercial_year_10.csv) report assumed channel economics in 2026 dollars. [Approved forecasts](approved_forecast.csv) are preserved separately.

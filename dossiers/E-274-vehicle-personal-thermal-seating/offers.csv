@@ -1,0 +1,4 @@
+offer,us_tam,export_tam,net_price,export_price,bom,assembly,delivery,support,capex,fixed_opex,capex_per_unit,us_share,export_share,export_year,robot_late_cost
+road_two_position_thermal_bundle,11800000,54000000,255,.75,102,33,18,15,34200000,8900000,16,.15,.69,2031,.10
+airline_approved_thermal_seat_upgrade,13200,42000,5300,.78,1780,940,360,410,8100000,2240000,350,.31,.48,2032,.17
+operator_orbital_couch_thermal_module,150,280,83000,.85,24700,11800,9600,13800,13900000,2700000,3200,.70,.10,2035,.24

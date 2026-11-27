@@ -1,0 +1,4 @@
+case,road,airline,orbital,refrigerated_road,refrigerated_air,airline_paired,all_three,all_three_with_private_fit,ordered_localized_cabin
+base,False,False,False,False,False,False,False,False,True
+central,True,True,False,False,False,True,False,False,False
+high,True,True,True,True,True,True,True,True,False

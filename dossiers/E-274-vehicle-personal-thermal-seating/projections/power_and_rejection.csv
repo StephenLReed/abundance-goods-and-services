@@ -1,0 +1,4 @@
+setting,positions,simultaneous_fraction,assumed_cooling_w_each,assumed_input_w_each,net_device_heat_added_w,transfer_from_local_surface_w,total_hot_side_w,input_kwh_for_declared_use
+road,2,1,15,35,70,30,100,0.14
+premium_air,32,0.5,15,35,560.0,240.0,800.0,4.48
+orbital,6,0.75,15,35,157.5,67.5,225.0,0.945

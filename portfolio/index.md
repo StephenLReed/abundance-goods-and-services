@@ -355,7 +355,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
-| [E-274](../dossiers/E-274-vehicle-personal-thermal-seating/README.md) | active vehicle thermal seating | B | Scaffolded |
+| [E-274](../dossiers/E-274-vehicle-personal-thermal-seating/README.md) | active vehicle thermal seating | B | Design complete |
 | [E-275](../dossiers/E-275-paired-thermal-fit-furniture/README.md) | shared sofa and bed thermal and support zones | B | Design complete |
 | [E-276](../dossiers/E-276-fit-chair-pressure-care/README.md) | chair sensing and pressure care | B | Design complete |
 | [E-277](../dossiers/E-277-fit-chair-power-and-fallback/README.md) | Fit Chair power route and passive fallback | B | Design complete |

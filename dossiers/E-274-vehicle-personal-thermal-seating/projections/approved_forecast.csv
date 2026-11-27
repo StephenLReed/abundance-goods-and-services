@@ -1,0 +1,4 @@
+case,road,airline,orbital,road_cold,air_cold,paired_airline,all_three,portable,ordered_alternative
+low,0.4625,0.36,0.0073,0.1358,0.0221,0.1598,0.0017,0.00015,0.0508
+central,0.7586,0.6786,0.0462,0.3879,0.1236,0.4691,0.0293,0.0062,0.1839
+high,0.9382,0.8806,0.1947,0.6784,0.4058,0.7859,0.1741,0.0787,0.3377

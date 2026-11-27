@@ -1,0 +1,4 @@
+case,light_vehicle_sales,light_stock,first_qualifying_cars,earliest_share,share_2036,road_sales_lower,road_stock_lower,road_cold,us_premium_fleet_access,us_premium_eligible_airframes,fleet_buys,carrier_a_paid,carrier_b_paid,carrier_a_success,carrier_b_success,air_cold,air_neighbor_gap,orbital_flights,consent_profiles,max_profiles_high_goal
+base,15000000,270000000,2400000,.04,.13,.10,.044,0,.08,1700,.32,410,310,23,21,0,3.5,0,0,0
+central,16000000,280000000,3000000,.14,.29,.24,.106,0,.25,2100,.47,650,510,24,23,0,2.8,1,0,0
+high,17400000,290000000,5400000,.35,.71,.62,.24,1,.76,2800,.69,840,800,25,24,1,2.1,4,1,11000000
