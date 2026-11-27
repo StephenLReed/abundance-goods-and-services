@@ -201,7 +201,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-142](../dossiers/E-142-mobile-gantry-robots/README.md) | traveling industrial gantries | B | Design complete |
 | [E-143](../dossiers/E-143-cabless-wheel-legged-electric-crane/README.md) | cabless electric crane | B | Design complete |
 | [E-144](../dossiers/E-144-sensor-masts-and-inspection-crawlers/README.md) | mobile inspection masts and crawlers | B | Design complete |
-| [E-145](../dossiers/E-145-coordinated-drone-swarms/README.md) | coordinated drone services | B | Scaffolded |
+| [E-145](../dossiers/E-145-coordinated-drone-swarms/README.md) | coordinated drone services | B | In progress |
 | [E-146](../dossiers/E-146-household-floor-carts-and-hatches/README.md) | floor carts through small hatches | C | Design complete |
 | [E-147](../dossiers/E-147-motes-for-inspection-and-repair/README.md) | small inspection and repair motes | B | Design complete |
 | [E-148](../dossiers/E-148-week-long-robot-built-housing/README.md) | one-week robot-built home | A | Design complete |
