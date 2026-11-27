@@ -1,0 +1,5 @@
+case,calendar_year,paid_shower_candidates,paid_dressing_candidates,audited_shower_sites,audited_dress_sites,audited_shared_sites,shower,dressing,both,same_home,heated,whole_outfit
+base_controls_and_human_help,2036,116000,3100,8,3,1,True,False,False,False,False,False
+central_local_shower_and_dedicated_sleeve,2036,434000,16900,23,8,4,True,True,True,False,True,False
+depicted_high_combined_home,2036,1410000,103000,75,31,24,True,True,True,True,True,True
+high_wet_clutter_and_unplanned_takeover,2036,990000,78000,51,27,16,False,False,False,False,False,False

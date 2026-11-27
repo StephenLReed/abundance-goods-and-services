@@ -1,0 +1,5 @@
+case,paid_shower_candidate_homes,paid_dressing_candidate_homes,shower_original_sites,dressing_original_sites,shared_original_sites,heated_original_sites,whole_original_sites,min_independent_offerings,independent_shower_scope,independent_dressing_scope,min_cleanser_class_ok,accepted_shower_first,extra_per_100_noncommands,accepted_dressing_first,accepted_whole_first,projected_ambient_scope
+base_controls_and_human_help,116000,3100,8,3,1,2,0,2,1,1,.914,.908,1.84,.818,.65,1
+central_local_shower_and_dedicated_sleeve,434000,16900,23,8,4,9,3,2,1,1,.948,.925,1.20,.907,.81,1
+depicted_high_combined_home,1410000,103000,75,31,24,44,12,4,1,1,.976,.957,.70,.946,.916,1
+high_wet_clutter_and_unplanned_takeover,990000,78000,51,27,16,34,10,3,1,1,.932,.887,2.65,.866,.789,1

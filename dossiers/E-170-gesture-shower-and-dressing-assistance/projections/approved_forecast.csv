@@ -1,0 +1,4 @@
+case,shower,dressing,both,same_home,whole_outfit,heated,ordered_accessible,ordered_conventional,exact_among_paired,dependence_lower,dependence_upper
+restricted,0.5385,0.162,0.10473,0.02095,0.03078,0.16694,0.72517,0.13098,0.1262,0.0,0.162
+central,0.8556,0.4495,0.40195,0.16882,0.17081,0.47914,0.54423,0.04629,0.42481,0.3465,0.4495
+fast_transfer,0.9698,0.7872,0.76707,0.55229,0.50381,0.80493,0.22361,0.00866,0.77428,0.757,0.7872
