@@ -1,0 +1,4 @@
+case,frame_citizens,modeled_access_citizens,continuous_full_coverage_point,continuous_full_lower,minimum_division_lower,authorized_national_main,national_95,every_territory_50,with_two_choice_sets
+base,330000000,40000000,0.005758,,,fails,fails,fails,fails
+central,330000000,54500000,0.044242,,,fails,fails,fails,fails
+high,330000000,312393450,0.946647,0.928127,0.886,qualifies,unresolved,unresolved,qualifies

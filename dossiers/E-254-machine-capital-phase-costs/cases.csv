@@ -1,0 +1,4 @@
+case,machine_real_change,repeatable_real_change,site_real_change,equipment_prelock,second_development_prelock,us_candidate_projects,us_verified_projects,procurement_contracts,audit_contracts,prefab_contracts
+base,-.06,.02,.025,.70,.85,8,0,16,13,3
+central,-.15,0,.025,.35,.60,34,0,57,54,18
+high,-.30,-.09,-.045,0,.35,95,19,170,144,66

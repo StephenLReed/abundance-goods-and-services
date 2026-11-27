@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+local_placement_and_lessor_coordination,placement_contracts,2320,6200,175000,66200,34900,3600000,1110000,.36,.09,1400
+unit_ready_repairs_and_inventory_operations,rehab_contracts,1870,4800,294000,155000,51200,5700000,1400000,.28,.10,26700
+independent_access_and_tenure_assurance,panel_contracts,1310,3670,108000,42000,25500,2360000,780000,.29,.10,2200

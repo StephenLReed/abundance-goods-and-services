@@ -1,0 +1,5 @@
+# Evidence and working assumptions
+
+Joby reported over 44,000 passengers from Blade in a quarter. The FAA identifies nearly 3,300 airports in the national system, which are different from annual movement channels or commercially approved local routes. The national FTA count includes a passenger again for every transfer. Compare actual useful origination and returns, legal approval, spare seats, local feeder depth and funded journeys. [Joby filing](https://ir.jobyaviation.com/sec-filings/all-sec-filings/content/0001819848-26-000531/joby-8kx20261104xexx99_1.htm), [FAA airports](https://www.faa.gov/airports/planning_capacity/npias), [FTA service data](https://data.transportation.gov/Public-Transit/2025-NTD-Annual-Data-Service/74ek-quhs)
+
+Preserve the 0.113% central exact air guarantee and the 0.044% joint pilotless event. The next model needs separate evidence for reachable original residents, demand exercises, both flight legs, approved aircraft, reserved station throughput, useful surface alternative and national and territorial funding. [Approved dossier](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-250-universal-local-air-taxi.md)

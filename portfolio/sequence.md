@@ -470,3 +470,7 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-239 field reporting](../dossiers/E-239-on-location-human-reporting/README.md) applies earlier provenance scope and separate evidence and perception tests to human-led video reporting.
 
 [E-254 phased construction costs](../dossiers/E-254-machine-capital-phase-costs/README.md) follows E-099, E-102, E-106 and E-108 with matched installed costs and observed machinery-price attribution. That separation supports interpreting phased investment and later resource affordability without assuming price declines for every good.
+
+[E-254 phased construction](../dossiers/E-254-machine-capital-phase-costs/README.md) separates unit savings, actual tranche outlays and financing. [E-253 real Share gains](../dossiers/E-253-share-real-purchasing-power/README.md) follows E-064–067 with actual settlement and broad versus matched basket evidence.
+
+[E-248 food](../dossiers/E-248-universal-in-kind-food/README.md) and [E-249 housing](../dossiers/E-249-universal-in-kind-housing/README.md) develop the E-066 marginal access contracts with separate compatible capacity and unspent entitlement. [E-250 air taxi](../dossiers/E-250-universal-local-air-taxi/README.md) follows with monthly rights, lawful seats, return and network costs, using independently verified aviation evidence from E-113 and E-241.

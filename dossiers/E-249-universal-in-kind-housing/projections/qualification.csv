@@ -1,0 +1,4 @@
+case,resident_frame,national_continuous_point,national_continuous_lower,main,national_95,every_territory_50,first_90_day_supported_offers,first_30_day_supported_offers,expedited_branch
+base,330000000,,,fails,fails,fails,0.72,0.29,False
+central,330000000,,,fails,fails,fails,0.84,0.46,False
+high,330000000,0.936177,0.912623,qualifies,unresolved,unresolved,0.97,0.92,True

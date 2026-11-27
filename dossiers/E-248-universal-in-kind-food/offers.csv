@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+merchant_reconciliation_and_offline_access,merchant_networks,3200,7100,124000,40800,22000,3600000,1400000,.33,.13,1800
+managed_cold_chain_and_fulfillment,fulfillment_networks,1650,3800,355000,178000,65500,6250000,1700000,.26,.10,25300
+independent_nutrition_and_access_review,independent_panel_contracts,1070,2850,118000,42500,29200,2350000,980000,.27,.10,3100

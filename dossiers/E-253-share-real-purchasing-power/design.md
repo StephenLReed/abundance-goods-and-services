@@ -1,0 +1,12 @@
+# Design and verification
+
+| Embodiment | Build, operate and improve |
+|---|---|
+| Price protected cash | Legislate a universal positive real cash floor and independently settle it each month. Tie nominal amounts to a specified CPI-U vintage. Reconcile concurrent authorities, retries, custody and eligible people. Preserve targeted or ordinary services separately. |
+| National output fraction | Publish the fixed statutory share, BEA release or lag, eligible-person reconciliation and reserve schedule. Convert the same formula to actual continuing standard installments. Protect reopening and appeals, and show delays and residual fund obligations. |
+| Durable purchasing-power step | Increase the statutory ordinary real stipend under the same program, with permanent continuing authority and funding. Audit the separate price, receipt and benefit-level changes. |
+| Independent observatory and narrower program | Run verified matched national and local checkout baskets with actual access and relevant fees. Serve municipalities and other cash transfer operators before broad legislation and collect comparable official payments where allowed. |
+
+Verify the all-age E-064 federal resident-citizen entitlement including the states, DC and territories independently. Reconstruct every October–September monthly standard payment from eligible denominator and spendable timing. Count original custody, delays and missing records. Require at least 95% timely full payment in every original comparison month and a positive uninterrupted standard benefit between observations. Use the same eligibility definition, continuing authority through September 2037, inflation-adjusted final floor of $100 in 2025 dollars and resolution by September 2038. Exclude one-time relief, arrears and gaps that create artificial baselines.
+
+Compare twelve-month average broad CPI-U real payments ending in September 2032 and 2036 for ≥1.8× or ≥2.0×. Compare three- and five-year lookbacks independently and validate 2028 for the repeated outcome. Hold fixed national output share, denominator law and GDP release convention in the strict calculation. Credit recognized annual outlays within ±5% of the declared amount in every original year. Audit permanent benefit-law changes independently. Publish a truly available matched recipient-specific checkout basket and make denominator and PCE robustness differences clear. Separate consumer price, fees and availability, unavoidable basic expense changes and the value of goods already covered by in-kind rights.

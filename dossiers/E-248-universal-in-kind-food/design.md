@@ -1,0 +1,12 @@
+# Design and verification
+
+| Embodiment | Build, operate, deliver and improve |
+|---|---|
+| Merchant redeemed food entitlement | Contract participating grocers under a nutrition and no-mandatory-charge guarantee. At settlement verify fulfilled orders, substitute equivalence, applicable local costs and no duplicated meal. Provide non-app enrollment and payment access. |
+| Local meal and parcel partners | Fund culturally appropriate prepared meals and accessible off-grid pickup or home delivery. Use repaired cold-chain assets and shared field stock. Independently assess intake options for people without refrigeration or a kitchen. |
+| Federated full food utility | Guarantee stable baskets across jurisdictions with territory and mobility continuity. Keep certified suppliers, an emergency replenishment pool, independent nutritional choice checks and local fallbacks. Use a real marketplace price with a prescribed household quantity rather than a uniform retail budget for all people. |
+| Targeted or categorical continuation | Use existing retailer, school, senior and public programs with recognized proof of actual funded reach. Improve stock and geographic gaps on regular schedules. Compare a full price-indexed cash route separately where local purchases are independently assured. |
+
+Freeze an original weighted resident-citizen panel for October 2035–September 2036. Credit a person only when equivalent nutrition is obtainable in every eligible month, with lawful universal all-age eligibility, funding and no scheduled lapse. Follow moves and score ≥80% nationally and ≥50% in each of nine divisions, with all five territories included in the national measure. Bound missing observations and supply evidence. Re-audit 95% national, 50% per territory and two equivalent weekly choices independently, resolving by September 2038.
+
+Use suitable age, size, dietary and geographic USDA Thrifty Food Plan tiers or a validated equivalent, including fresh supply and nutritious prepared alternatives when needed. Confirm a suitable substitute within 72 hours when an ordinary staple runs out, practical offline access and no required charge or inaccessible delivery. Use probability-sampled original shoppers, independently audited merchant fulfillment and actual receipts. Track nutrition and food security separately from access and distinguish capacity, redemption, physical incremental flows and actual intake.

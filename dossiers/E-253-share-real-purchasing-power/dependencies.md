@@ -1,0 +1,6 @@
+# Dependencies and delivery
+
+- [E-064](../E-064-universal-federal-monthly-stipend/README.md) supplies legally funded entitlement and actual timely settlement. [E-065](../E-065-output-indexed-share-and-purchasing-power/README.md) supplies reported GDP fraction and real-payment design. Budget only one shared payment and settlement authority.
+- [E-066](../E-066-free-in-kind-baseline/README.md) and [E-067](../E-067-spendable-share/README.md) supply matched in-kind benefit and discretionary scope. [E-254](../E-254-machine-capital-phase-costs/README.md) separates machine prices and final installed costs, which helps avoid assuming broad price effects.
+- [E-054](../E-054-global-real-output-acceleration/README.md) supports macro comparison, alongside lawful data rights, BLS prices, BEA vintages, Treasury appropriations, neutral audit and access channels. Track where broad technical improvements have no direct mechanism to change the legal benefit.
+- Automate rule comparison, price matching and duplicate reconciliation early. Retain field sampling, contested eligibility and independent adjudication. Robotics can lower some collection expense after validated access. Reuse matched buying-power and reconciliation services for pensions, wage agreements and other benefits.

@@ -1,0 +1,6 @@
+case,broad_1p8,broad_2,strict_fixed_gdp_1p8,repeat_1p8,repeat_fixed_gdp_1p8,standard_2032_2025_dollars,standard_2036_2025_dollars,ratio_2036_to_2032
+base_actual_absent,False,False,False,False,False,0.0,0.0,
+central_actual_targeted,False,False,False,False,False,167.6028,180.0,1.074
+conditional_cpi_protected,False,False,False,False,False,100.0,100.0,1.0
+conditional_ordinary_gdp,False,False,False,False,False,86.058,101.0,1.1736
+high,True,True,True,True,True,121.9506,250.0,2.05

@@ -1,0 +1,4 @@
+case,reachable_households,targeted_people_covered,occupancy_fraction,planned_owned_share,ready_reserve,monthly_leased_cost,monthly_owned_opex,unit_build_cost,marginal_delay_cost,annual_turnover,first_30_completed,days_90_completed,funding_2036,same_program_offset,placement_contracts,rehab_contracts,panel_contracts
+base,2700000,6500000,1,.08,.10,1260,620,249000,0,.19,29,72,36700000000,0,44,21,13
+central,4200000,10600000,1,.16,.10,1460,640,272000,0,.19,46,84,67000000000,6500000000,137,88,61
+high,127130000,0,.10,.30,.08,1250,480,190000,41000,.20,92,97,300000000000,30000000000,448,308,190

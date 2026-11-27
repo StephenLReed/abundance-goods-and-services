@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+procurement_and_phase_controlling,procurement_contracts,1330,2850,192000,63200,46000,2300000,890000,.44,.09,850
+independent_installed_cost_audit,audit_contracts,1410,3640,125000,49000,34000,1850000,780000,.31,.09,3200
+prefabrication_and_repeatable_site_integration,prefab_contracts,700,1810,472000,242000,154000,4910000,1400000,.27,.10,36500

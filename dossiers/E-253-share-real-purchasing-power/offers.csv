@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+matched_basket_and_price_observatory,observatory_contracts,2150,4750,81000,25500,16500,2450000,810000,.49,.15,1050
+independent_recipient_reconciliation,reconciliation_contracts,680,1760,284000,97000,61000,4350000,1120000,.39,.10,2100
+fiscal_rule_and_payment_funding_controls,funding_controls_contracts,900,2450,163000,48500,27000,2800000,800000,.31,.12,600

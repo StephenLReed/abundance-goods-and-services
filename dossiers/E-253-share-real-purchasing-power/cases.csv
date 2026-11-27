@@ -1,0 +1,6 @@
+case,first_year,final_people,final_real_monthly_2025,population_growth,annual_real_payment_growth,final_real_gdp_2026,real_gdp_growth,receipt_rate,universal,fixed_rule,appropriation_2036,observatory_contracts,reconciliation_contracts,funding_controls_contracts
+base_actual_absent,2028,0,0,0,0,36000000000000,.02,0,0,0,26000000,54,23,5
+central_actual_targeted,2028,43000000,180,.003,.018,37000000000000,.023,.975,0,0,84000000000,215,68,33
+conditional_cpi_protected,2032,330000000,100,.003,0,37000000000000,.023,.967,1,0,310000000000,215,68,33
+conditional_ordinary_gdp,2032,330000000,101,.004,.0408366534,37000000000000,.045,.963,1,1,310000000000,215,68,33
+high,2028,330000000,250,.003,.1965725328,42000000000000,.145,.9985,1,1,870000000000,530,180,135

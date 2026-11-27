@@ -1,0 +1,4 @@
+case,targeted_people,subnational_full_basket_people,take_up,ordinary_basket_2026,physical_delay_add_unit,prepared_service_fraction,extra_prepared_cost,extra_ordinary_support,funding_2036,existing_eligible_program_offset,merchant_networks,fulfillment_networks,independent_panel_contracts
+base,40000000,1900000,.83,192,0,.04,42,10,83000000000,0,63,24,19
+central,54500000,14600000,.86,222,0,.07,43,12,119000000000,8000000000,185,72,52
+high,0,0,.72,214,23,.08,40,13,575000000000,45000000000,610,245,190

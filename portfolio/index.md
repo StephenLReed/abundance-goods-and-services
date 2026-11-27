@@ -324,13 +324,13 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-245](../dossiers/E-245-automatic-personal-shower/README.md) | automatic personal shower | B | Design complete |
 | [E-246](../dossiers/E-246-shower-enclosure-steam-and-sauna/README.md) | shower enclosure steam and sauna | C | Design complete |
 | [E-247](../dossiers/E-247-cold-weather-and-power-loss-fallback/README.md) | cold-weather and power-loss fallback | B | Design complete |
-| [E-248](../dossiers/E-248-universal-in-kind-food/README.md) | universal in-kind food | A | Scaffolded |
-| [E-249](../dossiers/E-249-universal-in-kind-housing/README.md) | universal in-kind housing | A | Scaffolded |
-| [E-250](../dossiers/E-250-universal-local-air-taxi/README.md) | free local air taxi | A | Scaffolded |
+| [E-248](../dossiers/E-248-universal-in-kind-food/README.md) | universal in-kind food | A | Design complete |
+| [E-249](../dossiers/E-249-universal-in-kind-housing/README.md) | universal in-kind housing | A | Design complete |
+| [E-250](../dossiers/E-250-universal-local-air-taxi/README.md) | free local air taxi | A | In progress |
 | [E-251](../dossiers/E-251-free-machine-primary-care/README.md) | free machine primary care | A | Design complete |
 | [E-252](../dossiers/E-252-free-gear-entertainment-and-tutoring/README.md) | free gear, entertainment and tutoring | B | Design complete |
-| [E-253](../dossiers/E-253-share-real-purchasing-power/README.md) | real Share gains | A | Scaffolded |
-| [E-254](../dossiers/E-254-machine-capital-phase-costs/README.md) | later phase capital costs | B | In progress |
+| [E-253](../dossiers/E-253-share-real-purchasing-power/README.md) | real Share gains | A | Design complete |
+| [E-254](../dossiers/E-254-machine-capital-phase-costs/README.md) | later phase capital costs | B | Design complete |
 | [E-255](../dossiers/E-255-balance-safe-robot-dressing/README.md) | balance-safe dressing | B | Design complete |
 | [E-256](../dossiers/E-256-bathroom-mirror-vision/README.md) | bathroom mirror acuity | B | Design complete |
 | [E-257](../dossiers/E-257-bathroom-mirror-hearing/README.md) | bathroom mirror hearing | B | Design complete |
