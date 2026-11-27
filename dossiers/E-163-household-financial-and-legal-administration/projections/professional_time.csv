@@ -1,0 +1,4 @@
+case,orders_per_household,household_minutes_per_order,professional_or_support_minutes_per_order,assumed_burdened_hourly_cost,direct_staff_labor_per_household
+routine,12,1.7,3,38,22.8
+professional,2,33,19,87,55.1
+staff_managed_complex,2,55,34,87,98.6

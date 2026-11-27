@@ -224,7 +224,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-160](../dossiers/E-160-home-rail-arm-therapy-and-wellness/README.md) | home rail treatment and wellness | B | Design complete |
 | [E-161](../dossiers/E-161-home-machine-grooming-and-nail-care/README.md) | household machine grooming | B | Scaffolded |
 | [E-162](../dossiers/E-162-home-clothing-and-shoe-fabrication-and-repair/README.md) | clothes and shoes made and repaired at home | B | Design complete |
-| [E-163](../dossiers/E-163-household-financial-and-legal-administration/README.md) | household financial and legal administration | B | Scaffolded |
+| [E-163](../dossiers/E-163-household-financial-and-legal-administration/README.md) | household financial and legal administration | B | Design complete |
 | [E-164](../dossiers/E-164-broad-household-expert-tutoring/README.md) | broad expert tutoring in households | B | Design complete |
 | [E-165](../dossiers/E-165-home-infant-care-robotics/README.md) | home infant care robotics | B | Design complete |
 | [E-166](../dossiers/E-166-older-adult-fall-prediction-and-intervention/README.md) | older-adult monitoring and fall intervention | B | Design complete |

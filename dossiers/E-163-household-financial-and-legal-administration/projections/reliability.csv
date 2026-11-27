@@ -1,0 +1,4 @@
+workflow,evidence_match,authorization,counterparty_accepts,reconciliation,all_first_correct
+stable_bill,0.99,0.985,0.995,0.985,0.95572
+variable_matter,0.97,0.95,0.99,0.96,0.875794
+professionally_assured,0.993,0.995,0.994,0.991,0.973268

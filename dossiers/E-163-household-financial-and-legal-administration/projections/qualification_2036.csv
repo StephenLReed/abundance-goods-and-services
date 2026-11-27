@@ -1,0 +1,7 @@
+case,quarter,routine,consequential,joint,standing,same_calendar_qualified_families,joint_sustained,one_percent_sustained,standing_sustained,recognized_advocacy_sustained,professional_matched,portal_matched,ordered
+base,2,940000,32500,4800,180400,False,False,False,True,False,True,True,professional
+base,4,1070000,8600,2150,193000,False,False,False,True,False,True,True,professional
+central,2,2750000,272000,16400,935000,True,False,False,True,False,True,True,coordinator
+central,4,3100000,147000,8600,1040000,True,False,False,True,False,True,True,coordinator
+high,2,10800000,2840000,1720000,6500000,True,True,True,True,True,True,True,coordinator
+high,4,12400000,2660000,1650000,7900000,True,True,True,True,True,True,True,coordinator
