@@ -1,0 +1,13 @@
+case,conditional_full_acceptance,people_per_home,twenty_repeated_appointments_per_person,mean_days_per_person_between_equals
+familiar_styling,0.894324,2,10.0,9.0
+familiar_styling,0.894324,4,5.0,18.0
+familiar_styling,0.894324,5,4.0,22.5
+familiar_styling,0.894324,6,3.333,27.0
+varied_trimming,0.762979,2,10.0,9.0
+varied_trimming,0.762979,4,5.0,18.0
+varied_trimming,0.762979,5,4.0,22.5
+varied_trimming,0.762979,6,3.333,27.0
+qualified_prefix,0.93178,2,10.0,9.0
+qualified_prefix,0.93178,4,5.0,18.0
+qualified_prefix,0.93178,5,4.0,22.5
+qualified_prefix,0.93178,6,3.333,27.0

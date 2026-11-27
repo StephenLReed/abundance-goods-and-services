@@ -1,0 +1,4 @@
+case,style,shorten,finish,full_cut,file_trim,all_families,all_with_physical_nail,same_homes,personal_repeat_looks,diffusion_1pct,guided_comparator,staffed_comparator,matched_ordered,weakest_cut_results,original_appointments_each
+base,False,False,True,False,False,False,False,False,False,False,True,True,guided,12,20
+central,True,False,True,False,False,False,False,False,False,False,True,True,guided,16,20
+high,True,True,True,True,True,True,True,True,True,True,True,True,machine,18,20
