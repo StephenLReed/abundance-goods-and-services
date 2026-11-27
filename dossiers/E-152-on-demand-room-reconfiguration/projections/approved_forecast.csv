@@ -1,0 +1,4 @@
+case,three_physical,two_physical,no_advance_clearing,adult_occupied,ordinary_mobile,ordered_manual,ordered_separated
+constrained,0.11723,0.69986,0.02814,0.03048,0.00938,0.7327,0.07504
+central,0.33306,0.90663,0.12323,0.15321,0.06328,0.60692,0.03782
+fast_transfer,0.65074,0.97904,0.41647,0.46853,0.27331,0.3318,0.0138

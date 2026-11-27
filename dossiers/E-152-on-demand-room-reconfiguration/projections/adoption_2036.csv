@@ -1,0 +1,5 @@
+case,calendar_year,active_us_applicable_homes,homes_paying_for_three_mode_intent,original_protocol_homes,minimum_three_mode_first_pass,two_numeric,three_numeric,unstaged_numeric,adult_present_numeric,ordinary_mobile_numeric
+base_dual_use,2036,225000,27000,6,0.808,True,False,False,False,False
+central_prepared_conversion,2036,740000,166000,34,0.885,True,True,False,False,False
+depicted_high_real_three_modes,2036,1880000,857000,170,0.954,True,True,True,True,True
+high_with_ordinary_blockage,2036,1180000,536000,80,0.816,True,False,False,False,False
