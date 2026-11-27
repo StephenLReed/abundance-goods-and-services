@@ -1,0 +1,9 @@
+case,year,scoped_jobs,demand_matched_no_automation_jobs,computed_automation_loss,independently_attributable_lower_sensitivity,net_observed_job_loss,occupation_scope_shift_units_excluded_from_credit,loss_threshold_20,attributable_national_20,anchor_employer_fractional_contraction,documented_anchor_employer_numeric,redesign_numeric
+base_slow,2033,354499,368578,11879,9622,21601,2200,False,False,0.103636,False,False
+base_slow,2036,356270,383622,22552,18492,19830,4800,False,False,0.181818,False,False
+central_assisted,2033,324210,391144,60134,52316,51890,6800,False,False,0.247619,True,True
+central_assisted,2036,311764,406188,84224,74117,64336,10200,False,False,0.336508,True,True
+depicted_high_individual_job_loss,2033,274170,387383,99713,87748,101930,13500,True,True,0.404348,True,False
+depicted_high_individual_job_loss,2036,242605,406188,145483,130935,133495,18100,True,True,0.498913,True,False
+high_recession_and_reclassification,2033,271868,293358,4190,3352,104232,17300,True,False,0.385246,False,False
+high_recession_and_reclassification,2036,283633,319685,15052,12041,92467,21000,True,False,0.32459,False,False

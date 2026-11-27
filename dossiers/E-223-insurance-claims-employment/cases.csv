@@ -1,0 +1,9 @@
+case,year,demand,coverage,efficiency,oversight,hrs_per_job,scope_transfer,attribution_lower_cut,anchor_fte,retained_fte,anchor_independently_attributed,redesign_insurers,redesign_premiums,redesign_save,redesign_human_contested,quality_and_access
+base_slow,2033,.98,.38,.16,.028,1,2200,.19,550,493,0,8,.13,.21,.70,1
+base_slow,2036,1.02,.49,.19,.035,1,4800,.18,550,450,1,10,.155,.24,.66,1
+central_assisted,2033,1.04,.62,.31,.04,1,6800,.13,630,474,1,14,.209,.279,.64,1
+central_assisted,2036,1.08,.73,.35,.052,1,10200,.12,630,418,1,20,.285,.319,.59,1
+depicted_high_individual_job_loss,2033,1.03,.74,.42,.055,1,13500,.12,920,548,1,24,.31,.35,.58,1
+depicted_high_individual_job_loss,2036,1.08,.85,.49,.063,1,18100,.10,920,461,1,32,.42,.398,.52,1
+high_recession_and_reclassification,2033,.78,.35,.18,.038,1,17300,.20,610,375,0,9,.17,.22,.56,0
+high_recession_and_reclassification,2036,.85,.46,.22,.046,1,21000,.20,610,412,0,12,.19,.24,.51,0
