@@ -261,7 +261,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-197](../dossiers/E-197-machine-sport-officiating-and-finality/README.md) | machine sporting calls and final authority | B | Design complete |
 | [E-198](../dossiers/E-198-human-play-machine-support/README.md) | human play with machine support | B | Design complete |
 | [E-199](../dossiers/E-199-predictive-recreational-belay/README.md) | predictive recreational belay | B | Design complete |
-| [E-200](../dossiers/E-200-inland-surf-and-managed-trail-expansion/README.md) | inland surf and managed-trail expansion | C | Scaffolded |
+| [E-200](../dossiers/E-200-inland-surf-and-managed-trail-expansion/README.md) | inland surf and managed-trail expansion | C | Design complete |
 
 ## Food, landscapes, animals and materials
 

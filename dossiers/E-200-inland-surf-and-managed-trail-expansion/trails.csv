@@ -1,0 +1,7 @@
+case,baseline_hypothetical,losses_hypothetical,gross_target,states,opening,preopen_network_capital,site_opening_capital,authorized_mean_new_miles,simultaneous_unique_share,average_original_lost_miles,available_owned_route_day_fraction,public_per_use,annual_users_per_site,paid_share,site_grant_fee,annual_network_opex,upkeep_per_mile,field_monitoring_per_site,qualified_robotics,share_gross_sites_affordable,share_gross_capacity_qualified_labor,hour_ratio,real_cost_ratio
+base_selective,700,26,122,11,2029,5700000,137000,5.3,.92,4.8,.914,6.5,4100,.21,36000,1850000,7430,15200,2045,.89,.08,.84,.86
+central_recreation_sites,700,35,240,20,2029,8500000,149000,6.8,.93,5.2,.947,6.8,5700,.22,48500,3110000,6920,18400,2035,.93,.31,.65,.71
+depicted_high,700,46,485,32,2029,17000000,151000,7.1,.945,5.4,.965,5.9,8200,.19,54800,5540000,5580,19200,2033,.88,.54,.33,.36
+high_staffed_physical,700,46,485,32,2029,19200000,177000,7.1,.945,5.4,.965,5.9,8200,.19,54800,5900000,7140,22400,2045,.88,.19,.78,.85
+high_water_and_access_delay,700,67,375,24,2029,18900000,189000,6.4,.915,6.1,.884,6.8,6200,.19,49600,6410000,8670,22400,2035,.74,.40,.59,.65
+high_verified_production_labor,700,46,485,32,2029,25400000,166000,7.1,.945,5.4,.965,5.9,8200,.19,54800,6600000,4860,21800,2033,.88,.73,.18,.195
