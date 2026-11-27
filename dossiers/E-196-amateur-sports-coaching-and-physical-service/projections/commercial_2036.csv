@@ -1,0 +1,13 @@
+offer,case,operating_year,calendar_year,us_active_end,non_us_active_end,new_us_accounts,new_non_us_accounts,account_years,revenue_us,revenue_non_us,variable_cash_cost,fixed_cash_opex,ongoing_cash_capex,ending_working_capital,cash_flow_before_tax_debt,cumulative_cash_including_year_zero,peak_cash_deficit,npv_including_year_zero
+independent_athletic_feedback_and_retention_audit,base,9,2036,126,47,45,18,152.5,7590920,2233024,5664941,2921243,575535,785916,469968,-16942236,17412204,-12821700
+independent_athletic_feedback_and_retention_audit,central,9,2036,249,94,82,33,300.5,16206000,4824800,9968750,2631750,1021700,1682464,6976440,4403925,10485476,-2898992
+independent_athletic_feedback_and_retention_audit,adjacent_high,9,2036,408,153,130,52,489.0,26418000,7814400,15687519,2552798,1612722,2738592,13660081,25140463,8462439,6389490
+independent_athletic_feedback_and_retention_audit,slow_buyers,9,2036,149,57,53,21,181.5,9147140,2782400,6731762,2921243,684981,954363,1352825,-14385541,16031408,-11706552
+independent_athletic_feedback_and_retention_audit,central_late_robotics,9,2036,240,91,79,32,290.0,15614000,4676800,10005424,2737020,1025440,1623264,6107924,1360741,11291636,-4410962
+independent_athletic_feedback_and_retention_audit,adjacent_high_late_robotics,9,2036,395,147,125,50,473.0,25604000,7518400,16102505,2710703,1656446,2649792,11966618,19418220,9471872,3602207
+managed_amateur_equipment_availability_and_service,base,9,2036,173,64,62,24,208.5,14591200,4340045,12291141,5653146,1411754,1514500,-797909,-37839933,37839933,-26688439
+managed_amateur_equipment_availability_and_service,central,9,2036,347,129,117,46,415.0,31564000,9392760,21942700,5092924,2531500,3276541,10516701,-475329,21046419,-9228506
+managed_amateur_equipment_availability_and_service,adjacent_high,9,2036,558,205,177,69,665.5,50804000,14910480,33954365,4940136,3937764,5257158,21486036,33469642,16775350,5997607
+managed_amateur_equipment_availability_and_service,slow_buyers,9,2036,207,78,76,30,249.0,17743440,5345028,14722152,5653146,1685979,1847077,546329,-33969629,34515958,-24982778
+managed_amateur_equipment_availability_and_service,central_late_robotics,9,2036,298,109,97,38,357.0,27300000,7960680,19566456,5296641,2264808,2820854,7425076,-9024911,22635444,-13185538
+managed_amateur_equipment_availability_and_service,adjacent_high_late_robotics,9,2036,481,174,147,57,575.5,44096000,12762360,31071701,5245712,3615866,4548669,15788444,17563159,18735067,-1290981

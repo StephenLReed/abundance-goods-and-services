@@ -257,7 +257,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-193](../dossiers/E-193-beach-and-hiking-automation/README.md) | beach and hiking automation | C | Design complete |
 | [E-194](../dossiers/E-194-persona-vacation-film/README.md) | persona-made vacation film | C | Scaffolded |
 | [E-195](../dossiers/E-195-sports-surface-upkeep/README.md) | high-frequency sports surface care | B | Design complete |
-| [E-196](../dossiers/E-196-amateur-sports-coaching-and-physical-service/README.md) | amateur coaching and physical services | B | Scaffolded |
+| [E-196](../dossiers/E-196-amateur-sports-coaching-and-physical-service/README.md) | amateur coaching and physical services | B | Design complete |
 | [E-197](../dossiers/E-197-machine-sport-officiating-and-finality/README.md) | machine sporting calls and final authority | B | Scaffolded |
 | [E-198](../dossiers/E-198-human-play-machine-support/README.md) | human play with machine support | B | Scaffolded |
 | [E-199](../dossiers/E-199-predictive-recreational-belay/README.md) | predictive recreational belay | B | Scaffolded |

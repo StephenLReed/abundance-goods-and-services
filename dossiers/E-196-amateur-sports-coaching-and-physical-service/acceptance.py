@@ -136,7 +136,8 @@ class RacketJob:
 
     def between_sets(self, final_point, request, new_first_serve, normal_pause_verified):
         return (self.qualifies() and normal_pause_verified and timedelta(0)<new_first_serve-final_point<=timedelta(seconds=120)
-                and final_point<=min(request,self.timestamp_receipt) and self.timestamp_finished_handoff<new_first_serve)
+                and final_point<=min(request,self.timestamp_receipt)
+                and request<=self.timestamp_finished_handoff<new_first_serve)
 
 
 def practice_round(*, approved_bag_kg, approved_course_distance, distance_carried_without_steering,
@@ -146,3 +147,54 @@ def practice_round(*, approved_bag_kg, approved_course_distance, distance_carrie
     return (authorized_real_18_hole_round and 10<=approved_bag_kg<=15 and approved_course_distance>0
             and ratio90(distance_carried_without_steering,approved_course_distance) and original_designated_reads>=4
             and ratio90(valid_original_directional_reads,original_designated_reads))
+
+
+@dataclass(frozen=True)
+class SeasonHistoryReview:
+    same_original_video_and_coaching_cohort_with_full_season_verified: bool
+    original_authorized_sessions: int
+    timely_qualifying_sessions: int
+    observed_reuse_of_earlier_clips_and_withdrawals_honored: bool
+
+    def qualifies(self):
+        if not 0<=self.timely_qualifying_sessions<=self.original_authorized_sessions:
+            raise ValueError("Preserve the original authorized session denominator.")
+        return (self.same_original_video_and_coaching_cohort_with_full_season_verified
+                and self.observed_reuse_of_earlier_clips_and_withdrawals_honored
+                and ratio90(self.timely_qualifying_sessions,self.original_authorized_sessions))
+
+
+@dataclass(frozen=True)
+class BetweenSetsReview:
+    original_received_by_operator_block: dict[tuple[str,int],int]
+    accepted_same_frame_by_operator_block: dict[tuple[str,int],int]
+    independently_linked_original_jobs_pause_and_frame_verified: bool
+
+    def qualifies(self):
+        originals, completed = self.original_received_by_operator_block,self.accepted_same_frame_by_operator_block
+        ops={operator for operator,_ in originals}
+        if set(completed)-set(originals) or any(not 0<=count<=originals[k] for k,count in completed.items()):
+            raise ValueError("Reconcile qualified completions to each original operator-period.")
+        return (self.independently_linked_original_jobs_pause_and_frame_verified and len(ops)>=2
+                and set(originals)=={(operator,b) for operator in ops for b in (1,2)}
+                and all(count>=100 and ratio90(completed.get(k,0),count) for k,count in originals.items()))
+
+
+def ecosystem(evidence, *, coaching=None, history=None, set_break=None,
+              measured_representative_venue_reach=None, independently_matched_hybrid_families=()):
+    if set(evidence)-FAMILIES:
+        raise ValueError("Report only original service families.")
+    results = {f:ordinary(f,*evidence[f]) if f in evidence else False for f in sorted(FAMILIES)}
+    results["coaching"] = bool(results["coaching"] and coaching and coaching.qualifies())
+    verified_video_coaching = results["video"] and results["coaching"]
+    full = all(results.values())
+    season = bool(verified_video_coaching and history and history.qualifies())
+    rapid = bool(results["stringing"] and set_break and set_break.qualifies())
+    reach = (full and measured_representative_venue_reach is not None
+             and set(measured_representative_venue_reach)==FAMILIES
+             and all(Fraction(1,10)<=share<=1 for share in measured_representative_venue_reach.values()))
+    alternative = (not full and results["video"]
+                   and len(set(independently_matched_hybrid_families)&(FAMILIES-{"video"}))>=2)
+    return dict(families=results,video_and_coaching=verified_video_coaching,full_five=full,season_history=season,
+                same_frame_between_sets=rapid,full_with_both_extensions=full and season and rapid,
+                wider_reach=reach,ordered_hybrid=alternative)

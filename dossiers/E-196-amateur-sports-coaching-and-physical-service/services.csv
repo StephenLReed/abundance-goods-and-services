@@ -1,0 +1,6 @@
+family,opening,prep,base_sites,central_sites,high_sites,us_addressable_venues,export_venues,annual_readiness_fee,receipt_per_completed,assumed_export_price_fraction,original_requests_per_site,distinct_users_per_site_factor,base_quality,central_quality,high_quality,base_repeat,central_repeat,high_repeat,base_uptake,central_uptake,high_uptake,request_variable_cash,site_operating_cash,install_cash,annual_core,central_retention_effect,high_retention_effect
+video,2029,3900000,310,1240,2840,9800,21100,9400,3.1,.79,1550,.36,.916,.961,.986,.29,.41,.57,.14,.26,.39,1.1,3680,14500,2780000,0,0
+coaching,2029,4850000,155,710,2210,8500,17600,19100,12.2,.80,890,.29,.899,.933,.966,.24,.32,.44,.12,.21,.35,5.4,8400,28500,3700000,.32,.43
+balls,2029,2750000,145,580,1570,6200,14500,8100,2.6,.82,1220,.42,.874,.934,.975,.26,.34,.47,.12,.23,.35,1.2,2730,15900,1820000,0,0
+stringing,2029,5750000,35,255,890,4800,11500,17300,29.5,.82,610,.72,.831,.872,.959,.22,.29,.41,.13,.23,.36,13.6,7200,52600,2940000,0,0
+caddie,2029,3650000,55,390,1130,6800,12100,21800,10.4,.81,860,.52,.851,.893,.964,.20,.30,.43,.115,.19,.32,4.8,7550,34700,2360000,0,0

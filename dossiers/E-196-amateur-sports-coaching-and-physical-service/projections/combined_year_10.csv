@@ -1,0 +1,7 @@
+case,year,operating_year,venue_family_contracts,basic_families_target_count,all_five_point_targets,all_five_wider_point_targets,additional_short_pause_stations,total_receipts,outlay,free_cash,npv_sum,sum_separately_financed_peaks
+base,2038,10,736,1,False,False,0,13755506,21685275,-7957734,-55669098,97628501
+central,2038,10,3335,3,False,False,0,67848477,45898602,21817437,-29456462,66205706
+depicted_high,2038,10,9070,5,True,True,0,197607311,105906578,91326351,34517906,57260589
+high_staffed_physical,2038,10,9070,5,True,True,0,197607311,129869477,67363452,-24452818,116679936
+high_common_vendor_failure,2038,10,9070,2,False,False,0,172499006,112336622,59835569,-29688273,117031333
+high_short_set_break_station,2038,10,9070,5,True,True,34,198474311,113413733,84684156,15849786,80418623
