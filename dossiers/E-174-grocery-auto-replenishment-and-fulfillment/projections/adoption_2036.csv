@@ -1,0 +1,6 @@
+case,calendar_year,broad_candidate_q2,broad_candidate_q4,staple_candidate_q4,coqualified_storage_candidate_q4,coqualified_tube_homes_q4,broad,staple_or_broad,majority,storage,wheeled,tube_pilot,tube_scale
+base_staple_and_confirmed,2036,88000,127000,411000,0,0,False,True,False,False,False,False,False
+central_broad_authorized,2036,372000,491000,1320000,710,0,True,True,False,False,True,False,False
+depicted_high_storage_and_tube,2036,2050000,2720000,5710000,124000,541,True,True,True,True,True,True,False
+tube_scale_channel_stretch,2036,2410000,3140000,6300000,167000,4790,True,True,True,True,True,True,True
+high_cold_chain_and_authority_stress,2036,1180000,1550000,3830000,68000,2670,False,True,False,False,False,False,False

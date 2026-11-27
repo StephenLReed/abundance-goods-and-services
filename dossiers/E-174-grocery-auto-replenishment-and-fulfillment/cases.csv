@@ -1,0 +1,6 @@
+case,broad_q2,broad_q4,staple_q2,staple_q4,minimum_provider_homes,independent_providers,min_correct_either_class,all_line_receipt,perishable_receipt,unresolved_material_incident,majority_q2,majority_q4,storage_q2,storage_q4,storage_first,storage_perishable_first,wheel_sites,tube_sites,tube_min_accepted,tube_q2,tube_q4,staple_correct,staple_received
+base_staple_and_confirmed,88000,127000,345000,411000,8600,8,.898,.923,.884,0,610,840,0,0,0,0,1,0,0,0,0,.932,.943
+central_broad_authorized,372000,491000,1030000,1320000,26800,13,.932,.942,.919,0,840,1320,410,710,.897,.867,2,1,.897,0,0,.957,.962
+depicted_high_storage_and_tube,2050000,2720000,4600000,5710000,185000,23,.971,.972,.959,0,1130000,1610000,87000,124000,.945,.921,20,4,.944,322,541,.981,.984
+tube_scale_channel_stretch,2410000,3140000,5230000,6300000,210000,25,.973,.975,.966,0,1340000,1900000,114000,167000,.952,.936,28,27,.953,3240,4790,.984,.985
+high_cold_chain_and_authority_stress,1180000,1550000,3030000,3830000,131000,19,.921,.929,.876,1,432000,560000,46000,68000,.914,.842,14,6,.913,1890,2670,.951,.947
