@@ -1,0 +1,4 @@
+case,line_acres_2035,line_acres_2036,alternative_paid_2035,alternative_paid_2036,site_years,original_control_loss,candidate_loss,absolute_lower,proportional_lower,grade_lower,alternative_independent,independent_warehouse_programs
+base,18000,21000,27000,39000,9,.04,.028,-.002,-.023,-.040,0,17
+central,37000,48000,58000,77000,13,.071,.050,.001,.012,-.027,1,65
+high,83000,115000,101000,150000,19,.088,.050,.016,.21,-.015,1,203

@@ -1,0 +1,4 @@
+case,original_2035_36_5pct,adverse_economic_cohort,strict_market_10pct,qualified_full_drought_market,managed_matched_market,ordered_managed
+base,False,False,0.03441,False,False,False
+central,True,False,0.10628,False,True,True
+high,True,True,0.19838,True,True,False

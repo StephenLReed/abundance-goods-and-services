@@ -1,0 +1,12 @@
+# Design and acceptance
+
+| Embodiment | Build, deliver and improve |
+|---|---|
+| Paid stress-qualified cultivar | Contract an authorized maize grain line whose maturity and end market match the intended region. Multiply traceable lots with independent germination, supply and holdout field evidence. Sell for conditions where cost and practical exposure justify adoption. |
+| Locally managed seed and water | Use appropriate approved seeds, measured local soil-water and lawful available inputs. Require equal harvest and sales scope, report actual water costs and portion from changed irrigation, and independently test comparable margins at accepted local limits. |
+| Multi-region quality and economics service | Integrate measured plant and weather stress, comparable handling, buyer grade, invoiced crop costs and independent context. Deploy through existing cooperatives with a neutral verification contract. |
+| Conventional practice and contingent terms | Keep ordinary non-specialized seed and region-calibrated baseline. Contract repeat sourcing and risk-sharing when defensible, and count premiums and protection payments transparently. |
+
+Use [E-203 limits](../E-203-crop-nitrogen-drought-and-blight/design.md), including adequately watered yield noninferiority within 3% and matched local comparators. Require verified actual paid original eligible planting with one-sided 95% lower acreage ≥10% of all U.S. planted corn in 2035 and 2036 separately. Retain unharvested acreage in the denominator and the actual no-delivery effect in original trial fields. Enroll ≥18 independent site-years in 2032–36 across ≥3 regions, with ≥6 each D1 and D2+, and both classes independently observed in all three regions. Classify county environment during prespecified reproductive time and verify actual plant exposure, soil, heat and water. Prespecify matched maturity, normal-year tests, grade and field clustering.
+
+In joint stress data require ≥5% marketable grain improvement and ≥$15/acre incremental grower margin at real 2026 prices, with one-sided 95% lower bounds above zero for both. In D2+ independently require positive net margin and positive lower bound. Include paid premiums, actual crop price and saleable grades, water, equipment, labor, harvest and rejected product under both arms. Report severe outliers, tax or insurance transfers separately, and preserve controls throughout. Independently resolve in September 2038.

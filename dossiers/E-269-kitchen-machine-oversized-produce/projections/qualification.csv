@@ -1,0 +1,4 @@
+case,original_40cm_machine,independently_general_purpose,independent_paid_deployment,same_exact_24inch,modeled_processed_exact_fruit,modeled_possible_large_fruit
+base,False,False,False,False,0,29400
+central,True,False,True,False,1300,1025000
+high,True,True,True,True,34000,18017000

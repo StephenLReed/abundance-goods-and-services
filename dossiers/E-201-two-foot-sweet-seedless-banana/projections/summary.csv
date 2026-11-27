@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,oversize_grade_and_protective_packaging,False,137340000,460530000,18,1225350,-4825843,6585319
+base,oversize_grade_and_protective_packaging,True,137340000,460530000,18,1225350,-4825843,6585319
+central,oversize_grade_and_protective_packaging,False,137340000,460530000,87,6085800,-1314471,4235729
+central,oversize_grade_and_protective_packaging,True,137340000,460530000,87,6085800,-1314471,4235729
+high,oversize_grade_and_protective_packaging,False,137340000,460530000,305,21640500,10961557,3310993
+high,oversize_grade_and_protective_packaging,True,137340000,460530000,305,21640500,9736480,3310993
+base,independent_fruit_grade_and_market_traceability,False,75660000,250260000,13,683850,-3563252,5127298
+base,independent_fruit_grade_and_market_traceability,True,75660000,250260000,13,683850,-3563252,5127298
+central,independent_fruit_grade_and_market_traceability,False,75660000,250260000,64,3278600,-1125702,3177608
+central,independent_fruit_grade_and_market_traceability,True,75660000,250260000,64,3278600,-1125702,3177608
+high,independent_fruit_grade_and_market_traceability,False,75660000,250260000,237,12335975,7973329,2122987
+high,independent_fruit_grade_and_market_traceability,True,75660000,250260000,237,12335975,7764666,2122987

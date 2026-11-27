@@ -1,0 +1,4 @@
+case,single_22inch,single_24inch,straight_24inch,recurring_four_site_cycles,specialty_sales,general_grocery,specialty_and_continuous_robot_strip,specialty_and_independent_biotech_provenance,candidate_sales_observation_floor,ordered_matched_cooked_alternative
+base,False,False,False,False,False,False,False,False,280,False
+central,True,True,False,False,False,False,False,False,4700,True
+high,True,True,False,True,True,False,True,True,106000,False

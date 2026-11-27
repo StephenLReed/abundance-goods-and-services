@@ -1,0 +1,12 @@
+# Design and verification
+
+| Embodiment | Build, operate and improve |
+|---|---|
+| Named resistant seed and offtake | Contract a lawful E-203-qualified line with an independent seed chain and farmer and processor commitments. Inspect candidate and comparison lots to the same buyer standard through delivery. Retain rejected and failed output and verify actual acceptances. |
+| Current cultivar and commercial protection | Use existing legal choices and appropriate controls under an independently estimated incremental outcome. Verify the same matched marketable and crop quality contract. Track actual variable and handling expenses on both arms. |
+| Blinded delivery assurance | Contract third-party graders and operators to match farm, protection and regional conditions and preserve joining of planted acreage, protected controls and actual buyer weigh tickets. Scale warehouse and extension partners. |
+| Scoped regional commercialization | Use smallest regular producer and buyer region that sustains price and supply before adding acreage. Employ matched field and warehouse capacity under lawful scope, with independent grade and performance across later regions. |
+
+Preserve [E-203](../E-203-crop-nitrogen-drought-and-blight/design.md) eligibility, line, 5% of all U.S. planted potato acres separately in 2035 and 2036, durability and protected-grade evidence. Freeze disease criterion and potential saleable weight on original acreage. Enroll ≥12 naturally pressured matched site-years across ≥3 U.S. production regions in 2033–36. Match buyer grade, authorized protection, thermal and water conditions, timing, handling and storage. Use independent lawful surveillance and blinded grade. Estimate attributable loss by delivery using the original otherwise-marketable planted outcomes and suitable protected controls. Rejected and zero delivery remain observations. Record the actual weights and independent counterfactual separately.
+
+Require ≥30% proportional and ≥2 percentage point absolute reduction, with both one-sided 95% lower bounds above zero. Grade under well-protected or low-disease conditions must be noninferior within three points. Verify field symptoms, harvest forecasts, actual received saleable production and contracted turnover separately. Independently adjudicate by September 2038. Apply the same outcome and acreage standards to locally managed comparators and reserve the ordered fallback for a missed qualifying exact result.

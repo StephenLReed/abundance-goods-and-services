@@ -267,8 +267,8 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
-| [E-201](../dossiers/E-201-two-foot-sweet-seedless-banana/README.md) | two-foot sweet seedless banana | B | Scaffolded |
-| [E-202](../dossiers/E-202-multigrafted-stone-fruit-landscapes/README.md) | multigrafted stone fruit | C | Scaffolded |
+| [E-201](../dossiers/E-201-two-foot-sweet-seedless-banana/README.md) | two-foot sweet seedless banana | B | Design complete |
+| [E-202](../dossiers/E-202-multigrafted-stone-fruit-landscapes/README.md) | multigrafted stone fruit | C | In progress |
 | [E-203](../dossiers/E-203-crop-nitrogen-drought-and-blight/README.md) | crop nitrogen, drought and blight | B | Design complete |
 | [E-204](../dossiers/E-204-texas-grown-coffee-and-cacao/README.md) | Texas-grown coffee and cacao | B | Scaffolded |
 | [E-205](../dossiers/E-205-cultivated-meat-and-premium-pasture-beef/README.md) | ordinary cultivated meat and premium pasture beef | A | Scaffolded |
@@ -345,7 +345,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-266](../dossiers/E-266-regional-tick-and-flea-exposure/README.md) | regional tick and flea exposure | B | Scaffolded |
 | [E-267](../dossiers/E-267-regional-termite-building-infestation/README.md) | regional termite building infestation | B | Scaffolded |
 | [E-268](../dossiers/E-268-commercial-crop-trait-markets/README.md) | commercial crop trait markets | B | Design complete |
-| [E-269](../dossiers/E-269-kitchen-machine-oversized-produce/README.md) | machine preparation of oversized produce | C | Scaffolded |
+| [E-269](../dossiers/E-269-kitchen-machine-oversized-produce/README.md) | machine preparation of oversized produce | C | Design complete |
 | [E-270](../dossiers/E-270-rewilding-viable-populations/README.md) | viable rewilding of formerly absent populations | C | Scaffolded |
 | [E-271](../dossiers/E-271-household-errands-and-appointments/README.md) | fewer household errands and appointments | B | Design complete |
 | [E-272](../dossiers/E-272-automated-physical-skills-instruction/README.md) | automated physical skills instruction | C | Design complete |
@@ -366,8 +366,8 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-282](../dossiers/E-282-active-pavement-cooling/README.md) | active pavement cooling | C | Design complete |
 | [E-283](../dossiers/E-283-regional-weather-control-absence/README.md) | absence of routine regional weather control | C | Design complete |
 | [E-284](../dossiers/E-284-commercial-crop-atmospheric-nitrogen/README.md) | commercial crop atmospheric nitrogen | B | Design complete |
-| [E-285](../dossiers/E-285-commercial-drought-yield-and-margin/README.md) | commercial drought yield and margin | B | In progress |
-| [E-286](../dossiers/E-286-field-blight-loss-reduction/README.md) | marketable blight loss reduction | B | Scaffolded |
+| [E-285](../dossiers/E-285-commercial-drought-yield-and-margin/README.md) | commercial drought yield and margin | B | Design complete |
+| [E-286](../dossiers/E-286-field-blight-loss-reduction/README.md) | marketable blight loss reduction | B | Design complete |
 | [E-287](../dossiers/E-287-home-care-system-costs/README.md) | home-care cost substitution | B | Design complete |
 | [E-288](../dossiers/E-288-major-causes-of-death/README.md) | rare major causes of death | B | Design complete |
 | [E-289](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) | accelerated bone and tendon repair | B | Design complete |

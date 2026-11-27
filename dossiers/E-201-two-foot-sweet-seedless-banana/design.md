@@ -1,0 +1,14 @@
+# Design and verification
+
+| Embodiment | Build, grow, deliver and improve |
+|---|---|
+| Selected dessert fruit | Contract authorized candidate growers and licensed nursery stock drawn from documented cultivars. Use stable bunch support and track production and cull outcomes at two independent farms. Choose for intact large fruit, ripe pulp quality and viable packed supply together. |
+| Specialty distributor | Contract oversize protective packs and simple batch traceability, verify conditioned transport and ripe time at receipt, and market to specialty cooks and counters during realistic harvest windows. Sell smaller fruit as a separate ordinary grade. |
+| Documented new cultivar path | Partner with qualified breeding and authorized agricultural operations and use documented phenotype lineage, compliance and varietal supply. Independent food and consumer acceptance applies regardless of origin. Check claims using recorded harvest and whole-fruit observation. |
+| Matched culinary substitute | Sell a suitable large dessert banana or long plantain judged in the cooked dish and tracked by equivalent accepted pulp portions and recurring actual sales. Maintain the larger whole-fruit and raw evidence independently. |
+
+Use the USDA outside curve from blossom to the edible-pulp boundary at the pedicel. Keep ripe intact single-fruit identity and lower plausible curve measurement ≥60.96 cm. Score 55.88 cm and ≥60.96 cm straight-span independently. A blind randomized matched panel of ≥10 tasters measures raw sweetness and texture against ripe Cavendish. At most one point lower sweetness and within one point in texture on predeclared nine-point scales qualify. Assay all edible pulp for absence of mature hard seeds and reconcile flecks or uncertain structures. Report mass, sides, ripeness, damage and independent measurement uncertainty.
+
+Use two distinct production cycles and two independent locations, ≥100 original random harvested fruits per site-cycle, ≥10 bunches per sample and ≥10% complete grade. Preserve unknown or failed originals without pass credit. Report bunch clustering and independently graded pulp and saleable loss. Specialty sales require ≥2 independent distributors, ≥20 ordinary paid venues in ≥3 U.S. markets, two original windows of ≥8 weeks each, ≥75% ordinary advertised availability in both and a ≥10,000 conservative original whole sales lower bound, audited through every channel. Ordinary grocery needs ≥100 grocers in ≥4 divisions, ≥100,000 verified sales, availability and ≤2× per edible kilogram. Check food, production and import permissions as applicable.
+
+Independent single-strip robotic peeling is an optional specialty conjunction. At each of two independent venues use ≥50 original exact specimens, ≥90% safely removed in one strip and ≥95% edible yield against matched skilled hand. Preserve competing whole and cooked routes and their denominators. Resolve by September 2038.

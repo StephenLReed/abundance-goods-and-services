@@ -1,0 +1,4 @@
+case,original_national_2035_36,measured_market_weight_pass,original_equal_protection_absolute_loss_reduction,commercial_loss_reduction,alternative_same_scope,ordered_alternative
+base,False,False,0.012,False,False,False
+central,False,False,0.021,False,True,True
+high,True,True,0.038,True,True,False

@@ -1,0 +1,4 @@
+case,curve_lower,straight_lower,sweet,texture,has_seedless_grade,lot_full_grade_count,us_specialty_places,us_markets,grocery_count,divisions,distributors,period1,period2,audited_whole_lower,price_ratio,spiral_pass,spiral_mass,biotech_verified,harvest_tonnes,grade_mass_fraction,postharvest_retained,whole_kg,edible_fraction,wholesale_per_qualifier,alternative_meal_cases,grade_packaging_buyer_accounts,qualified_fruit_and_representation_accounts,alternative_paid_places,alternative_markets,alternative_traced_grade_and_matched_meal_verified
+base,54.8,51.2,-1.2,1.4,1,4,7,2,0,1,1,.55,.44,280,9.7,18,.81,0,35,.035,.72,.74,.60,12,25000,18,13,17,3,1
+central,61.4,55.2,-.25,.35,1,8,22,3,7,2,2,.74,.66,4700,6.1,37,.94,0,147,.063,.82,.93,.65,10.5,185000,87,64,86,7,1
+high,64.5,58.1,.30,.30,1,17,154,8,98,4,5,.83,.80,106000,3.2,47,.979,1,610,.235,.87,1.05,.67,7.2,695000,305,237,236,13,1

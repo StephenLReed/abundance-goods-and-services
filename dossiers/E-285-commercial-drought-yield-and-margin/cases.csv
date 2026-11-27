@@ -1,0 +1,4 @@
+case,d1,d2,pooled_yield_advantage,pooled_yield_lower,pooled_margin,pooled_margin_lower,d2_margin_lower,strict_candidate_2035,strict_candidate_2036,managed_strict_2035,managed_strict_2036,managed_lineage_match,normal_loss_bu,cooperative_study_contracts
+base,5,4,.041,-.005,9,-2,-8,2200000,3400000,4000000,5900000,0,2.5,24
+central,7,7,.065,.021,14.80,3,-1,8600000,10500000,10900000,13200000,1,1.85,103
+high,9,10,.086,.033,27.90,11,4,17400000,19600000,16400000,19600000,1,.8,360
