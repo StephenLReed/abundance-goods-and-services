@@ -1,0 +1,10 @@
+arrivals_per_hour,mean_handling_minutes,seats,occupancy,probability_wait_over_two_minutes,stable,paid_fte_24h
+3,15,2,0.375,0.1731,True,9.88
+3,15,3,0.25,0.0327,True,14.82
+3,15,4,0.1875,0.005,True,19.76
+6,15,2,0.75,0.6014,True,9.88
+6,15,3,0.5,0.1939,True,14.82
+6,15,4,0.375,0.0534,True,19.76
+8,15,2,1.0,,False,9.88
+8,15,3,0.6667,0.389,True,14.82
+8,15,4,0.5,0.1332,True,19.76

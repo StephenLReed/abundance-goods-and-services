@@ -1,0 +1,4 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+dedicated_civil_resource_contract,2028,2200,5600,318000,.78,205000,26000,3200000,11200,4900000,.38,4,.28,3|6|10|14|20|28|37|48|62|79,6|11|17|25|35|47|61|78|98|128,10|18|30|44|63|86|114|147|192|247
+opt_in_agreement_and_assurance,2030,470,1250,186000,.82,110000,27000,1230000,7400,1700000,.30,4,.23,1|1|1|1|1|1|2|2|3|3,1|1|2|2|3|4|5|7|9|13,2|3|4|5|8|12|17|24|34|47
+owner_retained_resource_coordinator,2028,2400,6900,94000,.84,41600,12400,1350000,1900,1900000,.37,4,.14,3|5|8|11|16|22|29|38|49|62,5|9|14|23|33|47|63|81|104|134,10|17|27|41|58|80|108|142|181|236

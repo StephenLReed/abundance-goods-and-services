@@ -1,0 +1,4 @@
+case,private_core,residential,multiple,external_strict_case,dedicated,dedicated_ground,owner,ordered,worst_private_qualifying_incidents,weakest_private_first30_complete
+base,False,False,False,False,True,True,False,dedicated,6,28
+central,False,False,False,False,True,True,True,dedicated,27,29
+high,True,True,True,True,True,True,True,private,37,29

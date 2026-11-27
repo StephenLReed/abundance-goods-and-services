@@ -1,0 +1,4 @@
+case,suitable_markets,early_broad_ai,no_early_broad_ai,private_core,residential,multiple,external_strict,ordered_dedicated,ground_dedicated,ordered_owner,private_among_pair
+constrained,0.80168,0.0225,0.01498,0.01558,0.00374,0.00101,5e-05,0.71535,0.25037,0.04952,0.02131
+central,0.92415,0.11881,0.07836,0.08524,0.03921,0.01608,0.00153,0.78858,0.37063,0.03926,0.09755
+fast,0.97269,0.37889,0.29053,0.32058,0.21479,0.12887,0.02835,0.63255,0.43013,0.01702,0.33634

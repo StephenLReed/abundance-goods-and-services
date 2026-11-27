@@ -1,0 +1,4 @@
+case,private_jurisdictions,private_outputs_per_program,dedicated_jurisdictions,owner_jurisdictions,private_first,private_second,residential_first,residential_second,joint,strict,missing,dedicated_count,owner_count
+base,3,8,245,210,14,6,2,1,0,0,2,33,26
+central,16,20,520,480,36,27,6,3,0,0,1,42,33
+high,63,43,1040,1200,41,37,8,7,1,1,1,47,38

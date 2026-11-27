@@ -1,0 +1,4 @@
+case,opted_in,compatible_given_enrolled,available_given_compatible,authorized_given_available,accepted_given_authority,usable_fraction,accepted_fraction,eligible_calls_for_mean30
+base,0.24,0.43,0.67,0.75,0.79,0.0519,0.041,733
+central,0.4,0.55,0.75,0.8,0.86,0.132,0.1135,265
+depicted_high,0.66,0.77,0.85,0.91,0.94,0.3931,0.3695,82
