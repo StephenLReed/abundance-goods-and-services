@@ -238,7 +238,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-174](../dossiers/E-174-grocery-auto-replenishment-and-fulfillment/README.md) | automatic grocery replenishment | B | Design complete |
 | [E-175](../dossiers/E-175-meeting-attendance-and-summaries/README.md) | persona meeting attendance and summaries | B | Design complete |
 | [E-176](../dossiers/E-176-adaptive-home-scenes-and-preferences/README.md) | adaptive home scenes and profiles | C | Design complete |
-| [E-177](../dossiers/E-177-adaptive-garment-fit-and-temperature/README.md) | adaptive garment fit and temperature | B | Scaffolded |
+| [E-177](../dossiers/E-177-adaptive-garment-fit-and-temperature/README.md) | adaptive garment fit and temperature | B | Design complete |
 | [E-178](../dossiers/E-178-self-cleaning-and-healing-textiles/README.md) | soil shedding and structural textile repair | B | Scaffolded |
 | [E-179](../dossiers/E-179-self-fitting-and-fastening-footwear/README.md) | automatic shoe closure and adaptive fit | C | Scaffolded |
 | [E-180](../dossiers/E-180-woven-light-and-voluntary-biofeedback/README.md) | woven light and voluntary physiological modulation | B | Scaffolded |

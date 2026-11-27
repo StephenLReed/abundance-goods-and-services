@@ -1,0 +1,4 @@
+case,overnight,home_fabrication,adaptive_fit,thermal,dual_modes,joint,same_garment,reach,ordered_modular,ordered_tailoring,joint_among_paired
+restricted,0.4675,0.2618,0.14275,0.385,0.09625,0.04318,0.00864,0.01166,0.74632,0.17471,0.0547
+central,0.7909,0.56154,0.4636,0.7498,0.3674,0.30885,0.13281,0.11427,0.62895,0.05536,0.32934
+fast_transfer,0.9553,0.85977,0.8104,0.9481,0.749,0.74191,0.51192,0.48966,0.24777,0.00981,0.74965
