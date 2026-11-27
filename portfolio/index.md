@@ -244,7 +244,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-180](../dossiers/E-180-woven-light-and-voluntary-biofeedback/README.md) | woven light and voluntary physiological modulation | B | Scaffolded |
 | [E-181](../dossiers/E-181-emergency-garment-beacon/README.md) | emergency garment beacon | B | Scaffolded |
 | [E-182](../dossiers/E-182-overnight-home-clothing-recycling/README.md) | overnight residential clothing recovery | C | Scaffolded |
-| [E-183](../dossiers/E-183-overnight-home-fabrication/README.md) | overnight home fabrication and bulk supply | B | Scaffolded |
+| [E-183](../dossiers/E-183-overnight-home-fabrication/README.md) | overnight home fabrication and bulk supply | B | Design complete |
 | [E-184](../dossiers/E-184-shared-life-size-presence-and-furniture-haptics/README.md) | shared life-size presence and furniture touch | B | Scaffolded |
 | [E-185](../dossiers/E-185-adaptive-murals-facades-and-sculptures/README.md) | adaptive murals, façades and sculptures | B | Scaffolded |
 | [E-186](../dossiers/E-186-overnight-garden-reconfiguration/README.md) | overnight garden reconfiguration | C | Scaffolded |

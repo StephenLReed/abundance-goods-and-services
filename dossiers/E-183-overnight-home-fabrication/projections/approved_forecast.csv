@@ -1,0 +1,4 @@
+case,local,bulk,pilot,full_tube,two_processes,reach,ordered_surface,ordered_stock,ordered_central,exact_among_paired
+restricted,0.5118,0.42205,0.03899,0.00495,0.1126,0.0563,0.36288,0.49309,0.13212,0.01346
+central,0.785,0.74697,0.22745,0.05156,0.38465,0.22765,0.65369,0.27117,0.02287,0.07311
+fast_transfer,0.9532,0.94184,0.62294,0.29738,0.7435,0.53379,0.63157,0.06891,0.00211,0.32013
