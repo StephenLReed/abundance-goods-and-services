@@ -331,7 +331,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-252](../dossiers/E-252-free-gear-entertainment-and-tutoring/README.md) | free gear, entertainment and tutoring | B | Scaffolded |
 | [E-253](../dossiers/E-253-share-real-purchasing-power/README.md) | real Share gains | A | Scaffolded |
 | [E-254](../dossiers/E-254-machine-capital-phase-costs/README.md) | later phase capital costs | B | Scaffolded |
-| [E-255](../dossiers/E-255-balance-safe-robot-dressing/README.md) | balance-safe dressing | B | Scaffolded |
+| [E-255](../dossiers/E-255-balance-safe-robot-dressing/README.md) | balance-safe dressing | B | In progress |
 | [E-256](../dossiers/E-256-bathroom-mirror-vision/README.md) | bathroom mirror acuity | B | Scaffolded |
 | [E-257](../dossiers/E-257-bathroom-mirror-hearing/README.md) | bathroom mirror hearing | B | Scaffolded |
 | [E-258](../dossiers/E-258-continuous-monitoring-and-machine-checkups/README.md) | monitoring and machine checkups | B | Scaffolded |
