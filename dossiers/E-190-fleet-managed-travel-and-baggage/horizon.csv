@@ -1,0 +1,5 @@
+case,annual_us_paid_workflow_trips,annual_fully_equipped_original_trips,providers,distinct_eligible_customers_q2,distinct_eligible_customers_q4,minimum_provider_customer_fraction,booking_weakest_route_pass,early_custody_weakest_route_joint,auto_pack_weakest_route_joint,room_weakest_route_joint,complete_weakest_route_joint,arrival_home_strict_joint,normal_storage_joint,automated_return_joint,cross_border_joint
+base_staffed,850000,19000,3,3900,4600,.26,.944,.906,.83,.70,.612,.41,.52,.57,.38
+central_partner_routes,2850000,177000,6,18700,21800,.31,.978,.949,.925,.883,.843,.626,.735,.76,.62
+depicted_high,12300000,2150000,14,171000,218000,.27,.992,.981,.966,.944,.926,.913,.902,.887,.857
+high_customs_and_room_churn,8700000,1725000,11,151000,173000,.24,.985,.934,.913,.882,.844,.728,.813,.81,.59

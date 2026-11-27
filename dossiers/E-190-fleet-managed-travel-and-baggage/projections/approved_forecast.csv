@@ -1,0 +1,4 @@
+case,booking,early_verified_bag,physical_auto_packing,early_verified_room,complete_return_laundry,origin_ordinary_storage,cross_border,laundry_ready_by_return,largely_automated_return,ordered_staffed,ordered_traveler
+restricted,0.6524,0.33972,0.09502,0.02605,0.00884,0.00256,0.00071,0.0008,0.00124,0.78302,0.18941
+central,0.871,0.64625,0.3244,0.17422,0.09954,0.04579,0.02389,0.02887,0.03086,0.82842,0.06915
+fast_transfer,0.98554,0.92749,0.7799,0.64518,0.55057,0.43495,0.30832,0.35236,0.33585,0.44045,0.00885
