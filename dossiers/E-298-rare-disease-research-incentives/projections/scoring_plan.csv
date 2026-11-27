@@ -1,0 +1,9 @@
+case,original_per_arm,diagnoses,institutes,additional_starts,gain_points,relative_gain,broad_lower_points,compute_effect_points,compute_lower_points,point_attributable_share,assigned_exposed_on_broad_scale,qualified_resource_years,signed_funding_m,unique_usable_awards_target,resource_numeric_target,broad_effect_numeric_target,main_design_numeric_target,exact_board_assumed_target
+base_grant_and_compute_pilot,80,10,12,5.6,7.0,0.2258,-7.33,5.0,-21.81,0.2143,24,3,8.6,31,False,False,False,False
+central_dual_resource_cohort,120,14,22,16.8,14.0,0.4828,1.65,16.0,-1.91,0.5714,60,3,16.8,90,True,True,False,False
+series_high_priority_board,250,25,40,50.0,20.0,0.7143,10.89,26.0,13.29,0.676,130,3,32.0,190,True,True,True,True
+series_high_voluntary_partnership,250,25,40,50.0,20.0,0.7143,10.89,26.0,13.29,0.676,130,3,32.0,190,True,True,True,False
+central_grant_only,120,14,22,15.6,13.0,0.4483,0.67,0.0,-18.15,0.0,60,0,16.8,0,False,True,False,False
+central_authority_or_capacity_delay,120,14,22,9.6,8.0,0.2759,-4.18,4.0,-13.74,0.25,60,3,16.8,32,True,False,False,False
+series_high_manual_physical_operations,250,25,40,50.0,20.0,0.7143,10.89,26.0,13.29,0.676,130,3,32.0,190,True,True,True,True
+central_powered_if_sites_sign,350,30,52,49.0,14.0,0.4828,6.77,16.0,5.51,0.5714,175,3,33.7,217,True,True,True,False

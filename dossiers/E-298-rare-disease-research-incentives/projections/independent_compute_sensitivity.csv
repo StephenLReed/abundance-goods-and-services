@@ -1,0 +1,16 @@
+estimated_additional_starts_at_equal_original_scale,assumed_compute_dependent_additional_starts_under_equal_funding,attributable_share,clears_compute_attribution_point_threshold
+5,1,0.2,False
+5,2.5,0.5,True
+5,5,1.0,True
+10,1,0.1,False
+10,2.5,0.25,True
+10,5,0.5,True
+10,10,1.0,True
+20,1,0.05,False
+20,2.5,0.125,False
+20,5,0.25,True
+20,10,0.5,True
+40,1,0.025,False
+40,2.5,0.0625,False
+40,5,0.125,False
+40,10,0.25,True

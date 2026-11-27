@@ -1,0 +1,9 @@
+case,opening,preparation,original_2034,original_2035,diagnoses,institutes,otherwise_funded_rate,programme_rate,broad_design_effect,bottleneck_share_treatment,compute_first_rate,compute_deferred_rate,usable_awards_2034,usable_awards_2035,usable_awards_2036,eligible_m_2034,eligible_m_2035,eligible_m_2036,cash_per_usable_award,normalized_hours_per_award,normalized_hour_cash,annual_core,per_intake,public_fraction,partner_fraction,qualified_automation_year,exact_board_target
+base_grant_and_compute_pilot,2029,4700000,70,90,10,12,.31,.38,1.35,.30,.41,.36,9,13,9,3.2,3.8,1.6,32000,10500,.85,1350000,8600,.58,.27,2045,0
+central_dual_resource_cohort,2029,6800000,114,126,14,22,.29,.43,1.50,.50,.50,.34,30,39,21,5.8,7.5,3.5,39000,17000,.85,1930000,10600,.68,.23,2035,0
+series_high_priority_board,2029,9100000,236,264,25,40,.28,.48,1.70,.52,.56,.30,60,85,45,10.5,14.0,7.5,45500,23500,.85,3010000,12200,.76,.19,2033,1
+series_high_voluntary_partnership,2029,8900000,236,264,25,40,.28,.48,1.70,.52,.56,.30,60,85,45,10.5,14.0,7.5,45500,23500,.85,3010000,12200,.65,.28,2033,0
+central_grant_only,2029,5900000,114,126,14,22,.29,.42,1.50,.50,.42,.42,0,0,0,5.8,7.5,3.5,0,0,0,1550000,10100,.62,.27,2035,0
+central_authority_or_capacity_delay,2029,7200000,114,126,14,22,.29,.37,1.50,.50,.39,.35,7,10,15,5.8,7.5,3.5,48000,18400,1.28,2270000,11900,.62,.24,2045,0
+series_high_manual_physical_operations,2029,9500000,236,264,25,40,.28,.48,1.70,.52,.56,.30,60,85,45,10.5,14.0,7.5,56000,23500,.85,3350000,14900,.76,.19,2045,1
+central_powered_if_sites_sign,2029,8700000,335,365,30,52,.29,.43,1.50,.50,.50,.34,72,96,49,11.2,15.7,6.8,39000,17000,.85,2960000,10600,.68,.23,2035,0
