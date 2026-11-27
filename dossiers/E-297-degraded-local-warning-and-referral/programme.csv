@@ -1,0 +1,7 @@
+case,opening,prep,households_target,qualified_trial_homes,sampled_homes,original_positive_per_cell,negative_days_per_cell,design_effect,local_detection,carrier_given_primary_loss,named_ack_given_carrier,common_failure,installed_unit_cash,annual_local_and_channel_cash,annual_dispatch_cash,field_and_core_cost,existing_payer_fraction,new_public_fraction,robotics_year,exact_local_scope_assumed
+base_targeted_with_ordinary_device,2029,10600000,60000,1250,120,65,450,1.5,.945,.92,.965,.025,224,66,81,4400000,.51,.32,2045,0
+central_verified_two_provider,2029,23800000,800000,2500,260,105,760,1.7,.972,.978,.986,.016,185,59,74,11600000,.56,.35,2035,1
+series_high_common_household_service,2029,56300000,12000000,8000,730,185,1300,1.8,.985,.992,.994,.008,140,43,64,36600000,.57,.39,2033,1
+central_correlated_carrier,2029,26900000,800000,2500,260,105,760,1.7,.972,.917,.978,.070,199,63,81,13300000,.56,.35,2035,1
+series_high_late_physical_automation,2029,62500000,12000000,8000,730,185,1300,1.8,.985,.992,.994,.008,174,51,64,39600000,.57,.39,2045,1
+central_standard_device_and_staffed_line,2029,17500000,680000,1800,190,80,750,1.8,.963,.976,.984,.015,135,55,82,9800000,.55,.34,2045,0
