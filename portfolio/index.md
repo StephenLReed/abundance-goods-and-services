@@ -221,7 +221,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-157](../dossiers/E-157-install-royalties-for-recorded-physical-skills/README.md) | install royalties for physical skills | B | Design complete |
 | [E-158](../dossiers/E-158-state-issued-baseline-household-fleet/README.md) | free public baseline fleet | B | Design complete |
 | [E-159](../dossiers/E-159-home-eye-hearing-and-dental-services/README.md) | eye, hearing and dental at home | B | Scaffolded |
-| [E-160](../dossiers/E-160-home-rail-arm-therapy-and-wellness/README.md) | home rail treatment and wellness | B | Scaffolded |
+| [E-160](../dossiers/E-160-home-rail-arm-therapy-and-wellness/README.md) | home rail treatment and wellness | B | Design complete |
 | [E-161](../dossiers/E-161-home-machine-grooming-and-nail-care/README.md) | household machine grooming | B | Scaffolded |
 | [E-162](../dossiers/E-162-home-clothing-and-shoe-fabrication-and-repair/README.md) | clothes and shoes made and repaired at home | B | Scaffolded |
 | [E-163](../dossiers/E-163-household-financial-and-legal-administration/README.md) | household financial and legal administration | B | Scaffolded |

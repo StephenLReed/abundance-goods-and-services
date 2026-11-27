@@ -1,0 +1,5 @@
+case,calendar_year,paid_rail_enabled_homes,dedicated_and_staffed_homes,audited_original_homes,minimum_original_acceptance,authorized_clinical_sites,authorized_no_live_sites,conditional_core,conditional_dual,conditional_clinical,conditional_no_live,conditional_relief,posture_numeric_assuming_two_qualified_sites
+base_dedicated,2036,7900,235000,2,0.789,0,0,False,False,False,False,False,True
+central_bounded_rail,2036,34200,705000,10,0.887,2,0,True,False,False,False,False,True
+depicted_high_home_therapy,2036,118000,1780000,39,0.952,9,2,True,True,True,True,True,True
+high_clutter_and_contact_holds,2036,78000,1350000,24,0.801,4,0,False,False,False,False,False,True

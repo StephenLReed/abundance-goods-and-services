@@ -1,0 +1,4 @@
+case,rail_wellness,dual_modes,clinical,no_live,relief,ordered_fixed,ordered_staffed,posture_cue
+constrained,0.0593,0.01779,0.00652,0.00111,0.01423,0.77137,0.12869,0.66
+central,0.24588,0.11802,0.06639,0.02324,0.10819,0.69379,0.05249,0.81
+fast_transfer,0.54445,0.40289,0.26678,0.1654,0.38656,0.43733,0.01713,0.93

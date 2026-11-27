@@ -1,0 +1,19 @@
+# Service and embodiment design
+
+Offer a qualified adult a scheduled, bounded massage or assisted wellness stretch in a commissioned seated or reclining setup. With permission active, an overhead carriage moves and physically contributes to the task. Track eligibility, commissioning, consent, scheduled outcome, withdrawal, stop, rescheduling and independent adjudication as separate events. Someone may monitor or intervene. A completion requiring routine manual loading or manipulation receives the corresponding staffed service code.
+
+| Embodiment | Plausible use | Major tradeoff and evidence required |
+|---|---|---|
+| Dedicated fixed contact unit | Wellness module with a small number of preapproved configurations and a known seat or table. Can distribute through provider or direct installation channels. | Narrow room coverage and fewer installation interfaces. Document real paid original sessions, motion, comfort, control and independent setup verification. |
+| Short overhead rail in a commissioned room | Enclosed translation above a designated seat or bench, constrained to the installed geometry and approved setups. Controller scope follows installed configuration. | Needs site-specific structure and egress review, permission, competent recovery and independent proof of actual contact. A successful factory demonstration supplies no permitted evidence for a different home. |
+| Clinician-directed room rail | Supervised use of the same qualified architecture for an intended indication and matched population. The clinician selects the plan, owns escalation and can stop service. | Home commissioning, device/indication clearance, independent functional validation and repeated service all take separate evidence. Without-live operation needs a separately approved support and recovery model and new data. |
+| Staffed or clinician-led remote service | Therapist-led comparable supported stretching, with appropriate home supervision or remote consented feedback. | Staff availability and travel affect utility. Time, matched dose and human contact are recorded explicitly. |
+| Noncontact posture coaching | Wearable or consented in-room sensor delivers a cue. Participant controls the response. | Easier installation and broader applicability. Independently test sensitivity, false cues and opt-out under ordinary behavior. |
+
+## Qualification and ongoing operation
+
+Keep hardware revision, site geometry, allowed postures, condition, contact role, software versions, tested support, commissioning receipt and recovery owner bound together. On a material change a competent assessor requalifies the affected scope. Preserve participant stop controls, safe hold and a verified recovery channel during cloud outages. Capture an exception record if observation, permission or approved scope is lost. Release proof and serious-incident review sit outside the commercial service.
+
+An AI-native operator uses versioned task definitions, generated coverage checks, scheduling, parts provenance, remote support, exception triage and deidentified review packets from launch. Clinicians, installers, safety reviewers and participants exercise authority directly. Once qualified robotics is available, move fixture handling, selected build handling and repetitive factory inspection into validated cells. Household inspection, equipment commissioning, clinical accountabilities, site handover and safety review stay explicitly staffed where the applicable scope requires it.
+
+The original scheduled session is the counting unit. Record patient-reported relief and independently reviewed clinical outcomes at the participant level. A hands-off device repositioning only does not count for contact. An authorized stop or withdrawal leaves a missed scheduled completion when applicable and receives its actual safety classification.

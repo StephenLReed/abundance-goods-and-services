@@ -1,0 +1,5 @@
+case,us_paid_rail_enabled_q4_2036,us_dedicated_and_staff_supported_homes_2036,commissioned_scope_verified,homes_passing_original_scope,minimum_original_rail_acceptance,minimum_dual_per_mode_first_acceptance,clinically_authorized_homes,validated_professional_functional_outcomes,clinical_first_accepted,approved_no_live_homes,no_live_first_accepted,matched_validated_relief,posture_positive_timely,posture_negative_cuefree
+base_dedicated,7900,235000,1,2,.789,.705,0,0,0,0,0,0,.886,.934
+central_bounded_rail,34200,705000,1,10,.887,.809,2,0,.861,0,0,0,.923,.951
+depicted_high_home_therapy,118000,1780000,1,39,.952,.904,9,1,.913,2,.89,1,.951,.973
+high_clutter_and_contact_holds,78000,1350000,1,24,.801,.743,4,0,.816,0,0,0,.916,.943
