@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` here. [Cases](../cases.csv) and [offers](../offers.csv) are planning inputs. [Qualification](qualification.csv) separately explains original conditional pressure, care and delivery checks. [Adoption](adoption.csv), [trial resources](trial_resource.csv) and [conditional offsets](funding_sensitivity.csv) separate clinical status, payer and care obligations. [Market](market.csv), [annual cash](commercial_cash.csv), [2036](commercial_2036.csv), and [ten-year outcomes](commercial_year_10.csv) model alternative overlap in real 2026 dollars. [Reported forecasts](approved_forecast.csv) preserve the original probability results.

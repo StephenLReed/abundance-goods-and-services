@@ -1,0 +1,4 @@
+source_case,posture,pressure,comfort,contact,vitals,clinical,actual_care,ordered_fitted
+low,0.622,0.3179,0.2341,0.0917,0.0283,0.0414,0.022,0.4559
+central,0.8859,0.7047,0.6256,0.4175,0.2379,0.2299,0.1806,0.6737
+high,0.978,0.9079,0.8692,0.7573,0.6098,0.5351,0.4938,0.6737

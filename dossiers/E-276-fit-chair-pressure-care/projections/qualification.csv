@@ -1,0 +1,4 @@
+case,mapping,dynamic,meaningful_comfort,calibrated_contact,vitals_same_windows,clinical,ordinary_delivery,independent_fitted_alternative,ordered_fitted
+base,False,False,False,False,False,False,False,False,False
+central,True,True,True,True,False,False,False,True,True
+high,True,True,True,True,True,True,True,True,False

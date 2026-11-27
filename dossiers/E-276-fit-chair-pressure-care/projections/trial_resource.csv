@@ -1,0 +1,4 @@
+control,expected_dynamic,evaluable_per_arm,enrolled_total_with_15pct_loss,one_trial_cost_at_2400_each_plus_5m_fixed,expected_cost_offset_per_person_at_35000_if_reduction_caused
+0.04,0.03,5301,12474,34937600,350.00000000000006
+0.08,0.06,2554,6010,19424000,700.0000000000001
+0.15,0.11249999999999999,1272,2994,12185600,1312.5000000000002

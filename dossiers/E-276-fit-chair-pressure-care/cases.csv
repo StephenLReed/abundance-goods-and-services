@@ -1,0 +1,4 @@
+case,clinical_scope_us,match_service_access,clinical_take_up,uses_repeat,high_target,consumer_tech_active,release_clinical,posture,posture_low,pressure_median,primary_reduction,primary_lower,other_loaded_upper,skin_low_load_upper,expanded_signal_coverage,clean_joint_vitals,relative_improvement_lower,control_risk,dynamic_risk,occupied_lower,harm_upper,uses_a,uses_b,passive_a,passive_b
+base,440000,.20,.32,.57,0,630000,0,.88,.80,.12,.13,.015,.12,.024,.72,61,-.015,.08,.073,.91,.014,36,39,44,42
+central,760000,.38,.46,.69,0,3500000,0,.94,.865,.083,.22,.07,.09,.018,.82,73,.06,.08,.064,.94,.009,43,41,45,43
+high,1300000,.59,.55,.83,300000,17800000,1,.97,.918,.060,.29,.12,.07,.015,.90,84,.12,.08,.054,.95,.007,46,44,45,43
