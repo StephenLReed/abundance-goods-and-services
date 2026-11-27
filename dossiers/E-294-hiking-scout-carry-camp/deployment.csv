@@ -1,0 +1,6 @@
+case,opening,prep,sites_in_2036,site_operators,original_parent_trips_per_site,funded_readiness_per_site,accepted_scout_per_trip_cash,attempt_cash,site_maintenance,site_installation,opex_at_scale,qualified_robotics_year,operational_parent_scope,original_parent_pass,conditional_scout_acceptance,scout_shared_outage
+base_staff_maps_and_permission_limited,2029,2130000,8,2,820,37000,15,18.2,27000,58000,1190000,2045,0,.87,.87,.055
+central_permitted_aerial_module,2029,4230000,21,4,1320,51000,26,17.4,34900,88000,2100000,2035,1,.88473,.961,.031
+depicted_high_same_trip_group,2029,7160000,44,6,1900,67500,33,15.3,39700,127000,3950000,2033,1,.945969,.986,.025
+high_staffed_ground_maintenance,2029,8100000,44,6,1900,67500,33,21.6,50300,153000,4340000,2045,1,.945969,.986,.025
+high_air_and_land_permission_downtime,2029,7610000,37,6,1530,67500,33,21.8,42700,136000,4120000,2035,1,.900,.976,.076

@@ -1,0 +1,13 @@
+offer,case,operating_year,calendar_year,us_active_end,non_us_active_end,new_us_accounts,new_non_us_accounts,account_years,revenue_us,revenue_non_us,variable_cash_cost,fixed_cash_opex,ongoing_cash_capex,ending_working_capital,cash_flow_before_tax_debt,cumulative_cash_including_year_zero,peak_cash_deficit,npv_including_year_zero
+verified_route_condition_and_permission_service,base,9,2036,118,43,41,16,142.5,6665400,1904400,4245417,2515515,490343,685584,1153478,-11819377,13264982,-9677232
+verified_route_condition_and_permission_service,central,9,2036,217,78,71,27,259.0,13179000,3753600,6909000,2266229,802900,1354608,6607815,6128337,8358895,-1316381
+verified_route_condition_and_permission_service,adjacent_high,9,2036,339,121,108,41,401.0,20458500,5768400,10355914,2198243,1205807,2098152,11914936,23193374,6621456,6431355
+verified_route_condition_and_permission_service,slow_buyers,9,2036,130,46,46,17,155.0,7458900,2075520,4626258,2515515,533355,762754,1668345,-10524465,12824609,-9129861
+verified_route_condition_and_permission_service,central_late_robotics,9,2036,208,76,67,26,249.5,12661500,3643200,6910696,2356879,804388,1304376,5899881,3625763,9017010,-2560428
+verified_route_condition_and_permission_service,adjacent_high_late_robotics,9,2036,327,115,103,39,386.0,19768500,5492400,10573980,2334216,1232498,2020872,10596358,18736869,7447198,4247464
+managed_outdoor_sensor_and_field_check_service,base,9,2036,98,34,36,13,115.5,8861440,2401347,6538844,3583932,743589,901023,162975,-22133589,22296564,-16183371
+managed_outdoor_sensor_and_field_check_service,central,9,2036,191,65,63,23,224.5,18816000,4999120,11334650,3228768,1302100,1905210,7451068,2134536,12939727,-4811596
+managed_outdoor_sensor_and_field_check_service,adjacent_high,9,2036,278,95,88,32,325.5,27272000,7255360,15884090,3131905,1831263,2762189,12945741,19183378,10693428,2886517
+managed_outdoor_sensor_and_field_check_service,slow_buyers,9,2036,116,40,41,15,137.5,10791200,2910992,7751963,3583932,885225,1096175,1203091,-18812516,20015607,-14685659
+managed_outdoor_sensor_and_field_check_service,central_late_robotics,9,2036,173,59,55,20,204.5,17136000,4556720,10694476,3357918,1233544,1735418,5968145,-2288511,13897668,-6919865
+managed_outdoor_sensor_and_field_check_service,adjacent_high_late_robotics,9,2036,250,84,77,28,293.0,24640000,6459040,15143678,3325631,1750382,2487923,10245922,11247063,11863152,-842907
