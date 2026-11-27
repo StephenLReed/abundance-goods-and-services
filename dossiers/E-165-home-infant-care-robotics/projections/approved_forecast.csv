@@ -1,0 +1,4 @@
+case,monitoring,supervised_feed,supervised_change,both_supervised,five_same_homes,recognized_no_onsite,complete,ordered_staff,ordered_fixtures,dependence_lower,dependence_upper
+restricted,0.7057,0.0382,0.06905,0.00436,0.00083,0.00523,0.0001,0.82992,0.12919,0,0.0382
+central,0.9012,0.1366,0.2314,0.03927,0.01571,0.0338,0.00305,0.93714,0.05204,0,0.1366
+fast_transfer,0.9783,0.4185,0.5804,0.25551,0.16864,0.1565,0.06824,0.91312,0.01714,0.0637,0.4185

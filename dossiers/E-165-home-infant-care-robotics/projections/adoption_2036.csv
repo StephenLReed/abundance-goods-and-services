@@ -1,0 +1,6 @@
+case,q2_four_session_household_scope,q4_four_session_household_scope,monitoring_numeric,supervised_feeding_numeric,supervised_changing_numeric,both_numeric,same_home_numeric,recognized_no_onsite_assumption,full_numeric
+base_onsite_alert,51042,57350,True,False,False,False,False,False,False
+central_supported,246960,274400,True,False,True,False,False,False,False
+high_physical_with_onsite_fallback,606424,666400,True,True,True,True,True,True,False
+depicted_high_separately_authorized_full,550464,585600,True,True,True,True,True,True,True
+high_notification_overload,390780,434200,False,False,False,False,False,False,False

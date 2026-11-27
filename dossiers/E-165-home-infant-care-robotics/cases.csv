@@ -1,0 +1,6 @@
+case,us_paid_monitoring_households_q4,q2_activity_factor,with_4_verified_original_sessions_share,two_independent_providers,minimum_observation_coverage,minimum_original_event_sensitivity,largest_false_per_100_event_free,minimum_timely_response_given_detection,original_supervised_feeding_homes,original_supervised_changing_homes,original_same_both_homes,minimum_supervised_feeding_pass,minimum_supervised_changing_pass,independent_monitoring_and_required_safety_clear,special_no_onsite_scope_recognized,eligible_no_onsite_homes,eligible_no_onsite_states,original_no_onsite_active_pass,original_no_onsite_feed_pass,original_no_onsite_change_pass
+base_onsite_alert,185000,.89,.31,2,.984,.912,1.47,.918,0,0,0,0,0,1,0,0,0,0,0,0
+central_supported,560000,.90,.49,5,.991,.934,1.18,.951,3,9,2,.928,.954,1,0,0,0,0,0,0
+high_physical_with_onsite_fallback,1190000,.91,.56,8,.995,.965,.71,.973,12,21,9,.970,.973,1,1,7,2,.961,.912,.979
+depicted_high_separately_authorized_full,960000,.94,.61,8,.995,.972,.74,.978,14,22,11,.976,.978,1,1,8,2,.974,.967,.982
+high_notification_overload,835000,.90,.52,6,.989,.939,3.64,.79,11,18,8,.96,.971,0,1,7,2,.954,.933,.966

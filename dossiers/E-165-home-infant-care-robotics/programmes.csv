@@ -1,0 +1,6 @@
+case,original_monitoring_households_enrolled,independent_supervised_cohort_episodes,number_distinct_qualified_local_programmes,scheduled_due_hr,monitoring_panel_cash_per_home,physical_independent_proof_per_original,local_training_per_programme,secure_data_and_staffing,upfront_capital,annual_public_cash,annual_provider_and_foundation_cash,robot_qualified_year
+base_onsite_alert,8000,0,2,20000,155,0,185000,2750000,3800000,2700000,3600000,2045
+central_supported,21500,450,5,70000,207,3140,240000,4450000,6200000,5700000,7200000,2035
+high_physical_with_onsite_fallback,52000,1600,12,160000,232,4900,315000,7650000,12900000,14800000,18300000,2034
+depicted_high_separately_authorized_full,42300,2200,12,147000,252,7050,365000,9600000,22600000,18500000,21000000,2034
+high_notification_overload,32700,1350,7,120000,228,4400,297000,7300000,16100000,8500000,13000000,2045
