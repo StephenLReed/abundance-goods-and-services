@@ -1,0 +1,4 @@
+case,matched_hardware,tier_policy,observed_tier,nonprice_turns,ordered_permanent,permanent_among_pair
+cautious,0.87,0.1479,0.08874,0.0106488,0.625008,0.8756704
+central,0.95,0.304,0.20672,0.0454784,0.6763848,0.7659168
+wide,0.99,0.5445,0.451935,0.1717353,0.5111617,0.5307481

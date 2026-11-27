@@ -59,16 +59,21 @@ class Provider:
     crossovers: tuple[Crossover,...]
     queue: IndependentQueue | None = None
 
-    def passes(self):
+    def common_scope(self):
         ids=[x.original_id for x in self.requests]
         homes=self.ordinary_us_homes_by_september_2036
         if (not self.service or not self.independent_operator or len(homes)<10 or self.ordinary_days<90
-                or not self.authorized_material_paid_or_ordinary_tier_policy
                 or not self.baseline_local_stop_and_valve_independently_verified_both_states
                 or not self.offline_basic_controls_verified or not self.original_order_and_held_out_safety_verified
                 or not all(ids) or len(ids)!=len(set(ids))
                 or not all(x.home in homes and x.profile for x in self.requests)):
             return False
+        return True
+
+    def passes(self):
+        if not self.common_scope() or not self.authorized_material_paid_or_ordinary_tier_policy:
+            return False
+        homes=self.ordinary_us_homes_by_september_2036
         for right in (True,False):
             first=[x for x in self.requests if x.advanced_right==right][:10]
             if len(first)<10 or len({x.profile for x in first})<6 or sum(x.passes() for x in first)<9:
@@ -86,6 +91,24 @@ def pairs(providers, with_queue=False):
                  if a.independent_operator!=b.independent_operator
                  and (not with_queue or any(x.queue and x.queue.passes() for x in (a,b))))
 
+
+
+@dataclass(frozen=True)
+class Permanent:
+    provider: Provider
+    equivalent_physical_function_after_plan_ends: bool
+    period_results: tuple[tuple[bool,...],...]
+
+    def passes(self):
+        return (self.provider.common_scope() and self.equivalent_physical_function_after_plan_ends
+                and len(self.period_results)==2 and all(
+                    len(period)>=10 and sum(period[:10])>=9 for period in self.period_results))
+
+
+def permanent_pairs(programs):
+    candidates=[x.provider for x in programs if x.passes()]
+    return tuple((a.service,b.service) for a,b in combinations(candidates,2)
+                 if a.service!=b.service and a.independent_operator!=b.independent_operator)
 
 def fixture(name,good_advanced=9,good_downgraded=9,capacity=True):
     homes=tuple(f"{name}-home-{i}" for i in range(10))
@@ -106,6 +129,9 @@ def self_test():
     assert not pairs((a,replace(b,crossovers=(b.crossovers[0],b.crossovers[0]))))
     assert pairs((fixture("A",capacity=False),fixture("B",capacity=False)))
     assert not pairs((fixture("A",capacity=False),fixture("B",capacity=False)),with_queue=True)
+    oa,ob=(Permanent(p,True,((True,)*10,)*2) for p in (a,b))
+    assert permanent_pairs((oa,ob))
+    assert not permanent_pairs((oa,replace(ob,equivalent_physical_function_after_plan_ends=False)))
 
 
 if __name__=="__main__":

@@ -1,0 +1,4 @@
+case,qualified_tier_pair,qualifying_nonprice_turn,permanent_equivalent,ordered,weakest_provider_status_cell,original_requests_each_status
+base,False,False,True,permanent,7,10
+central,False,False,True,permanent,8,10
+high,True,True,True,tier,9,10
