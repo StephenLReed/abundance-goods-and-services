@@ -252,7 +252,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-188](../dossiers/E-188-immersive-simulation-use-and-harm/README.md) | immersive simulation use and impairment | B | Scaffolded |
 | [E-189](../dossiers/E-189-real-time-earpiece-interpretation/README.md) | real-time earpiece interpretation | B | Scaffolded |
 | [E-190](../dossiers/E-190-fleet-managed-travel-and-baggage/README.md) | fleet-managed travel and baggage | C | Scaffolded |
-| [E-191](../dossiers/E-191-prearrival-travel-preferences/README.md) | lodging preferences applied before arrival | C | Scaffolded |
+| [E-191](../dossiers/E-191-prearrival-travel-preferences/README.md) | lodging preferences applied before arrival | C | Design complete |
 | [E-192](../dossiers/E-192-jet-lag-patch-and-circadian-shift/README.md) | jet lag patch and circadian shift | B | Scaffolded |
 | [E-193](../dossiers/E-193-beach-and-hiking-automation/README.md) | beach and hiking automation | C | Design complete |
 | [E-194](../dossiers/E-194-persona-vacation-film/README.md) | persona-made vacation film | C | Design complete |

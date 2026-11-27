@@ -1,0 +1,4 @@
+case,physical,automatic,portable,verified_forgetting,furniture,opposing_contact_end,rentals,ordered_managed,ordered_after_entry
+restricted,0.6364,0.20249,0.11008,0.03426,0.00387,0.00116,0.01439,0.52988,0.34906
+central,0.912,0.60922,0.41587,0.28214,0.08123,0.04305,0.19185,0.59837,0.08624
+fast_transfer,0.98579,0.91231,0.78903,0.71892,0.43209,0.33703,0.63265,0.26153,0.01407

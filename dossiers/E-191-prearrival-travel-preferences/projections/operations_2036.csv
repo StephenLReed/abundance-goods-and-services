@@ -1,0 +1,5 @@
+case,year,paid_prepared_stays_annual,independent_property_slots,physically_automatic_original_eligible_stays,minimum_property_setup_rate,paired_distinct_portable_q2,paired_distinct_portable_q4,lifecycle_challenge_capacity_per_operator_quarter,broad_numeric,automatic_numeric,portable_numeric,forgetting_numeric,independent_two_zone_furniture_numeric,opposing_contact_end_numeric,rental_numeric
+base_operator_held,2036,2250000,2900,540000,0.907,180,240,140,True,False,False,False,False,False,False
+central_prearrival,2036,8700000,9100,5046000,0.943,880,1180,205,True,False,False,False,False,False,False
+depicted_high,2036,26700000,20500,24510600,0.967,12700,15600,360,True,True,True,True,True,True,True
+high_room_churn_and_offline,2036,17400000,16000,13398000,0.919,6790,8400,290,True,False,False,False,False,False,False
