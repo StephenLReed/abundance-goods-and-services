@@ -1,0 +1,8 @@
+case,opening,prep,guarantee_from_year,access_m,households_m,worst_division_access,episodes_per_accessed,primary_machine_share,machine_referral_share,machine_minutes,clinician_minutes,handoff_minutes,assisted_episode_share,episodes_per_site_year,kits_per_site,kit_installation,robotics_year,staffed_handoff_capacity_m,primary_variable_cost,machine_variable_cost,external_slot_cost,annual_core_at_scale,existing_payer_transfer_fraction,new_federal_fraction
+base_targeted_clinician_with_narrow_tools,2029,79000000,0,22,8,.03,.65,.26,.13,7,24,18,.40,12000,2,29000,2045,1.1,54,23,103,160000000,.40,.40
+central_qualified_regions,2029,142000000,0,58,25,.06,.80,.65,.14,6,25,18,.42,15500,3,33000,2035,4.0,51,20,110,264000000,.46,.43
+depicted_national_machine,2029,481000000,2035,270.6,90,.63,1.0,.73,.14,5,25,18,.30,19000,4,34500,2033,32,48,17,107,994000000,.48,.50
+depicted_95_percent_reach,2029,539000000,2035,313.5,107,.68,1.0,.73,.14,5,25,18,.34,17800,4,37000,2033,37,50,18,110,1150000000,.45,.53
+depicted_handoff_shortfall,2029,481000000,2035,270.6,90,.63,1.0,.73,.14,5,25,18,.30,19000,4,34500,2033,10,48,17,107,994000000,.48,.50
+depicted_late_robotics,2029,513000000,2035,270.6,90,.63,1.0,.73,.14,6.5,25,18,.39,15500,4,38500,2045,32,48,19.5,107,1080000000,.48,.50
+national_glide_clinician_first,2029,380000000,2035,270.6,90,.63,.90,.25,.14,7,25,18,.51,15500,3,35500,2035,26,52,21,107,1010000000,.49,.47

@@ -327,7 +327,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-248](../dossiers/E-248-universal-in-kind-food/README.md) | universal in-kind food | A | Scaffolded |
 | [E-249](../dossiers/E-249-universal-in-kind-housing/README.md) | universal in-kind housing | A | Scaffolded |
 | [E-250](../dossiers/E-250-universal-local-air-taxi/README.md) | free local air taxi | A | Scaffolded |
-| [E-251](../dossiers/E-251-free-machine-primary-care/README.md) | free machine primary care | A | Scaffolded |
+| [E-251](../dossiers/E-251-free-machine-primary-care/README.md) | free machine primary care | A | Design complete |
 | [E-252](../dossiers/E-252-free-gear-entertainment-and-tutoring/README.md) | free gear, entertainment and tutoring | B | Scaffolded |
 | [E-253](../dossiers/E-253-share-real-purchasing-power/README.md) | real Share gains | A | Scaffolded |
 | [E-254](../dossiers/E-254-machine-capital-phase-costs/README.md) | later phase capital costs | B | Scaffolded |

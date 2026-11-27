@@ -1,0 +1,28 @@
+# Pay for verified availability, use and referral
+
+Public authorities and participating payers fund eligible services. Provider groups deliver first care and outside receiving networks receive separate capacity payments. Patients pay zero on the covered episode. Price by verified readiness and audited delivery, with explicit payments for required follow-up and receiving capacity. Lock funding, protected data access, indemnification and appeal before coverage begins. Prevent duplicate payment when clients and the same policy sponsor use different service arrangements.
+
+| 2036 path | Practical residents and households | Requests | Receiving slots needed and staffed | Programme cash cost and residual |
+|---|---|---:|---:|---:|
+| Planning base, targeted clinician-led and narrow machine services | 22M and 8M | 14.3M | 0.48M of 1.10M | $0.88B and $175M |
+| Central, regional machine-first networks | 58M and 25M | 46.4M | 4.22M of 4.00M | $2.17B and $239M |
+| Depicted high, national service | 270.6M and 90M | 270.6M | 27.66M of 32.00M | $10.88B and $218M |
+| High with slow physical automation | 270.6M and 90M | 270.6M | 27.66M of 32.00M | $11.52B and $230M |
+| High with thin receiving network | 270.6M and 90M | 270.6M | 27.66M of 10.00M | $8.99B and $180M |
+
+The base is anchored to existing targeted care infrastructure. HRSA counted 32.75M all-service patients and 27.60M medical patients in 2025. The 22M reach estimate is distinct from actual unique patients served. The central 58M reaches into larger integrated networks and public enrollee pools, subject to ordinary funding and tested scope. Its staffing gap would leave about 222,400 indicated receiving slots unfilled, even before measuring geographic and specialty mismatch. Prioritize additional qualified appointments in the affected areas before expanding. The thin receiving network appears less expensive because 17.66M needed appointments lack a staffed slot. It fails the high case.
+
+Backsolve from a continuing national entitlement and widespread ordinary use. The series leaves figures open. This design targets 82% of an illustrative 330M resident-citizen frame, 90M of 142M occupied households, 63% practical access in the least reached division and substantive machine-first assessment in 73% of original episodes. Prepare high-case capacity for the whole October 2035 to September 2036 window. Assume one annual request per practically covered resident, 250 operating days, time estimates of five minutes of primary clinical work for a machine-first request and 25 minutes for clinician-first, and 18 minutes of external clinician work per accepted handoff. At 1,450 effective hours per year, high requires about 32,348 primary and 5,722 separately assigned receiving clinician equivalents. Slots are active service capacity. An available average slot cannot establish local timeliness. At 30% assisted volume and 19,000 annual requests per supported site, plan 4,273 equipped sites and 17,092 installed kits. Extending to 95% practical access raises modeled cost to $13.12B in 2036. Qualify reach and service independently.
+
+The depicted path budgets $6.87B in primary provider cost, $2.96B for receiving capacity, $0.99B central and $66M equipment replacement and installation in 2036. It assumes existing payer transfers cover 48%, new federal funding 50% and state or other sponsors close the remaining 2%. Those percentages are scenarios and require explicit agreements. Year 10 central regional costs $2.21B with $1.16B cumulative uncovered by planned payers. Year 10 national costs $11.17B with $1.10B cumulative uncovered. Scope, specialists, procedure and equipment complexity can materially raise realized outlay and are tested by the [$30, $65 and $125 per-episode sensitivity](projections/cost_sensitivity.csv). Models track undiscounted costs and residuals plus 12% discounting from 2027. Figures are in real 2026 USD. The approved forecast is a separate probability judgment.
+
+## Recurring operations contracts
+
+Sell clinician workflow and receiving-capacity orchestration to integrated care operators, including specialty and diagnostics networks. Sell supported measurement stations to licensed outpatient facilities, public clinics and occupational care networks. Charge annual support and integrate with buyer systems. Either offer can launch before nationwide funding and while accountable clinicians lead case assessment. The payer service model excludes product sales. Prevent duplicate billing under any eventual shared public contract.
+
+| Product and unit | U.S. market and TAM | Global market and TAM | Paid U.S. base / central / adjacent upside in 2036 | 2036 central revenue and cash flow | Central year 10 NPV |
+|---|---|---|---|---|---:|
+| One integrated care operator | 1,400, $306.6M | 3,760, $714.9M | 178 / 381 / 562 | $91.52M and +$22.75M | −$6.59M |
+| One supported clinic site | 18,500, $499.5M | 52,500, $1.22B | 1,408 / 2,691 / 4,258 | $80.54M and +$11.81M | −$27.32M |
+
+Buyer estimates remove duplicate organizations within each offer and count sites independently in site contracts. U.S. price assumptions are $219,000 and $27,000 per year, with lower export prices and region-specific availability. The central accounts require about $42.59M and $50.03M peak capital before financing. Stage capital at contracted buyers, trained sites, verified queue improvements and actual renewals. Opening in 2028 yields ten operating years through 2037. Public service begins with limited regional operation in 2029 and models through 2038. All values are before debt and tax. Buyer conversion delay, cost escalation, churn, installed equipment and the staffed pathway are explicit in the replay.

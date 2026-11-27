@@ -1,0 +1,12 @@
+# Dependencies
+
+| Upstream capability | Observable requirement | Route if late |
+|---|---|---|
+| [E-066 free in-kind baseline](../E-066-free-in-kind-baseline/README.md) | Enforceable scope, continuing appropriation, lived access, separate citizen and household panel and audited zero-charge payments. | Regional and categorical participants fund the agreed package with ordinary contracts. |
+| [E-095 home machine primary care](../E-095-home-machine-primary-care/README.md) | Independently verified patient-specific first assessment, safe acquisition of valid input, regional accountability and clinician fallback. | Assisted clinic or named clinician-first care. Count home only with recurring household evidence. |
+| [E-096 clinical escalation](../E-096-mobile-clinical-care-and-air-transfer/README.md) | Staffed acute, specialty and hospital routes report acceptance and actual service separately across the qualifying geography. | Expand clinic staffing and local agreements where new logistics or transfer vehicles lag. |
+| [E-090 clinical measurement](../E-090-clinical-wearable-sensing/README.md), [E-093 clinical reading privacy](../E-093-wearable-reading-privacy/README.md), [E-053 verifiable history](../E-053-verifiable-origination-and-edit-history/README.md) | Obtain labeled, maintained measurements with consent. Verify charge and referral event integrity across institutions. | Existing qualified clinic instrumentation and signed records. |
+| [E-037 broadly useful AI](../E-037-broad-superintelligence/README.md) | Independent adjudication qualifies repeatable scoped operation. Test invalid measurements, outages and handoff gaps on versioned representative cases. | Validated narrow components and staffed operation. |
+| [E-298 research funding and evidence](../E-298-rare-disease-research-incentives/README.md) and independent health researchers | Study funding, data access and actual milestone evidence are independently verified; prospective comparison has a qualified design and authorized staffing. | Commission ordinary health services and quality assessment directly from separate sponsors. |
+
+The downstream [E-299 comparison](../E-299-free-care-and-human-waits/README.md) additionally needs matched evidence of optional routine human waits, an all-household denominator and its own timely routine completion and cost-tolerance rules. E-251 measures the fallback as a care pathway and budget obligation.
