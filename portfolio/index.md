@@ -237,7 +237,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-173](../dossiers/E-173-night-cleaning-and-window-crawlers/README.md) | night cleaning and window crawlers | B | Scaffolded |
 | [E-174](../dossiers/E-174-grocery-auto-replenishment-and-fulfillment/README.md) | automatic grocery replenishment | B | Scaffolded |
 | [E-175](../dossiers/E-175-meeting-attendance-and-summaries/README.md) | persona meeting attendance and summaries | B | Scaffolded |
-| [E-176](../dossiers/E-176-adaptive-home-scenes-and-preferences/README.md) | adaptive home scenes and profiles | C | Scaffolded |
+| [E-176](../dossiers/E-176-adaptive-home-scenes-and-preferences/README.md) | adaptive home scenes and profiles | C | Design complete |
 | [E-177](../dossiers/E-177-adaptive-garment-fit-and-temperature/README.md) | adaptive garment fit and temperature | B | Scaffolded |
 | [E-178](../dossiers/E-178-self-cleaning-and-healing-textiles/README.md) | soil shedding and structural textile repair | B | Scaffolded |
 | [E-179](../dossiers/E-179-self-fitting-and-fastening-footwear/README.md) | automatic shoe closure and adaptive fit | C | Scaffolded |

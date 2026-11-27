@@ -1,0 +1,5 @@
+case,projected_paid_connected_homes_2036,us_occupied_households_2036,two_resident_share,repeat_active_share,qualifying_physical_scene_share,lowest_family_first_pass,restraint_rate,verified_portable_homes_share,verified_physical_furniture_share,verified_two_sleeper_share_of_furniture,independent_offerings_2036,home_furniture_minimum_day_one_proof_rate,cross_brand_address_first_pass,two_sleeper_independent_first_pass
+base,810000,139000000,.62,.36,.51,.86,.88,.015,.018,.04,2,.80,.74,.77
+central,3090000,139000000,.65,.48,.68,.918,.934,.04,.096,.18,4,.86,.88,.846
+depicted_high,7920000,139000000,.68,.69,.82,.961,.971,.20,.31,.39,7,.93,.932,.911
+high_stale_authority,5230000,139000000,.67,.54,.69,.91,.887,.105,.18,.21,6,.89,.84,.88

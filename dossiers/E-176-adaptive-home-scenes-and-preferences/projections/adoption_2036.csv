@@ -1,0 +1,5 @@
+case,year,paid_connected_homes,estimated_two_resident_active_homes,eligible_core_planning_units,modeled_lower_weight_sensitivity,lowest_scene_family_rate,verified_restraint_rate,core_numeric_target,reach_numeric_target,eligible_transfer_planning_units,eligible_adaptive_furniture_planning_units,eligible_two_sleeper_planning_units,furniture_same_home_floor,transfer_same_home_floor,same_home_two_sleeper_floor
+base,2036,810000,180792,92204,0.0006368,0.86,0.88,False,False,1383,1660,66,False,False,False
+central,2036,3090000,964080,655574,0.00452771,0.918,0.934,True,False,26223,62935,11328,False,False,False
+depicted_high,2036,7920000,3716064,3047172,0.02104522,0.961,0.971,True,True,609434,944623,368403,True,True,True
+high_stale_authority,2036,5230000,1892214,1305628,0.00901729,0.91,0.887,False,False,137091,235013,49353,False,False,False
