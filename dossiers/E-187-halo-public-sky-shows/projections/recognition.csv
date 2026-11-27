@@ -1,0 +1,6 @@
+original,correct,score,official_pass,wilson_lower95
+50,32,0.64,False,0.5014
+50,37,0.74,False,0.6045
+50,38,0.76,True,0.6259
+50,42,0.84,True,0.7149
+50,47,0.94,True,0.8378

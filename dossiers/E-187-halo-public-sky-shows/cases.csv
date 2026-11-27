@@ -1,0 +1,4 @@
+case,september_fleet,first_show_fleet,second_show_fleet,orbital_recognition,halo_attendance,other_orbital_recognition,aerial_recognition,projection_recognition,astronomy,aerial_programs,projection_programs,verification_programs
+base,0,0,0,0,0,0,35,39,0,450,800,85
+central,10220,10180,10170,32,125,32,42,43,0,1250,2200,320
+high,11240,11150,11090,42,140,36,44,45,1,2700,5000,850

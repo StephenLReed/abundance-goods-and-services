@@ -1,0 +1,4 @@
+case,operating_10000,conditional_repeat,full_pair,fleet_11000,eight_planes,astronomy,ordered_dedicated,any_orbital,ordered_aerial,ordered_projection,orbital_within_pair
+restricted,0.08,0.00738,0.00059,0.00026,0.00014,5e-05,0.02499,0.02558,0.91946,0.05677,0.00064
+central,0.2,0.05775,0.01155,0.00728,0.00508,0.00231,0.0939,0.10545,0.9588,0.0261,0.0119
+fast_transfer,0.35,0.29184,0.10214,0.08784,0.07559,0.05209,0.26936,0.3715,0.88888,0.0088,0.10307

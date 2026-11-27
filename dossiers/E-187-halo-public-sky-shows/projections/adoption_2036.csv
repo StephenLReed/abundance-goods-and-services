@@ -1,0 +1,4 @@
+case,year,us_aerial_programs,us_projection_programs,us_independent_verification_programs,original_orbital_pair,exact_11000,eight_planes,astronomy_and_third_site,dedicated_orbital_pair,local_pair,projection_pair,ordered_public_function
+base,2036,450,800,85,False,False,False,False,False,False,True,projection
+central,2036,1250,2200,320,False,False,False,False,False,True,True,aerial
+high,2036,2700,5000,850,True,True,True,True,False,True,True,halo

@@ -1,0 +1,11 @@
+# Consullo Seed AI objectives
+
+| Stage | Deliverable and scoreable release gate |
+|---|---|
+| 1. Observer proof | Register original windows, two distinct forms, source IDs, site-specific transforms and controls with independent keys. Replay synthetic positives and negatives including the correction of mislabeled shapes, a missing calibrated window, identity ambiguity and observer attrition. An independent custodian can distinguish release, failed proof and modified evidence. |
+| 2. Local paired offer | Commission at least two separately announced events with a qualified host, backup, permission and repeat staffing. Independently score attendance, recognition, elapsed time, both viewing sites and comparable angular scale against the declared frame. Report local area covered and actual realized spend. |
+| 3. Build a repeatable operation | Qualify one second supplier and two instrument calibration chains. Run 20 original public program dates across at least five hosts with weather-adjusted cause categories, all original demand, cancellation and cost exposed. Compare gross contribution and recognized artwork across contracts, hold out new venues and publish persistent misses. |
+| 4. External fit review | Verify external operator engagement, date-specific eligible node population, independent optical observations for both prospective windows and precommitted astronomy and local approval. Fund the field program only after a human review of the exact authorized scope and funding adequacy. Withhold score when independently observed ability and rights cannot both be shown. |
+| 5. Depicted result | By 30 September 2036, independently verify at least 11,000 qualifying nodes. Between 1 October and 15 December demonstrate the same node floor on both scoreable dates, at least 28 days apart. Qualify both distinct public forms each night at both sites and resolve original attendance, observations, clearance, recognition and matched negative controls. Separately score exact eight-plane geometry and the wider astronomy extension. Publish the final audit by September 2038. |
+
+Budget stage 5 separately from provider economics. The evidence team returns signed outcomes on all original dates, including an uneventful scheduled window if one occurs.
