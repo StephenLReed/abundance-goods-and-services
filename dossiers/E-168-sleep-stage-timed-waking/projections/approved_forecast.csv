@@ -1,0 +1,4 @@
+case,active,verified_stage,vigilance,patch_room,ordered_dawn,ordered_fixed,exact_among_paired
+restricted,0.78,0.1794,0.04126,0.03588,0.55607,0.31811,0.06908
+central,0.95,0.513,0.21546,0.18981,0.57271,0.19064,0.27337
+fast_transfer,0.99,0.8217,0.59162,0.55876,0.35529,0.05097,0.62479

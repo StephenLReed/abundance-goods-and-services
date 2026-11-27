@@ -1,0 +1,15 @@
+# Coordinated waking designs
+
+A resident sets a permitted wake window, latest time and acceptable cue modes. A room or wearable controller can choose an earlier first cue using current-night sensor state and confidence within that window. It maintains a local final alarm if sensor, model, hub, power path or schedule synchronization fails. The controller logs first environmental activation and device cue, stage decision reason, sensor validity, acknowledged waking, missed deadlines and whether there was independent reference evidence. Previous night's data can describe availability but remains blinded to current stage in the matched comparison.
+
+| Embodiment | Physical form and use | Main validation burden |
+|---|---|---|
+| Sensor-free dawn and fixed deadline | Local light control with a scheduled gradual cue and independent fixed-time alarm | Test matched earlier timing, shared-room opt-in, waking and nuisance across actual configurations |
+| Watch or ring smart wake | Device still delivers the final wake when the hub is unreachable, using its approved sensor interface for early decisions | Calibration within feasible near-wake windows, false triggers and charge-related failure |
+| Mattress strip or bed sensing | Hub reads evidence for one assigned sleeper and excludes conflicting participant attribution | Partner movement, bedding variability, failure under shared or atypical use |
+| Adhesive sensing and room coordination | Compatible adhered sensor plus independent room controller actuating light and sound or temperature | Matched reference validation for the applied location and exact sensor version. Natural use, tolerability, contact adherence, actuation and supply economics require independent checks. |
+| Home crossover evaluation service | Independent reference instrumentation, assigned policy controller and study record export for other vendors | Reference before initial cues, participant-level analysis, version/setting transfer and protected raw signals |
+
+Each opted-in sleeper retains local override, accessible schedule and a fixed backup, including when another person's room profile takes effect. Consent and retention controls are on sensing and recurring use separately. Keep identifiable raw traces local where possible and provide study reviewers only permissioned data tied to the frozen protocol. Add a repeatable cue-conflict test and detection of device substitution. An intermediate cue such as early lighting can start the intervention and must be timestamped even when a later wearable cue is louder.
+
+AI-native operation automates version testing, sensor-quality triage, cohort scheduling, consent record reconciliation, demand planning and routine device support. Human study investigators, blinded reference scorers and residents control the criteria and opt-in choices. Qualified robotics can reduce patch packaging and hub assembly labor after it achieves lot acceptance, controlled materials handling and traceability. The base uses existing wearable supply and third-party assembly and budgets field troubleshooting.

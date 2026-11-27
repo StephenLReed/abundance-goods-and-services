@@ -1,0 +1,5 @@
+case,q2_paid_stage_attempts,q4_paid_stage_attempts,validated_adults,min_days_per_arm,independently_matched,target_advantage,lower_crossover_95,late_excess,causal_sleep_loss_min,vigilance_sd,vigilance_lower95,q2_patch_room,q4_patch_room,matched_patch_room_reference_validation
+base_watch_and_dawn,210000,298000,74,10,1,.093,.038,.006,5.8,.072,-.048,740,1120,0
+central_validated_watch_or_bed,655000,842000,178,10,1,.162,.072,.008,8.1,.116,.012,9200,13900,0
+depicted_high_patch_and_room,1630000,2100000,375,12,1,.226,.154,.004,7.6,.257,.173,142000,213000,1
+high_late_and_sleep_loss_stress,1250000,1690000,242,10,1,.199,.110,.014,12.5,.243,.13,78000,103000,1

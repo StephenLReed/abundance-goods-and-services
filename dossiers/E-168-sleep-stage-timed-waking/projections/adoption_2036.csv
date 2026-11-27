@@ -1,0 +1,5 @@
+case,calendar_year,paid_stage_seeking_q2,paid_stage_seeking_q4,patch_room_q2,patch_room_q4,reference_participants,conditional_paid_gate,conditional_stage,conditional_vigilance,conditional_patch_room
+base_watch_and_dawn,2036,210000,298000,740,1120,74,True,False,False,False
+central_validated_watch_or_bed,2036,655000,842000,9200,13900,178,True,True,False,False
+depicted_high_patch_and_room,2036,1630000,2100000,142000,213000,375,True,True,True,True
+high_late_and_sleep_loss_stress,2036,1250000,1690000,78000,103000,242,True,False,False,False
