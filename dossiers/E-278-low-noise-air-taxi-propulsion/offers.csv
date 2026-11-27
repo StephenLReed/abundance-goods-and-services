@@ -1,0 +1,5 @@
+offer,eligible_us_tails,eligible_global_tails,lease_equiv_price_per_year,direct_support_per_tail,reserve_for_equipment_per_tail,initial_contract_and_depot_capex,fixed_opex,initial_paying_share,export_multiplier,first_export_year
+piloted_battery_service,1100,4600,225000,95000,45000,44000000,7800000,.16,.24,2034
+pilotless_battery_service,1200,5600,255000,104000,57000,76000000,13500000,.12,.21,2035
+hybrid_thermal_and_propulsion_support,850,2800,280000,123000,62000,37000000,9200000,.10,.21,2034
+acoustic_and_dispatch_evidence_service,2500,8700,72000,29000,6000,6800000,3300000,.35,.30,2032

@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py`. [Cases](../cases.csv) and [offers](../offers.csv) are assumptions. [Qualification](qualification.csv) tests independent physical and paid evidence from synthetic records. [Adoption](adoption.csv), [pack and charge sensitivities](energy.csv) and [operator unit economics](operator_economics.csv) size the transport envelope. [TAM](market.csv), [annual cash](annual_cash.csv), [2036](commercial_2036.csv) and [valuation outcomes](commercial_year_10.csv) are vendor finances distinct from actual operator fares. [Approved forecasts](approved_forecast.csv) are preserved separately.

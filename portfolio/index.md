@@ -359,7 +359,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-275](../dossiers/E-275-paired-thermal-fit-furniture/README.md) | shared sofa and bed thermal and support zones | B | Design complete |
 | [E-276](../dossiers/E-276-fit-chair-pressure-care/README.md) | chair sensing and pressure care | B | Design complete |
 | [E-277](../dossiers/E-277-fit-chair-power-and-fallback/README.md) | Fit Chair power route and passive fallback | B | Design complete |
-| [E-278](../dossiers/E-278-low-noise-air-taxi-propulsion/README.md) | low-noise air-taxi propulsion | A | Scaffolded |
+| [E-278](../dossiers/E-278-low-noise-air-taxi-propulsion/README.md) | low-noise air-taxi propulsion | A | Design complete |
 | [E-279](../dossiers/E-279-air-taxi-cabin-loading/README.md) | air-taxi seating, loading and turns | B | Scaffolded |
 | [E-280](../dossiers/E-280-electric-business-aircraft-noise-range/README.md) | quiet electric business aircraft and loaded range | B | Scaffolded |
 | [E-281](../dossiers/E-281-canopy-and-mist-exposure/README.md) | canopy and mist exposure | B | Design complete |

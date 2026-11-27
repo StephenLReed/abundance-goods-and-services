@@ -454,3 +454,5 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-275 paired thermal fit](../dossiers/E-275-paired-thermal-fit-furniture/README.md) establishes shared output, isolation and portable profiles. [E-274 vehicle thermal seating](../dossiers/E-274-vehicle-personal-thermal-seating/README.md) follows with transport-specific power, real transfer, failure recovery and use under separate vehicle authorization.
 
 [E-274 vehicle thermal seating](../dossiers/E-274-vehicle-personal-thermal-seating/README.md) applies independent occupied output, restraint and authority across transport. [E-278 low-noise air-taxi propulsion](../dossiers/E-278-low-noise-air-taxi-propulsion/README.md) takes up measured aircraft and corridor noise under paid operating load before the air-taxi service expansion.
+
+[E-278 propulsion and noise](../dossiers/E-278-low-noise-air-taxi-propulsion/README.md) establishes separately authorized aircraft energy, quietness and route economics. [E-279 cabin loading and turns](../dossiers/E-279-air-taxi-cabin-loading/README.md) follows with the independent passenger, cargo, dispatch and safe cabin-use envelope.

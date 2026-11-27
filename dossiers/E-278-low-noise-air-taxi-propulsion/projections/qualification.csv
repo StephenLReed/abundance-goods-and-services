@@ -1,0 +1,4 @@
+case,technically_demonstrated,pilotless,onboard,piloted,any_regime,piloted_hybrid,piloted_fuel_cell,piloted_conventional,ordered_powertrain
+base,False,False,False,False,False,False,False,False,no_qualified_air_route
+central,True,False,False,True,True,False,False,False,battery_piloted
+high,True,True,True,True,True,True,True,False,battery_pilotless

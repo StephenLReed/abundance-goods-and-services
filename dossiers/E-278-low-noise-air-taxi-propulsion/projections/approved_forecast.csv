@@ -1,0 +1,4 @@
+case,technical,piloted_allowed,parent_no_pilot,main,onboard,battery,hybrid,conventional,piloted_battery,piloted_hybrid,piloted_conventional,scenario_range_reference_no_route
+low,0.6478,0.3849,0.0168,0.0056,0.002,0.0038,0.0012,0.00062,0.2113,0.0418,0.0526,0.6151
+central,0.8096,0.5846,0.0712,0.0368,0.0147,0.0255,0.0076,0.0036,0.4005,0.0569,0.0904,0.4154
+high,0.9239,0.7945,0.247,0.1738,0.0759,0.1232,0.0353,0.0153,0.5264,0.0569,0.1151,0.2055

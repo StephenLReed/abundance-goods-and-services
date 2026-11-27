@@ -1,0 +1,5 @@
+offer,us_deployed_tam,global_deployed_tam,us_tam,global_tam
+piloted_battery_service,1100.0,4600.0,247500000.0,877500000.0
+pilotless_battery_service,1200.0,5600.0,306000000.0,1203600000.0
+hybrid_thermal_and_propulsion_support,850.0,2800.0,238000000.0,674800000.0
+acoustic_and_dispatch_evidence_service,2500.0,8700.0,180000000.0,537120000.0
