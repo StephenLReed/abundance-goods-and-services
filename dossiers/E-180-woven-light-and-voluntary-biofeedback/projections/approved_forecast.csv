@@ -1,0 +1,4 @@
+case,deliberate,both,shared,reach,ordered_removable,ordered_ordinary,exact_among_pair
+restricted,0.352,0.06204,0.0062,0.00372,0.80665,0.12869,0.07142
+central,0.668,0.33335,0.11001,0.06334,0.61332,0.05253,0.35213
+fast_transfer,0.9157,0.72242,0.4479,0.33231,0.26925,0.00824,0.72849

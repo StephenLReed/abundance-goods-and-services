@@ -1,0 +1,6 @@
+case,deliberate_q2,deliberate_q4,authorized_q2,authorized_q4,min_wear_provider,min_opt_per_provider,providers,venues,contexts,min_stratum_visibility,overall_no_gaze,min_after_care,authorized_positive,authorized_nontrigger,unauthorized_violations,local_stop_seconds,minimum_meaning_accuracy,meaning_gain,lower_gain95,adult_denominator,representative
+base_optical_only,93000,138000,310,560,12000,56,4,7,2,.781,.922,.913,.856,.972,0,1.8,.511,.06,-.02,263000000,0
+central_deliberate_and_authorized,812000,1060000,195000,271000,95000,21000,9,16,3,.817,.951,.928,.933,.987,0,1.4,.668,.114,.038,267000000,0
+depicted_high_shared_meaning,4610000,5960000,1190000,1640000,438000,103000,17,53,4,.893,.960,.962,.964,.995,0,.72,.793,.194,.119,270000000,0
+shared_adoption_stretch,7250000,8710000,2840000,3520000,601000,230000,23,82,4,.914,.971,.973,.977,.998,0,.61,.826,.243,.177,270000000,1
+high_care_or_privacy_stress,2510000,3390000,674000,931000,240000,54000,12,27,3,.826,.940,.898,.952,.992,1,2.5,.711,.133,.055,270000000,0

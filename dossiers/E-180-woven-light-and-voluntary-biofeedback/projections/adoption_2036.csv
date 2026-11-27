@@ -1,0 +1,6 @@
+case,calendar_year,active_deliberate_q2,active_deliberate_q4,active_opt_in_q2,active_opt_in_q4,deliberate,both_modes,shared,reach
+base_optical_only,2036,93000,138000,310,560,True,False,False,False
+central_deliberate_and_authorized,2036,812000,1060000,195000,271000,True,True,False,False
+depicted_high_shared_meaning,2036,4610000,5960000,1190000,1640000,True,True,True,False
+shared_adoption_stretch,2036,7250000,8710000,2840000,3520000,True,True,True,True
+high_care_or_privacy_stress,2036,2510000,3390000,674000,931000,False,False,False,False
