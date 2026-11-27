@@ -1,0 +1,6 @@
+case,q4_paid_floor_candidate_homes,q4_paid_pane_candidate_homes,site_floor,site_pane,independent_offers,min_floor_first,min_pane_first,min_floor_area,min_pane_area,quiet_and_scope_verified,unresolved_severe_safety,min_floor_reduction,min_pane_reduction,site_shared,site_no_routine_help,site_autonomous_transfer,site_elevated,elevated_first,elevated_qualified
+base_specialized_appliances,9900000,440000,16,7,2,.914,.903,.93,.91,1,0,.63,.22,2,0,0,0,0,0
+central_two_devices_with_light_work,17900000,1580000,42,19,3,.949,.925,.952,.927,1,0,.74,.545,4,2,4,7,.911,1
+depicted_high_quiet_and_secured,31500000,7300000,92,57,6,.975,.956,.964,.953,1,0,.86,.69,37,4,24,28,.942,1
+high_no_routine_help_stretch,36800000,9840000,119,86,7,.981,.962,.973,.962,1,0,.91,.80,53,19,39,38,.951,1
+high_shared_fault_and_clutter,24500000,4690000,64,41,4,.93,.897,.904,.886,1,1,.60,.42,18,5,16,15,.876,0

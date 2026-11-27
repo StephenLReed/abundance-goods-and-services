@@ -1,0 +1,4 @@
+case,floor,pane,both,displacement,shared,no_routine_help,transfer,elevated,ordered_mixed,ordered_staffed,exact_among_paired,joint_dependency_lower,joint_dependency_upper
+restricted,0.7328,0.3828,0.30011,0.10204,0.02959,0.00355,0.04976,0.10336,0.68245,0.18534,0.13007,0.1989,0.3828
+central,0.967,0.7256,0.70661,0.46637,0.22386,0.05373,0.22494,0.3628,0.48027,0.04803,0.49266,0.6926,0.7256
+fast_transfer,0.99572,0.9574,0.95375,0.8393,0.62948,0.33362,0.60316,0.74677,0.15427,0.00604,0.84473,0.95312,0.9574

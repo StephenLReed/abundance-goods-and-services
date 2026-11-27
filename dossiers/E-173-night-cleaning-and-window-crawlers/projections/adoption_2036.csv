@@ -1,0 +1,6 @@
+case,calendar_year,paid_floor_candidate,paid_pane_candidate,observed_shared_sites,floor,pane,both,displacement,same_home_displacement,no_routine_help,autonomous_transfer,elevated
+base_specialized_appliances,2036,9900000,440000,2,True,True,True,False,False,False,False,False
+central_two_devices_with_light_work,2036,17900000,1580000,4,True,True,True,True,False,False,False,True
+depicted_high_quiet_and_secured,2036,31500000,7300000,37,True,True,True,True,True,False,True,True
+high_no_routine_help_stretch,2036,36800000,9840000,53,True,True,True,True,True,True,True,True
+high_shared_fault_and_clutter,2036,24500000,4690000,18,False,False,False,False,False,False,False,False
