@@ -1,0 +1,7 @@
+volume_cubic_m,initial_c,initial_rh,comparison_final_c,comparison_final_rh,additional_air_vapor_kg,energy_air_and_vapor_only_kwh,comparison_input_6kw_15min
+3,22,0.5,45,0.8,0.1277,0.1077,1.5
+3,22,0.5,45,1,0.1669,0.1338,1.5
+4,22,0.5,45,0.8,0.1703,0.1436,1.5
+4,22,0.5,45,1,0.2225,0.1783,1.5
+6,22,0.5,45,0.8,0.2554,0.2154,1.5
+6,22,0.5,45,1,0.3338,0.2675,1.5

@@ -1,0 +1,6 @@
+offer,case,operating_year,calendar_year,us_active_end,non_us_active_end,new_us_accounts,new_non_us_accounts,account_years,revenue_us,revenue_non_us,variable_cash_cost,fixed_cash_opex,ongoing_cash_capex,ending_working_capital,cash_flow_before_tax_debt,cumulative_cash_including_year_zero,peak_cash_deficit,npv_including_year_zero
+enclosure_service_and_measured_recovery,base,9,2036,67305,28846,26200,11528,82851.0,13002495,4537004,11801335,2855327,993383,1403160,1485507,-16621878,18274015,-13408643
+enclosure_service_and_measured_recovery,central,9,2036,129663,55001,47900,21076,157692.5,26424069,9107532,20459850,2619566,1734618,2842528,9863181,8096524,11944455,-2216344
+enclosure_service_and_measured_recovery,adjacent_high,9,2036,291619,123681,109000,47960,350379.5,58715552,20233311,43826425,2514784,3700008,6315909,26890926,52867562,9039485,17102717
+enclosure_service_and_measured_recovery,slow_sales,9,2036,82477,35260,32572,14332,100781.5,15832217,5505989,14544891,2881523,1219456,1707056,2186211,-14863045,17673086,-12699080
+enclosure_service_and_measured_recovery,central_staffed,9,2036,115033,48564,41673,18336,140323.0,23553194,8071818,19041780,2750545,1620731,2530001,7476060,1624287,13159682,-5217090

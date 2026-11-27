@@ -1,0 +1,4 @@
+case,ordinary_humid_pair,counted_humid_homes,strict_retrofit,counted_retrofit_homes,eligible_retrofit_a,eligible_retrofit_b,strict_dual,counted_two_air_mode_homes,separate_steam,separate_dry,ordered_humid
+base,False,0,False,0,4,2,False,0,True,True,separate
+central,True,23,False,0,5,4,False,0,True,True,integrated
+high,True,28,True,17,9,8,True,25,True,True,integrated
