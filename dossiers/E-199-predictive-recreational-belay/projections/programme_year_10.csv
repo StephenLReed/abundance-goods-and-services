@@ -1,0 +1,7 @@
+case,year,operating_year,site_contracts,original_approaches,mechanical_protections,predictive_requests_planning,paired_predictive_scope_ceiling_planning,physical_benefit_lower95_sensitivity,exact_indoor_numeric_target,wider_numeric_target,explicit_marker_point_targets,receipts,qualification_startup,devices_install_replace,field_support,central_calibration_and_review,outlay,working_cash,free_cash,cumulative_cash,discounted_cash,peak_financing
+base_reactive_and_staffed,2038,10,41,155800,146608,0,0,-0.102206,False,False,False,2589718,0,384000,1042220,1300950,2727170,194229,-142189,-9698731,-6315624,9698731
+central_reactive_plus_shadow,2038,10,86,447200,429312,353288,305885,-0.031405,False,False,False,7220285,0,891254,2681170,2209550,5781974,541521,1425718,-12381316,-9841694,15178071
+depicted_high_authorized_predictive,2038,10,139,836780,817534,742224,694527,0.034454,True,True,True,14483951,0,1940916,5244992,3500175,10686083,1086296,3766608,-19688359,-18117008,27186936
+high_staffed_install_and_repair,2038,10,139,836780,817534,742224,694527,0.034454,True,True,True,14483951,0,2556625,7143544,3809925,13510094,1086296,942597,-39815958,-27280517,41779421
+high_sensor_and_user_restrictions,2038,10,128,687360,658491,591130,485964,-0.007217,False,False,False,12781097,0,1891890,5439117,3768625,11099632,958582,1658999,-31670721,-23126866,34910353
+high_investment_separate_lead_qualification,2038,10,139,836780,816697,742224,694527,0.034454,True,True,True,15721361,0,2210845,7241509,5286400,14738754,1179102,948676,-43440988,-31015588,45377736

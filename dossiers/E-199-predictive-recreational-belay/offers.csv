@@ -1,0 +1,3 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+independent_lane_acceptance_and_safety_records,2028,590,1350,97000,.80,42700,10500,2670000,4500,4190000,.40,4,.04,3|5|8|11|15|21|26|33|42|53,5|8|13|18|25|34|44|56|70|89,8|13|21|31|43|56|73|93|119|145
+supervised_recreation_inspection_and_maintenance,2028,1360,2800,129000,.80,60300,13100,3980000,8200,4850000,.37,4,.14,4|6|9|13|18|23|31|42|53|66,6|10|15|23|34|44|58|75|98|121,9|16|25|36|51|70|94|118|148|182

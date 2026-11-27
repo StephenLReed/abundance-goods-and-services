@@ -1,0 +1,10 @@
+conditional_independent_upper_target,independent_equivalent_units_needed,original_needed_at_assumed_dependence,variance_multiplier_sensitivity
+0.005,598,598,1
+0.005,598,868,1.45
+0.005,598,1137,1.9
+0.001,2995,2995,1
+0.001,2995,4343,1.45
+0.001,2995,5691,1.9
+0.0001,29956,29956,1
+0.0001,29956,43437,1.45
+0.0001,29956,56917,1.9
