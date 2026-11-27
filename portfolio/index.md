@@ -299,7 +299,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-225](../dossiers/E-225-home-service-venue-employment/README.md) | home-service venue employment | B | Design complete |
 | [E-226](../dossiers/E-226-digital-circles-and-social-contact/README.md) | digital circles and social contact | B | Design complete |
 | [E-227](../dossiers/E-227-archived-personal-assistant-reinstatement/README.md) | archived personal assistant reinstatement | B | Design complete |
-| [E-228](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) | corrective eyewear obsolescence | B | Scaffolded |
+| [E-228](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) | corrective eyewear obsolescence | B | Design complete |
 | [E-229](../dossiers/E-229-young-adult-function-after-reversal/README.md) | young-adult function after reversal | B | Scaffolded |
 | [E-230](../dossiers/E-230-venus-cloud-habitat-program/README.md) | private Venus cloud habitat program | B | Scaffolded |
 | [E-231](../dossiers/E-231-sovereign-ground-station-control/README.md) | sovereign ground-station control | B | Scaffolded |

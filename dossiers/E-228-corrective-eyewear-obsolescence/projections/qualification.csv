@@ -1,0 +1,4 @@
+case,adult_all_external,adult_all_external_lower,spectacle,spectacle_lower,six_plus,selected_clinical,ordered_hybrid
+base,False,0.35820036601395017,False,0.39809991493439617,False,False,False
+central,False,0.4060839553473554,False,0.4760006387317504,False,True,True
+high,True,0.9030379023932358,True,0.9436924889506727,False,True,False

@@ -436,3 +436,5 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-236 prolonged immersive sessions](../dossiers/E-236-prolonged-immersive-session/README.md) separates persistent state, independently verified use and voluntary renewal. [E-237 private early pregnancy disclosure](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) follows with protected results, distinct consent and separately verified early testing.
 
 [E-237 private early disclosure](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) separates assay output, privacy and any wearable signal. [E-228 corrective eyewear](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) builds on the separate functional eye evidence in E-256 to assess treatment, usual visual ability and national adoption.
+
+[E-228 corrective eyewear](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) qualifies selected sensory interventions independently of national adoption. [E-192 jet-lag patch and circadian shift](../dossiers/E-192-jet-lag-patch-and-circadian-shift/README.md) follows with a timed traveler cohort and a distinct biological outcome.

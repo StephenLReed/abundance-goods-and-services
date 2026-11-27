@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` in this dossier. [Cases](../cases.csv) and [offers](../offers.csv) are planning input. [Qualification](qualification.csv) separates national independent function, the age six threshold and selected trial and hybrid outcomes using synthetic records and effective sample sizes. [Adoption](adoption.csv), [required annual flow](flow_required.csv) and [modeled resource budget](delivery_resource.csv) test deployment and care staffing. [Approved forecast branches](approved_forecast.csv) reproduce the report. [TAM](market.csv), [annual cash](commercial_cash.csv), [2036 economics](commercial_2036.csv) and [ten-year results](commercial_year_10.csv) describe overlapping supplier and care channels.

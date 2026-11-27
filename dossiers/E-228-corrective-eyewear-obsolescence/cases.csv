@@ -1,0 +1,4 @@
+case,adults,need_or_uses_baseline,eligibility,function_given_treated,take_up,year_retention,new_function_loss,display_contacts_only_fraction,independence_sample,aid_use_sample,unmet_upper,site_success_per_1000,clinical_lower,preexisting_wearer_match_success
+base,280000000,.65,.31,.60,.22,.89,.012,.04,36300,60300,.016,485,.455,3
+central,280000000,.65,.51,.69,.34,.92,.010,.07,41100,54800,.012,626,.59,8
+high,280000000,.65,.98,.97,.97,.96,.017,.04,90600,8900,.015,812,.773,83
