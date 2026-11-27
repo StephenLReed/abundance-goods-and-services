@@ -1,0 +1,7 @@
+case,year,operating_year,contracted_venue_sport_positions,geometric_sports_numeric_targets,all_four_with_quarter_divisions_sensitivity,four_discretion_panel_numeric_targets,revenue,outlay,free_cash,discounted_cash,separately_financed_peak_sum
+base,2038,10,118,0,False,False,10308800,22435006,-12133422,-89877923,144186953
+central,2038,10,1044,1,False,False,63905900,47932070,15855942,-68981516,109124695
+depicted_high_geometric,2038,10,7161,4,True,False,396522300,230815548,165016040,-4570966,182088912
+high_staffed_physical,2038,10,7161,4,True,False,396522300,284927349,110904239,-156749241,418607821
+high_rule_adoption_delay,2038,10,7161,0,False,False,329113509,249908166,78632053,-182060088,429697355
+high_discretionary_authority_investment,2038,10,7161,4,True,True,444104976,386164180,57167198,-225204518,500647376
