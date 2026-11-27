@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py`. [Cases](../cases.csv) and [offers](../offers.csv) are assumptions. [Qualification](qualification.csv), [turn sequence](work_sequence.csv) and [handling and load sensitivity](payload_and_turn_reliability.csv) independently assess original synthetic trips and relevant operating constraints. [Adoption](adoption.csv) separates actual ground installations and transport deployment. [Market](market.csv), [annual cash](annual_cash.csv), [2036](commercial_2036.csv), and [ten-year cash](commercial_year_10.csv) use real 2026 dollars. [Approved forecast](approved_forecast.csv) preserves source event probabilities independently.

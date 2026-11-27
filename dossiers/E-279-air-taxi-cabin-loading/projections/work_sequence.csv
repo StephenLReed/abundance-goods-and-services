@@ -1,0 +1,4 @@
+case,bag_and_boarding_minutes,energy_due_minutes,final_checks_minutes,serial_minutes,approved_parallel_minutes
+fast,6,8,3,17,11
+ordinary,8,12,3,23,15
+pressure,12,18,4,34,22

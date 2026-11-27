@@ -1,0 +1,4 @@
+case,pilot_tails,crewless_tails,available_loading_sites,sites_share,repeat_turns_each_day,days,completed_fraction,target_sites,max_place,load_limit,pilot_aboard,four_place_clock_pass,four_place_fast_pass,assist_pass,powered_assist,qualified_trial_legs
+base,65,0,43,.11,5,270,.51,0,4,411,1,41,24,17,0,1080
+central,160,0,155,.42,8,295,.76,0,4,426,1,46,32,20,0,1400
+high,240,880,440,.70,10,315,.86,290,5,511,0,49,46,22,1,2200

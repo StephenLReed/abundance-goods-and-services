@@ -1,0 +1,4 @@
+case,technical_four_places,ordinary_paid_four_places,complete_four_place_20min,same_four_place_12min,five_place,accessible_powered,same_pilotless,ordered_staffed
+base,True,True,False,False,False,False,False,True
+central,True,True,False,False,False,False,False,True
+high,True,True,True,True,True,True,True,False
