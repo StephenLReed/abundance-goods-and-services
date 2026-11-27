@@ -1,0 +1,6 @@
+case,calendar_year,assumed_eligible_population,qualified_share_q2,qualified_share_q4,adults_qualified_q4,planning_low95_q2,planning_low95_q4,national,majority,ambient,two_metro,robot
+base_phone_first,2036,220000000,0.1176,0.146816,32299520,0.104119,0.132005,False,False,False,False,False
+central_regional_wearable,2036,228000000,0.23698,0.26334,60041520,0.221112,0.246904,False,False,False,True,True
+depicted_high_familiar_routes,2036,235000000,0.421301,0.493772,116036420,0.405011,0.477277,True,False,False,True,True
+majority_channel_stretch,2036,235000000,0.53908,0.620625,145846922,0.522635,0.604617,True,True,False,True,True
+high_shared_outage_stress,2036,232000000,0.261266,0.265638,61628072,0.24051,0.244771,False,False,False,True,False

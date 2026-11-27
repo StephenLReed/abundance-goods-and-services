@@ -67,6 +67,7 @@ class Quarter:
     enrolled: tuple[Adult,...]
     ordinary_ci_lower95: float
     ambient_ci_lower95: float
+    regional_minimum_sample_in_registered_design: int=2500
 
     def __post_init__(self):
         if len({a.key for a in self.enrolled})!=len(self.enrolled) or any(
@@ -85,7 +86,8 @@ class Quarter:
     def qualifies(self,mode,threshold):
         n,estimate=self.estimate(mode)
         lower=self.ordinary_ci_lower95 if mode=="ordinary" else self.ambient_ci_lower95
-        return (self.year==2036 and self.quarter in QUARTERS and n>=2500
+        minimum=2500 if self.region=="US" else self.regional_minimum_sample_in_registered_design
+        return (self.year==2036 and self.quarter in QUARTERS and n>=minimum>0
                 and self.probability_recruited_before_quarter_and_strata_independently_validated
                 and self.audited_coverage_nonresponse_and_missing_sensitivity_verified
                 and lower>=threshold and (lower<=estimate or isclose(lower,estimate)))

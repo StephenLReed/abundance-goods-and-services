@@ -1,0 +1,3 @@
+# Replays
+
+Run `python -B model.py` in this dossier. The [conditional cases](../cases.csv) decompose qualified adult adoption into compatibility, choice and repeat completion. They assume a separate effective sample calculation for planning. The final survey uses its own independent confidence procedure. [Offers](../offers.csv) supplies fees, market populations and customer schedules for the [shared contract model](../../../portfolio/contract_model.py). [Acceptance](../acceptance.py) resolves original independent cohort observations. [Approved forecast](approved_forecast.csv) retains independently recorded event judgments.
