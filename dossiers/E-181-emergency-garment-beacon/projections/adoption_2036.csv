@@ -1,0 +1,6 @@
+case,calendar_year,local_candidates_q4,dual_candidates_q4,local,dual,danger,response,reach
+base_local_with_passive_backup,2036,174000,1290,True,False,False,False,False
+central_dual_trigger_only,2036,872000,416000,True,True,False,False,False
+depicted_high_localization,2036,4380000,3050000,True,True,True,True,False
+high_representative_reach,2036,6110000,4170000,True,True,True,True,True
+high_offline_or_gear_stress,2036,3260000,1340000,False,False,False,False,False

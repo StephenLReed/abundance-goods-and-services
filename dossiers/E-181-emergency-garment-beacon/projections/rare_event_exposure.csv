@@ -1,0 +1,13 @@
+illustrative_zero_event_independent_wearer_hours,allowed_false_per_hour,zero_events_upper_one_sided95_per_hour,satisfies_independent_bound
+20000,0.0001,0.000149786614,False
+20000,1e-05,0.000149786614,False
+40000,0.0001,7.4893307e-05,True
+40000,1e-05,7.4893307e-05,False
+100000,0.0001,2.9957323e-05,True
+100000,1e-05,2.9957323e-05,False
+300000,0.0001,9.985774e-06,True
+300000,1e-05,9.985774e-06,True
+600000,0.0001,4.992887e-06,True
+600000,1e-05,4.992887e-06,True
+1200000,0.0001,2.496444e-06,True
+1200000,1e-05,2.496444e-06,True

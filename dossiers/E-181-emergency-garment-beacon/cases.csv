@@ -1,0 +1,6 @@
+case,local_q2,local_q4,dual_q2,dual_q4,min_provider,providers,responder_orgs,worst_optical,min_reserve_minutes,min_local_route,min_local_offline,min_fleet_route,worst_resolution_seconds,unauthorized_events,validated_target_incidents,sensitivity,lower_sensitivity,upper_false_light_per10k,actual_nonincident_hours,correct_response,improvement,lower_improvement,erroneous_dispatch_upper100k,actual_dispatch_hours,adult_population,representative
+base_local_with_passive_backup,109000,174000,730,1290,16000,5,2,.935,38,.952,.920,.879,1.78,0,18,.9,.69,3.4,12000,.85,.14,0,6.3,115000,264000000,0
+central_dual_trigger_only,595000,872000,248000,416000,54500,8,4,.941,47,.965,.943,.921,1.45,0,52,.885,.75,1.42,132000,.913,.169,.043,2.10,318000,267000000,0
+depicted_high_localization,3160000,4380000,2180000,3050000,304000,16,11,.973,59,.985,.969,.951,.89,0,107,.916,.823,.84,520000,.948,.284,.143,.71,1170000,270000000,0
+high_representative_reach,4850000,6110000,3120000,4170000,437000,19,13,.979,64,.988,.974,.960,.73,0,248,.940,.887,.54,920000,.958,.328,.182,.41,1760000,270000000,1
+high_offline_or_gear_stress,2030000,3260000,962000,1340000,186000,11,7,.873,27,.943,.878,.885,2.42,1,71,.91,.79,1.71,215000,.880,.19,.058,1.29,610000,270000000,0

@@ -242,7 +242,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-178](../dossiers/E-178-self-cleaning-and-healing-textiles/README.md) | soil shedding and structural textile repair | B | Design complete |
 | [E-179](../dossiers/E-179-self-fitting-and-fastening-footwear/README.md) | automatic shoe closure and adaptive fit | C | Design complete |
 | [E-180](../dossiers/E-180-woven-light-and-voluntary-biofeedback/README.md) | woven light and voluntary physiological modulation | B | Design complete |
-| [E-181](../dossiers/E-181-emergency-garment-beacon/README.md) | emergency garment beacon | B | Scaffolded |
+| [E-181](../dossiers/E-181-emergency-garment-beacon/README.md) | emergency garment beacon | B | Design complete |
 | [E-182](../dossiers/E-182-overnight-home-clothing-recycling/README.md) | overnight residential clothing recovery | C | Design complete |
 | [E-183](../dossiers/E-183-overnight-home-fabrication/README.md) | overnight home fabrication and bulk supply | B | Design complete |
 | [E-184](../dossiers/E-184-shared-life-size-presence-and-furniture-haptics/README.md) | shared life-size presence and furniture touch | B | Scaffolded |
