@@ -288,3 +288,5 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-294 hiking scout, carry and camp](../dossiers/E-294-hiking-scout-carry-camp/README.md) verifies timely and independently matched aerial information on the same original trips. [E-292 near-shore drone handoff](../dossiers/E-292-water-drone-beach-safety/README.md) next combines the E-193 water patrol and independent confirmation of actual responder acknowledgment.
 
 [E-292 near-shore drone handoff](../dossiers/E-292-water-drone-beach-safety/README.md) separates operational availability, matched timing and actual aid. [E-293 verified outdoor sunscreen placement](../dossiers/E-293-automated-outdoor-sunscreen/README.md) next extends E-193's original rail activity to independently measured real material deposition and scoped exposure.
+
+[E-293 outdoor sunscreen placement](../dossiers/E-293-automated-outdoor-sunscreen/README.md) verifies actual material and each original exposure separately. [E-295 inclusive rapid makeup](../dossiers/E-295-inclusive-rapid-makeup/README.md) next pairs independently verified appearance and safety with recurring national use on the same E-020 device.

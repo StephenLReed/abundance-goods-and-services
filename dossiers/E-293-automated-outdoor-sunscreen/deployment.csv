@@ -1,0 +1,7 @@
+case,opening,prep,site_target,operator_target,original_opportunities_per_site,annual_site_readiness,fee_per_accepted,staff_and_cleaning_per_attempt,consumables_per_attempt,maintenance_and_calibration_per_site,install_cost_per_site,overhead,qualified_robotics_year,per_original_safely_accepted,time_inclusive_median,coverage_difference,paired_sd,paired_n,variance_multiplier,calibrated_mass_ratio,validated_absolute_limits,exact_rail_scope
+base_staffed_placement_station,2029,1980000,18,3,1850,20100,5.20,4.7,.84,7800,42000,690000,2045,.946,145,-.016,.16,120,1.4,.99,1,0
+central_bounded_booth_and_rail_pilot,2029,4320000,43,6,2500,24700,5.90,3.9,.89,14300,69000,1600000,2035,.914,118,-.026,.20,185,1.55,.943,1,0
+central_exact_rail_test,2029,5500000,31,5,2200,25500,6.15,4.1,.94,16600,91000,1770000,2035,.901,121,-.038,.21,180,1.62,.941,1,1
+depicted_high_validated_rail,2029,9300000,72,9,3400,26800,6.20,2.65,.92,17400,104000,2570000,2033,.962,96,-.007,.16,385,1.4,.992,1,1
+high_staffed_physical_installation,2029,10500000,72,9,3400,26800,6.20,3.86,.92,21100,126000,2800000,2045,.962,96,-.007,.16,385,1.4,.992,1,1
+high_wind_and_maintenance,2029,9700000,72,9,2400,26800,6.20,4.92,1.04,21300,112000,2820000,2035,.868,127,-.037,.24,320,1.82,.951,0,1

@@ -374,7 +374,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-290](../dossiers/E-290-canine-individual-functional-restoration/README.md) | verified old-dog functional restoration | B | Design complete |
 | [E-291](../dossiers/E-291-gesture-soap-and-shampoo/README.md) | gesture soap and shampoo | C | Scaffolded |
 | [E-292](../dossiers/E-292-water-drone-beach-safety/README.md) | drone beach safety handoff | C | Design complete |
-| [E-293](../dossiers/E-293-automated-outdoor-sunscreen/README.md) | validated outdoor robotic sunscreen | C | Scaffolded |
+| [E-293](../dossiers/E-293-automated-outdoor-sunscreen/README.md) | validated outdoor robotic sunscreen | C | Design complete |
 | [E-294](../dossiers/E-294-hiking-scout-carry-camp/README.md) | same trip hike scout, carry and camp | C | Design complete |
 | [E-295](../dossiers/E-295-inclusive-rapid-makeup/README.md) | inclusive rapid makeup | B | Scaffolded |
 | [E-296](../dossiers/E-296-machine-freight-labor-reallocation/README.md) | machine freight labor reallocation | B | Design complete |
