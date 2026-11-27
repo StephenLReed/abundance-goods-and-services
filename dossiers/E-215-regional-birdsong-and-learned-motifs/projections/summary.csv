@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,regional_acoustic_biodiversity_audit,False,133330000,448546000,41,875600,-4040169,5792730
+base,regional_acoustic_biodiversity_audit,True,133330000,448546000,41,875600,-4040169,5792730
+central,regional_acoustic_biodiversity_audit,False,133330000,448546000,186,4039700,-1924404,3822267
+central,regional_acoustic_biodiversity_audit,True,133330000,448546000,186,4039700,-1924404,3822267
+high,regional_acoustic_biodiversity_audit,False,133330000,448546000,760,16625455,7770214,2683330
+high,regional_acoustic_biodiversity_audit,True,133330000,448546000,760,16625455,6634713,2683330
+base,licensed_habitat_soundscape_production,False,21291000,87882000,14,227255,-3706194,5825537
+base,licensed_habitat_soundscape_production,True,21291000,87882000,14,227255,-3706194,5825537
+central,licensed_habitat_soundscape_production,False,21291000,87882000,64,1096260,-3230981,4594138
+central,licensed_habitat_soundscape_production,True,21291000,87882000,64,1096260,-3230981,4594138
+high,licensed_habitat_soundscape_production,False,21291000,87882000,273,4725545,-1063720,3097609
+high,licensed_habitat_soundscape_production,True,21291000,87882000,273,4725545,-1170238,3097609
