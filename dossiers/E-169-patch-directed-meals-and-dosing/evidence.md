@@ -1,4 +1,4 @@
-# Early evidence read
+# Evidence and transfer limits
 
 | Primary evidence | Transfer to E-169 |
 |---|---|
@@ -8,4 +8,6 @@
 | A 26-week small dispenser trial reported 98.35% recorded adherence versus 91.17% in its control. Removal was a proxy and records differed across arms. | Release and pickup can be audited. Real administration and systemic exposure remain distinct claims. [Home dispenser study](https://link.springer.com/article/10.1186/s12877-020-01979-w) |
 | FDA's MiniMed 670G record describes scoped approved integrated sensing and administration. | Direct precedent for a particular sensor and authorized administration mechanism. It does not transfer to general scheduled articles, nutritional products or an intact lower-leg platform. [FDA decision summary](https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017b.pdf) |
 
-The approved milestone estimates and commercial alternatives will be modeled separately. Preserve E-091 indication, independently verified exposure, actual administration and timing as separate records in the literal path.
+The approved 2036 central milestones are 55.0% for the meal family, 76.1% for medicine, 83.5% for supplements, 40.4% for all three separately, 14.6% for co-qualified households, 22.0% for breakfast, 8.8% for stronger nutrient inference and 0.189% for literal co-qualified patch delivery. The central joint rate would fall in 32.6–55.0% under unconstrained dependence within the two assumed shared environment states. Matched modular alternatives with independent professionals and appliances are 52.4% ordered centrally. These are milestone likelihoods. Separate offer and adoption models use hypothetical conditional tractabilities and prices. [Approved forecast](projections/approved_forecast.csv)
+
+Multiplying successive conditional meal completion examples gives approximately 87.6% for the base configuration. A controlled example improves this to about 92.0%. A release illustration gives 99.1% at 99.8%, 99.8%, 99.7% and 99.8% conditional steps. With 40,000 opportunities, 0.1% would imply 40 events in expectation and 0.01% four. Even zero events in 200 independent opportunities produces a one-sided 95% upper bound of about 1.49%. Shared software releases, devices and lot failures create clustering and invalidate the simple independence intuition. These examples establish audit burden. They provide no empirical expected harm rate. [Reliability replay](projections/conditional_reliability.csv) · [Incident sensitivity](projections/incident_sizing.csv)

@@ -1,0 +1,6 @@
+case,meal_q2,meal_q4,medicine_q2,medicine_q4,supplement_q2,supplement_q4,shared_q2,shared_q4,min_provider_family_count,min_independent_providers,meal_first,medicine_all,medicine_release,supplement_all,supplement_release,material_release_incident,breakfast_q2,breakfast_q4,nutrients_q2,nutrients_q4,literal_q2,literal_q4,independent_e091
+base_modular_separate,37000,49000,48000,65000,58000,79000,315,475,280,3,.876,.994,.992,.973,.968,0,210,375,0,0,0,0,0
+central_patch_linked,146000,183000,171000,224000,218000,270000,780,940,720,8,.917,.995,.992,.982,.977,0,470,720,0,0,0,0,0
+depicted_high_integrated_services,510000,685000,560000,730000,705000,920000,94000,138000,9550,17,.963,.998,.997,.991,.989,0,70000,104000,0,0,0,0,0
+literal_high_conditional,558000,742000,610000,815000,758000,980000,120000,168000,11400,18,.968,.998,.997,.991,.989,0,91000,126000,2400,3650,1500,2320,1
+high_supply_and_release_stress,370000,490000,435000,580000,602000,730000,34000,55000,5100,12,.891,.994,.987,.970,.951,0,8200,13300,0,0,0,0,0

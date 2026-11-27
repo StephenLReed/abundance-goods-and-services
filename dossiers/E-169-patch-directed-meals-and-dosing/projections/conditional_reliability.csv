@@ -1,0 +1,6 @@
+case,stage_one,stage_two,stage_three,stage_four,conditional_first_pass
+meal_base,0.98,0.95,0.97,0.97,0.8759779
+meal_central,0.992,0.972,0.976,0.978,0.9203788
+meal_high,0.998,0.987,0.989,0.989,0.9634746
+release_base,0.998,0.998,0.997,0.998,0.99103
+release_stress,0.998,0.998,0.99,0.997,0.9830858

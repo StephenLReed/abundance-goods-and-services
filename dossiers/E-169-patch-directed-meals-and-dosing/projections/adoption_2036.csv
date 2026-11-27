@@ -1,0 +1,6 @@
+case,calendar_year,meal_candidate_q4,medicine_candidate_q4,supplement_candidate_q4,same_household_candidate_q2,same_household_candidate_q4,meal_gate,medicine_gate,supplement_gate,all_families,same_homes,breakfast,nutrients,literal
+base_modular_separate,2036,49000,65000,79000,315,475,False,True,True,False,False,False,False,False
+central_patch_linked,2036,183000,224000,270000,780,940,True,True,True,True,False,False,False,False
+depicted_high_integrated_services,2036,685000,730000,920000,94000,138000,True,True,True,True,True,True,False,False
+literal_high_conditional,2036,742000,815000,980000,120000,168000,True,True,True,True,True,True,True,True
+high_supply_and_release_stress,2036,490000,580000,730000,34000,55000,False,False,True,False,False,False,False,False

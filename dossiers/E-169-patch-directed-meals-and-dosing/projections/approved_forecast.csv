@@ -1,0 +1,4 @@
+case,meal,medicine,supplement,all_families,same_homes,breakfast,nutrients,literal,ordered_modular,ordered_ordinary,exact_among_paired,conditional_dependence_lower,conditional_dependence_upper
+restricted,0.2148,0.5032,0.5732,0.0922,0.0166,0.03652,0.01332,0.00033,0.65361,0.19826,0.12363,0.0,0.2148
+central,0.5504,0.7612,0.8346,0.40426,0.14553,0.22016,0.08806,0.00189,0.52425,0.06148,0.43539,0.3256,0.5504
+fast_transfer,0.8513,0.9348,0.9629,0.78419,0.50188,0.60442,0.37457,0.00991,0.20502,0.00993,0.79275,0.7553,0.8513

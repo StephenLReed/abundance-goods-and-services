@@ -230,7 +230,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-166](../dossiers/E-166-older-adult-fall-prediction-and-intervention/README.md) | older-adult monitoring and fall intervention | B | Design complete |
 | [E-167](../dossiers/E-167-household-robot-pet-care/README.md) | household robot pet care | B | Design complete |
 | [E-168](../dossiers/E-168-sleep-stage-timed-waking/README.md) | sleep-stage-timed waking | C | Design complete |
-| [E-169](../dossiers/E-169-patch-directed-meals-and-dosing/README.md) | patch-directed meals and dosing | B | Scaffolded |
+| [E-169](../dossiers/E-169-patch-directed-meals-and-dosing/README.md) | patch-directed meals and dosing | B | Design complete |
 | [E-170](../dossiers/E-170-gesture-shower-and-dressing-assistance/README.md) | gesture shower and dressing help | C | Scaffolded |
 | [E-171](../dossiers/E-171-pocketless-daily-transactions/README.md) | pocketless daily transactions | B | Scaffolded |
 | [E-172](../dossiers/E-172-home-laundry-workflow/README.md) | household laundry workflow | B | Design complete |
