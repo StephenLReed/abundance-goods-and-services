@@ -89,7 +89,7 @@ def qualification(cases):
 
 
 def adoption(cases):
-    ramp=(0,0,0,0,0,0,.17,.41,1,1.23)
+    ramp=(0,0,0,0,0,0,0,0,1,1.23)
     for p in cases:
         gross=p["eligible_multiple_deficits"]*p["authorized_access"]*p["accepts_given_access"]
         for year,weight in enumerate(ramp,2028):
@@ -98,7 +98,8 @@ def adoption(cases):
             queue=round(courses*p["queue_fraction"])
             yield dict(case=p["case"],year=year,initial_indicated_population=p["eligible_multiple_deficits"],
                        medically_authorized_and_completed_courses=courses,modeled_sustained_outcome_subset=distinct,
-                       queue_places=queue,premium_places=courses-queue,
+                       queue_places=queue,premium_places=round((courses-queue)*828/1386),
+                       private_covered_places=courses-queue-round((courses-queue)*828/1386),
                        minimum_access_share_to_reach_high=p["high_service_target"]/
                        (p["eligible_multiple_deficits"]*p["accepts_given_access"]))
 
@@ -120,8 +121,10 @@ def costs(stock):
     for p in stock:
         count=p["medically_authorized_and_completed_courses"]
         queue=p["queue_places"]
-        yield dict(case=p["case"],year=p["year"],premium_places=p["premium_places"],queue=queue,
-                   queue_payer_cost_at_128000_per_place=queue*128000,premium_value_at_158000=p["premium_places"]*158000,
+        yield dict(case=p["case"],year=p["year"],premium_places=p["premium_places"],
+                   private_covered_places=p["private_covered_places"],queue=queue,
+                   queue_payer_cost_at_128000_per_place=queue*128000,premium_value_at_170000=p["premium_places"]*170000,
+                   private_covered_value_at_151000=p["private_covered_places"]*151000,
                    protocol_independent_followup_cost_at_11000=count*11000,robot_delay_added_logistics_at_2700=count*2700)
 
 
