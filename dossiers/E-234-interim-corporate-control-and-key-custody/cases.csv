@@ -1,0 +1,4 @@
+case,eligible_design_partners,ordinary_adoption_count,exact_2031_adopters,rule_year,standing_hours,standing_classes,board_hours,board_classes,custody_maintained,unexpected_trigger,scenario_public_observation,governance_contracts,custody_contracts,continuity_exercise_contracts
+base,140,34,4,2032,79,1,69,1,1,1,0,27,14,8
+central,650,160,21,2032,65,1,51,2,1,1,0,121,69,38
+high,2260,920,210,2031,29,2,51,2,1,1,1,560,344,208

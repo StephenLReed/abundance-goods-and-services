@@ -1,0 +1,7 @@
+# Dependencies and staged programs
+
+- [E-010 external scope](../E-010-halo-usable-compute/README.md) must supply the real external operation fact for an exact event. [E-231](../E-231-sovereign-ground-station-control/README.md) supplies lawful network continuity and independent measurement. Keep terrestrial continuity valuable under ordinary disruptions.
+- [E-047](../E-047-shared-outage-tracking-doors-and-dosing/README.md) and [E-247](../E-247-cold-weather-and-power-loss-fallback/README.md) provide household local continuity and manual operation patterns. [E-091](../E-091-programmable-wearable-delivery/README.md) and [E-092](../E-092-patch-intervention-ladder/README.md) govern actual approved independent delivery scope, with E-091 qualification conditional on real operation.
+- [E-251](../E-251-free-machine-primary-care/README.md) and [E-287](../E-287-home-care-system-costs/README.md) can inform staffed fallback costs and approved care access. Operators retain legal and clinical responsibility. Use authorized independent logs and data shares with minimum necessary access.
+- Automate inventory, planning, exercise scheduling, staffing and reconciled records with qualified medical review. Maintain staffed physical maintenance, transport and local coverage until verified robotics can assist those operations. Verify useful coverage at actual approved loads.
+- Regional readiness product, backup maintenance and approved equipment logistics are useful for offline telehealth, independent living, emergency shelters and public service continuity.

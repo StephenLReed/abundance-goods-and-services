@@ -1,0 +1,5 @@
+# Evidence and working assumptions
+
+NASA reports the 1985 Vega balloons operated near 54 km for around 46.5 hours. Its HAVOC design studied a 30-day crewed stay near 50 km and identified deployment, materials, solar protection and return conditions for separate testing. These support testing a real cloud system while leaving station integration and return readiness open. [Vega record](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf), [HAVOC concept](https://ntrs.nasa.gov/citations/20160006329), [HAVOC proofs of concept](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20160006580.pdf)
+
+The approved central chance of a qualifying funded station-led program is 6.78%, with the exact constellation node at 0.61%. Next model the Earth-orbit-only, independent precursor and full crew phases, same-output useful testing scope, cargo and flight-window sensitivity, and fees earned without preselling a crew mission before approvals. [Approved dossier](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-230-venus-cloud-habitat-program.md)

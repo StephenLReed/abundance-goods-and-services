@@ -1,0 +1,4 @@
+case,real_formal_transfer_fixture,real_30_day_takeover_fixture,real_formal_with_external_exact_fleet,outside_host_service_retained_worst_day_pct,formal_material_loss,formal_preserved,ordered_regulatory_service_event,ordered_regulatory_with_material_loss,exercised_reserve_proof,us_candidate_corporate_networks,distinct_lawful_reserve_programs
+base,False,False,False,79.0,False,False,False,False,False,9,4
+central,False,False,False,98.0,False,False,True,False,True,18,12
+high,True,False,True,85.0,True,False,False,False,False,46,33

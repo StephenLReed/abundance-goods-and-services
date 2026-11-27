@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+clinical_and_fleet_continuity,continuity_contracts,3800,9100,198000,79500,53500,3700000,1260000,.37,.09,5300
+independent_cross_service_readiness,readiness_contracts,2670,5100,142000,49500,29200,2720000,920000,.35,.09,5200
+equipment_maintenance_and_independent_mobility,backup_equipment_contracts,5440,12900,218000,105000,38400,5040000,1570000,.33,.10,14600

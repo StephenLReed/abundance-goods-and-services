@@ -1,0 +1,4 @@
+case,exact_2031_exercised,adopted_2029_to_2033_exercised,public_exact_2031_exercised,official_ordered_board_case,realistic_us_eligible_candidates,adopted_governance_instrument,exact_2031_standing_instruments
+base,False,False,False,False,140,34,4
+central,False,False,False,True,650,160,21
+high,True,True,True,False,2260,920,210

@@ -1,0 +1,12 @@
+# Design and verification
+
+| Embodiment | Build, deliver and improve |
+|---|---|
+| Multi-jurisdiction reserve contract | Procure already permitted continuity from independent lawful operators. Verify actual available station, transport and workload capacity under the same user-quality obligation. Keep geographically dispersed resources independently maintained. |
+| Ground service locality and continuity | Establish local service and market rights, contracted independent operator options, approved terrestrial alternatives and explicit accounting for affected local users. Separate cross-border and in-country commitments. |
+| Legal and financial assurance | Document title, effective national or regulatory act, operating scope, investor and lender contracts and enforceable risk insurance. Pay for neutral verification of actual damage and authorized contingency operations. |
+| Exercise and readiness product | Reproduce a controlled loss of simulated service obligations with authorized operators and inert load. Verify real reserve and license assumptions under normal protections. Keep exercises distinct from observed real events. |
+
+Freeze U.S.-controlled operating constellations with ≥100 active satellites, ≥2 operating jurisdictions, and pre-event material reliance on the operational foreign ground site. Verify the first applicable compulsory legal act and actual host-state exercise of transferred control. Report title, terms, dates and compensation separately. Score 30-day state-compelled operational removal without a specific legal transfer in the separate de facto branch. Preserve licensing restrictions, financial restrictions and changes to investor wealth as distinct records. The exact fleet is a separately substantiated outside-provider fact.
+
+Use the first same-market event from 2027 through September 2036. Freeze 90-day pre-event actual service and accepted workload outside the host. Aggregate affected sites under the same legal act. Identify any rolling 24-hour period in the first seven days losing ≥10% delivered useful service based on authorized independent records and supported cause. Use every interval for the >90% aggregate preservation gate, with no predetermined class below 90%. Compare local customer loss without conflating it with externally contracted throughput. Report demand changes, restoration, evidence missingness and legal coverage. Resolve through September 2038. Financial reimbursement goes on its own ledger.

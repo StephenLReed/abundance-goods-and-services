@@ -1,0 +1,4 @@
+case,main_national,national_with_clocks,national_95,every_territory_half,pilotless_90pct_main_cohort,powered_lift_90pct_main_cohort,all_required_feeders_free,realized_round_trips_10pct,modeled_air_access_residents,bounded_air_1pct_two_markets
+base,fails,fails,fails,fails,False,False,False,False,290000,False
+central,fails,fails,fails,fails,False,False,False,False,2100000,False
+high,qualifies,qualifies,unresolved,unresolved,True,True,False,True,311121450,False

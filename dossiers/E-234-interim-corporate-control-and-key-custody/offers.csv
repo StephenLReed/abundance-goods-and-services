@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+delegated_scope_and_board_continuity,governance_contracts,5900,15900,94000,32000,23700,2500000,970000,.44,.11,0
+protective_custody_and_independent_assurance,custody_contracts,4300,11200,153000,61900,35700,3720000,1200000,.34,.10,1300
+independent_crisis_exercise_and_evidence,continuity_exercise_contracts,3470,8600,112000,40200,26700,1670000,790000,.27,.09,1750

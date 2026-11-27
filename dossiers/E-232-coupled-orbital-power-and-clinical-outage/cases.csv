@@ -1,0 +1,4 @@
+case,regional_candidate_buyers,preparedness_regions_active,essential_households_per_region,clinical_staffed_share,consented_customers_enrolled,utility_accounts,orbital_externally_verified,orbital_use,actual_event,all_fleet_losses,orbital_path_losses,due_patients,actual_late,unknown_care,protected_fleet_share,verified_patch,patch_late,continuity_contracts,readiness_contracts,backup_equipment_contracts
+base,56,9,2000,.95,920,28500,0,.16,0,280,65,1030,34,13,.55,0,0,27,24,43
+central,210,32,5800,.69,9250,29750,1,.24,1,336,125,1050,30,6,.66,0,0,115,107,155
+high,530,134,10400,.36,16400,57200,1,.39,1,463,159,1175,96,12,.44,1,13,361,271,540

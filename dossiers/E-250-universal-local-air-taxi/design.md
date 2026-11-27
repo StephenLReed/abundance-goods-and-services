@@ -1,0 +1,12 @@
+# Design and verification
+
+| Embodiment | Build, deliver, operate and improve |
+|---|---|
+| Bounded contracted air | Use certified crewed operators, legally assigned slots, accessible feeder and returning capacity with an explicit subsidized travel contract. Match overnight and weather recovery to original traveler commitments. |
+| Mixed national availability | Combine existing airports and lawful new sites, several approved aircraft types and contracted flight movements. Build central inventory for useful destinations, original opportunity clocks and neutral allocation among residents. Negotiate scoped no-fare transfer options separately. |
+| Pilotless powered lift | Integrate independently approved low-noise short-route aircraft, validated tactical control, redundant ground support and operator dispatch. Validate actual uncrewed and powered-lift use separately under the same original population. |
+| Matched surface and targeted aviation | Use bus, rail, shuttle or hired accessible road trips under equivalent destination, timing, return and cost scope. Keep paid or narrowly funded aviation where it provides observable value. |
+
+Freeze one original monthly right per resident to a useful return with each air endpoint pair ≤50 statute miles apart. Preserve repeated weight and mobility continuity from October 2035 through September 2036. Verify no mandatory air, booking or accessibility fee and a usable affordable feeder or walk. Score same-panel national reach ≥80%, each division ≥50% and include all territories in the national estimate. Count an unused right only with verified local routes, reserved capacity and actual requested-window probes. Audit the 95%, each-territory, all feeders free and at least 10% realized returns variants independently. Credit no excess monthly trip to another original resident-month. Verify technology variants at ≥90% of the same main cohort on both legs.
+
+Log actual departure, useful destination, passenger manifests for both legs, funding, first and last mile and the original requested time. Freeze requested seven-day service and at most 120-minute each-way criteria for a separate timing result. Track safe cancellation, out-of-window recovery, denied requests and inaccessible alternatives. Measure both actual and reserve site use under repeated original loads, retaining weather and airport conditions. No test incentivizes unsafe dispatch. Resolve through September 2038.

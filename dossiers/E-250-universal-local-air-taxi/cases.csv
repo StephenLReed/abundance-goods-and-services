@@ -1,0 +1,4 @@
+case,zero_fare_or_subsidized_local_reach,qualified_no_fare_market_count,exercise,route_stage_cost,feeder_and_recovery_cost,annual_availability_per_practical_resident,stage_funding_2036,resident_free_air,funded_universal_legal,capable_pilotless_pct,capable_powered_lift_pct,capable_free_feeder_pct,surface_reach,surface_exercise,air_dispatch_contracts,managed_sites,evidence_contracts
+base,290000,0,.025,363,28,9,45000000,0,0,.01,.04,.36,25000000,.11,14,11,6
+central,2100000,2,.052,298,24,12,540000000,1,0,.13,.42,.57,78000000,.15,59,46,22
+high,0,65,.10,115,18,15,105000000000,1,1,.93,.91,.87,311500000,.20,390,330,149

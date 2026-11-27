@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+local_dispatch_entitlement_and_recovery,air_dispatch_contracts,2200,5100,218000,84000,47000,4600000,1270000,.34,.10,4600
+station_capacity_and_turn_management,managed_sites,1890,3850,364000,183000,62400,5600000,1620000,.27,.11,20000
+public_fare_and_access_assurance,evidence_contracts,1320,3300,143000,46600,29300,2300000,821000,.31,.08,1700
