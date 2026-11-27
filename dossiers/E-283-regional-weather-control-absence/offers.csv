@@ -1,0 +1,3 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+weather_decision_and_archive_assurance,2028,1260,3620,108000,.76,47900,12800,3650000,4200,5280000,.40,4,.02,3|6|10|15|22|30|40|52|68|85,6|10|16|24|35|48|63|83|108|139,9|15|24|36|53|73|97|129|169|215
+regional_hydrometeorology_data_quality,2028,760,2260,153000,.82,65800,18200,4550000,5700,6590000,.40,4,.07,2|4|7|11|16|23|31|42|56|72,4|8|13|20|30|41|56|74|98|125,7|12|20|31|46|63|85|113|149|190

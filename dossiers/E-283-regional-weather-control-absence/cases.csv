@@ -1,0 +1,6 @@
+case,annual_lane_capacity_2036,coverage_target_share,independent_lanes,annual_candidate_dossiers,partner_sources_per_lane_year,annual_assurance_hours,loaded_review_hour,annual_fixed_platform_cost,preparation,capital_per_connected_lane,funding_per_covered_lane,common_public_appropriation,robot_qualified_year,field_devices
+base_registry_only,242,.48,58,29,2,2550,134,810000,1150000,925,680,1170000,2045,11
+central_joined_registry,550,.95,58,50,4,5550,145,1380000,2360000,2060,2130,2400000,2045,27
+depicted_high_complete,580,1,58,72,5,7170,148,1780000,3310000,2580,2700,3950000,2034,42
+high_staffed,580,1,58,72,5,7170,151,1940000,3660000,2870,2700,3950000,2045,42
+high_records_delayed,544,.94,58,88,5,10180,154,2050000,3990000,3150,2700,3950000,2036,42

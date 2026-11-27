@@ -1,0 +1,4 @@
+case,absent,present,unresolved
+restricted,0.99933,0.00067,unmodeled
+central,0.997115,0.002885,unmodeled
+fast_installation,0.98152,0.01848,unmodeled
