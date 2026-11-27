@@ -1,0 +1,4 @@
+case,clinical_a,clinical_b,paid_mirror,paid_portable_comparator,supervised_comparator,ordered,broader_population_evidence,specialist_modality_substitution_evidence,broader_exam_substitution_evidence
+base,False,False,False,True,True,portable,False,False,False
+central,False,False,False,True,True,portable,False,False,False
+high,True,True,True,True,True,mirror,False,False,False

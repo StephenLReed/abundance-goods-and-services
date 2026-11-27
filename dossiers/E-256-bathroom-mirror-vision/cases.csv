@@ -1,0 +1,4 @@
+case,homes,eligible_homes,suitable_sites,adopt,quarterly_run,high_goal,prevalence,sensitivity,specificity,valid_first,appointment_uptake,a_pos,a_neg,a_invalid,a_missing,b_pos,b_neg,b_invalid,b_missing,on_time_a,on_time_b,routes_a,routes_b
+base,145000000,60000000,15000000,.04,.47,0,.035,.86,.82,.86,.48,86,117,6,5,84,115,8,7,17,17,25,24
+central,145000000,60000000,24000000,.075,.55,0,.035,.91,.89,.93,.55,108,126,4,3,107,123,4,2,19,18,28,27
+high,145000000,60000000,50000000,.59,.74,21000000,.035,.96,.96,.97,.62,115,136,2,2,116,134,3,2,20,20,30,29
