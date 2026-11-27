@@ -1,0 +1,7 @@
+distinct_first_event_target,occurrence_per_patient_month,months_at_expected_event_target,patient_courses_at_2_7_months
+30,0.002,15000,5556
+50,0.002,25000,9260
+30,0.005,6000,2223
+50,0.005,10000,3704
+30,0.01,3000,1112
+50,0.01,5000,1852

@@ -1,0 +1,4 @@
+case,eligible_annual_course_us,access,accepts_given_access,high_target,months_paid_per_course,effective_availability,recognition,stable_given_recognition,events_a,events_b,wins_a,wins_b,missing_a,missing_b,staffed_wins_a,staffed_wins_b,open_referral
+base,76000,.32,.46,0,2.4,.78,.94,.91,18,16,12,10,2,2,15,15,0
+central,165000,.59,.57,0,2.7,.89,.97,.94,19,17,16,15,1,1,17,15,0
+high,430000,.85,.62,215000,3,.96,.99,.95,22,21,20,20,1,1,20,19,1

@@ -306,7 +306,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-232](../dossiers/E-232-coupled-orbital-power-and-clinical-outage/README.md) | coupled orbital, electric and clinical outage | A | Scaffolded |
 | [E-233](../dossiers/E-233-centrally-distributed-robot-skill-safety/README.md) | centrally distributed robot skill safety | B | Design complete |
 | [E-234](../dossiers/E-234-interim-corporate-control-and-key-custody/README.md) | interim corporate authority | B | Scaffolded |
-| [E-235](../dossiers/E-235-household-acute-stabilization/README.md) | household acute stabilization | B | Scaffolded |
+| [E-235](../dossiers/E-235-household-acute-stabilization/README.md) | household acute stabilization | B | Design complete |
 | [E-236](../dossiers/E-236-prolonged-immersive-session/README.md) | prolonged immersive session | B | Scaffolded |
 | [E-237](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) | private early pregnancy disclosure | B | Scaffolded |
 | [E-238](../dossiers/E-238-manual-heritage-road-vehicles/README.md) | manual heritage vehicles | C | Scaffolded |

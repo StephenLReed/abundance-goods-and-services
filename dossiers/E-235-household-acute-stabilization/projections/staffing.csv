@@ -1,0 +1,10 @@
+case,residents,paid_patient_months,monitored_alerts_per_month,staffed_alert_review_hours,staff_fte_at_1680_hours,onsite_setup_hours_for_45_minute_course_start,replacement_units_staged_at_8_pct_of_slots
+base,11187,26849,0.15,1007,1,8390,179
+base,11187,26849,0.45,3021,2,8390,179
+base,11187,26849,1,6712,4,8390,179
+central,55489,149820,0.15,5618,4,41617,999
+central,55489,149820,0.45,16855,11,41617,999
+central,55489,149820,1,37455,23,41617,999
+high,226610,679830,0.15,25494,16,169958,4532
+high,226610,679830,0.45,76481,46,169958,4532
+high,226610,679830,1,169958,102,169958,4532

@@ -1,0 +1,13 @@
+case,track,adverse_missingness,providers,events,sustained_success,success,wilson_lower,passed,broad_referral
+base,machine,False,2,34,22,0.6470588235294118,0.47913963119781733,False,False
+base,machine,True,2,38,22,0.5789473684210527,0.4219234534367055,False,False
+base,clinician,False,2,34,30,0.8823529411764706,0.7337915722962816,True,False
+base,clinician,True,2,38,30,0.7894736842105263,0.636542205246726,False,False
+central,machine,False,2,36,31,0.8611111111111112,0.713404696106438,True,False
+central,machine,True,2,38,31,0.8157894736842105,0.6658114192886859,True,False
+central,clinician,False,2,36,32,0.8888888888888888,0.7468519140963513,True,False
+central,clinician,True,2,38,32,0.8421052631578947,0.6958318822077686,True,False
+high,machine,False,2,43,40,0.9302325581395349,0.8139101309875802,True,True
+high,machine,True,2,45,40,0.8888888888888888,0.7650090300423142,True,True
+high,clinician,False,2,43,39,0.9069767441860465,0.783972963587464,True,True
+high,clinician,True,2,45,39,0.8666666666666667,0.7382269817382293,True,True

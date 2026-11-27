@@ -1,0 +1,21 @@
+# Business plan
+
+| Conditional one-indication U.S. 2036 reach | Eligible courses | Access | Accept when available | Paid courses | Occupied seat-year equivalents |
+|---|---:|---:|---:|---:|---:|
+| Base | 76k | 32% | 46% | 11.2k | 2,237 |
+| Central | 165k | 59% | 57% | 55.5k | 12,485 |
+| Depicted high | 430k | 85% | 62% | 226.6k | 56,652 |
+
+Use the 21,612 fitted patients in the observed registry as a scale anchor for a specialist offer, with registry coverage, geography and time period distinct from total annual addressable need. The base and central use alternative eligible and referral reach assumptions, with up to 2.4 and 2.7 paid months per course. The high models routinely available home emergency support for indicated patients. Work backwards from a planning target of 215,000 paid U.S. courses under an ordinarily available referral channel, a scenario proxy with no numeric canon count. At 430,000 eligible and 62% take-up, the minimum needed service access is 80.6%. Credible higher eligibility requires audited clinical evidence rather than expanding to any person who experiences collapse. A separate general emergency help network can serve unaffiliated households with its own offer. [ACE-PAS](https://doi.org/10.1111/jce.70556), [Week 6](/home/reed/git/empire-of-abundance/docs/series-bible/canon/story/season-01/week-06.md)
+
+The central cohort qualifies 31/38 including adversely resolved missing linkage, with Wilson lower 66.6%. The high is 40/45, lower 76.5%, with routine referral in four divisions. The independent central operational assumptions imply only about 81.2% across all covered events. At 97% recognition and 94% sustained timely effect conditional on recognition, event availability must be at least 87.7% to clear the point floor. Prescribed wear over a day and availability at deterioration need different measurements. At five eligible first events per 1,000 patient-months expect roughly 6,000 months to observe 30 events, before counting cluster and comparative-harm study power. Aim for more than the minimum. Clinical efficacy remains an independent release condition.
+
+| Offer | U.S. / global eligible seats or memberships | Annual U.S. / global TAM | 2036 global revenue, base / central / high | Central ten-year NPV at 12% |
+|---|---:|---:|---:|---:|
+| Specialist wearable network at $9,600/occupied seat-year | 41.25k / 201.25k | $396M / $1.56B | $9.9M / $75.2M / $383.6M | −$18.9M |
+| Home stabilization and escalation membership at $3,300 | 275k / 1.105M | $908M / $3.07B | $139M / $276M / $856M | −$4.9M |
+| Quality and handoff at $175 per covered member | 1.1M / 4.4M | $193M / $660M | $14.8M / $38.0M / $110.9M | −$4.6M |
+
+These partly overlapping offers have distinct scopes and eligible groups. The specialist market uses annual potential occupied seats, benchmarked against central 165,000 eligible patients at three potential paid months each. The vendor cap each year is 43%, 55% or 62% of scenario occupied U.S. seat equivalents. International expansion is a hypothetical additional licensed path. No payer rate is inferred. At $800/month or roughly $2,160 per 2.7-month central course, use sponsored comparison data before setting a negotiated contract. Direct costs per seat-year or member-year are $4,900, $1,960 and $74 before equipment capital, fitting acquisition and fixed overhead. Central peak deficits are $45.0M, $69.7M and $20.4M. Slower sales yield larger deficits and lower NPVs. The specialist high can finance its costs in the model, while staged prepaid clinician commitments or shared suppliers are needed centrally. Do not count service vendor cost again if already included in a partner procurement.
+
+At 0.45 reviewed alerts per patient-month and 15 minutes each, central requires about 16,855 additional review hours, or at least 11 annual productive equivalents at 1,680 hours each. High requires about 76,481 hours and 46 equivalents. Those are workload estimates before minimum around-the-clock, urgent and regional staffing. Central fitting needs about 41,600 onsite hours and reserve stock of about 1,000 specialist devices across the full sector. Charge compensation and reserve inventory to contract and audit simultaneous readiness, regional transport and deployment verification. [Business and staffing replays](projections/README.md)
