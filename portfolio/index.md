@@ -368,7 +368,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-284](../dossiers/E-284-commercial-crop-atmospheric-nitrogen/README.md) | commercial crop atmospheric nitrogen | B | Scaffolded |
 | [E-285](../dossiers/E-285-commercial-drought-yield-and-margin/README.md) | commercial drought yield and margin | B | Scaffolded |
 | [E-286](../dossiers/E-286-field-blight-loss-reduction/README.md) | marketable blight loss reduction | B | Scaffolded |
-| [E-287](../dossiers/E-287-home-care-system-costs/README.md) | home-care cost substitution | B | Scaffolded |
+| [E-287](../dossiers/E-287-home-care-system-costs/README.md) | home-care cost substitution | B | Design complete |
 | [E-288](../dossiers/E-288-major-causes-of-death/README.md) | rare major causes of death | B | Scaffolded |
 | [E-289](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) | accelerated bone and tendon repair | B | Scaffolded |
 | [E-290](../dossiers/E-290-canine-individual-functional-restoration/README.md) | verified old-dog functional restoration | B | Design complete |

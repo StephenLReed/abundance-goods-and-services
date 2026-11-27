@@ -1,0 +1,7 @@
+category,case,assumed_eligible_original_us,annual_substituted_home_slots,reference_staff_hours_per_case,annual_counterfactual_staff_hours,annual_fte_at_1680_hours
+routine_exam,base,146000000,40880000,0.4666666666666667,19077333,11356
+routine_exam,central,146000000,75920000,0.4666666666666667,35429333,21089
+routine_exam,high,146000000,125560000,0.4666666666666667,58594667,34878
+planned_medication_administration,base,390000000,74100000,0.3,22230000,13232
+planned_medication_administration,central,390000000,187200000,0.3,56160000,33429
+planned_medication_administration,high,390000000,323700000,0.3,97110000,57804

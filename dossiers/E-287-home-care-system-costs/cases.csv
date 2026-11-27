@@ -1,0 +1,4 @@
+case,base_pc,counterfactual_growth,broad_exam_share,broad_med_share,home_exam,home_med,payer_exam_save,payer_med_save,net_added_overhead,exam_cost_pre,med_cost_pre,exam_staff_saved,med_staff_saved,exam_lower_saving,med_lower_saving,exam_serious_upper,med_serious_upper,exam_survival_lower,med_survival_lower,paid_service_baseline_population
+base,16000,.023,.095,.068,.28,.19,.19,.10,.008,238,121,.22,.19,.015,-.019,.012,.010,-.003,-.005,340000000
+central,16000,.014,.135,.100,.52,.48,.31,.25,.013,238,121,.36,.31,.14,.09,.006,.007,-.003,-.004,340000000
+high,16000,.003,.18,.17,.86,.83,.59,.53,.017,238,121,.63,.59,.49,.38,.004,.004,-.002,-.002,340000000

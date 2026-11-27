@@ -1,0 +1,4 @@
+case,sensitivity,qualified_episode_groups,baseline_per_capita,observed_final_per_capita,observed_decline_fraction,attributed_real_per_capita,attributed_share_of_observed_decline,nationally_qualified,minimum_counterfactual_pct_savings_to_clear_cash_gate,baseline_total_dollars_for_scale
+base,planned,False,16000.0,20579.626364747353,-0.2862266477967096,-31.13114293747237,0,False,0.29921875813485144,5440000000000
+central,planned,True,16000.0,18289.96116888946,-0.14312257305559115,354.4203236963651,0,False,0.22764935883089799,5440000000000
+high,planned,True,16000.0,14279.519382334613,0.1075300386040867,2256.490874485251,1.3115468150679923,True,0.1291732542279308,5440000000000
