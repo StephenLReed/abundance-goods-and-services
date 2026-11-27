@@ -1,0 +1,4 @@
+path,net_to_selected_orbit_per_flight_t,base_nonfreight_design,launch_equivalent_flights,assumed_freight_charge,contingency,worked_mission_cost,latest_arithmetic_earth_departure
+favorable,120,3000000000,6,50000000,0.35,4455000000,2035-07-18
+mid,80,8000000000,9,110000000,0.5,13485000000,2035-07-18
+stress,50,15000000000,13,200000000,0.7,29920000000,2035-07-18

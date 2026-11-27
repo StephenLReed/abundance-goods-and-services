@@ -1,0 +1,4 @@
+case,nitrogen_field,drought_field,late_blight_field,nitrogen_two_year_5pct,drought_two_year_5pct,late_blight_two_year_5pct,all_three,near_total_nitrogen_at_acreage,literal_crop_cells_verified_at_acreage,companion_input_distinct_at_acreage,same_line_all_three
+base,False,False,False,False,False,False,False,False,False,False,False
+central,True,True,True,False,True,False,False,False,False,False,False
+high,True,True,True,True,True,True,True,True,False,True,False

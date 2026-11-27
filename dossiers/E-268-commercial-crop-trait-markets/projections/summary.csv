@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,regional_crop_contract_and_quality_channels,False,278400000,988320000,38,4808200,-5166462,7863107
+base,regional_crop_contract_and_quality_channels,True,278400000,988320000,38,4808200,-5166462,7863107
+central,regional_crop_contract_and_quality_channels,False,278400000,988320000,184,23901800,10481190,5371348
+central,regional_crop_contract_and_quality_channels,True,278400000,988320000,184,23901800,10481190,5371348
+high,regional_crop_contract_and_quality_channels,False,278400000,988320000,540,70336600,50273068,4580360
+high,regional_crop_contract_and_quality_channels,True,278400000,988320000,540,70336600,47608886,4580360
+base,independent_grower_economics_and_evidence,False,318720000,1089624000,22,3809700,-8303049,11359579
+base,independent_grower_economics_and_evidence,True,318720000,1089624000,22,3809700,-8303049,11359579
+central,independent_grower_economics_and_evidence,False,318720000,1089624000,97,17679000,3163136,7510770
+central,independent_grower_economics_and_evidence,True,318720000,1089624000,97,17679000,3163136,7510770
+high,independent_grower_economics_and_evidence,False,318720000,1089624000,327,60042200,40034667,5660540
+high,independent_grower_economics_and_evidence,True,318720000,1089624000,327,60042200,38604958,5660540

@@ -1,0 +1,22 @@
+trait,setting,unit_effect,grower_cash_per_acre
+nitrogen,0.35 USD per pound,-3,-14.38
+nitrogen,0.35 USD per pound,0,-0.88
+nitrogen,0.35 USD per pound,3,12.62
+nitrogen,0.55 USD per pound,-3,-6.88
+nitrogen,0.55 USD per pound,0,6.62
+nitrogen,0.55 USD per pound,3,20.12
+nitrogen,0.85 USD per pound,-3,4.38
+nitrogen,0.85 USD per pound,0,17.88
+nitrogen,0.85 USD per pound,3,31.38
+drought,28% moderate drought,6.5,-7.81
+drought,55% moderate drought,6.5,0.09
+drought,70% moderate drought,6.5,4.47
+late_blight,0 USD covered protection,-4,-93
+late_blight,0 USD covered protection,0,-45
+late_blight,0 USD covered protection,6,27
+late_blight,30 USD covered protection,-4,-63
+late_blight,30 USD covered protection,0,-15
+late_blight,30 USD covered protection,6,57
+late_blight,90 USD covered protection,-4,-3
+late_blight,90 USD covered protection,0,45
+late_blight,90 USD covered protection,6,117

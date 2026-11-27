@@ -1,0 +1,4 @@
+case,strict_candidate_paid_2035,strict_candidate_paid_2036,strict_observed_n_lb,offseason_mineral_lb,all_reactive_lb,balanced_to_following_year,strict_margin_lower,actual_management_paid_acres,qualified_distinct_management_market,strict_vendor_share,management_vendor_share,field_budget_firms,verification_and_processing,management_strict_2035,management_strict_2036,management_reactive_lb,management_yield_lower
+base,0,0,150,0,150,0,-56,1200000,0,.1,.13,41,36,0,0,144,-.052
+central,25000,150000,30,9,52,0,-19,6250000,0,.18,.21,155,118,2100000,3200000,39,-.022
+high,7600000,9400000,0,0,10.5,1,7,21500000,1,.26,.22,535,400,5800000,7100000,13,-.011

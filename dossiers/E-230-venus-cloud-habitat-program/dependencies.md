@@ -1,0 +1,6 @@
+# Dependencies and staged delivery
+
+- [E-128](../E-128-private-orbital-station-trips/README.md) and [E-012](../E-012-starship-style-fleet-servicing/README.md) offer possible station interfaces and freight services. Contract useful work independently of launch schedule and independently verify material results. The [exact E-009 constellation](../E-009-halo-orbits-and-illumination/README.md) is external supplier evidence only.
+- Materials testing, qualified pressure and thermal systems, high reliability navigation and deployment, trajectory analysis, crew medicine, actual flight test, insurance and regulatory acceptance each require distinct work and appropriate provider scope.
+- [E-037](../E-037-broad-superintelligence/README.md) may speed concept, reliability and value-of-information analysis. Start with supervised automated models and traceable evidence. Conventional staffed lab, manufacturing and mission support deliver until physical robotics demonstrate equivalent qualified scope.
+- Earth-based materials qualification, sealed habitat testing, remote telemetry and life-support or isolation studies can produce funded milestones for independent terrestrial and aerospace customers. Recurring use requires audited and matched methods.

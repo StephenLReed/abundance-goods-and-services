@@ -1,0 +1,4 @@
+case,exact_partial_parent,near_total_parent,all_paid_strict_both_years,strict_market_and_economics,modeled_strict_2036_candidate_acres,management_service_acres,conventional_same_low_input_scope,ordered_conventional_same_low_input_scope
+base,False,False,False,False,0,1200000,False,False
+central,False,False,False,False,150000,6250000,False,False
+high,True,True,True,True,9400000,21500000,True,False

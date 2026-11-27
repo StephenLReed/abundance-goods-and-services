@@ -1,0 +1,5 @@
+altitude_km,ambient_pascal,gas,net_gas_only_kg_m3,tonnes_at_77521_m3,payload_70t_minimum_m3,ideal_tangent_escape_impulse_km_s,ideal_escape_at_800km,pure_plane_change_at_800km_assuming_47deg
+50,106391.25,air,0.5322,41.26,131530,3.459,3.377,5.943
+50,106391.25,helium,1.4498,112.39,48281,3.459,3.377,5.943
+55,50000,air,0.2872,22.27,243698,3.459,3.377,5.943
+55,50000,helium,0.7825,60.66,89455,3.459,3.377,5.943

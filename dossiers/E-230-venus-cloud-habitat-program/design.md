@@ -1,0 +1,12 @@
+# Design and verification
+
+| Embodiment | Build, operate and improve |
+|---|---|
+| Station-led preliminary program | Fund ground test work, contract a qualified commercial node for life-support and mission hardware, and perform material work after verifying two independent crew or cargo visits. Keep orbital cargo and assembled test acceptance under a separate contract. |
+| Direct-launch crew program | Preserve the same projected two-person, 30-day and return objective and independent preliminary evidence. Purchase separate near-Earth tests where useful, while designing around a suitable direct departure orbit and logistics. |
+| Long-duration robotic precursor | Deliver independent material, power, navigation and environmental observations under a procured uncrewed contract. Compare tested Earth hardware and actual free flight separately. |
+| Full crew demonstration | Design safe transit, cloud access and return as separate verified stages, with materials, environmental survival, power, communications, life support, rescue constraints and full financing. Require funded precursor completion and accepted crew safety evidence before use. |
+
+Qualify a U.S.-led private team and independently accepted preliminary design and mission review, binding real 2026 development funding ≥$500M, private funding ≥50% and ≥$200M actually drawn or disbursed. Audit actual useful work on a major identified Venus-specific risk, published or inspectable schedule and regulation plan, at least two people planned, 30 Earth days in the clouds and credible safe return. Score material operating station use with two distinct previous visits under that node operator. Qualify a dispatch interface and the exact external 800 km near-polar node independently. A station may test equipment even when the full mission leaves from a different orbit.
+
+For the returned-crew branch verify actual uncrewed free flight and mission-relevant work at Venus, full funding, an independently accepted crew safety case and applicable authorizations, actual departure, 30 days under independent mission records and safe Earth return. Treat a launch license and occupant safety evidence as different. Establish mission timings and safe stop gates before declaring new windows. The design supplies quantified objectives for testing and staged procurement, with final safety responsibility belonging to qualified mission and regulatory authorities.

@@ -1,0 +1,4 @@
+trait,us_eligible_acres,export_eligible_acres,incremental_price,base_cost_per_acre,multiplier_and_delivery_per_acre,seed_program_initial_investment,annual_fixed_opex,late_robot_saving_per_acre
+nitrogen,42000000,128000000,14,4.90,3.4,17000000,3600000,.85
+drought,48000000,155000000,16,4.80,3.6,12000000,3400000,.84
+late_blight,485000,3300000,45,15.5,10.5,5800000,1850000,1.80

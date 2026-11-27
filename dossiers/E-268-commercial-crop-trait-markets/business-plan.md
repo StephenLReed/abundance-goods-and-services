@@ -1,0 +1,15 @@
+# Business plan
+
+The series portrays ordinary farms drawing on nitrogen-supplying, drought-tolerant and blight-resistant crops. Work backward from practical uptake of distinct named offers with credible margins. Reuse E-203's 2036 conditional high technical market sizes of 11.9M host nitrogen acres, 25.4M drought acres and 130k late-blight potato acres. They support all three in its synthetic 2035–36 evidence. The central case uses 11.8M drought acres and clears the two-year drought threshold. Other commercial product categories can sell below the qualification thresholds. A modeled venture takes only part of the whole market. The high's economics are outcomes to independently verify by crop and year. [Canon crop landscape](/home/reed/git/empire-of-abundance/docs/series-bible/canon/world/daily-life-catalog.md), [Market proof](projections/market_qualification.csv)
+
+| Incremental line royalty | U.S. / global annual TAM | Global 2036 receipts base / central / high | Ten-year NPV central / high |
+|---|---:|---:|---:|
+| Host nitrogen candidate at $14/acre | $588M / $2.16B | $602k / $9.75M / $73.02M | −$34.04M / $3.77M |
+| Drought line at $16/acre | $768M / $2.95B | $12.86M / $57.18M / $178.11M | $4.00M / $93.27M |
+| Potato late blight at $45/acre | $21.83M / $152.51M | $210k / $681k / $2.56M | −$16.67M / −$15.53M |
+
+The incremental-fee bounds use 42M corn acres, 48M corn acres and 485,000 potato acres domestically. Maize categories can share acres. Included domestic and export inventories are eligible paid offerings, with unqualified periods or products excluded from the evidence claim. Initial investment is $17M, $12M and $5.8M. Annual variable base cost is $8.30, $8.40 and $26 per acre, with ongoing plant, channels and program expenses. Under lower sales, lower premiums, higher costs and delayed physical deployment the cash replay allows the preferred cases to degrade. Focus on commercially supported drought deployment first. Keep potato under processor or incumbent cost sharing and use independently paid validation for immature nitrogen scope. [Royalty and downside cash](projections/paid_seed_royalty_cash.csv)
+
+At the assumed central price and stress profile, a drought buyer clears the basic field test only in the independent fixture, while a broad illustrative portfolio charging $16 in the cash stress table averages a negative $2.46 per acre. Local purchase and price targeting remain necessary. Model actual independent economic bounds separately, since farm selection and commodity conditions are important. Keep a regional trial outside any national advertised gain. [Grower economics](projections/grower_economics.csv)
+
+Two complementary services serve crop programs and buyer risk managers. At $116k for channel and quality contracts, U.S. and global TAM are $278M and $988M, with ten-year central NPV $10.48M. Independent economics contracts at $166k have $319M and $1.09B TAM, with $3.16M central NPV. Direct cash cost is $43.6k and $61.4k before acquisition, overhead and investment. Keep assurance and seed fees separate for external buyers and reconcile internal purchases. [Vendor cash](projections/summary.csv)

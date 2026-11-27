@@ -1,0 +1,4 @@
+offer,target_column,us_sam,export_sam,annual_fee,annual_account_cost,onboarding_cost,initial_investment,fixed_opex,foreign_ratio,churn,robot_cost_saving_per_account
+independent_multiseason_field_validation,independent_validation,2790,7150,123000,51500,21700,3950000,1310000,.39,.09,4950
+crop_trial_and_grower_evidence_operations,field_software,6800,14900,67000,19300,13700,3110000,1190000,.40,.12,1400
+authorized_seed_and_input_traceability,seed_traceability,4700,10700,74000,21200,16400,2830000,850000,.43,.12,500

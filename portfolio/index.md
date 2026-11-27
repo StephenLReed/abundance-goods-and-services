@@ -269,7 +269,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 |---|---|---|---|
 | [E-201](../dossiers/E-201-two-foot-sweet-seedless-banana/README.md) | two-foot sweet seedless banana | B | Scaffolded |
 | [E-202](../dossiers/E-202-multigrafted-stone-fruit-landscapes/README.md) | multigrafted stone fruit | C | Scaffolded |
-| [E-203](../dossiers/E-203-crop-nitrogen-drought-and-blight/README.md) | crop nitrogen, drought and blight | B | Scaffolded |
+| [E-203](../dossiers/E-203-crop-nitrogen-drought-and-blight/README.md) | crop nitrogen, drought and blight | B | Design complete |
 | [E-204](../dossiers/E-204-texas-grown-coffee-and-cacao/README.md) | Texas-grown coffee and cacao | B | Scaffolded |
 | [E-205](../dossiers/E-205-cultivated-meat-and-premium-pasture-beef/README.md) | ordinary cultivated meat and premium pasture beef | A | Scaffolded |
 | [E-206](../dossiers/E-206-heirloom-produce-as-luxury/README.md) | heirloom produce as a premium offering | C | Scaffolded |
@@ -301,7 +301,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-227](../dossiers/E-227-archived-personal-assistant-reinstatement/README.md) | archived personal assistant reinstatement | B | Design complete |
 | [E-228](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) | corrective eyewear obsolescence | B | Design complete |
 | [E-229](../dossiers/E-229-young-adult-function-after-reversal/README.md) | young-adult function after reversal | B | Design complete |
-| [E-230](../dossiers/E-230-venus-cloud-habitat-program/README.md) | private Venus cloud habitat program | B | In progress |
+| [E-230](../dossiers/E-230-venus-cloud-habitat-program/README.md) | private Venus cloud habitat program | B | Design complete |
 | [E-231](../dossiers/E-231-sovereign-ground-station-control/README.md) | sovereign ground-station control | B | Design complete |
 | [E-232](../dossiers/E-232-coupled-orbital-power-and-clinical-outage/README.md) | coupled orbital, electric and clinical outage | A | Design complete |
 | [E-233](../dossiers/E-233-centrally-distributed-robot-skill-safety/README.md) | centrally distributed robot skill safety | B | Design complete |
@@ -344,7 +344,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-265](../dossiers/E-265-regional-housefly-suppression/README.md) | repeated regional housefly suppression | B | Scaffolded |
 | [E-266](../dossiers/E-266-regional-tick-and-flea-exposure/README.md) | regional tick and flea exposure | B | Scaffolded |
 | [E-267](../dossiers/E-267-regional-termite-building-infestation/README.md) | regional termite building infestation | B | Scaffolded |
-| [E-268](../dossiers/E-268-commercial-crop-trait-markets/README.md) | commercial crop trait markets | B | Scaffolded |
+| [E-268](../dossiers/E-268-commercial-crop-trait-markets/README.md) | commercial crop trait markets | B | Design complete |
 | [E-269](../dossiers/E-269-kitchen-machine-oversized-produce/README.md) | machine preparation of oversized produce | C | Scaffolded |
 | [E-270](../dossiers/E-270-rewilding-viable-populations/README.md) | viable rewilding of formerly absent populations | C | Scaffolded |
 | [E-271](../dossiers/E-271-household-errands-and-appointments/README.md) | fewer household errands and appointments | B | Design complete |
@@ -365,8 +365,8 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-281](../dossiers/E-281-canopy-and-mist-exposure/README.md) | canopy and mist exposure | B | Design complete |
 | [E-282](../dossiers/E-282-active-pavement-cooling/README.md) | active pavement cooling | C | Design complete |
 | [E-283](../dossiers/E-283-regional-weather-control-absence/README.md) | absence of routine regional weather control | C | Design complete |
-| [E-284](../dossiers/E-284-commercial-crop-atmospheric-nitrogen/README.md) | commercial crop atmospheric nitrogen | B | Scaffolded |
-| [E-285](../dossiers/E-285-commercial-drought-yield-and-margin/README.md) | commercial drought yield and margin | B | Scaffolded |
+| [E-284](../dossiers/E-284-commercial-crop-atmospheric-nitrogen/README.md) | commercial crop atmospheric nitrogen | B | Design complete |
+| [E-285](../dossiers/E-285-commercial-drought-yield-and-margin/README.md) | commercial drought yield and margin | B | In progress |
 | [E-286](../dossiers/E-286-field-blight-loss-reduction/README.md) | marketable blight loss reduction | B | Scaffolded |
 | [E-287](../dossiers/E-287-home-care-system-costs/README.md) | home-care cost substitution | B | Design complete |
 | [E-288](../dossiers/E-288-major-causes-of-death/README.md) | rare major causes of death | B | Design complete |

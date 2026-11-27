@@ -1,0 +1,5 @@
+# Evidence and working assumptions
+
+USDA estimated conventional definition drought-tolerant coverage rising from 2% to 22% of corn acreage in its 2012 and 2016 scope. Kansas observed 5–7% yield gains in stated conditions. Neither predicts standardized severe-stress price realization or a persistent normal-water effect. Verify actual locally experienced stress, directly observed harvest and full stressed-season and ordinary margin. [USDA](https://ers.usda.gov/publications/91102), [Kansas](https://pubmed.ncbi.nlm.nih.gov/27790237/)
+
+The approved 37.05% outcome adds ten percent both years, stratified adverse field evidence and at least $15/acre stress advantage to the E-203 result. Next replay D1 and D2+ comparisons jointly with independent observation, the matched grower price response, normal-season yield penalty and a regionally feasible managed-water alternative. [Approved dossier](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-285-commercial-drought-yield-and-margin.md)

@@ -1,0 +1,4 @@
+case,nitrogen_paid_and_field,drought_paid_and_field,late_blight_paid_and_field,nitrogen_margin,drought_margin,late_blight_margin,any_markets,all_three,at_least_one_with_economics,all_with_economics
+base,False,False,False,False,False,False,False,False,False,False
+central,False,True,False,False,True,False,True,False,True,False
+high,True,True,True,True,True,True,True,True,True,True

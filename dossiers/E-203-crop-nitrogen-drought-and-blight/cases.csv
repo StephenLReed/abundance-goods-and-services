@@ -1,0 +1,4 @@
+case,n_line_field,n_frac,n_cut_purchased,n_cut_total,n_yield_lower,n_2035_paid_m,n_2036_paid_m,n_margin_lower,d_points,d_yield_lower,d_2035_paid_m,d_2036_paid_m,d_margin_lower,b_points,b_yield_lower,b_2035_paid_m,b_2036_paid_m,b_margin_lower,n_strong_balance,cell_confirmed,n_companion_cut,n_companion_2035_paid_m,n_companion_2036_paid_m,independent_validation,field_software,seed_traceability
+base,0,.11,.20,.15,-.041,.12,.23,-13,.042,-.031,3.1,4.3,-8,.47,-.038,.021,.025,-45,0,0,.09,2.3,3.4,37,30,24
+central,1,.227,.28,.23,-.027,1.4,2.3,-3,.061,-.022,9.6,11.8,1,.57,-.027,.038,.050,-10,0,0,.12,4.2,5.4,135,226,151
+high,1,.70,1,.93,-.013,8.7,11.9,9,.098,-.012,20.9,25.4,4,.70,-.011,.100,.130,23,1,0,.16,7.2,8.9,510,740,530

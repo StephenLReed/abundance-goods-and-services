@@ -1,0 +1,13 @@
+case,offer,robotics_delay,us_tam,global_tam,us_active_2036,global_receipts_2036,npv_2028_37,peak_cash
+base,independent_nitrogen_rotation_budget,False,481280000,1428800000,41,4225300,-5597875,8332531
+base,independent_nitrogen_rotation_budget,True,481280000,1428800000,41,4225300,-5597875,8332531
+central,independent_nitrogen_rotation_budget,False,481280000,1428800000,155,16285500,5183402,6068603
+central,independent_nitrogen_rotation_budget,True,481280000,1428800000,155,16285500,5183402,6068603
+high,independent_nitrogen_rotation_budget,False,481280000,1428800000,535,56870000,43729794,4499690
+high,independent_nitrogen_rotation_budget,True,481280000,1428800000,535,56870000,41968079,4499690
+base,cooperative_records_sampling_and_article_audit,False,435660000,1471380000,36,5288200,-6561123,9706311
+base,cooperative_records_sampling_and_article_audit,True,435660000,1471380000,36,5288200,-6561123,9706311
+central,cooperative_records_sampling_and_article_audit,False,435660000,1471380000,118,17631900,3453857,6743198
+central,cooperative_records_sampling_and_article_audit,True,435660000,1471380000,118,17631900,3453857,6743198
+high,cooperative_records_sampling_and_article_audit,False,435660000,1471380000,400,60040250,38548525,5227019
+high,cooperative_records_sampling_and_article_audit,True,435660000,1471380000,400,60040250,36099889,5227019

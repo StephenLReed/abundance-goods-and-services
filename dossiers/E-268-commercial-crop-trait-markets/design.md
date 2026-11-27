@@ -1,0 +1,12 @@
+# Design and qualification
+
+| Embodiment | Manufacture, deliver and improve |
+|---|---|
+| Drought trait royalty and regional crop service | License a qualified grain line for appropriate dealer and end-use regions. Multiply approved seed through audited lots. Sell verified water-stress outcomes and track dry and normal years, actual planting, risk and repeat renewals. |
+| Late-blight resistant potato with processor offtake | Work with independent regional seed stock and processors under the same grade and protection scope. Validate storage and delivered harvest. Secure regional contracts for stock replacement and independently priced protection and quality. |
+| Host-derived maize nitrogen bundle | License a qualified named crop line under separately established atmospheric, purchased input and harvested evidence. Preserve matched nutrient information and locally workable management without external product confounding. |
+| Managed crop alternative | Contract conventional irrigation planning, site-specific nitrogen or lawful disease management with its own measurable incremental contribution, matched intervention, paid use and full cost records. |
+
+Reuse [E-203 field rules](../E-203-crop-nitrogen-drought-and-blight/design.md) at actual commercial line, use and region. Require ≥12 independent site-years across three regions and three growing seasons, with four for late blight. Then verify independently evidenced actual authorized paid use and conservative acreage share ≥5% of all planted named U.S. crop acres separately in 2035 and 2036. Count qualifying corn used for its demonstrated grain scope only in the numerator. Distinguish commercial inventory, trial use, unit sales and actual acre plantings. Resolve with neutral data by September 2038.
+
+Add the economic gate only if the acreage-weighted, one-sided 95% lower bound on actual grower gross margin is ≥0 in each year on matched region, grade, buyer, product use and climate. Count realized receipts, lost and unharvested acreage, input premiums, water, nutrition, protection, equipment, labor, handling and annually incurred incremental costs. Report a parallel no additional subsidy or insurance result and require it independently to pass. At least one and all three technical, market and pay outcomes are separate. One maize line can cover overlapping nitrogen and drought acres, which may not be added as unique land or credited against the separate potato market.

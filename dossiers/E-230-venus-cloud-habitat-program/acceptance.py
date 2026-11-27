@@ -33,3 +33,26 @@ class Program:
                 and self.station_hardware_or_life_support_work_material_and_verified
                 and (not exact or self.exact_external_800_km_shell_node_verified)
                 and (not dispatch or self.qualified_station_dispatch_interfaces))
+
+
+@dataclass(frozen=True)
+class Demonstration:
+    approved_independent_material_free_flying_test_at_venus: bool
+    funded_whole_mission_with_unallocated_reserves: bool
+    accepted_independent_crew_safety_case_and_applicable_approvals: bool
+    actual_earth_departure: bool
+    demonstrated_people: int
+    independently_verified_cloud_days: int
+    eligible_crew_safely_returned_to_earth_by_cutoff: bool
+
+    def ready(self):
+        return (self.approved_independent_material_free_flying_test_at_venus
+                and self.funded_whole_mission_with_unallocated_reserves
+                and self.accepted_independent_crew_safety_case_and_applicable_approvals)
+
+    def departs(self):
+        return self.ready() and self.actual_earth_departure
+
+    def completes(self):
+        return (self.departs() and self.demonstrated_people >= 2 and self.independently_verified_cloud_days >= 30
+                and self.eligible_crew_safely_returned_to_earth_by_cutoff)

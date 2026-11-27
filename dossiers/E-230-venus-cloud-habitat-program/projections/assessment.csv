@@ -1,0 +1,4 @@
+case,credible_preliminary,contributing_station,exact_external_node,compatible_dispatch,actual_robotic_precursor,station_plus_ready,station_plus_departed,station_plus_safe_return,development_investment_hypothesis,private_share,candidate_funded_provider_network
+base,False,False,False,False,False,False,False,False,190000000.0,0.6421,4
+central,False,False,False,False,True,False,False,False,420000000.0,0.6071,11
+high,True,True,True,False,True,False,False,False,1370000000.0,0.6423,32

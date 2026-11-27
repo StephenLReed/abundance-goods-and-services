@@ -1,0 +1,7 @@
+case,input_and_grade_downside,partial_nitrogen_usd_per_acre,drought_usd_per_acre,late_blight_usd_per_acre
+base,False,-0.48,-10.01,34.5
+base,True,-10.81,-13.45,-46.5
+central,False,3.77,-2.46,42.5
+central,True,-9.03,-8.17,-50.5
+high,False,10.0,2.02,50.5
+high,True,-5.25,-5.03,-54.5
