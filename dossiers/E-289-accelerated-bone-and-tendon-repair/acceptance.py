@@ -33,6 +33,8 @@ class ClinicalEvidence:
     functional: DurationContrast
     serious_excess_upper: float
     relevant_endpoint_upper_bounds: tuple[tuple[str,float],...]
+    validated_workflow_version: str = "v1"
+    independent_confirmatory_census: bool = False
 
     def passes(self, anatomical=True):
         harms=dict(self.relevant_endpoint_upper_bounds)
@@ -54,17 +56,20 @@ class Uptake:
     originally_eligible_injuries: int
     actual_unique_authorized_courses: int
     independent_claims_and_nonclaim_reconciliation: bool
+    same_verified_intervention: bool = True
 
     def passes(self):
         return (self.injury_class in CLASSES and self.year in YEARS
                 and 0<self.originally_eligible_injuries
                 and .15*self.originally_eligible_injuries<=self.actual_unique_authorized_courses
-                <=self.originally_eligible_injuries and self.independent_claims_and_nonclaim_reconciliation)
+                <=self.originally_eligible_injuries and self.independent_claims_and_nonclaim_reconciliation and self.same_verified_intervention)
 
 
 def independent_clinical_gates(records, injury_class, anatomical=True):
     passing=[r for r in records if r.injury_class==injury_class and r.passes(anatomical)]
-    return any(a.operator!=b.operator and a.original_participant_ids.isdisjoint(b.original_participant_ids)
+    return any(a.operator!=b.operator and a.validated_workflow_version==b.validated_workflow_version
+               and a.original_participant_ids.isdisjoint(b.original_participant_ids)
+               and not (a.independent_confirmatory_census and b.independent_confirmatory_census)
                for i,a in enumerate(passing) for b in passing[i+1:])
 
 

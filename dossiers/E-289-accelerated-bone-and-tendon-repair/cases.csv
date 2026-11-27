@@ -1,0 +1,4 @@
+case,tibial_eligible,achilles_eligible,tibial_mix_reached,achilles_mix_reached,use_if_available,completed_use,canon_targets_per_class,tibia_bio_gate,tendon_bio_gate,rehab_gate,bio_effect_tibia,bio_effect_achilles,function_effect,serious_upper
+base,29000,26000,.10,.08,.41,.82,0,0,0,0,.08,.05,.13,.024
+central,41000,39000,.38,.35,.61,.89,0,0,0,1,.18,.11,.25,.015
+high,58000,56000,.81,.80,.72,.92,25000,1,1,1,.29,.26,.31,.012

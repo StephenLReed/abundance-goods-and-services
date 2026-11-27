@@ -370,7 +370,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-286](../dossiers/E-286-field-blight-loss-reduction/README.md) | marketable blight loss reduction | B | Scaffolded |
 | [E-287](../dossiers/E-287-home-care-system-costs/README.md) | home-care cost substitution | B | Design complete |
 | [E-288](../dossiers/E-288-major-causes-of-death/README.md) | rare major causes of death | B | Scaffolded |
-| [E-289](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) | accelerated bone and tendon repair | B | In progress |
+| [E-289](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) | accelerated bone and tendon repair | B | Design complete |
 | [E-290](../dossiers/E-290-canine-individual-functional-restoration/README.md) | verified old-dog functional restoration | B | Design complete |
 | [E-291](../dossiers/E-291-gesture-soap-and-shampoo/README.md) | gesture soap and shampoo | C | Design complete |
 | [E-292](../dossiers/E-292-water-drone-beach-safety/README.md) | drone beach safety handoff | C | Design complete |

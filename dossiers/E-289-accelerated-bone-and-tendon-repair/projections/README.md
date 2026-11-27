@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` here. [Cases](../cases.csv) and [offers](../offers.csv) are assumptions. [Qualification](qualification.csv) replays synthetic same-version replicated evidence and [adoption](adoption.csv) preserves original injury counts and both years of uptake. [Harm resources](harm_resources.csv) illustrates one-endpoint sizing. [Approved forecast](approved_forecast.csv) holds source probabilities. [Market](market.csv), [ten-year cash](commercial_cash.csv), [2036](commercial_2036.csv) and [year ten](commercial_year_10.csv) chart service alternatives and price or staffing sensitivity in constant 2026 dollars.

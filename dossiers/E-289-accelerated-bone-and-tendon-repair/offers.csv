@@ -1,0 +1,4 @@
+offer,opening,us_tam_courses,export_tam_courses,us_net_price,export_price_fraction,direct_cost,us_market_capture,export_flow_fraction,first_export_year,initial_capex,fixed_opex,capex_per_course,robot_handling_share,base_scale,central_scale,high_scale
+guided_rehab_and_function_verification,2028,220000,810000,890,.78,435,.19,.31,2031,4600000,1600000,25,.14,.76,1,1.21
+injury_specific_adjunct_service,2028,80000,290000,3150,.76,1765,.22,.35,2033,15500000,3200000,122,.27,.8,1,1.13
+independent_recovery_and_safety_registry,2028,295000,1050000,175,.84,64,.42,.43,2030,2600000,930000,11,.07,.71,1,1.16

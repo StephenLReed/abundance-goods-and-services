@@ -1,0 +1,16 @@
+offer,case,year,us_new_courses,export_new_courses,revenue,variable_cost,opex,ongoing_capex,cash,peak_funding,npv
+guided_rehab_and_function_verification,base,2037,1601,496,1769213,912195,1998181,52425,-1209651,19160164,-13055233
+guided_rehab_and_function_verification,central,2037,3377,1047,3732357,1924440,1998181,110600,-334857,15427764,-11452178
+guided_rehab_and_function_verification,depicted_high,2037,15654,4853,17301013,8920545,1998181,512675,5712063,8362012,-368454
+guided_rehab_and_function_verification,central_slow,2037,2263,702,2501398,1418753,1998181,74125,-1012527,18329533,-12698843
+guided_rehab_and_function_verification,central_staffed,2037,2938,911,3247236,2023242,1998181,96225,-900024,17694665,-12391249
+injury_specific_adjunct_service,base,2037,0,0,0,0,3996362,0,-3996362,51350822,-35301163
+injury_specific_adjunct_service,central,2037,0,0,0,0,3996362,0,-3996362,51350822,-35301163
+injury_specific_adjunct_service,depicted_high,2037,16927,5924,67502106,40332015,3996362,2787822,19771464,35940758,-8291812
+injury_specific_adjunct_service,central_slow,2037,0,0,0,0,3996362,0,-3996362,51350822,-35301163
+injury_specific_adjunct_service,central_staffed,2037,0,0,0,0,3996362,0,-3996362,51350822,-35301163
+independent_recovery_and_safety_registry,base,2037,12124,5213,2888011,1109568,1161443,190707,399999,6992684,-5469835
+independent_recovery_and_safety_registry,central,2037,24837,10680,5916435,2273088,1161443,390687,2037341,5284114,-2444862
+independent_recovery_and_safety_registry,depicted_high,2037,41056,17654,9779938,3757440,1161443,645810,4126182,4447482,1414274
+independent_recovery_and_safety_registry,central_slow,2037,16641,7156,3964107,1675309,1161443,261767,829483,6328720,-4682536
+independent_recovery_and_safety_registry,central_staffed,2037,21608,9291,5147177,2242921,1161443,339889,1356056,5656006,-3646452

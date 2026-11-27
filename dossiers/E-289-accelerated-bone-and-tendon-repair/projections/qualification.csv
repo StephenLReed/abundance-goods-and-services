@@ -1,0 +1,4 @@
+case,both_clinical_anatomy_and_function,both_national_and_clinical,rehab_both_paid,ordered_rehab,ordered_one_class
+base,False,False,False,False,False
+central,False,False,True,True,False
+high,True,True,True,False,False
