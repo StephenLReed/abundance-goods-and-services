@@ -1,0 +1,5 @@
+path,collection,preserved_to_assay,valid_assay,first_value_within_clock,required
+mail_ordinary,0.93,0.97,0.97,0.875037,0.9
+mail_improved,0.97,0.99,0.99,0.9506969999999999,0.9
+onsite_with_commissioned_QA,0.97,0.99,0.97,0.931491,0.9
+autonomous_collector,0.88,0.99,0.97,0.8450639999999999,0.9

@@ -1,0 +1,4 @@
+source,core,patch,rail,blood,onsite,automatic,skin,both,ordered_live,ordered_partial,literal_bundle_upper_bound,literal_automated_blood_upper_bound
+low,0.1476,0.0329,0.0067,0.0583,0.0166,0.0026,0.0286,0.0131,0.301,0.034,0.0067,0.0026
+central,0.3566,0.1282,0.0393,0.2102,0.0858,0.0236,0.1202,0.0865,0.505,0.1343,0.0393,0.0236
+high,0.6644,0.4131,0.2392,0.5187,0.3443,0.1783,0.4294,0.3662,0.5895,0.2472,0.2392,0.1783

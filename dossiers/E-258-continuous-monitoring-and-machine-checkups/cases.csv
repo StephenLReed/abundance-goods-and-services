@@ -1,0 +1,4 @@
+case,eligible_us,delivery_access,participant_take_up,all_gates_given_offer,high_target,patch_adoption,rail_given_patch,blood_attach,skin_attach,first_exam_a,first_exam_b,primary_a,primary_b,secondary_a,secondary_b,exam_hits,exam_true_clear,accepting_a,accepting_b,assay_analytical,skin_hits,skin_true_clear
+base,16000000,.12,.22,.45,0,.09,.04,.14,.04,17,17,152,158,144,142,95,111,9,8,85,98,97
+central,16000000,.32,.34,.58,0,.22,.07,.26,.12,19,18,167,164,151,150,106,122,10,9,94,107,107
+high,20000000,.84,.76,.82,10000000,.72,.42,.65,.34,20,19,176,174,167,168,115,133,10,10,98,114,116

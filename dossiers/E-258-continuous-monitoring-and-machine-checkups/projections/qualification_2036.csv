@@ -1,0 +1,4 @@
+case,core_homes,patch_homes,rail_homes,collected_homes,onsite_homes,automated_homes,skin_homes,combined_homes,literal_homes,clinician_homes,ordered
+base,0,0,0,0,0,0,0,0,0,5,clinician
+central,5,0,0,5,5,0,0,0,0,5,machine
+high,5,5,5,5,5,0,5,5,5,5,machine
