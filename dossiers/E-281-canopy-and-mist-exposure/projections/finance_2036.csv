@@ -1,0 +1,6 @@
+case,year,commissioned_positions,original_scheduled_hours,water_m3,receipts,total_outlay,free_cash,real_discounted_cash,peak_capital,ordinary_mist_numeric_target,worker_target,access_tail_target,fixed_numeric_target
+base_fixed,2036,210,86690,0.0,2791400,4139560,-1386192,-7376870,11806448,False,False,False,True
+central_modular,2036,309,139710,3295.502,8397100,10789374,-2507195,-16727570,26990169,False,False,False,False
+depicted_high,2036,570,287900,9730.224,17124000,10976266,6147734,-22796557,38538750,True,False,False,False
+high_staffed,2036,570,287900,9730.224,17124000,13703278,3420722,-31667943,53864811,True,False,False,False
+high_condensation_limits,2036,528,255300,6969.587,15114000,11636400,3477600,-30752985,51387915,False,False,False,False
