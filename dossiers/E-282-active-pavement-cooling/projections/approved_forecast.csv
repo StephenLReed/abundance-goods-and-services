@@ -1,0 +1,4 @@
+case,parent_e211_three_components,metered_active,recurring_active,same_site_attendance,strict_plant,passive_ordered
+low,0.18164,0.058,0.0354,0.0158,0.015,0.1102
+central,0.43987,0.2235,0.1688,0.1049,0.1007,0.2337
+high,0.75603,0.5225,0.4577,0.3768,0.343,0.2766

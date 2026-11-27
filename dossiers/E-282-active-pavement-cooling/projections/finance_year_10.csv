@@ -1,0 +1,6 @@
+case,year,site_contracts,total_receipts,total_outlay,free_cash,real_discounted_cash,peak_funding,metered_active_planning_floor,recurring_numeric_floor,attendance_numeric_floor,strict_numeric_floor
+base_passive,2038,28,165600,169893,-4293,-813062,1373161,False,False,False,False
+central_glycol_recovery,2038,16,309500,659789,-353026,-2593926,4207939,False,False,False,False
+depicted_high,2038,81,1653300,1480230,167456,-4674186,7683520,True,True,True,False
+high_staffed,2038,81,1653300,1813160,-165474,-6066383,9990401,True,True,True,False
+high_sink_shortfall,2038,74,1447000,1819241,-379164,-6171160,10252496,True,False,False,False

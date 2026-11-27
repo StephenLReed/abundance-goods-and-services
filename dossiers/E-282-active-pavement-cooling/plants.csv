@@ -1,0 +1,11 @@
+case,market,plant,target_sites,capital_per_site,plant_annual_cost,municipal_ready_fee,cofund_per_site,initial_design,working_capital,automatable_after,elapse_original_hours,concurrent_service_fraction,estimated_surface_gain_c,estimated_pedestrian_mrt_gain_c,tail_utci_upper_c,incremental_mist_pass,parent_observed_use_pass,trial_heat_lower_kwh,seasonal_ratio,adjacent_utci_upper_c,passive_capital,passive_annual_cost,renewal_cost,passive_renewal_cost,active_residual,passive_residual
+base_passive,el_paso,passive,12,32000,2200,4800,900,120000,.06,2045,360,.94,4.3,.86,.44,1,0,0,0,.23,32000,2200,8500,8500,1500,1500
+base_passive,houston,passive,14,38000,2600,5200,900,150000,.06,2045,350,.93,4.5,.61,.65,0,0,0,0,.31,38000,2600,9200,9200,1700,1700
+central_glycol_recovery,el_paso,heat_recovery,8,97000,6300,14600,3300,520000,.07,2036,400,.85,5.5,1.14,.36,1,0,6800,3.4,.38,44000,3300,19000,10000,8000,2800
+central_glycol_recovery,houston,central_chilled_loop,6,121000,8400,17600,3600,650000,.07,2036,350,.72,4.8,.74,.61,0,0,5300,2.55,.61,49000,3800,24000,11800,9300,3100
+depicted_high,el_paso,shared_heat_recovery,30,72000,4820,14100,3700,810000,.07,2033,430,.91,6.4,1.52,.28,1,1,8300,4.1,.25,55000,3600,11900,10500,8700,3200
+depicted_high,houston,remote_shared_sink,42,101000,6520,18100,4200,1180000,.07,2033,405,.84,5.8,1.25,.46,1,1,7100,2.82,.43,58000,3900,18800,11600,9400,3800
+high_staffed,el_paso,shared_heat_recovery,30,79000,6050,14100,3700,925000,.07,2045,430,.91,6.4,1.52,.28,1,1,8300,4.1,.25,55000,3600,11900,10500,8700,3200
+high_staffed,houston,remote_shared_sink,42,112000,8060,18100,4200,1330000,.07,2045,405,.84,5.8,1.25,.46,1,1,7100,2.82,.43,58000,3900,18800,11600,9400,3800
+high_sink_shortfall,el_paso,shared_heat_recovery,30,80000,5100,14100,3400,940000,.07,2035,430,.83,5.4,1.23,.38,1,1,7000,3.45,.37,55000,3600,11900,10500,8700,3200
+high_sink_shortfall,houston,portable_air_rejection,35,126000,9300,18100,3200,1350000,.07,2035,405,.68,4.4,1.01,.49,1,0,4900,2.11,.81,58000,3900,18800,11600,9400,3800
