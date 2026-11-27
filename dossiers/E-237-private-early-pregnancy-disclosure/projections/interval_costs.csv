@@ -1,0 +1,5 @@
+path,modeled_price,parts_and_assay,fulfillment,clinical_review,privacy_and_evidence,variable_cost,pre_overhead_margin
+local_one_episode,16,5,1.5,0,0.5,7.0,9.0
+connected_kit_and_delivery,32,7,3.5,3,1.5,15.0,17.0
+prompt_plus_test,49,9,4,6,3,22,27
+investigational_monitor,148,51,9,31,7,98,50

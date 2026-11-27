@@ -1,0 +1,4 @@
+case,original_possible_us,test_channel_access,protected_choice,ready_and_same_day,high_goals,episodes_per_operator,week_positive,early_success,negative_error,unknown_final,dating_error,prompt_hits,prompt_false,prompt_missing,wearable_valid_days,wearable_false,wearable_unknown
+base,14000000,.24,.27,.72,0,380,80,74,6,14,8,106,10,7,1800,9,11
+central,19000000,.48,.49,.82,0,615,90,88,4,19,5,122,5,2,2040,4,5
+high,24000000,.85,.75,.85,12000000,746,104,103,2,5,2,142,2,1,2200,2,2

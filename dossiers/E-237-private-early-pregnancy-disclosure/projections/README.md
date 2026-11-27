@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` in this dossier. [Cases](../cases.csv) and [offers](../offers.csv) are assumptions. [Qualification](qualification.csv) scores same-day delivery, independent dating, privacy, prompt, wearable coverage and missing reference through synthetic records. [Adoption](adoption.csv), [passive predictive values](passive_predictive_values.csv), [interval cost](interval_costs.csv), [market](market.csv), [ten-year cash](commercial_cash.csv), [2036](commercial_2036.csv) and [ten-year summary](commercial_year_10.csv) preserve distinct fields and channel economics. [Approved forecasts](approved_forecast.csv) reproduce the report's core and adjacent probabilities independently.

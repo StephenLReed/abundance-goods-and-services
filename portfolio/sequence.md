@@ -434,3 +434,5 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-235 household acute stabilization](../dossiers/E-235-household-acute-stabilization/README.md) first qualifies a confined urgent treatment and accountable handoff. [E-236 prolonged immersive sessions](../dossiers/E-236-prolonged-immersive-session/README.md) follows to assess the independent use session and care interruptions shown in the same story.
 
 [E-236 prolonged immersive sessions](../dossiers/E-236-prolonged-immersive-session/README.md) separates persistent state, independently verified use and voluntary renewal. [E-237 private early pregnancy disclosure](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) follows with protected results, distinct consent and separately verified early testing.
+
+[E-237 private early disclosure](../dossiers/E-237-private-early-pregnancy-disclosure/README.md) separates assay output, privacy and any wearable signal. [E-228 corrective eyewear](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) builds on the separate functional eye evidence in E-256 to assess treatment, usual visual ability and national adoption.
