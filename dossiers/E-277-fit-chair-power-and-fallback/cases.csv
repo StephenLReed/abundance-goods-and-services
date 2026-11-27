@@ -1,0 +1,4 @@
+case,occupied_us,eligible_chair_households,service_access,chooser_given_access,verified_active,high_target,dock_share,floor_share,dock_a_cycles,dock_b_cycles,floor_a_cycles,floor_b_cycles,safe_floor,high_heat,high_cool,weighted_national_lower
+base,145000000,20000000,.23,.27,.55,0,.82,.18,35,36,34,33,1,11.2,9.8,.002
+central,145000000,37000000,.46,.33,.65,0,.76,.24,37,36,36,34,1,12.3,10.9,.009
+high,145000000,83000000,.56,.78,.86,27000000,.68,.32,39,38,38,37,1,14.1,11.7,.092

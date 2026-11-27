@@ -1,0 +1,4 @@
+offer,opening,us_tam,foreign_tam,net_price,foreign_price_discount,component_cost,assembly,field_support,defect_and_return,initial_capex,fixed_opex,replacement_capex,market_share,foreign_share,first_export,cost_delay,cost_scale_high
+recharge_dock_active_chair,2028,6800000,23000000,1140,.77,431,142,58,51,9800000,3600000,28,.18,.42,2032,.11,.93
+secured_floor_contact_chair,2028,4500000,14900000,1430,.79,549,165,95,65,14100000,4900000,36,.23,.36,2033,.17,.93
+manual_power_and_passive_chair,2028,9500000,31000000,785,.80,301,108,42,36,5900000,2900000,18,.16,.38,2031,.09,.91

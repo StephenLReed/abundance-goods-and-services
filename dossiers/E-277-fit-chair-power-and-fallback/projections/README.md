@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py` here. [Cases](../cases.csv) and [offers](../offers.csv) are assumptions. [Qualification](qualification.csv) uses synthetic original chair and home cycles. [Adoption](adoption.csv) counts original routes and replacements. [Energy](energy_and_aging.csv) varies aging and charge losses. [TAM](market.csv), [annual operating cash](annual_cash.csv), [2036](commercial_2036.csv) and [ten-year results](commercial_year_10.csv) report independent real-2026-dollar scenarios. [Approved forecasts](approved_forecast.csv) give the separate source probabilities.

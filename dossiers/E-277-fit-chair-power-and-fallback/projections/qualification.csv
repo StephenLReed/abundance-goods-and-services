@@ -1,0 +1,4 @@
+case,floor,dock,floor_or_dock,manual,representative_1pct,ordered_manual
+base,False,False,False,True,False,True
+central,False,True,True,True,False,False
+high,True,True,True,True,True,False

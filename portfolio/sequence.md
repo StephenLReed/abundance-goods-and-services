@@ -446,3 +446,5 @@ The rail and local-delivery designs proceeded through [E-141 overhead rail manip
 [E-289 accelerated repair](../dossiers/E-289-accelerated-bone-and-tendon-repair/README.md) provides separate clinical, functional, causal and National uptake records for injuries. [E-288 major causes of death](../dossiers/E-288-major-causes-of-death/README.md) closes the clinical population comparison at the broader mortality scale.
 
 [E-288 major mortality causes](../dossiers/E-288-major-causes-of-death/README.md) separates service uptake from population-level reductions and funding. [E-277 Fit Chair local power and fallback](../dossiers/E-277-fit-chair-power-and-fallback/README.md) follows the prior furniture interfaces to establish available support and power continuity before health-focused extensions.
+
+[E-277 Fit Chair power and fallback](../dossiers/E-277-fit-chair-power-and-fallback/README.md) verifies two independently powered modes, local continuity and useful powerless furniture. [E-276 Fit Chair pressure care](../dossiers/E-276-fit-chair-pressure-care/README.md) follows with independent load, sensing, adverse motion and clinical pressure-injury outcomes.
