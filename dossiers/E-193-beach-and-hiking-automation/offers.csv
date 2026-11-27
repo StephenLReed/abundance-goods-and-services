@@ -1,0 +1,3 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+outdoor_site_support_and_reliability_assurance,2028,940,1700,94000,.79,38900,12600,3300000,4900,4050000,.43,4,.07,3|5|8|11|16|22|29|38|48|60,5|9|15|22|31|41|54|68|84|105,8|13|22|33|48|63|82|103|127|155
+managed_last_path_load_and_setup,2028,1650,2900,123000,.79,62500,17100,5350000,8900,6300000,.39,4,.20,4|7|11|16|23|32|43|57|74|93,7|12|19|28|40|56|75|97|126|159,10|18|29|43|63|88|111|145|183|229

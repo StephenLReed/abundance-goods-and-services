@@ -1,0 +1,6 @@
+case,opening,prep,beach_sites_target,trail_sites_target,independent_beach_ops,independent_trail_ops,beach_service_opportunities_per_site,trail_eligible_requests_per_site,beach_site_fee,trail_site_fee,beach_success_cash,trail_success_cash,beach_per_attempt_cash,trail_per_attempt_cash,site_maintenance_cash,beach_site_capital,trail_site_capital,annual_overhead_at_scale,qualified_robotics_year,beach_task_probability,trail_task_probability,annual_common_disruption,staged_business_exact_scope
+base_staffed_modular,2029,3100000,14,10,3,3,3600,990,63000,44000,13.50,52.00,15.00,51.60,37000,107000,86000,2400000,2045,.92,.91,.035,0
+central_qualified_subsystems,2029,7600000,36,28,6,5,4900,1650,79000,62000,16.00,63.00,13.90,46.60,48500,187000,146000,4450000,2035,.967,.959,.038,1
+depicted_high_integrated_sites,2029,14600000,85,64,9,8,6400,2350,96000,85000,18.00,78.00,12.90,39.00,56200,241000,206000,7480000,2033,.986,.985,.025,1
+high_staffed_physical_delivery,2029,16200000,85,64,9,8,6400,2350,96000,85000,18.00,78.00,16.80,47.50,68800,274000,232000,8320000,2045,.986,.985,.025,1
+high_shared_weather_and_permission,2029,14700000,85,64,9,8,5250,1690,96000,85000,18.00,78.00,14.80,44.70,59000,250000,212000,7700000,2035,.981,.977,.096,1
