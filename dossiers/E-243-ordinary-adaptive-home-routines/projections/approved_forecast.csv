@@ -1,0 +1,4 @@
+source_case,preset,repeated_deviations,ordinary,learned,mood_setting,representative_reach,ordered_invoked
+source_central,0.962,0.7004,0.5094,0.2919,0.16,0.212,0.4126
+source_range_low,0.891,0.4744,0.2619,0.0951,0.0425,0.0662,0.2282
+source_range_high,0.9917,0.8694,0.7522,0.5822,0.3872,0.511,0.5351

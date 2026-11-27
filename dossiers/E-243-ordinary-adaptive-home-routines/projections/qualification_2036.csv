@@ -1,0 +1,4 @@
+case,enrolled,passed_home_a,passed_home_b,selected,selected_retrofit,ordinary,learned,mood_holdout,fixed_advantage,common_advantage,fixed_joint_lower,common_joint_lower,invoked,ordered
+base,40,12,11,0,0,False,False,False,0,0,0,0,True,invoked
+central,40,16,15,30,12,True,False,False,0.0,0.05,-0.01,0.03888888888888889,True,ordinary
+high,40,19,18,30,12,True,True,True,0.23333333333333334,0.2833333333333333,0.22333333333333333,0.2722222222222222,True,ordinary

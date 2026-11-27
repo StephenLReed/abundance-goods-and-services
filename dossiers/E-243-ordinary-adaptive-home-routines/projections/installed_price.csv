@@ -1,0 +1,5 @@
+offer,hub,actuators,sensors_or_adapter,install,rework_reserve,year_one_service,full_us_price,max_extra_at_protocol_cap,eligible_on_model_price
+retrofit_kit,170,155,125,90,65,64,669,831,True
+installed_room,190,248,239,440,129,115,1361,139,True
+personal_comfort_extension,170,155,350,580,127,110,1492,8,True
+reuses_compatible_equipment,145,0,115,85,48,64,457,1043,True

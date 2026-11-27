@@ -1,0 +1,4 @@
+case,occupied_homes,compatible,paid_or_bundled,flex_use,active_goal,learned_share,mood_share,pass_a,pass_b,learned_a,learned_b,manual_a,manual_b,mood_correct_minor
+base,145000000,14500000,.13,.30,0,.24,.03,12,11,4,4,16,15,5
+central,145000000,26000000,.24,.32,0,.45,.08,16,15,10,8,17,16,7
+high,145000000,102000000,.78,.84,65000000,.81,.12,19,18,17,16,19,17,11
