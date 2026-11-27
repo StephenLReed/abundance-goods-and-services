@@ -1,0 +1,7 @@
+nominal_electrical_w,assumed_cross_conductance_w_per_k,heat_from_warm_zone_to_cool_at_6k,portion_of_20w_spare_capacity_per_zone,kwh_8_hours_daily,cost_at_18_cents_per_kwh,households_at_one_percent_of_145m,annual_installs_at_95pct_retention_10_years
+70,0.5,3.0,0.15,204.4,36.792,1450000,180680
+70,1.5,9.0,0.45,204.4,36.792,1450000,180680
+70,3,18,0.9,204.4,36.792,1450000,180680
+120,0.5,3.0,0.15,350.4,63.071999999999996,1450000,180680
+120,1.5,9.0,0.45,350.4,63.071999999999996,1450000,180680
+120,3,18,0.9,350.4,63.071999999999996,1450000,180680

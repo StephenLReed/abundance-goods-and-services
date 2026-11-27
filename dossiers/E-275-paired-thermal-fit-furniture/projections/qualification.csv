@@ -1,0 +1,4 @@
+case,bed,sofa,both,either,refrigeration,private_recall,national_1pct,modular_alternative
+base,False,False,False,False,False,False,False,True
+central,True,False,False,True,True,False,True,False
+high,True,True,True,True,True,True,True,False

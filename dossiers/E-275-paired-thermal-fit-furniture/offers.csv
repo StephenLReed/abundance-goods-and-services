@@ -1,0 +1,4 @@
+offer,us_tam,export_tam,net_price,export_price,bom,assembly,delivery,support,capex,fixed_opex,capex_per_unit,us_share,export_share,export_year,robot_late_cost
+integrated_dual_zone_bed,5200000,16600000,1980,.81,830,251,104,99,27500000,9700000,68,.19,.34,2032,.13
+integrated_dual_zone_sofa,3900000,11100000,1750,.82,720,245,118,96,23500000,7600000,52,.18,.28,2032,.19
+matched_modular_thermal_support,9400000,22800000,595,.80,220,94,38,52,11800000,3100000,29,.23,.43,2031,.07

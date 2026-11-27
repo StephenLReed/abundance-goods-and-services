@@ -1,0 +1,3 @@
+# Reproducible planning results
+
+Run `PYTHONDONTWRITEBYTECODE=1 python model.py`. [Cases](../cases.csv) and [offers](../offers.csv) set original household, physical and operating projections. [Qualification](qualification.csv) replays synthetic independent challenges and an exact class reach test. [Adoption](adoption.csv) separates original new seats and all distinct homes. [Thermal, operating and replacement sensitivities](thermal_power.csv) use explicit duty and price. [Annual operations](annual_cash.csv), [2036](commercial_2036.csv), [year ten](commercial_year_10.csv) and [TAM](market.csv) operate in 2026 dollars. [Approved probabilities](approved_forecast.csv) reproduce the report scenario outputs.

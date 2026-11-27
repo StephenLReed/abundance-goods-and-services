@@ -1,0 +1,4 @@
+case,occupied_households,bed_eligible,bed_access,bed_take_up,bed_repeat,sofa_eligible,sofa_access,sofa_take_up,sofa_repeat,dual_household_overlap_of_smaller,qualified_distinct_high_goal,bed_pass,sofa_pass,modular_pass,bed_cold,sofa_cold,bed_recall,sofa_recall,bed_national_lower,sofa_national_lower
+base,145000000,16000000,.18,.23,.62,12000000,.13,.16,.60,.20,0,17,15,19,0,0,0,0,.002,.001
+central,145000000,27000000,.34,.32,.72,21000000,.24,.21,.65,.27,0,19,17,19,1,0,0,0,.012,.003
+high,145000000,68000000,.78,.64,.86,63000000,.61,.56,.80,.38,36500000,20,19,19,1,1,1,1,.133,.059

@@ -72,3 +72,22 @@ def evaluate(homes,class_name,route,branch="main"):
     return (len(original)==20 and len({h.identifier for h in original})==20 and len(providers)==2
             and all(sum(h.operator==operator for h in original)==10 for operator in providers)
             and all(h.class_name==class_name and h.route==route and h.passes(branch) for h in original))
+
+
+@dataclass(frozen=True)
+class NaturalUse:
+    """One independently verified two-adult active session in the fixed block."""
+    started: date
+    two_actual_users_and_zones: bool
+
+
+def natural_repeat(beginning,observations):
+    verified={s.started for s in observations if s.two_actual_users_and_zones
+              and 0<=(s.started-beginning).days<90}
+    return len(verified)>=6 and len({(d-beginning).days//7 for d in verified})>=3
+
+
+def national_reach(named_integrated_class_passes,lower_weighted_share,occupied_population_and_retired_audited,
+                   natural_sessions_independently_checked):
+    return (named_integrated_class_passes and occupied_population_and_retired_audited
+            and natural_sessions_independently_checked and .01<=lower_weighted_share<=1)
