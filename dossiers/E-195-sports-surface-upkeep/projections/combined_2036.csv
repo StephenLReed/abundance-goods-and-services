@@ -1,0 +1,7 @@
+case,year,operating_year,total_contracted_sites,families_numeric_target_count,six_core_targets,seven_targets,seven_with_national_coverage_targets,seven_with_unattended_targets,seven_with_large_labor_reduction_targets,revenue,outlay,free_cash,total_cumulative_cash,direct_discounted_cash,peak_external_capital
+base,2036,8,336,3,False,False,False,False,False,17673600,29468398,-12150382,-87024356,-55203140,87024356
+central,2036,8,948,5,False,False,False,False,False,45253500,52749970,-8396886,-88618889,-56695878,88618889
+depicted_high,2036,8,3841,7,True,True,True,False,False,191217500,188418133,-1026529,-125020026,-76225066,125020026
+high_staffed_physical_support,2036,8,3841,7,True,True,True,False,False,191217500,224704649,-37313045,-239859834,-125864125,239859834
+high_weather_and_access_pressure,2036,8,3841,3,False,False,False,False,False,158710525,211531890,-55996858,-292933653,-149133785,292933653
+high_additional_verified_automation,2036,8,3841,7,True,True,True,True,False,181656625,183901136,-5879112,-140238516,-82878701,140238516

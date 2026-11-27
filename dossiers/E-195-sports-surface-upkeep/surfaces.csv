@@ -1,0 +1,8 @@
+family,opening,prep,base_sites,central_sites,high_sites,us_suitable_sites,export_suitable_sites,annual_us_fee,annual_price_export_fraction,annual_field_labor,annual_energy_and_wear,annual_validation,annual_core_at_scale,footprint_installation,original_service_units_site,base_ready_share,central_ready_share,high_ready_share,base_power_share,central_power_share,high_power_share,high_unattended_share,high_original_hours_share,high_orig_direct_cost_share
+clay,2029,2500000,22,93,255,2000,5300,28500,.82,5100,6300,2900,860000,35200,470,.914,.936,.982,.72,.81,.94,.91,.17,.195
+grass,2029,3700000,5,15,28,68,350,71000,.80,31400,13400,5200,900000,81000,320,.84,.885,.968,.52,.64,.93,.88,.29,.349
+golf,2029,5200000,48,106,790,6800,9900,112000,.81,24700,26000,9500,2150000,151000,1500,.843,.893,.964,.59,.72,.95,.87,.31,.387
+ski,2029,4200000,19,41,98,435,1300,156000,.83,57800,37700,13600,1600000,204000,380,.918,.944,.973,.83,.89,.97,.92,.21,.237
+ice,2029,3400000,64,155,230,1600,4700,68400,.85,14900,16900,6300,1690000,89600,920,.943,.963,.982,.89,.93,.98,.94,.155,.182
+trail,2029,4600000,48,188,1180,9000,15200,33500,.81,10700,6500,3400,2080000,48800,280,.88,.918,.966,.51,.68,.93,.91,.24,.285
+pool,2029,2800000,130,350,1260,7800,24900,18200,.81,3500,4700,2200,1340000,19900,640,.946,.966,.983,.85,.92,.97,.94,.145,.17
