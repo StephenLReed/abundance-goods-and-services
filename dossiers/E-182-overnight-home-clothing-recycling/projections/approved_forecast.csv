@@ -1,0 +1,4 @@
+case,core,mixed,new_textile,reach,ordered_offsite,ordered_reuse,exact_among_paired
+restricted,0.1712,0.03437,0.00344,0.01027,0.67133,0.14802,0.2032
+central,0.3312,0.13824,0.03594,0.05299,0.60861,0.05839,0.35241
+fast_transfer,0.7215,0.53526,0.3051,0.30303,0.27014,0.00827,0.72758

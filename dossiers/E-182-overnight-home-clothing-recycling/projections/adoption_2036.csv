@@ -1,0 +1,5 @@
+case,calendar_year,paid_offsite,local_offered_q4,local_candidate_qualified_q4,mixed_candidate_q4,new_textile_candidate_q4,core,mixed,textile,one_percent
+base_offsite_trace,2036,1630000,67000,790,0,0,False,False,False,False
+central_shared_residential,2036,4970000,316000,159000,22700,1280,True,False,False,False
+depicted_high_blend_and_verified_feed,2036,11500000,3410000,2240000,1060000,224000,True,True,True,True
+intake_and_end_use_stress,2036,8430000,1910000,515000,183000,53000,False,False,False,False

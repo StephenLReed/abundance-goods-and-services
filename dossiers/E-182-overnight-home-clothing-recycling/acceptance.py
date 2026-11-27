@@ -52,7 +52,7 @@ class Batch:
                 and .90*mass<=traced<=mass+1e-12)
 
     def new_textile(self):
-        return (self.passed() and .70*self.accepted_dry_textile_kg<=self.original_mass_used_in_accepted_new_textile_kg
+        return (self.passed() and .70*self.original_eligible_dry_textile_kg<=self.original_mass_used_in_accepted_new_textile_kg
                 <=self.useful_derived_dry_mass_kg)
 
 
@@ -117,7 +117,7 @@ class Home:
         return a.passed() and b.passed() and (mode=="core" or mode in self.independent_link_to_mixed_or_new_textile_scope)
 
 
-def score(homes,audits,*,independent_occupied_population=None,verified_survey_scope=False,
+def score(homes,audits,*,independent_occupied_population=None,verified_survey_scope=False,representative_qualified_homes=None,
           matched_offsite_recovery=False,matched_direct_reuse=False):
     if len({(h.key,h.provider,h.quarter) for h in homes})!=len(homes) or len({(a.provider,a.quarter) for a in audits})!=len(audits):
         raise ValueError("Use one original record per home or operator and quarter.")
@@ -135,7 +135,9 @@ def score(homes,audits,*,independent_occupied_population=None,verified_survey_sc
     counted={m:all(counts[m,q]>=1000 for q in QUARTERS) for m in modes}
     core=counted["core"]
     reach=(core and verified_survey_scope and bool(independent_occupied_population and independent_occupied_population>0)
-           and all(counts["core",q]<=independent_occupied_population<=100*counts["core",q] for q in QUARTERS))
+           and bool(representative_qualified_homes) and all(
+               independent_occupied_population<=100*representative_qualified_homes.get(q,0)
+               and representative_qualified_homes[q]<=independent_occupied_population for q in QUARTERS))
     offsite=not core and matched_offsite_recovery
     return dict(core=core,mixed=core and counted["mixed"],textile=core and counted["mixed"] and counted["textile"],
                 reach=reach,ordered_offsite=offsite,ordered_reuse=not core and not offsite and matched_direct_reuse)

@@ -1,0 +1,5 @@
+case,us_paid_offsite,us_local_offer_q2,us_local_offer_q4,qualified_local_q2,qualified_local_q4,min_provider_households,independent_providers,prompt_offer_share,prompt_dry_mass_share,worst_useful_from_accepted,reconciliation,on_time_original,evidence_containment_and_real_use,qualified_mixed_q2,qualified_mixed_q4,mixed_original_gate,textile_q2,textile_q4,independent_eligible_mass_in_new_textile,occupied_us_homes,representative_scope
+base_offsite_trace,1630000,44000,67000,420,790,180,4,.64,.46,.663,.892,.871,0,0,0,0,0,0,0,141000000,0
+central_shared_residential,4970000,231000,316000,107000,159000,12600,9,.69,.597,.736,.948,.921,1,12300,22700,0,610,1280,.47,143000000,0
+depicted_high_blend_and_verified_feed,11500000,2780000,3410000,1750000,2240000,105000,18,.82,.752,.799,.973,.964,1,791000,1060000,1,143000,224000,.738,146000000,1
+intake_and_end_use_stress,8430000,1510000,1910000,358000,515000,57000,13,.72,.53,.743,.911,.897,0,126000,183000,0,31000,53000,.52,146000000,0

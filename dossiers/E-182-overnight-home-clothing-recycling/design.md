@@ -1,0 +1,13 @@
+# Residential takeback and verified material recovery
+
+A resident chooses which garments to keep, offer for direct reuse or submit to a recovery route. A paid intake service records original physical arrival, independently verified dry clothing and textile mass, consent, allowed input, actual disposition and the clock for each accepted batch. The recovery route records output value and independently observed downstream use. Keep rejects, packaging, residues, water, added fibers and unrelated output in distinct mass accounts.
+
+| Embodiment | Build and delivery | Qualification and improvement |
+|---|---|---|
+| Direct suitable-garment reuse | Document actual intentional offer and subject to inspected suitability route an intact garment to a verifiable second user. | Measure actual receipt and retention. Do not record reuse as fiber yield. |
+| Overnight intake with centralized recovery | Use existing resident pickup, storage and regional fiber specialists with scale and human inspection. | Verify household clearance and central recovery on separate elapsed clocks. Keep independently traced recoverable mass and actual output use. |
+| Shared residential mechanical recovery | Install a separately qualified unit on occupied residential property. Choose appropriate known feed and route useful fiber or pads to verified local buyers. | Validate containment, nuisance, allowed feed, labor, on-property conversion and independently useful product. Recover refusals and faults using ordinary staffed routes. |
+| Dedicated residential appliance | Operate with verified compatibility, separable rejects, documented cleaning/support, and local control. | Same mechanical and economic evidence as shared equipment, with different utilization and capital. |
+| Mixed garments and traced new textile | Requalify woven and knit garments containing verified two-fiber blends. Partner with a receiving textile manufacturer that measures attributed original mass in accepted output. | Maintain physical yield, audit mass against eligible textile before intake and separate virgin or third-party inputs. |
+
+AI-native operations handle consent, material identity proposals, exception queue, source tracking, lab scheduling, buyer matching, reconciliation and outcome evidence. Staff and independent partners retain scope, interception, disposition and safety review. Use existing logistics and conventional processors initially. Later robots can automate approved sorting, equipment loading, verified inspection and handling when independent operating tests pass. Improve from actual volume, labor, installed availability, output quality and route compliance.
