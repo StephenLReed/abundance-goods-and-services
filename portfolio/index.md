@@ -297,7 +297,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-223](../dossiers/E-223-insurance-claims-employment/README.md) | claims adjustment employment | B | Scaffolded |
 | [E-224](../dossiers/E-224-robot-job-training-by-demonstration/README.md) | worker demonstrations for a plant robot | B | Design complete |
 | [E-225](../dossiers/E-225-home-service-venue-employment/README.md) | home-service venue employment | B | Design complete |
-| [E-226](../dossiers/E-226-digital-circles-and-social-contact/README.md) | digital circles and social contact | B | Scaffolded |
+| [E-226](../dossiers/E-226-digital-circles-and-social-contact/README.md) | digital circles and social contact | B | Design complete |
 | [E-227](../dossiers/E-227-archived-personal-assistant-reinstatement/README.md) | archived personal assistant reinstatement | B | Design complete |
 | [E-228](../dossiers/E-228-corrective-eyewear-obsolescence/README.md) | corrective eyewear obsolescence | B | Scaffolded |
 | [E-229](../dossiers/E-229-young-adult-function-after-reversal/README.md) | young-adult function after reversal | B | Scaffolded |
