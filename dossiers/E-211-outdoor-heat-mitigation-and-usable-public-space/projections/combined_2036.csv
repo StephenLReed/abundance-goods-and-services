@@ -1,0 +1,6 @@
+case,year,operating_year,site_positions,two_market_numeric_target,fixed_alternative_both_markets,wider_both_markets,additional_severe_site_day_target_only,planned_annual_water_m3,modeled_original_visitor_hours,revenue,total_outlay,free_cash,discounted_cash,separately_financed_peak_sum
+base_fixed_and_refuge,2036,8,152,False,True,False,False,0,52059,5691800,6327875,-728648,-10241399,14227286
+central_automatic_and_mist,2036,8,376,False,False,False,False,4838,150952,22652600,30466894,-8182312,-34355788,60056404
+depicted_high_integrated,2036,8,735,True,False,True,False,14373,400982,64658000,42052055,22605945,-69901257,140065406
+high_staffed_physical,2036,8,735,True,False,True,False,14373,400982,64658000,49184902,15473098,-96238019,189243533
+high_water_and_wetness_limits,2036,8,698,False,False,False,False,10814,328105,55789500,43575639,12213861,-87343119,168923637

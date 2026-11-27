@@ -277,7 +277,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-208](../dossiers/E-208-slow-growing-low-mow-turf/README.md) | slow-growing low-mow turf | C | Scaffolded |
 | [E-209](../dossiers/E-209-low-pollen-landscaping-and-seasonal-allergies/README.md) | low-pollen landscapes and seasonal allergy | B | Scaffolded |
 | [E-210](../dossiers/E-210-texas-prairie-species-restoration/README.md) | Texas prairie species restoration | B | Scaffolded |
-| [E-211](../dossiers/E-211-outdoor-heat-mitigation-and-usable-public-space/README.md) | outdoor heat and usable public space | B | Scaffolded |
+| [E-211](../dossiers/E-211-outdoor-heat-mitigation-and-usable-public-space/README.md) | outdoor heat and usable public space | B | Design complete |
 | [E-212](../dossiers/E-212-regional-mosquito-and-housefly-suppression/README.md) | regional mosquito and housefly near absence | A | Scaffolded |
 | [E-213](../dossiers/E-213-regional-tick-flea-and-termite-rarity/README.md) | regional tick, flea and termite rarity | B | Scaffolded |
 | [E-214](../dossiers/E-214-household-robot-pest-exclusion/README.md) | household robot pest exclusion | B | Scaffolded |

@@ -1,0 +1,11 @@
+# Dependencies and release requirements
+
+| Dependency | Deliverable required | Readiness evidence | Interim route |
+|---|---|---|---|
+| Venue agencies and utility authorities | Rights, originally scheduled site roster, accessible approach and funded indoor refuge at the same facilities | Signed use, utilities, permits, maintenance, heat response and access rights; disjoint unaffiliated venue roster | Public or campus spaces with existing staff and refuge access |
+| E-193 and E-195 outdoor operations and surface upkeep | Maintenance, traction, active incident response and traceable open-hour logs | Recurring audited readiness through seasonal load, at the same operational sites | Established municipal contractors and independent inspection |
+| E-282 or locally qualified passive surface | Within matched shade plus mist, deliver ≥4°C lower paving, ≥1°C lower pedestrian MRT and compliant tail UTCI | Same original paired site-day contrasts and separately recorded moisture, heat rejection and slip conditions | Swap in the independently verified passive or dry comparison arm, or offer fixed shade and refuge |
+| Local meteorology and metrology | Independent original weather exposure, paired instrument positions and traceable uncertainty | Reference sensors, retained QA and externally reproducible UTCI, MRT and occupancy calculations | University or accredited weather instrumentation contractor |
+| Water and drainage operator | Site water plan, compatible supply and separately metered consumption and losses | Approved operating envelope, validated maintenance and independent wetness, drift and drainage logs | Disable mist while preserving safe shade, refuge and the ledger |
+| Field robotics and AI systems | Repeatable maintenance, small parts replenishment, diagnostics and scheduling with permissioned logs | Compare uptime, cost, workmanship and incidents against crew-operated controls | Conventional field and site safety staff, AI-native back office and external attestation |
+| Independent public weather records | Adequate operations and research coverage for the dashboard's separate regional absence result | Reviewed NOAA reporting, peer-reviewed and corroborating records, sufficient coverage to resolve the defined thesis | Record unresolved if coverage is insufficient. Local heat service can proceed independently. |
