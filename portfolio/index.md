@@ -313,7 +313,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-239](../dossiers/E-239-on-location-human-reporting/README.md) | on-location human reporting | C | Scaffolded |
 | [E-240](../dossiers/E-240-ridge-soaring-recreation/README.md) | ridge-soaring recreation | C | Scaffolded |
 | [E-241](../dossiers/E-241-autonomous-regional-day-trip/README.md) | autonomous regional day trip | C | Scaffolded |
-| [E-242](../dossiers/E-242-tiered-shower-settings/README.md) | tiered shower settings | C | Scaffolded |
+| [E-242](../dossiers/E-242-tiered-shower-settings/README.md) | tiered shower settings | C | In progress |
 | [E-243](../dossiers/E-243-ordinary-adaptive-home-routines/README.md) | ordinary adaptive home routines | C | Scaffolded |
 | [E-244](../dossiers/E-244-private-guest-entertainment/README.md) | private guest entertainment | B | Scaffolded |
 
