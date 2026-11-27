@@ -1,0 +1,4 @@
+case,active,math,literacy,science,ear_or_music,all_four,physical_music,reach_1pct,ordered_hybrid,ordered_manual,dependence_low,dependence_high
+restricted,0.58,0.26643,0.21131,0.19752,0.13321,0.01056,0.00264,0.00222,0.67282,0.23113,0,0.13321
+central,0.84,0.62819,0.57456,0.53626,0.41368,0.15788,0.07263,0.07263,0.7158,0.10358,0,0.41368
+fast_transfer,0.97,0.90513,0.86741,0.85798,0.78256,0.60764,0.44966,0.44358,0.36489,0.02472,0.5593,0.78256

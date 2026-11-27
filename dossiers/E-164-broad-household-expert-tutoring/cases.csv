@@ -1,0 +1,5 @@
+case,paid_us_eligible_learners_q4,q2_factor,minimum_repeat_fraction,minimum_provider_households,minimum_each_domain,minimum_each_grade_band,session_pass_rate,math_lower,writing_lower,science_lower,ear_or_music_lower,human_benchmark_point_low,human_benchmark_lower,uncertainty_and_attrition_cleared,music_technique_valid,us_learners_grades_4_to_12
+base_existing_helpers,370000,.91,.28,4000,525,34,.908,-.075,-.135,-.141,-.232,.156,.024,1,0,40100000
+central_hybrid_quality,1790000,.89,.53,21000,4000,450,.949,-.031,-.067,-.083,-.139,.174,.026,1,0,40100000
+depicted_high_home_tutors,5700000,.92,.72,95000,32000,3200,.973,.01,-.025,-.042,-.072,.182,.045,1,1,40100000
+high_at_home_followup_deteriorates,4300000,.91,.65,76000,19000,2400,.962,-.018,-.04,-.053,-.079,.171,.031,0,0,40100000

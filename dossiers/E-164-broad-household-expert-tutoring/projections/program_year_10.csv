@@ -1,0 +1,5 @@
+case,year,operating_year,original_new_assigned_trial_learner_positions,funded_domains,enrolment_and_support_cost,human_benchmark_and_instruction,independent_assessments_cost,secure_infrastructure,annual_outlay,total_funding,working_cash,net,cumulative_cash,npv,peak_funding
+base_existing_helpers,2037,10,16960,2,1662080,2238720,2374400,2926950,9202150,9100000,598140,-130240,-6957490,-6216940,7311471
+central_hybrid_quality,2037,10,49820,4,4725925,9117060,8319940,5340400,27503325,28000000,1787716,406006,-5831123,-8241125,11055911
+depicted_high_home_tutors,2037,10,73352,4,7640344,15770680,13863528,7805200,45079752,45800000,2930184,569768,-9618336,-13836429,18486412
+high_at_home_followup_deteriorates,2037,10,60420,4,8700480,13594500,15407100,8832200,46534280,34200000,3024728,-12488088,-95857888,-56992204,95857888

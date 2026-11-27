@@ -1,0 +1,5 @@
+case,paid_learner_units_q4,qualified_repeat_q2,qualified_repeat_q4,paid_scope_numeric,math_lower,writing_lower,science_lower,ear_or_music_lower,four_delayed_numeric,music_technique_numeric,repeat_reach_numeric,preliminary_q2_percent
+base_existing_helpers,370000,94276,103600,True,True,False,False,False,False,False,False,0.2351
+central_hybrid_quality,1790000,844343,948700,True,True,True,True,False,False,False,False,2.10559
+depicted_high_home_tutors,5700000,3775680,4104000,True,True,True,True,True,True,True,True,9.41566
+high_at_home_followup_deteriorates,4300000,2543450,2795000,True,False,False,False,False,False,False,False,6.34277

@@ -1,0 +1,5 @@
+case,original_assigned_trial_learners_total,original_material_domains,study_member_fixed_cost,training_and_human_tutor_per_original,independent_assessment_per_original,annual_infrastructure,original_upfront_capital,annual_public_funding,annual_foundation_and_provider,robotics_qualified_year
+base_existing_helpers,16000,2,98,132,140,2850000,3400000,3800000,5300000,2045
+central_hybrid_quality,47000,4,102,183,167,5200000,7450000,13600000,14400000,2035
+depicted_high_home_tutors,69200,4,112,215,189,7600000,13200000,19500000,26300000,2034
+high_at_home_followup_deteriorates,57000,4,144,225,255,8600000,16200000,13800000,20400000,2045
