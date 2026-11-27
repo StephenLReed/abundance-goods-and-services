@@ -1,0 +1,4 @@
+case,delivery,display,inspection,joint,collective_carry,camera_light,ordered_incumbent,joint_among_pair
+constrained,0.40824,0.88449,0.13916,0.07512,0.02449,0.09729,0.7769,0.08816
+central,0.75181,0.97007,0.32963,0.27261,0.10525,0.27162,0.6692,0.28945
+fast_transfer,0.92169,0.99383,0.62565,0.58693,0.28572,0.51679,0.39655,0.59679

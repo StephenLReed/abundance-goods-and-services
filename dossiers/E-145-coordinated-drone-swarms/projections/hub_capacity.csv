@@ -1,0 +1,7 @@
+aircraft,hours,turnaround_minutes,staffed,conditional_aircraft_availability,accepted_fraction,supply_ceiling_accepted_per_day,supply_ceiling_accepted_300_days
+6,8,18,True,0.72,0.88,101.4,30413
+6,8,18,False,0.8,0.9,115.2,34560
+6,8,30,True,0.72,0.88,60.8,18248
+6,8,30,False,0.8,0.9,69.1,20736
+6,8,50,True,0.72,0.88,36.5,10949
+6,8,50,False,0.8,0.9,41.5,12442

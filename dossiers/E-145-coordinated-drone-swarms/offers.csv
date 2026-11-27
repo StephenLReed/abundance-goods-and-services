@@ -1,0 +1,5 @@
+offer,opening,us_buyers,export_buyers,annual_us_fee,export_price_fraction,annual_account_cost,acquisition_and_onboarding_cost,first_year_fixed_opex,ongoing_capex_per_active_account,initial_investment,export_new_fraction_of_us,export_open_year,robot_dependent_new_account_fraction,base,central,high
+retailer_delivery_hub,2028,6400,15500,89000,.78,53600,14500,1625000,5200,2860000,.49,4,.27,3|5|10|15|23|34|48|66|89|119,6|12|21|31|44|61|84|111|148|193,9|20|34|52|77|110|151|204|268|346
+commissioned_event_program,2028,3300,8800,65000,.81,39100,5500,871000,1700,1560000,.43,4,.15,4|8|13|20|30|40|54|68|87|108,8|16|26|39|56|76|100|126|157|192,14|26|43|65|95|130|170|221|286|363
+inspected_asset_program,2029,3400,9200,186000,.82,108000,22000,1313000,6600,2275000,.37,4,.24,1|2|4|6|8|11|15|19|26|32,2|4|7|11|15|21|28|37|48|65,4|8|13|19|28|39|54|72|96|129
+ground_and_fixed_inspection,2028,6000,16800,124000,.80,70300,14800,1248000,3200,1885000,.40,4,.13,6|12|22|34|49|68|92|120|153|195,14|26|42|63|89|121|159|206|262|324,23|42|70|105|150|205|268|346|441|552

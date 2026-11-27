@@ -1,0 +1,4 @@
+case,delivery,display,inspection,joint,verified_collective_carry,verified_camera_light,minimum_delivery_original,worst_delivery_accepted,minimum_display_original,worst_display_accepted,minimum_inspection_original,worst_inspection_accepted
+base,False,True,False,False,False,False,250,216,120,109,40,30
+central,True,True,False,False,False,False,250,229,120,111,40,33
+high,True,True,True,True,True,True,250,238,120,116,40,36

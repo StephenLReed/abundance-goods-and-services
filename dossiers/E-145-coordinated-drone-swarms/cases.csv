@@ -1,0 +1,4 @@
+case,delivery_sites,annual_handoffs_per_site,display_programs,inspection_programs,delivery_first,delivery_second,participants,show_first,show_second,inspection_first,inspection_second,oversize,camera
+base,260,7500,520,55,223,216,100,113,109,33,30,0,0
+central,780,14000,1450,190,236,229,240,116,111,35,33,0,0
+high,2400,19000,3200,590,241,238,360,118,116,37,36,9,1

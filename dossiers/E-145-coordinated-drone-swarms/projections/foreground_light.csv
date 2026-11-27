@@ -1,0 +1,7 @@
+sources,distance_m,example_lamp_candela,ideal_lux,lux_if_35pct_overall_transfer
+1,10,1000,10.0,3.5
+4,10,1000,40.0,14.0
+1,20,1000,2.5,0.88
+4,20,1000,10.0,3.5
+1,35,1000,0.82,0.29
+4,35,1000,3.27,1.14
