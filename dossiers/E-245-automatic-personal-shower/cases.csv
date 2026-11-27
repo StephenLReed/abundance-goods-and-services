@@ -1,0 +1,4 @@
+case,local_homes,auto_homes,context_homes,offline_homes,pass_auto_a,pass_auto_b,pass_local,context,offline
+base,4100000,105000,9000,35000,9,7,11,0,0
+central,10800000,560000,95000,250000,12,9,13,0,0
+high,26400000,15200000,9900000,11900000,14,13,14,1,1

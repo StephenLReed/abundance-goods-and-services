@@ -321,7 +321,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 
 | Dossier | Register description | Source tier | Status |
 |---|---|---|---|
-| [E-245](../dossiers/E-245-automatic-personal-shower/README.md) | automatic personal shower | B | Scaffolded |
+| [E-245](../dossiers/E-245-automatic-personal-shower/README.md) | automatic personal shower | B | Design complete |
 | [E-246](../dossiers/E-246-shower-enclosure-steam-and-sauna/README.md) | shower enclosure steam and sauna | C | Scaffolded |
 | [E-247](../dossiers/E-247-cold-weather-and-power-loss-fallback/README.md) | cold-weather and power-loss fallback | B | Scaffolded |
 | [E-248](../dossiers/E-248-universal-in-kind-food/README.md) | universal in-kind food | A | Scaffolded |

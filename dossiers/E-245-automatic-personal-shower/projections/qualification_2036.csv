@@ -1,0 +1,4 @@
+case,qualifying_homes_in_passing_pair,automatic_pair,automatic_homes_a,automatic_homes_b,context_and_departure,runs_under_network_loss,deliberate_pair,ordered
+base,0,False,9,7,False,False,True,deliberate
+central,0,False,12,9,False,False,True,deliberate
+high,27,True,14,13,True,True,True,automatic

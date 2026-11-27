@@ -1,0 +1,4 @@
+correct_start,correct_profile,temperature,stop,episode_rate,one_home_count_gate,at_least_20_total_at_30,two_distinct_groups_with_10_of_15
+0.98,0.97,0.98,0.98,0.912956,0.749817,0.893828,0.72459
+0.96,0.95,0.96,0.97,0.849254,0.401284,0.002985,0.001199
+0.993,0.992,0.989,0.993,0.967401,0.97392,1.0,0.999997
