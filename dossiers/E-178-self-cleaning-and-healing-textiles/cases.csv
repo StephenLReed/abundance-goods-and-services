@@ -1,0 +1,6 @@
+case,soil_q2,soil_q4,repair_q2,repair_q4,integrated_q2,integrated_q4,ambient_q2,ambient_q4,min_provider_users,independent_providers,soil_min_assigned,soil_max_residual,soil_grade_delta,soil_min_aged_lot,repair_min_assigned,repair_min_retained_peak,repair_min_aged_lot,ambient_min_retained_peak,ambient_no_action_evidence,independent_same_model_evidence,eligible_adults,independently_representative
+base_wash_and_repair,410000,525000,73000,92000,0,0,0,0,6700,4,.876,.61,1,.819,.822,.62,.790,.47,0,0,262000000,0
+central_narrow_soil_and_spot_service,1450000,1820000,272000,388000,570,810,0,0,22800,8,.922,.43,1,.909,.903,.81,.884,.61,0,0,264000000,0
+depicted_high_dual_fabric_workwear,3810000,4900000,2840000,3440000,402000,630000,750,1320,243000,16,.952,.36,2,.933,.939,.88,.913,.76,0,1,270000000,1
+ambient_no_intervention_stretch,4590000,5860000,3500000,4710000,930000,1280000,81000,135000,369000,19,.966,.32,2,.952,.952,.91,.934,.86,1,1,270000000,1
+high_visual_and_laundering_stress,3450000,4600000,2100000,2880000,170000,220000,26000,39000,174000,13,.931,.61,2,.887,.943,.82,.866,.75,0,1,270000000,0

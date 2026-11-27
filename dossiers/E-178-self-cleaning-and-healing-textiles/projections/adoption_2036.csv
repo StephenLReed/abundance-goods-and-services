@@ -1,0 +1,6 @@
+case,calendar_year,soil_candidate_q4,repair_candidate_q4,integrated_candidate_q4,ambient_candidate_q4,soil,repair,joint,exact_integrated,ambient,one_percent_active
+base_wash_and_repair,2036,525000,92000,0,0,False,False,False,False,False,False
+central_narrow_soil_and_spot_service,2036,1820000,388000,810,0,True,False,False,False,False,False
+depicted_high_dual_fabric_workwear,2036,4900000,3440000,630000,1320,True,True,True,True,False,True
+ambient_no_intervention_stretch,2036,5860000,4710000,1280000,135000,True,True,True,True,True,True
+high_visual_and_laundering_stress,2036,4600000,2880000,220000,39000,False,False,False,False,False,False

@@ -1,0 +1,4 @@
+case,soil,repair,joint,joint_lower,joint_upper,same_model,ambient,reach,ordered_treated,ordered_ordinary,joint_among_paired
+restricted,0.2234,0.0775,0.02553,0.0,0.0775,0.00383,0.00775,0.00153,0.84778,0.10261,0.02924
+central,0.495,0.241,0.1362,0.0,0.241,0.04495,0.06025,0.02996,0.7947,0.05874,0.14631
+fast_transfer,0.787,0.548,0.44078,0.36,0.548,0.25124,0.26852,0.23361,0.53685,0.02058,0.45087
