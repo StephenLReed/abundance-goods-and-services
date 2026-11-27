@@ -1,0 +1,9 @@
+# Evidence and working assumptions
+
+| Evidence | Transfer |
+|---|---|
+| NASA's STARC-ABL concept evaluated aircraft noise and efficiency for a proposed turboelectric design. | Comparative concept noise and cumulative certification margin do not establish representative loaded LAmax and SEL in each community phase. [NASA memorandum](https://ntrs.nasa.gov/citations/20210016661) |
+| EASA's Velis type certification covers a two-seat electric trainer. FAA consults Part 36 within applicable noise certification. | Retain approval paths, operational scope, loaded route range and three-point cabin observations separately. [EASA](https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-certifies-electric-aircraft-first-type-certification-fully-electric-plane-world-wide), [FAA AC 36-4D](https://www.faa.gov/documentlibrary/media/advisory_circular/ac_36-4d.pdf) |
+| NASA projects multiple chemistry-driven battery performance cases. | Use the E-111 pack envelope against required energy, additional acoustic mass and actual accessible reserve powers. Broader research values do not resolve approved charged performance. [NASA pack projections](https://ntrs.nasa.gov/citations/20220005588), [E-111](/home/reed/git/abundance-goods-and-services/dossiers/E-111-electric-ducted-fan-business-aircraft/README.md) |
+
+Initial acceptance covers surviving loaded IFR legs, cabin readings and separate airport acoustic outcomes. Next integrate the 500, 1,000 and 1,500 nmi cases with energy, noise treatment, financing, quieter conventional comparators and same-airframe cockpit-free proof. Preserve 1.81% central combined qualification at 500 nmi and 0.114% cockpit-free conjunction. [Approved dossier](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-280-electric-business-aircraft-noise-range.md)
