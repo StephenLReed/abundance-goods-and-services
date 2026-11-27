@@ -1,0 +1,4 @@
+case,fit,clothing_make,shoe_make,clothing_repair,shoe_repair,clothing_bundle,footwear_bundle,catalog,catalog_overnight,all_five,common_two,all_five_and_overnight,ordered_workshop,ordered_kit,exact_in_pair,dependence_lower,dependence_upper
+constrained,0.6662,0.3562,0.1384,0.4774,0.1335,0.15595,0.02035,0.03056,0.00672,0.00658,0.00119,0.00066,0.76493,0.12338,0.00853,0.0,0.1335
+central,0.8688,0.674,0.4164,0.7348,0.3676,0.48587,0.16722,0.21304,0.098,0.10926,0.03715,0.02622,0.81948,0.04489,0.11764,0.0,0.3676
+fast_transfer,0.963,0.884,0.721,0.924,0.69,0.80552,0.50801,0.58295,0.41389,0.44578,0.27193,0.22735,0.54314,0.00842,0.45078,0.333,0.69

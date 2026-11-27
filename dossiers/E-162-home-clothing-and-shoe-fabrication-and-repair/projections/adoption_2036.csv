@@ -1,0 +1,6 @@
+case,calendar_year,home_intake,specialist_clients,clothing_making_candidate,shoe_making_candidate,clothing_repair_candidate,shoe_repair_candidate,fit,clothing_make,shoe_make,clothing_repair,shoe_repair,catalog,catalog_overnight,all_five,common_two,all_five_and_overnight
+base_home_intake_workshop,2036,790000,1160000,42000,4800,79000,8800,True,False,False,True,False,False,False,False,False,False
+central_home_clothing_focus,2036,2070000,3440000,218000,38000,431000,62000,True,True,False,True,False,False,False,False,False,False
+depicted_high_same_home,2036,6720000,11900000,1390000,263000,2240000,418000,True,True,True,True,True,True,True,True,True,False
+overnight_footwear_stretch,2036,7580000,13100000,1790000,482000,2760000,694000,True,True,True,True,True,True,True,True,True,True
+legacy_material_and_returns_stress,2036,4370000,8300000,855000,162000,1590000,300000,True,True,False,True,False,False,False,False,False,False

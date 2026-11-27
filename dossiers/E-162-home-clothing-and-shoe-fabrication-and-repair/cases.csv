@@ -1,0 +1,6 @@
+case,us_intake_candidates,us_local_specialist_clients,us_home_clothing_make,us_home_shoe_make,us_home_clothing_repair,us_home_shoe_repair,fit_homes,clothing_make_homes,shoe_make_homes,clothing_repair_homes,shoe_repair_homes,min_fit,first_clothing_make,first_shoe_make,first_clothing_repair,first_shoe_repair,all_five_homes,overnight_clothing_homes,overnight_shoe_homes,first_overnight_clothing,first_overnight_shoe
+base_home_intake_workshop,790000,1160000,42000,4800,79000,8800,27,3,0,4,1,.901,.823,.71,.861,.741,0,1,0,.803,.639
+central_home_clothing_focus,2070000,3440000,218000,38000,431000,62000,80,12,4,33,7,.936,.889,.814,.906,.818,0,4,1,.857,.721
+depicted_high_same_home,6720000,11900000,1390000,263000,2240000,418000,215,57,28,89,37,.972,.957,.912,.945,.904,12,36,4,.917,.809
+overnight_footwear_stretch,7580000,13100000,1790000,482000,2760000,694000,276,83,52,112,54,.978,.965,.943,.952,.933,24,47,14,.944,.889
+legacy_material_and_returns_stress,4370000,8300000,855000,162000,1590000,300000,122,32,16,54,20,.931,.851,.792,.851,.789,4,20,3,.811,.719
