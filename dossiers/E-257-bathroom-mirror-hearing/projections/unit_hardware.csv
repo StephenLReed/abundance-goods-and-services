@@ -1,0 +1,4 @@
+device,net_price,bill_of_materials,factory_calibration,field_warranty,fulfillment,unit_cash_cost
+paired_transducer_and_coupler,129,39,13,9,14,75
+portable_calibrated_kit,179,57,20,12,21,110
+room_speech_firmware_and_service,58,0,0,5,16,21

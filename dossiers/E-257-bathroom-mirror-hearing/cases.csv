@@ -1,0 +1,4 @@
+case,homes,equipped_or_suitable,attach_conversion,active_90d,high_target,noise_pass,fit_given_noise,session_given_both,sensitivity,specificity,booking_take_up,clinical_hits_a,clinical_hits_b,specific_misses_a,specific_misses_b,timely_a,timely_b,paired_route_a,paired_route_b,room_hits,room_true_clear
+base,145000000,13000000,.022,.49,0,.89,.94,.975,.88,.83,.47,100,97,18,18,16,17,25,24,95,119
+central,145000000,24000000,.073,.57,0,.93,.95,.984,.93,.90,.53,111,112,11,13,18,17,28,26,102,122
+high,145000000,46000000,.56,.76,18000000,.985,.982,.992,.965,.95,.61,116,118,5,6,20,19,29,29,114,130

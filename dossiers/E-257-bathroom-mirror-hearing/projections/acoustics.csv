@@ -1,0 +1,6 @@
+distance_m,free_field_level_vs_point_5_m_db,purely_geometric_difference_between_1_and_1_15_m,simulated_signal_to_noise_unisolated,simulated_signal_to_noise_at_15_db_noise_only_attenuation
+0.5,0.0,1.213956807072233,2,17
+0.75,-3.521825181113625,1.213956807072233,2,17
+1,-6.020599913279624,1.213956807072233,2,17
+1.25,-7.958800173440752,1.213956807072233,2,17
+1.5,-9.54242509439325,1.213956807072233,2,17

@@ -1,0 +1,4 @@
+case,paired,no_worn,room,portable,supervised,matched_same_home_both,same_fixture_both,separate_program_both,broader_audiology,ordered
+base,False,False,False,True,True,0,False,False,False,portable
+central,False,False,False,True,True,0,False,False,False,portable
+high,True,False,True,True,True,5,True,True,False,paired

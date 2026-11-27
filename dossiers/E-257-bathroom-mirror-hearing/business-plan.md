@@ -1,0 +1,23 @@
+# Business plan
+
+| Conditional paired-mirror case in 2036 | Suitable or equipped households | Attached or bundled access | Original requests by household in 90 days |
+|---|---:|---:|---:|
+| Base | 13M | 286k | 140k |
+| Central | 24M | 1.75M | 999k |
+| Depicted high | 46M | 25.76M | 19.58M |
+
+Suitable household estimates are planning assumptions. Adult hearing needs are widely observed and consumers can already obtain portable tests. The mirror must compete with use in a quiet room, reusable equipment and established clinical access. The paired product is therefore initially an attach to a suitable fixture or service plan, with 2.2% and 7.3% conversion for the base and central and 49% and 57% 90-day initial engagement among those installations. The modeled central proof qualifies a portable route. Its paired validation and operational results still miss the original first-result requirements. Availability at a particular date depends on evidence and authorization as well as consumer demand. [Approved report](/home/reed/docs/designs/technical-reports/empire-of-abundance/dossiers/E-257-bathroom-mirror-hearing.md)
+
+High works backward from daily-life scenes in which a standard Catalog mirror provides an ordinary at-home hearing check. Set 18 million quarterly users as the design target, about 12.4% of 145 million modeled U.S. homes. Canon supplies no numeric penetration. With 56% attach and 76% use, at least 42.3M homes need suitable installations or compatible bundles. At 46M sites the high has 19.58M users. Plan for 8.63M new and replacement placements and 9.32M manufactured pairs or reserved spares in 2036, including an 8% reserve. Verify channel reorders, actual user access and bookability by geography. Combined eye-and-hearing use needs separate cohort and population measurements because the eligible populations and budgets overlap. [Daily-life catalog](/home/reed/git/empire-of-abundance/docs/series-bible/canon/world/daily-life-catalog.md)
+
+| Offer | Eligible U.S. / worldwide accounts | Annual U.S. / worldwide TAM | Global 2036 revenue base / central / high | Central ten-year NPV at 12% |
+|---|---:|---:|---:|---:|
+| Paired mirror and network at $86 annually | 24M / 81M | $2.06B / $6.08B | $17.4M / $48.9M / $547.8M | −$36.0M |
+| Portable calibrated kit service at $59 annually | 52M / 172M | $3.07B / $8.87B | $22.5M / $56.5M / $253.4M | $5.0M |
+| Independently qualified room speech at $33 annually | 31M / 105M | $1.02B / $2.98B | $5.3M / $13.0M / $67.6M | −$27.6M |
+
+Model hypothetical account-year fees and localize overseas pricing, hardware and direct service. These overlapping markets describe distinct configurations. The central cases require peak cash of $53.2M, $18.3M and $42.7M respectively. The portable route dips to −$0.4M ten-year NPV with staffed physical delivery and −$16.9M at slower sales. The room service still has −$24.6M NPV in high, so use prepaid OEM and payer commitments before pursuing it on its own. In the mirror high, $135.5M NPV is conditional on the larger distribution and recurring paid demand.
+
+A factory-calibrated paired kit at $129 net price has $75 direct cost before fixed overhead. In 2036 a manufacturer selling 4.1%, 9.2% or 18.2% of new and reserve U.S. stock has $0.55M, $7.52M or $218.8M of annual hardware revenue. After direct, fixed factory cost and tooling, cash is −$3.64M, −$0.83M or $98.1M before working capital, tax and debt. Avoid double-counting a paid service contract embedding this purchase. Contract batches and re-audit fit, revisions and forecast returns. Optional room firmware uses OEM carriers rather than its own acoustic plant.
+
+At the 14% reference prevalence illustration, central field assumptions imply 86.9% initially valid and about 80.9% of positives identified on original attempts if invalidity is nondifferential. They produce about 318,000 referral contacts and 169,000 used visits in a 90-day period. High field assumptions give about 96.0% initially valid and 92.6% initially identified, and 4.14M referral contacts, 2.52M visits and roughly 67,400 bookable slots per service day. At $130 per used visit, referral budgets are about $21.9M central and $328.1M high per 90 days. These costs need separate payer or programme commitments and actual local capacity. The assumed prevalence is based on a historical age-limited sample. Paid use may disproportionately select individuals already concerned about hearing. [NIDCD reference](https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NewHearingLossStudy_Infographic_10-22-20.pdf), [Projection replays](projections/README.md)
