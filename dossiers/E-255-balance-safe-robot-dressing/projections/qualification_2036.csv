@@ -1,0 +1,4 @@
+case,bounded_seated_or_active,active_support,same_machine_supports,whole_outfit,independently_verified_fall,adaptive_matched,staffed_matched,ordered,weakest_original_first20_accepted
+base,False,False,False,False,False,True,True,adaptive,16
+central,True,False,False,False,False,True,True,machine,18
+high,True,True,True,True,True,True,True,machine,19

@@ -1,0 +1,4 @@
+case,bounded,standing,integrated_users,outfit_users,adaptive_users,site0,site1,site2,site3,site4,active,integrated,outfit,field_detected,controlled_detected,adaptive,staffed
+base,64000,2400,300,300,730000,18,18,17,18,16,0,0,0,0,0,18,18
+central,184000,14500,1450,13000,1880000,19,19,18,19,18,0,0,0,0,0,19,19
+high,2480000,370000,121000,660000,5150000,20,19,19,19,19,1,1,1,9,84,19,19

@@ -76,6 +76,7 @@ class FallOpportunity:
     original_classification_independently_verified: bool
     detected_supported_and_arrested_before_impact: bool
     serious_secondary_injury: bool
+    linked_to_same_qualified_standing_design: bool = True
 
 
 def unique(records):
@@ -95,6 +96,7 @@ def cohorts(homes,mode="machine",level="core"):
 def fall_evidence(opportunities):
     if (len(opportunities)<100 or not unique(opportunities)
             or not all(x.original_classification_independently_verified and not x.serious_secondary_injury
+                       and x.linked_to_same_qualified_standing_design
                        and (x.spontaneous or x.authorized_safeguarded_clinical_or_surrogate) for x in opportunities)):
         return False
     strata=([x for x in opportunities if x.spontaneous],[x for x in opportunities if not x.spontaneous])
@@ -120,6 +122,7 @@ def self_test():
     assert not withdrawn.qualifies("machine","core") and withdrawn.first_outcomes()["original"]==20
     field=[FallOpportunity(str(i),i<10,i>=10,True,True,False) for i in range(100)]
     assert fall_evidence(field)
+    assert not fall_evidence([*field[:-1],replace(field[-1],linked_to_same_qualified_standing_design=False)])
     field[:2]=[replace(x,detected_supported_and_arrested_before_impact=False) for x in field[:2]]
     assert not fall_evidence(field)
 
