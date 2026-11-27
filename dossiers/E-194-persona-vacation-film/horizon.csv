@@ -1,0 +1,5 @@
+case,target_us_paid_households,distinct_forecast_2036_us_households,device_first_partner_fraction,hosted_partner_fraction,paid_repeat_rate_q2,paid_repeat_rate_q4,editor_overlap_with_partner_households,ordinary_all_context_rate,lowest_context_rate,ready_by_return_trip_rate,independent_lifecycle_capacity_per_provider_quarter
+base,620000,139000000,.48,.22,.041,.055,.15,.865,.81,.57,95
+central,1930000,139000000,.44,.27,.105,.128,.22,.934,.91,.79,200
+depicted_high,5850000,139000000,.42,.30,.45,.48,.25,.967,.948,.927,345
+high_permission_or_transfer_delays,4700000,139000000,.42,.30,.15,.189,.25,.904,.87,.71,245

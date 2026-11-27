@@ -1,0 +1,4 @@
+case,automatic_montage,story,paid_repeat_persona,lifecycle,by_return,both,reach_1pct,ordered_template,ordered_human,joint_dependency_lower,joint_dependency_upper
+restricted,0.7903,0.33875,0.11558,0.05208,0.03209,0.01536,0.03121,0.77829,0.10295,0,0.03209
+central,0.9684,0.78739,0.53882,0.40121,0.33117,0.25007,0.2748,0.43351,0.02712,0.20088,0.33117
+fast_transfer,0.99732,0.97178,0.90101,0.84002,0.81873,0.76496,0.72982,0.09701,0.00196,0.75774,0.81873

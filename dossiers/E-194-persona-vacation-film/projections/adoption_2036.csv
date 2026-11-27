@@ -1,0 +1,9 @@
+case,year,quarter,sector_unique_active_paid_households,modeled_device_partner_qualifying_repeat,modeled_hosted_partner_qualifying_repeat,deduplicated_repeat_planning_households,denominator_2036_only,duplicate_households_removed,representative_reach_lower_planning_sensitivity,lowest_context_pass_rate,ready_by_return_trip_rate,lifecycle_challenge_capacity_per_provider,repeat_numeric_target,ready_numeric_target,reach_numeric_target
+base,2036,2,570400,11225,5145,15598,139000000,772,0.0001077,0.81,0.57,95,False,False,False
+base,2036,4,620000,16368,7502,22745,139000000,1125,0.0001571,0.81,0.57,95,False,False,False
+central,2036,2,1775600,82033,50338,121297,139000000,11074,0.0008377,0.91,0.79,200,True,False,False
+central,2036,4,1930000,108698,66701,160725,139000000,14674,0.00111,0.91,0.79,200,True,False,False
+depicted_high,2036,2,5382000,1017198,726570,1562126,139000000,181642,0.0107888,0.948,0.927,345,True,True,True
+depicted_high,2036,4,5850000,1179360,842400,1811160,139000000,210600,0.0125087,0.948,0.927,345,True,True,True
+high_permission_or_transfer_delays,2036,2,4324000,272412,194580,418347,139000000,48645,0.0028893,0.87,0.71,245,False,False,False
+high_permission_or_transfer_delays,2036,4,4700000,373086,266490,572954,139000000,66622,0.0039571,0.87,0.71,245,False,False,False
