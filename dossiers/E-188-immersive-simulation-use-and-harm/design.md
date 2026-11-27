@@ -1,0 +1,13 @@
+# Paid immersive activities and independently verified impact
+
+Begin with at least two genuinely different useful activities, for example social play and spatial training or creation. Accept presence and actual successful voluntary tasks as distinct endpoints. Maintain immediate exit and ordinary non-headset options. Log original intervals, failed or stopped sessions and device scope, with no financial reward for extending time or increasing measured impairment. Independently approve comfort and meaningful accessibility, and keep clinical participation and records separate from commercial accounts.
+
+| Embodiment | Build and operate | Outcome evidence |
+|---|---|---|
+| Purposeful tracked immersion | Use a validated audiovisual platform, support non-recreational purposes and optional local controls. Enroll independently verified actual repeat users. | Calibrated tracked response, paid repeat sessions, performance under defined motion, comfort and opt-out. |
+| Simpler flat or mixed modes | Provide matched activity, comparable collaboration and straightforward user exit through familiar hardware. | Cost, active use, completion, accessibility and actual perceived presence at equivalent eligible scope. |
+| In-person or community alternative | Match realistic creative or social work through venues and conveners. | Recorded participation, opportunity cost, completed activity and downstream effects. |
+| Independent population outcome consortium | Recruit prospectively via research and community partners using separate consent. Use independent structured and corroborated interviews, linked only to eligible deployment and outcomes. | Record functional ability, baseline, repeated adverse impact and attrition. Cohort independence, outcome timing and controlled incidence evidence are separate gates. |
+| Independently staffed formal response | Paid clinicians and human service navigators verify suitable scope and actual appropriate care. Deploy active-comparator studies through research partners and evaluate real functional outcomes. | Independent assessment, qualified care delivery, response, optional support and data rights independent of payer or platform. |
+
+AI-native operations help generate device tests and scheduling, reconcile consent and provenance, prepare enrollment pipelines and support accessible sessions and ordinary help. Independent professionals decide clinical and research classifications and maintain access to source records under consent. Start with existing equipment and staffed support. Qualified robotics can later reduce selected hardware fabrication and logistics cost. Clinical and research staffing stays explicit and independently governed.

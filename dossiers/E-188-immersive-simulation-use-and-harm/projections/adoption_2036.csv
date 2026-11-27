@@ -1,0 +1,5 @@
+case,calendar_year,paid_repeat_candidates_q2,paid_repeat_candidates_q4,qualifying_original_documented_case_candidates,regular_use,impairment,excess_incidence,gaming_diagnosis,verified_care,active_reach,six_month
+base_limited_tracking,2036,1860000,2630000,84,False,False,False,False,False,False,False
+central_adoption_and_measured_cases,2036,3440000,4560000,124,True,True,False,True,False,True,True
+depicted_high_use_with_verified_impact,2036,9920000,13200000,281,True,True,True,True,True,True,True
+high_enrollment_and_followup_stress,2036,6180000,7820000,170,True,False,False,False,False,False,True

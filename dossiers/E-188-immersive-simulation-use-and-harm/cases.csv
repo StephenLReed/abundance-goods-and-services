@@ -1,0 +1,5 @@
+case,paid_q2,paid_q4,minimum_provider,independent_providers,worst_original_first,motion_photon_p95,sustained_refresh_hz,mean_presence_gain,lower_presence_gain,documented_independent_cohorts,distinct_cases,minimum_cases_per_cohort,actual_followup_qualified,worst_adjusted_excess,minimum_excess_lower95,independent_comparisons,gaming_valid,clinician_led_programs,care_adequate_samples,care_mean_gain,care_lower95,six_month_q2,six_month_q4,adult_pop,representative
+base_limited_tracking,1860000,2630000,173000,8,.891,53,59,.73,.31,1,84,0,0,.003,0,0,0,1,0,.08,.01,6,18,267000000,0
+central_adoption_and_measured_cases,3440000,4560000,289000,13,.927,48,72,.84,.37,2,124,44,1,.0042,.0011,2,1,2,0,.086,.018,710000,1040000,267000000,1
+depicted_high_use_with_verified_impact,9920000,13200000,898000,23,.966,38,90,1.17,.62,4,281,50,1,.0064,.0022,3,1,4,1,.127,.064,3420000,4810000,270000000,1
+high_enrollment_and_followup_stress,6180000,7820000,514000,16,.912,49,60,.73,.23,2,170,45,0,.007,.002,2,0,3,0,.114,.034,1730000,2190000,270000000,0
