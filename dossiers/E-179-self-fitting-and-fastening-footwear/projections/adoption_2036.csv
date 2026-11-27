@@ -1,0 +1,5 @@
+case,calendar_year,active_closure_candidates_q4,active_adaptive_candidates_q4,active_independent_offline_q4,closure,adaptive,offline,reach
+base_mechanical_and_closure,2036,840000,3480,250,True,False,False,False
+central_powered_narrow_fit,2036,2290000,366000,265000,True,True,True,False
+depicted_high_ordinary_pair,2036,9120000,4570000,3940000,True,True,True,True
+high_vendor_or_charge_stress,2036,5900000,1510000,140000,True,False,False,False

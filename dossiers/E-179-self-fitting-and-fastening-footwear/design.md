@@ -1,0 +1,13 @@
+# Adaptive footwear design and delivery
+
+Fit a proper base last and independently verify a stable ordinary walking state. Confirm that entry has been accepted on both feet and record the actual powered action on each. Let separately qualified zones respond only under registered ordinary triggers, and independently confirm how a changed setting affects heel stability, comfort and the declared result. Preserve a direct local release under loss of network, power or normal operation. Observe capability on the same whole pair and record routine deviations.
+
+| Embodiment | Production and operation | Proof and fallback |
+|---|---|---|
+| Conventional closure and user fit | Established shoes with user-fit and replaceable pieces as eligible. Local ordinary removal and repair remain available. | Matched size, sole type, conditions, acceptance, maintenance and costs. |
+| Mechanical hands-free entry and wearer tuning | A passively assisted opening and entry path with independently replaceable or adjustable fit features. | Verify real entry and exit, ordinary walking and voluntary retuning, including return to stable ordinary fit. |
+| Powered insertion-triggered closure | Use a qualified step-in event and independently actuated closure with release that remains accessible on failure. | Actual paired closure within ten seconds, secure worn state and appropriate exit under real supported conditions. |
+| Two-zone in-wear fit with local operation | Add two separately assessed functional zones on each shoe and a verified posture or wear condition. Fit information and local permission persist in the declared offline setting. | Match a competent user-adjusted version of the same shoe. Verify condition effects and no inappropriate adjustment, power-off recovery and postcommissioning unpaired operation. |
+| Footwear test, fit and aging assurance | Sell independent routine fit and release assessment for apparel manufacturers, mobility providers and product sponsors. | Preserve paid repeat cohorts, participant attribution and independent mechanically measured states. Nonordinary terrain and clinical effects need dedicated validation. |
+
+Begin with existing footwear and fitter partners. AI-native operations automate measurements and fit comparison, appointment planning, product lot and revision tracking, repair scheduling, issue triage and evidence packets. Residents and independent fit and safety reviewers retain accept/reject authority. Employ conventional pair assembly, wear testing and after-sale service. Add qualified robotics to repetitive component handling, test loads and sorting after verified scope. Use replaceable fit-support parts and improve on measured returns, walk stability, charging burden, wear durability and ordinary access.

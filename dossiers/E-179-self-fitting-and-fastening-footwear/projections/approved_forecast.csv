@@ -1,0 +1,4 @@
+case,closure,adaptive,offline,reach,ordered_passive,ordered_manual,exact_among_pair
+restricted,0.655,0.12989,0.11041,0.00779,0.74829,0.11694,0.14791
+central,0.86,0.37236,0.32768,0.07447,0.59626,0.03075,0.38442
+fast_transfer,0.978,0.73674,0.68517,0.39047,0.25931,0.00391,0.73966
