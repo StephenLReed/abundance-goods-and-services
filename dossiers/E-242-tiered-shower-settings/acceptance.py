@@ -84,7 +84,6 @@ def pairs(providers, with_queue=False):
     observed=[x for x in providers if x.passes()]
     return tuple((a.service,b.service) for a,b in combinations(observed,2)
                  if a.independent_operator!=b.independent_operator
-                 and a.ordinary_us_homes_by_september_2036.isdisjoint(b.ordinary_us_homes_by_september_2036)
                  and (not with_queue or any(x.queue and x.queue.passes() for x in (a,b))))
 
 
