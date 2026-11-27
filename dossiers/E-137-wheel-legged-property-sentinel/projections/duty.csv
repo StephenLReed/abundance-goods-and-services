@@ -1,0 +1,5 @@
+active_hours_per_cycle,dock_hours_per_cycle,other_availability_fraction,usable_hours_per_unit,units_for_nominal_24h
+1.8,0.8,0.9,14.95,2
+1.8,0.8,0.72,11.96,3
+2.5,0.7,0.92,17.25,2
+2.5,0.7,0.6,11.25,3

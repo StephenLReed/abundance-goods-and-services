@@ -1,0 +1,4 @@
+case,core_mobile,wheel,crown,full,estate,simpler_ordered,fixed_and_staff,ordered_fixed_when_mobile_misses,worst_completed_of_100,worst_referred_of_30,worst_cleared_of_90
+base,False,False,False,False,False,False,True,True,86,23,78
+central,True,False,False,False,False,True,True,False,89,25,82
+high,True,True,True,True,True,False,True,False,93,27,85

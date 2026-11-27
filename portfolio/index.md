@@ -193,7 +193,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-134](../dossiers/E-134-household-robot-personal-goods/README.md) | household robot carry and delivery | B | Design complete |
 | [E-135](../dossiers/E-135-humanoid-household-luxury-and-identity/README.md) | rare household humanoids and identity markers | B | Design complete |
 | [E-136](../dossiers/E-136-humanoid-persona-continuity/README.md) | humanoid persona continuity | B | Design complete |
-| [E-137](../dossiers/E-137-wheel-legged-property-sentinel/README.md) | wheel-legged property sentinel | B | Scaffolded |
+| [E-137](../dossiers/E-137-wheel-legged-property-sentinel/README.md) | wheel-legged property sentinel | B | Design complete |
 | [E-138](../dossiers/E-138-robot-safety-kernel/README.md) | independently enforced robot safety | A | Design complete |
 | [E-139](../dossiers/E-139-machine-state-and-manual-stop-conventions/README.md) | machine stop and state conventions | B | Design complete |
 | [E-140](../dossiers/E-140-emergency-delegation-of-private-robots/README.md) | authorized private robot emergency support | A | Design complete |

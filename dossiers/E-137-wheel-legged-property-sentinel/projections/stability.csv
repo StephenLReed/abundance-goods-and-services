@@ -1,0 +1,10 @@
+setup,mass_kg,cg_height_m,cg_lateral_shift_m,support_half_width_m,quasi_static_ideal_tip_m_per_s2
+low,60,0.35,0,0.23,6.447
+low,60,0.35,0,0.3,8.409
+low,60,0.35,0,0.37,10.371
+crown,60,0.475,0,0.23,4.75
+crown,60,0.475,0,0.3,6.196
+crown,60,0.475,0,0.37,7.641
+crown_with_payload,64,0.4953125,0.05,0.23,3.565
+crown_with_payload,64,0.4953125,0.05,0.3,4.951
+crown_with_payload,64,0.4953125,0.05,0.37,6.338
