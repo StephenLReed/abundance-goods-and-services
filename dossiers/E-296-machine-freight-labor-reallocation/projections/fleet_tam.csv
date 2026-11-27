@@ -1,0 +1,3 @@
+region,assumed_addressable_tractors,assumed_annual_loaded_miles_per_tractor,modeled_loaded_market_miles,annual_loaded_price,freight_revenue_tam
+us_intercity_suitable,600000,85000,51000000000,3.08,157080000000
+external_compatible_networks,270000,80000,21600000000,2.82,60912000000

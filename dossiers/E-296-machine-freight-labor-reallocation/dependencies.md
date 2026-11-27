@@ -1,0 +1,10 @@
+# Dependencies
+
+| Dependency | Observable proof | Interim route |
+|---|---|---|
+| [E-118 driverless ground operation](../E-118-driverless-ground-transport-and-driving-instruction/README.md) | Truck-qualified route permission, validated ordinary freight operation, accountable incident and repair support and frozen safety strata. | Licensed driver service with qualified assist. |
+| [E-120 cabless machines](../E-120-cabless-work-machines/README.md) and suppliers | Repeatable field-supported hardware lots, acceptance, modular controls and replacement. Cabless credit needs its own observation. | Approved retrofits and conventional vehicles under applicable permission, carrying no onboard supervisor on scored trips. |
+| [E-072 worker displacement](../E-072-widespread-automation-work-displacement/README.md) and labor partners | Original worker roster, same-person transition, real pay and retention. Use independent classification, consent controls and reconciliation. | Fund conventional hires, compensated training and transfer or redeployment support. Report each pathway and unmet thresholds by its real denominator. |
+| [E-053 signed evidence and revisions](../E-053-verifiable-origination-and-edit-history/README.md) | Trace invoices, loaded weights, matched control records, original episode clocks, stop events and payroll verification. | Provider-signed originals and a neutral evidence escrow. |
+| [E-037 AI operations](../E-037-broad-superintelligence/README.md) and [E-297 service resilience](../E-297-degraded-local-warning-and-referral/README.md) | Task-limited role staffing, verified outage handling and monitored vehicle support on a qualified road platform. | Human operations, physically separate dispatch service and conventional retrieval. |
+| Carriers, workers, shippers, road authorities and underwriters | At least two unrelated carriers and two independent operating lanes, documented approvals, comparable serious-event exposure and durable paid role commitments. | Continue scoped supervised operations and decline broader attribution where source evidence is partial. |
