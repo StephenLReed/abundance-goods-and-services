@@ -1,0 +1,3 @@
+# Reproducible projection files
+
+Run `python -B model.py` in this dossier with Python 3. [cases.csv](../cases.csv) is the conditional national adoption input. [offers.csv](../offers.csv) provides local and export offers and annual trajectories for the shared [contract model](../../../portfolio/contract_model.py). The time, cost, warning yield, field coverage and Wilson sensitivity sheets are standalone illustrations. Projected counts and rates are assumptions, while [acceptance.py](../acceptance.py) scores separately validated field records. The source probabilities are in [approved_forecast.csv](approved_forecast.csv), and they are separate from advertised or conditional commercial counts.

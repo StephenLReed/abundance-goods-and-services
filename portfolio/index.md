@@ -227,7 +227,7 @@ The creator approved the revised E-133 design pilot on November 25, 2026. The re
 | [E-163](../dossiers/E-163-household-financial-and-legal-administration/README.md) | household financial and legal administration | B | Scaffolded |
 | [E-164](../dossiers/E-164-broad-household-expert-tutoring/README.md) | broad expert tutoring in households | B | Design complete |
 | [E-165](../dossiers/E-165-home-infant-care-robotics/README.md) | home infant care robotics | B | Design complete |
-| [E-166](../dossiers/E-166-older-adult-fall-prediction-and-intervention/README.md) | older-adult monitoring and fall intervention | B | Scaffolded |
+| [E-166](../dossiers/E-166-older-adult-fall-prediction-and-intervention/README.md) | older-adult monitoring and fall intervention | B | Design complete |
 | [E-167](../dossiers/E-167-household-robot-pet-care/README.md) | household robot pet care | B | Design complete |
 | [E-168](../dossiers/E-168-sleep-stage-timed-waking/README.md) | sleep-stage-timed waking | C | Scaffolded |
 | [E-169](../dossiers/E-169-patch-directed-meals-and-dosing/README.md) | patch-directed meals and dosing | B | Scaffolded |

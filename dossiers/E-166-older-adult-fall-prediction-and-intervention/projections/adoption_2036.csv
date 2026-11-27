@@ -1,0 +1,5 @@
+case,calendar_year,eligible_paid_q2_homes,eligible_paid_q4_homes,minimum_independent_provider_scope,conditional_monitoring,conditional_effective_prevention,conditional_imminent_warning,conditional_dual_warning_and_prevention,protected_area_audited,conditional_physical_interception,conditional_mobile_interception,verified_wearable_candidate_homes,conditional_wearable
+base_monitoring,2036,142000,173000,14700,True,False,False,False,2,False,False,9,True
+central_monitored_and_bounded_wearable,2036,408000,492000,41300,True,False,False,False,7,False,False,31,True
+depicted_high_prevention_and_protected_arrest,2036,1080000,1310000,101000,True,True,True,True,27,True,False,112,True
+high_ordinary_mobile_and_clutter_stress,2036,865000,1000000,78600,True,True,True,True,18,False,False,75,True

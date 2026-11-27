@@ -1,0 +1,5 @@
+case,q2_paid,q4_paid,min_provider_qtr,prevention_matching_providers,independent_trial_months,fall_rate_ratio,fall_rate_upper95,warning_participants_per_provider_qtr,warning_sensitivity,nonactionable_per_100h,protected_audited_homes,min_providers_and_states,protective_zone_readiness,arrest_opps,natural_opps,arrest_success,natural_success,mobile_full_original_gate,wearable_audited_homes,wearable_supported_and_adherence_verified
+base_monitoring,142000,173000,14700,1,6,.87,1.05,4020,.714,1.48,2,1,.83,65,3,.69,.33,0,9,1
+central_monitored_and_bounded_wearable,408000,492000,41300,2,9,.83,1.01,12400,.782,1.15,7,2,.911,120,12,.867,.75,0,31,1
+depicted_high_prevention_and_protected_arrest,1080000,1310000,101000,3,12,.73,.86,31100,.874,.72,27,3,.952,220,20,.941,.95,0,112,1
+high_ordinary_mobile_and_clutter_stress,865000,1000000,78600,2,9,.78,.95,18700,.821,.98,18,2,.78,142,16,.79,.69,0,75,1

@@ -1,0 +1,4 @@
+case,monitoring,prevention,warning,prevention_plus_warning,protected,mobile,wearable,ordered_conventional,ordered_postimpact,exact_share_of_paired_outcomes
+restricted,0.74,0.1406,0.03552,0.02812,0.03256,0.00651,0.407,0.75627,0.07425,0.15677
+central,0.92,0.4692,0.2116,0.16891,0.1196,0.0287,0.6808,0.49895,0.02739,0.48463
+fast_transfer,0.98,0.7546,0.5684,0.49804,0.3626,0.18855,0.9016,0.23804,0.00685,0.7602
