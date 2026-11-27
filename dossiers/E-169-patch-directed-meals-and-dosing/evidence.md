@@ -1,0 +1,11 @@
+# Early evidence read
+
+| Primary evidence | Transfer to E-169 |
+|---|---|
+| FDA cleared the Stelo system in 2024 for scoped glucose tracking for eligible adults, with a specific wearable signal and intended conditions. | An applicable sensor can inform a predefined nutrition task. Glucose evidence supplies no direct protein-status or micronutrient measurements. Audit exact product scope and current indication before using a reading. [FDA clearance](https://www.fda.gov/news-events/press-announcements/fda-clears-first-over-counter-continuous-glucose-monitor) |
+| An RCT involving 225 adults with prediabetes compared a glucose-response-targeted diet with a Mediterranean diet. Measured HbA1c and glucose exposure differed. | Professional diet selection can use physiological signals. Matched verified meals, kitchen delivery and nutritional status need their own evidence. [Ben-Yacov et al.](https://pubmed.ncbi.nlm.nih.gov/34301736/) |
+| METHOD enrolled 347 generally healthy adults in an 18-week multi-input diet trial. The intervention produced a small triglyceride improvement and no significant overall LDL difference. | Multiple signals and app use change together. Separate the patch signal's contribution to a delivered, acceptable meal from engagement and general guidance. [METHOD trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC11271409/) |
+| A 26-week small dispenser trial reported 98.35% recorded adherence versus 91.17% in its control. Removal was a proxy and records differed across arms. | Release and pickup can be audited. Real administration and systemic exposure remain distinct claims. [Home dispenser study](https://link.springer.com/article/10.1186/s12877-020-01979-w) |
+| FDA's MiniMed 670G record describes scoped approved integrated sensing and administration. | Direct precedent for a particular sensor and authorized administration mechanism. It does not transfer to general scheduled articles, nutritional products or an intact lower-leg platform. [FDA decision summary](https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017b.pdf) |
+
+The approved milestone estimates and commercial alternatives will be modeled separately. Preserve E-091 indication, independently verified exposure, actual administration and timing as separate records in the literal path.
