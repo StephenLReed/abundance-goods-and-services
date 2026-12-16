@@ -22,3 +22,26 @@ The source register has 303 dossiers. Four folders record externally supplied Ha
 AI automates eligible knowledge work from project inception. Legal authority, independent sign-off and obligations to customers or beneficiaries remain assigned to accountable parties. Physical work has an explicitly costed interim path until qualified robotics can assume it. Public programs use beneficiary reach, budget and outcomes as their primary measures.
 
 Each business or delivery plan has three adoption cases. The **planning base** sizes commitments against conservative evidence-led demand, delivery and financing. The **central** case gives the best supported estimate for the stated deployment and access conditions. Both record any material gaps in direct evidence and use sensitivity where estimates are provisional. The **depicted high** case starts with the reach, use frequency and adoption depth implied by the series and works backward to the costs, capabilities, funding and timing needed to deliver that outcome. Where the series leaves quantities open, record explicit benchmarks and overlap rules. Show an economic or physical shortfall when the depicted target outstrips the proposed delivery path.
+
+## License
+
+Unless a file states otherwise, the original documentation, design descriptions,
+business plans, diagrams and original data or database compilations in this
+repository are licensed under [Creative Commons Attribution 4.0 International
+(CC BY 4.0)](LICENSE). You may share and adapt them, including commercially,
+with appropriate attribution, a license link and an indication of changes.
+
+Suggested attribution: **Abundance Goods and Services — Stephen L. Reed and
+contributors**, with a link to [this repository](https://github.com/StephenLReed/abundance-goods-and-services)
+and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Original software, including Python calculation scripts and tests, is licensed
+under the [MIT License](LICENSE-CODE). This separate software license follows
+[Creative Commons' guidance on software](https://creativecommons.org/faq/#can-i-apply-a-creative-commons-license-to-software).
+
+These grants cover only rights held by the contributors in material contained
+in this repository. Third-party publications, quotations, datasets and other
+referenced or included material retain their own rights and notices. Material
+already in the public domain remains in the public domain. The grants do not
+extend to other repositories. The CC license does not grant trademark, patent,
+privacy or publicity rights.
